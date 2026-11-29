@@ -260,6 +260,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `poly-google/Prop/toadstools` | Toadstools | CC-BY-3.0 | props | 8088 → 7968 | — | yes | none | 0.2 m | glTF | — | 4 |
 | `poly-google/Prop/tomato` | Tomato | CC-BY-3.0 | props | 824 | — | yes | none | 0.08 m | glTF | — | 4 |
 | `poly-google/Prop/tulips` | Tulips | CC-BY-3.0 | props | 7880 | 2048 → 1024 | yes | none | 0.4 m | glTF | — | 4 |
+| `poly-google/Prop/turnip` | Turnip | CC-BY-3.0 | props | 856 | 2048 → 1024 | yes | none | 0.35 m | glTF | — | 4 |
 | `poly-google/Quadruped/aardvark` | Aardvark | CC-BY-3.0 | cast | 728 | 32 | yes | none | 0.6 m | glTF | — | 4 |
 | `poly-google/Quadruped/ant` | Ant | CC-BY-3.0 | cast | 2000 | — | yes | none | 0.03 m | glTF | — | 4 |
 | `poly-google/Quadruped/bactrian-camel` | Bactrian camel | CC-BY-3.0 | cast | 1402 | 2048 → 1024 | yes | none | 2 m | glTF | — | 4 |
@@ -335,6 +336,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polyhaven/Prop/sweet-potato` | Sweet potato | CC0-1.0 | props | 2042 | 1024 | yes | none | 0.1 m | glTF | — | 4 |
 | `polyhaven/Prop/tree-stump` | Tree stump | CC0-1.0 | set | 41046 → 20000 | 1024 | yes | none | 0.57 m | glTF | — | 4 |
 | `polyhaven/Prop/young-quiver-tree` | Young quiver tree | CC0-1.0 | set | 82074 → 19999 | 1024 | yes | none | 1.47 m | glTF | — | 4 |
+| `polypizza/Biped/gingerbread-man` | The Gingerbread Man | CC0-1.0 | cast | 7024 | 512 | yes | mapped | 0.4 m | glTF | — | 16 |
 | `polypizza/Prop/alarm-clock` | Alarm clock | CC0-1.0 | props | 458 | 128 | yes | none | 0.15 m | glTF | — | 4 |
 | `polypizza/Prop/apple` | Apple | CC-BY-3.0 | props | 330 | — | yes | none | 0.08 m | glTF | — | 4 |
 | `polypizza/Prop/backpack` | Backpack | CC-BY-3.0 | props | 746 | — | yes | none | 0.45 m | glTF | — | 4 |
@@ -465,7 +467,9 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab/Flyer/african-penguin` | African penguin | CC-BY-4.0 | cast | 4124 | 1024 | yes | mapped | 0.6 m | glTF | — | 4 |
 | `sketchfab/Flyer/bee` | Bee | CC-BY-4.0 | cast | 118 | 128 | yes | prop-only (missing head) | 0.08 m | glTF | — | 4 |
 | `sketchfab/Flyer/chick` | Chick | CC-BY-4.0 | cast | 1778 | 256 | yes | mapped | 0.15 m | glTF | — | 4 |
+| `sketchfab/Flyer/european-dragon` | Dragon | CC-BY-4.0 | cast | 42338 → 19996 | 4096 → 1024 | yes | mapped | 3 m | glTF | — | 4 |
 | `sketchfab/Flyer/penguin` | Penguin | CC-BY-4.0 | cast | 3408 | 1024 | yes | mapped | 0.7 m | glTF | — | 4 |
+| `sketchfab/Flyer/toy-dragon` | Little dragon | CC-BY-4.0 | cast | 6940 | 2048 → 1024 | yes | mapped | 1 m | glTF | — | 4 |
 | `sketchfab/Quadruped/buffalo` | Buffalo | CC-BY-4.0 | cast | 462 | 4096 → 1024 | yes | mapped | 1.5 m | glTF | 3 parts | 4 |
 | `sketchfab/Quadruped/deer` | Deer | CC-BY-4.0 | cast | 1276 | 64 | yes | mapped | 1.3 m | glTF | — | 4 |
 | `sketchfab/Quadruped/elephant` | Elephant | CC-BY-4.0 | cast | 627 | 4096 → 1024 | yes | mapped | 3 m | glTF | 3 parts | 4 |
@@ -601,4 +605,4 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 | `storystage/Sky/night` | #1c2647 | #374d8f | #0b0f1c |
 | `storystage/Sky/sunset` | #c6c1b4 | #a6c5ea | #4f4d48 |
 
-**Prompter catalogue:** the index in its system prompt is about 9,565 of 12,000 tokens; every full line, which requests carry a few at a time, about 31,093. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 9,636 of 12,000 tokens; every full line, which requests carry a few at a time, about 31,548. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.

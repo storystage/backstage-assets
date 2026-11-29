@@ -40,5 +40,25 @@
     ],
     "cornersNearestBone": 0,
     "bytes": 584144
+  },
+  {
+    "name": "gingerbread-man",
+    "file": "gingerbread.glb",
+    "removed": [],
+    "landmarks": {
+      "shoulders": 0.573,
+      "hips": 0.369,
+      "knees": 0.209,
+      "shoulderWidth": 0.6,
+      "legWidth": 0.434
+    },
+    "how": {
+      "shoulders": "the widest part",
+      "arms": "not outstretched: placed level with the shoulders",
+      "hips": "in proportion: the legs are hidden (a long skirt or cloak)"
+    },
+    "still": [],
+    "cornersNearestBone": 5874,
+    "bytes": 365756
   }
 ]

@@ -6,3 +6,4 @@ Rendered from the exported glTF files, at rest and posed (arms down, a step, the
 |---|---|---|
 | grandmother | ![](grandmother.png) | ![](grandmother-posed.png) |
 | red-riding-hood | ![](red-riding-hood.png) | ![](red-riding-hood-posed.png) |
+| gingerbread-man | ![](gingerbread-man.png) | ![](gingerbread-man-posed.png) |

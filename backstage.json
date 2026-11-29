@@ -27385,6 +27385,56 @@
       ]
     },
     {
+      "id": "poly-google/Prop/turnip",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Turnip",
+      "themes": [
+        "food",
+        "plants",
+        "farm",
+        "storybook"
+      ],
+      "description": "a round turnip, purple at the top and white below, with green leaves (scale it up for The Enormous Turnip)",
+      "files": {
+        "model": "models/poly-google/Prop/turnip.glb",
+        "thumbnail": "thumbnails/poly-google/Prop/turnip.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.35
+      },
+      "budget": {
+        "triangles": 856,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Turnip by Google, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/5brWxvZdGsz",
+        "retrieved": "2026-11-29"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/poly-google/Prop/turnip/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/poly-google/Prop/turnip/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/poly-google/Prop/turnip/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/poly-google/Prop/turnip/back.svg"
+        }
+      ]
+    },
+    {
       "id": "poly-google/Quadruped/aardvark",
       "section": "cast",
       "class": "Quadruped",
@@ -30998,6 +31048,135 @@
         {
           "facing": "back",
           "file": "sketches/polyhaven/Prop/young-quiver-tree/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Biped/gingerbread-man",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "The Gingerbread Man",
+      "themes": [
+        "storybook",
+        "fairy tale",
+        "food"
+      ],
+      "description": "the Gingerbread Man, a smiling gingerbread biscuit with white icing, green buttons and a red bow tie",
+      "files": {
+        "model": "models/polypizza/Biped/gingerbread-man.glb",
+        "thumbnail": "thumbnails/polypizza/Biped/gingerbread-man.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot"
+      ],
+      "defaultSize": {
+        "height": 0.4
+      },
+      "budget": {
+        "triangles": 7024,
+        "textureMaxPx": 512
+      },
+      "licence": "CC0-1.0",
+      "credit": "Gingerbread by Polygonal Mind (CC0), via Poly Pizza; rigged for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/AoZ5bbpoqh",
+        "retrieved": "2026-11-29"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Biped/gingerbread-man/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Biped/gingerbread-man/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Biped/gingerbread-man/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Biped/gingerbread-man/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/polypizza/Biped/gingerbread-man/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/polypizza/Biped/gingerbread-man/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/polypizza/Biped/gingerbread-man/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/polypizza/Biped/gingerbread-man/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/polypizza/Biped/gingerbread-man/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/polypizza/Biped/gingerbread-man/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/polypizza/Biped/gingerbread-man/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/polypizza/Biped/gingerbread-man/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/polypizza/Biped/gingerbread-man/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/polypizza/Biped/gingerbread-man/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/polypizza/Biped/gingerbread-man/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/polypizza/Biped/gingerbread-man/back-sit.svg"
         }
       ]
     },
@@ -37028,7 +37207,7 @@
       "credit": "Old Village Granny by Imagine, CC BY 4.0, via Sketchfab; rigged and reduced for StoryStage, changed for StoryStage",
       "source": {
         "url": "https://sketchfab.com/3d-models/old-village-granny-0f2d99b04b1c4918a41c3834a0285891",
-        "retrieved": "2026-11-14"
+        "retrieved": "2026-11-29"
       },
       "origin": "shipped",
       "sketches": [
@@ -37156,7 +37335,7 @@
       "credit": "Capuchinho Vermelho (Little Red Riding Hood) by Rafasilart, CC BY 4.0, via Sketchfab; rigged and reduced for StoryStage, changed for StoryStage",
       "source": {
         "url": "https://sketchfab.com/3d-models/capuchinho-vermelho-little-red-riding-hood-38f5e17dbd8745bc8ac865610fd859aa",
-        "retrieved": "2026-11-14"
+        "retrieved": "2026-11-29"
       },
       "origin": "shipped",
       "sketches": [
@@ -37431,6 +37610,85 @@
       ]
     },
     {
+      "id": "sketchfab/Flyer/european-dragon",
+      "section": "cast",
+      "class": "Flyer",
+      "displayName": "Dragon",
+      "themes": [
+        "storybook",
+        "fantasy",
+        "myths and legends"
+      ],
+      "description": "a large dark grey dragon with bat-like wings, horns, four clawed legs and a long tail",
+      "files": {
+        "model": "models/sketchfab/Flyer/european-dragon.glb",
+        "thumbnail": "thumbnails/sketchfab/Flyer/european-dragon.webp"
+      },
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "upperNeck",
+        "head",
+        "jaw",
+        "leftEye",
+        "rightEye",
+        "leftWingShoulder",
+        "leftWingElbow",
+        "leftWingWrist",
+        "leftWingTip",
+        "rightWingShoulder",
+        "rightWingElbow",
+        "rightWingWrist",
+        "rightWingTip",
+        "pelvis",
+        "tail",
+        "tail2",
+        "tail3",
+        "leftHip",
+        "leftKnee",
+        "leftAnkle",
+        "leftFoot",
+        "rightHip",
+        "rightKnee",
+        "rightAnkle",
+        "rightFoot"
+      ],
+      "defaultSize": {
+        "height": 3
+      },
+      "budget": {
+        "triangles": 19996,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-4.0",
+      "credit": "European Dragon by Regina Cachoa, CC BY 4.0, via Sketchfab, changed for StoryStage",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/european-dragon-82f393a2e6c048ad80c171ce3b3a7b87",
+        "retrieved": "2026-11-29"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Flyer/european-dragon/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Flyer/european-dragon/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Flyer/european-dragon/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Flyer/european-dragon/back.svg"
+        }
+      ]
+    },
+    {
       "id": "sketchfab/Flyer/penguin",
       "section": "cast",
       "class": "Flyer",
@@ -37495,6 +37753,79 @@
         {
           "facing": "back",
           "file": "sketches/sketchfab/Flyer/penguin/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Flyer/toy-dragon",
+      "section": "cast",
+      "class": "Flyer",
+      "displayName": "Little dragon",
+      "themes": [
+        "storybook",
+        "fantasy",
+        "myths and legends"
+      ],
+      "description": "a small, friendly red dragon like a cuddly toy, with big eyes, yellow horns and little wings",
+      "files": {
+        "model": "models/sketchfab/Flyer/toy-dragon.glb",
+        "thumbnail": "thumbnails/sketchfab/Flyer/toy-dragon.webp"
+      },
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "head",
+        "jaw",
+        "leftEye",
+        "leftEyelid",
+        "rightEye",
+        "rightEyelid",
+        "leftWingShoulder",
+        "leftWingElbow",
+        "rightWingShoulder",
+        "rightWingElbow",
+        "pelvis",
+        "tail",
+        "tail2",
+        "tail3",
+        "leftHip",
+        "leftKnee",
+        "leftAnkle",
+        "rightHip",
+        "rightKnee",
+        "rightAnkle"
+      ],
+      "defaultSize": {
+        "height": 1
+      },
+      "budget": {
+        "triangles": 6940,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-4.0",
+      "credit": "Dragon Idle by kand8998, CC BY 4.0, via Sketchfab, changed for StoryStage",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/dragon-idle-ec2f9fd32e9148eaae2ae5110da3804f",
+        "retrieved": "2026-11-29"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Flyer/toy-dragon/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Flyer/toy-dragon/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Flyer/toy-dragon/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Flyer/toy-dragon/back.svg"
         }
       ]
     },
