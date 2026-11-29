@@ -18,7 +18,8 @@
     },
     {
       "name": "gingerbread-man",
-      "file": "gingerbread.glb"
+      "file": "gingerbread.glb",
+      "turn": -90
     }
   ]
 }
