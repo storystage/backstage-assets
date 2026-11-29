@@ -1,0 +1,2559 @@
+{
+  "source": "kenney",
+  "sounds": [
+    {
+      "name": "footsteps-on-carpet-1",
+      "kind": "Effect",
+      "displayName": "Footsteps on carpet 1",
+      "themes": [
+        "home",
+        "school"
+      ],
+      "description": "footsteps on carpet",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps on carpet 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/footstep_carpet_000.ogg"
+      }
+    },
+    {
+      "name": "footsteps-on-carpet-2",
+      "kind": "Effect",
+      "displayName": "Footsteps on carpet 2",
+      "themes": [
+        "home",
+        "school"
+      ],
+      "description": "footsteps on carpet",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps on carpet 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/footstep_carpet_001.ogg"
+      }
+    },
+    {
+      "name": "footsteps-on-concrete-1",
+      "kind": "Effect",
+      "displayName": "Footsteps on concrete 1",
+      "themes": [
+        "town",
+        "park"
+      ],
+      "description": "footsteps on concrete",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps on concrete 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/footstep_concrete_000.ogg"
+      }
+    },
+    {
+      "name": "footsteps-on-concrete-2",
+      "kind": "Effect",
+      "displayName": "Footsteps on concrete 2",
+      "themes": [
+        "town",
+        "park"
+      ],
+      "description": "footsteps on concrete",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps on concrete 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/footstep_concrete_001.ogg"
+      }
+    },
+    {
+      "name": "footsteps-on-grass-1",
+      "kind": "Effect",
+      "displayName": "Footsteps on grass 1",
+      "themes": [
+        "garden",
+        "farm",
+        "woodland"
+      ],
+      "description": "footsteps on grass",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps on grass 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/footstep_grass_000.ogg"
+      }
+    },
+    {
+      "name": "footsteps-on-grass-2",
+      "kind": "Effect",
+      "displayName": "Footsteps on grass 2",
+      "themes": [
+        "garden",
+        "farm",
+        "woodland"
+      ],
+      "description": "footsteps on grass",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps on grass 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/footstep_grass_001.ogg"
+      }
+    },
+    {
+      "name": "footsteps-in-snow-1",
+      "kind": "Effect",
+      "displayName": "Footsteps in snow 1",
+      "themes": [
+        "winter",
+        "polar"
+      ],
+      "description": "footsteps in snow",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps in snow 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/footstep_snow_000.ogg"
+      }
+    },
+    {
+      "name": "footsteps-in-snow-2",
+      "kind": "Effect",
+      "displayName": "Footsteps in snow 2",
+      "themes": [
+        "winter",
+        "polar"
+      ],
+      "description": "footsteps in snow",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps in snow 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/footstep_snow_001.ogg"
+      }
+    },
+    {
+      "name": "footsteps-on-wood-1",
+      "kind": "Effect",
+      "displayName": "Footsteps on wood 1",
+      "themes": [
+        "footbridge",
+        "longhouse",
+        "cabin"
+      ],
+      "description": "footsteps on wood",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps on wood 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/footstep_wood_000.ogg"
+      }
+    },
+    {
+      "name": "footsteps-on-wood-2",
+      "kind": "Effect",
+      "displayName": "Footsteps on wood 2",
+      "themes": [
+        "footbridge",
+        "longhouse",
+        "cabin"
+      ],
+      "description": "footsteps on wood",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps on wood 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/footstep_wood_001.ogg"
+      }
+    },
+    {
+      "name": "footsteps-leather-1",
+      "kind": "Effect",
+      "displayName": "Footsteps (leather) 1",
+      "themes": [
+        "castles",
+        "long ago"
+      ],
+      "description": "footsteps (leather)",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps (leather) 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/footstep00.ogg"
+      }
+    },
+    {
+      "name": "footsteps-leather-2",
+      "kind": "Effect",
+      "displayName": "Footsteps (leather) 2",
+      "themes": [
+        "castles",
+        "long ago"
+      ],
+      "description": "footsteps (leather)",
+      "licence": "CC0-1.0",
+      "credit": "Footsteps (leather) 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/footstep01.ogg"
+      }
+    },
+    {
+      "name": "a-heavy-bell-1",
+      "kind": "Effect",
+      "displayName": "A heavy bell 1",
+      "themes": [
+        "school bell",
+        "tower",
+        "lighthouse"
+      ],
+      "description": "a heavy bell",
+      "licence": "CC0-1.0",
+      "credit": "A heavy bell 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactBell_heavy_000.ogg"
+      }
+    },
+    {
+      "name": "a-heavy-bell-2",
+      "kind": "Effect",
+      "displayName": "A heavy bell 2",
+      "themes": [
+        "school bell",
+        "tower",
+        "lighthouse"
+      ],
+      "description": "a heavy bell",
+      "licence": "CC0-1.0",
+      "credit": "A heavy bell 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactBell_heavy_001.ogg"
+      }
+    },
+    {
+      "name": "a-light-knock-1",
+      "kind": "Effect",
+      "displayName": "A light knock 1",
+      "themes": [
+        "anything"
+      ],
+      "description": "a light knock",
+      "licence": "CC0-1.0",
+      "credit": "A light knock 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactGeneric_light_000.ogg"
+      }
+    },
+    {
+      "name": "a-light-knock-2",
+      "kind": "Effect",
+      "displayName": "A light knock 2",
+      "themes": [
+        "anything"
+      ],
+      "description": "a light knock",
+      "licence": "CC0-1.0",
+      "credit": "A light knock 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactGeneric_light_001.ogg"
+      }
+    },
+    {
+      "name": "glass-breaking-or-clinking",
+      "kind": "Effect",
+      "displayName": "Glass breaking or clinking",
+      "themes": [
+        "kitchen",
+        "cup of tea"
+      ],
+      "description": "glass breaking or clinking",
+      "licence": "CC0-1.0",
+      "credit": "Glass breaking or clinking by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactGlass_heavy_000.ogg"
+      }
+    },
+    {
+      "name": "glass-clink-1",
+      "kind": "Effect",
+      "displayName": "Glass clink 1",
+      "themes": [
+        "kitchen",
+        "cup of tea"
+      ],
+      "description": "glass clink",
+      "licence": "CC0-1.0",
+      "credit": "Glass clink 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactGlass_light_000.ogg"
+      }
+    },
+    {
+      "name": "glass-clink-2",
+      "kind": "Effect",
+      "displayName": "Glass clink 2",
+      "themes": [
+        "kitchen",
+        "cup of tea"
+      ],
+      "description": "glass clink",
+      "licence": "CC0-1.0",
+      "credit": "Glass clink 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactGlass_light_001.ogg"
+      }
+    },
+    {
+      "name": "metal-clang-1",
+      "kind": "Effect",
+      "displayName": "Metal clang 1",
+      "themes": [
+        "steam hammer",
+        "engines",
+        "trains"
+      ],
+      "description": "metal clang",
+      "licence": "CC0-1.0",
+      "credit": "Metal clang 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactMetal_heavy_000.ogg"
+      }
+    },
+    {
+      "name": "metal-clang-2",
+      "kind": "Effect",
+      "displayName": "Metal clang 2",
+      "themes": [
+        "steam hammer",
+        "engines",
+        "trains"
+      ],
+      "description": "metal clang",
+      "licence": "CC0-1.0",
+      "credit": "Metal clang 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactMetal_heavy_001.ogg"
+      }
+    },
+    {
+      "name": "metal-tap",
+      "kind": "Effect",
+      "displayName": "Metal tap",
+      "themes": [
+        "robots",
+        "space"
+      ],
+      "description": "metal tap",
+      "licence": "CC0-1.0",
+      "credit": "Metal tap by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactMetal_light_000.ogg"
+      }
+    },
+    {
+      "name": "pick-on-rock-1",
+      "kind": "Effect",
+      "displayName": "Pick on rock 1",
+      "themes": [
+        "mining",
+        "miner's lamp",
+        "stone age"
+      ],
+      "description": "pick on rock",
+      "licence": "CC0-1.0",
+      "credit": "Pick on rock 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactMining_000.ogg"
+      }
+    },
+    {
+      "name": "pick-on-rock-2",
+      "kind": "Effect",
+      "displayName": "Pick on rock 2",
+      "themes": [
+        "mining",
+        "miner's lamp",
+        "stone age"
+      ],
+      "description": "pick on rock",
+      "licence": "CC0-1.0",
+      "credit": "Pick on rock 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactMining_001.ogg"
+      }
+    },
+    {
+      "name": "plank-knock",
+      "kind": "Effect",
+      "displayName": "Plank knock",
+      "themes": [
+        "fences",
+        "boats"
+      ],
+      "description": "plank knock",
+      "licence": "CC0-1.0",
+      "credit": "Plank knock by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactPlank_medium_000.ogg"
+      }
+    },
+    {
+      "name": "a-plate-set-down",
+      "kind": "Effect",
+      "displayName": "A plate set down",
+      "themes": [
+        "kitchen",
+        "stack of plates"
+      ],
+      "description": "a plate set down",
+      "licence": "CC0-1.0",
+      "credit": "A plate set down by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactPlate_light_000.ogg"
+      }
+    },
+    {
+      "name": "a-soft-thump-a-fall-a-landing-1",
+      "kind": "Effect",
+      "displayName": "A soft thump (a fall, a landing) 1",
+      "themes": [
+        "anyone falling",
+        "a ball"
+      ],
+      "description": "a soft thump (a fall, a landing)",
+      "licence": "CC0-1.0",
+      "credit": "A soft thump (a fall, a landing) 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactSoft_heavy_000.ogg"
+      }
+    },
+    {
+      "name": "a-soft-thump-a-fall-a-landing-2",
+      "kind": "Effect",
+      "displayName": "A soft thump (a fall, a landing) 2",
+      "themes": [
+        "anyone falling",
+        "a ball"
+      ],
+      "description": "a soft thump (a fall, a landing)",
+      "licence": "CC0-1.0",
+      "credit": "A soft thump (a fall, a landing) 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactSoft_heavy_001.ogg"
+      }
+    },
+    {
+      "name": "a-soft-bump",
+      "kind": "Effect",
+      "displayName": "A soft bump",
+      "themes": [
+        "teddy bear",
+        "sofa",
+        "bed"
+      ],
+      "description": "a soft bump",
+      "licence": "CC0-1.0",
+      "credit": "A soft bump by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactSoft_medium_000.ogg"
+      }
+    },
+    {
+      "name": "a-tin-knock",
+      "kind": "Effect",
+      "displayName": "A tin knock",
+      "themes": [
+        "kitchen",
+        "toys"
+      ],
+      "description": "a tin knock",
+      "licence": "CC0-1.0",
+      "credit": "A tin knock by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactTin_medium_000.ogg"
+      }
+    },
+    {
+      "name": "a-wooden-thud-1",
+      "kind": "Effect",
+      "displayName": "A wooden thud 1",
+      "themes": [
+        "table",
+        "desk",
+        "toy block"
+      ],
+      "description": "a wooden thud",
+      "licence": "CC0-1.0",
+      "credit": "A wooden thud 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactWood_heavy_000.ogg"
+      }
+    },
+    {
+      "name": "a-wooden-thud-2",
+      "kind": "Effect",
+      "displayName": "A wooden thud 2",
+      "themes": [
+        "table",
+        "desk",
+        "toy block"
+      ],
+      "description": "a wooden thud",
+      "licence": "CC0-1.0",
+      "credit": "A wooden thud 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactWood_heavy_001.ogg"
+      }
+    },
+    {
+      "name": "a-wooden-tap",
+      "kind": "Effect",
+      "displayName": "A wooden tap",
+      "themes": [
+        "table",
+        "desk"
+      ],
+      "description": "a wooden tap",
+      "licence": "CC0-1.0",
+      "credit": "A wooden tap by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/impact-sounds/Audio/impactWood_light_000.ogg"
+      }
+    },
+    {
+      "name": "a-book-closing",
+      "kind": "Effect",
+      "displayName": "A book closing",
+      "themes": [
+        "library",
+        "school"
+      ],
+      "description": "a book closing",
+      "licence": "CC0-1.0",
+      "credit": "A book closing by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/bookClose.ogg"
+      }
+    },
+    {
+      "name": "turning-pages-1",
+      "kind": "Effect",
+      "displayName": "Turning pages 1",
+      "themes": [
+        "library",
+        "map",
+        "school"
+      ],
+      "description": "turning pages",
+      "licence": "CC0-1.0",
+      "credit": "Turning pages 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/bookFlip1.ogg"
+      }
+    },
+    {
+      "name": "turning-pages-2",
+      "kind": "Effect",
+      "displayName": "Turning pages 2",
+      "themes": [
+        "library",
+        "map",
+        "school"
+      ],
+      "description": "turning pages",
+      "licence": "CC0-1.0",
+      "credit": "Turning pages 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/bookFlip2.ogg"
+      }
+    },
+    {
+      "name": "a-book-opening",
+      "kind": "Effect",
+      "displayName": "A book opening",
+      "themes": [
+        "library",
+        "school"
+      ],
+      "description": "a book opening",
+      "licence": "CC0-1.0",
+      "credit": "A book opening by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/bookOpen.ogg"
+      }
+    },
+    {
+      "name": "a-book-put-down",
+      "kind": "Effect",
+      "displayName": "A book put down",
+      "themes": [
+        "library",
+        "school"
+      ],
+      "description": "a book put down",
+      "licence": "CC0-1.0",
+      "credit": "A book put down by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/bookPlace1.ogg"
+      }
+    },
+    {
+      "name": "chopping-wood",
+      "kind": "Effect",
+      "displayName": "Chopping wood",
+      "themes": [
+        "woodland",
+        "fallen log",
+        "camping"
+      ],
+      "description": "chopping wood",
+      "licence": "CC0-1.0",
+      "credit": "Chopping wood by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/chop.ogg"
+      }
+    },
+    {
+      "name": "cloth-rustling-1",
+      "kind": "Effect",
+      "displayName": "Cloth rustling 1",
+      "themes": [
+        "clothes",
+        "tent",
+        "backpack"
+      ],
+      "description": "cloth rustling",
+      "licence": "CC0-1.0",
+      "credit": "Cloth rustling 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/cloth1.ogg"
+      }
+    },
+    {
+      "name": "cloth-rustling-2",
+      "kind": "Effect",
+      "displayName": "Cloth rustling 2",
+      "themes": [
+        "clothes",
+        "tent",
+        "backpack"
+      ],
+      "description": "cloth rustling",
+      "licence": "CC0-1.0",
+      "credit": "Cloth rustling 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/cloth2.ogg"
+      }
+    },
+    {
+      "name": "a-creak-1",
+      "kind": "Effect",
+      "displayName": "A creak 1",
+      "themes": [
+        "old houses",
+        "castles",
+        "spooky"
+      ],
+      "description": "a creak",
+      "licence": "CC0-1.0",
+      "credit": "A creak 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/creak1.ogg"
+      }
+    },
+    {
+      "name": "a-creak-2",
+      "kind": "Effect",
+      "displayName": "A creak 2",
+      "themes": [
+        "old houses",
+        "castles",
+        "spooky"
+      ],
+      "description": "a creak",
+      "licence": "CC0-1.0",
+      "credit": "A creak 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/creak2.ogg"
+      }
+    },
+    {
+      "name": "a-creak-3",
+      "kind": "Effect",
+      "displayName": "A creak 3",
+      "themes": [
+        "old houses",
+        "castles",
+        "spooky"
+      ],
+      "description": "a creak",
+      "licence": "CC0-1.0",
+      "credit": "A creak 3 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/creak3.ogg"
+      }
+    },
+    {
+      "name": "a-door-closing-1",
+      "kind": "Effect",
+      "displayName": "A door closing 1",
+      "themes": [
+        "every building"
+      ],
+      "description": "a door closing",
+      "licence": "CC0-1.0",
+      "credit": "A door closing 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/doorClose_1.ogg"
+      }
+    },
+    {
+      "name": "a-door-closing-2",
+      "kind": "Effect",
+      "displayName": "A door closing 2",
+      "themes": [
+        "every building"
+      ],
+      "description": "a door closing",
+      "licence": "CC0-1.0",
+      "credit": "A door closing 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/doorClose_2.ogg"
+      }
+    },
+    {
+      "name": "a-door-opening-1",
+      "kind": "Effect",
+      "displayName": "A door opening 1",
+      "themes": [
+        "every building"
+      ],
+      "description": "a door opening",
+      "licence": "CC0-1.0",
+      "credit": "A door opening 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/doorOpen_1.ogg"
+      }
+    },
+    {
+      "name": "a-door-opening-2",
+      "kind": "Effect",
+      "displayName": "A door opening 2",
+      "themes": [
+        "every building"
+      ],
+      "description": "a door opening",
+      "licence": "CC0-1.0",
+      "credit": "A door opening 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/doorOpen_2.ogg"
+      }
+    },
+    {
+      "name": "a-bag-dropped",
+      "kind": "Effect",
+      "displayName": "A bag dropped",
+      "themes": [
+        "backpack"
+      ],
+      "description": "a bag dropped",
+      "licence": "CC0-1.0",
+      "credit": "A bag dropped by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/dropLeather.ogg"
+      }
+    },
+    {
+      "name": "coins-1",
+      "kind": "Effect",
+      "displayName": "Coins 1",
+      "themes": [
+        "roman coins",
+        "treasure",
+        "corner shop"
+      ],
+      "description": "coins",
+      "licence": "CC0-1.0",
+      "credit": "Coins 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/handleCoins.ogg"
+      }
+    },
+    {
+      "name": "coins-2",
+      "kind": "Effect",
+      "displayName": "Coins 2",
+      "themes": [
+        "roman coins",
+        "treasure",
+        "corner shop"
+      ],
+      "description": "coins",
+      "licence": "CC0-1.0",
+      "credit": "Coins 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/handleCoins2.ogg"
+      }
+    },
+    {
+      "name": "a-metal-click",
+      "kind": "Effect",
+      "displayName": "A metal click",
+      "themes": [
+        "lantern",
+        "camera",
+        "locks"
+      ],
+      "description": "a metal click",
+      "licence": "CC0-1.0",
+      "credit": "A metal click by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/metalClick.ogg"
+      }
+    },
+    {
+      "name": "a-latch",
+      "kind": "Effect",
+      "displayName": "A latch",
+      "themes": [
+        "gates",
+        "cupboards",
+        "wells"
+      ],
+      "description": "a latch",
+      "licence": "CC0-1.0",
+      "credit": "A latch by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/metalLatch.ogg"
+      }
+    },
+    {
+      "name": "a-pot-clanging-1",
+      "kind": "Effect",
+      "displayName": "A pot clanging 1",
+      "themes": [
+        "kitchen",
+        "cooker",
+        "bat pot"
+      ],
+      "description": "a pot clanging",
+      "licence": "CC0-1.0",
+      "credit": "A pot clanging 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/metalPot1.ogg"
+      }
+    },
+    {
+      "name": "a-pot-clanging-2",
+      "kind": "Effect",
+      "displayName": "A pot clanging 2",
+      "themes": [
+        "kitchen",
+        "cooker",
+        "bat pot"
+      ],
+      "description": "a pot clanging",
+      "licence": "CC0-1.0",
+      "credit": "A pot clanging 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/rpg-audio/Audio/metalPot2.ogg"
+      }
+    },
+    {
+      "name": "computer-noises-1",
+      "kind": "Effect",
+      "displayName": "Computer noises 1",
+      "themes": [
+        "computer",
+        "robots",
+        "space"
+      ],
+      "description": "computer noises",
+      "licence": "CC0-1.0",
+      "credit": "Computer noises 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/computerNoise_000.ogg"
+      }
+    },
+    {
+      "name": "computer-noises-2",
+      "kind": "Effect",
+      "displayName": "Computer noises 2",
+      "themes": [
+        "computer",
+        "robots",
+        "space"
+      ],
+      "description": "computer noises",
+      "licence": "CC0-1.0",
+      "credit": "Computer noises 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/computerNoise_001.ogg"
+      }
+    },
+    {
+      "name": "a-spaceship-door-closing",
+      "kind": "Effect",
+      "displayName": "A spaceship door closing",
+      "themes": [
+        "apollo",
+        "space shuttle"
+      ],
+      "description": "a spaceship door closing",
+      "licence": "CC0-1.0",
+      "credit": "A spaceship door closing by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/doorClose_000.ogg"
+      }
+    },
+    {
+      "name": "a-spaceship-door-opening",
+      "kind": "Effect",
+      "displayName": "A spaceship door opening",
+      "themes": [
+        "apollo",
+        "space shuttle"
+      ],
+      "description": "a spaceship door opening",
+      "licence": "CC0-1.0",
+      "credit": "A spaceship door opening by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/doorOpen_000.ogg"
+      }
+    },
+    {
+      "name": "a-whirring-engine",
+      "kind": "Effect",
+      "displayName": "A whirring engine",
+      "themes": [
+        "robots",
+        "perseverance rover"
+      ],
+      "description": "a whirring engine",
+      "licence": "CC0-1.0",
+      "credit": "A whirring engine by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/engineCircular_000.ogg"
+      }
+    },
+    {
+      "name": "a-force-field-1",
+      "kind": "Effect",
+      "displayName": "A force field 1",
+      "themes": [
+        "space",
+        "magic"
+      ],
+      "description": "a force field",
+      "licence": "CC0-1.0",
+      "credit": "A force field 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/forceField_000.ogg"
+      }
+    },
+    {
+      "name": "a-force-field-2",
+      "kind": "Effect",
+      "displayName": "A force field 2",
+      "themes": [
+        "space",
+        "magic"
+      ],
+      "description": "a force field",
+      "licence": "CC0-1.0",
+      "credit": "A force field 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/forceField_001.ogg"
+      }
+    },
+    {
+      "name": "slime-1",
+      "kind": "Effect",
+      "displayName": "Slime 1",
+      "themes": [
+        "swamp",
+        "monsters"
+      ],
+      "description": "slime",
+      "licence": "CC0-1.0",
+      "credit": "Slime 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/slime_000.ogg"
+      }
+    },
+    {
+      "name": "slime-2",
+      "kind": "Effect",
+      "displayName": "Slime 2",
+      "themes": [
+        "swamp",
+        "monsters"
+      ],
+      "description": "slime",
+      "licence": "CC0-1.0",
+      "credit": "Slime 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/slime_001.ogg"
+      }
+    },
+    {
+      "name": "a-spaceship-engine-1",
+      "kind": "Effect",
+      "displayName": "A spaceship engine 1",
+      "themes": [
+        "rockets",
+        "saturn v"
+      ],
+      "description": "a spaceship engine",
+      "licence": "CC0-1.0",
+      "credit": "A spaceship engine 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/spaceEngine_000.ogg"
+      }
+    },
+    {
+      "name": "a-spaceship-engine-2",
+      "kind": "Effect",
+      "displayName": "A spaceship engine 2",
+      "themes": [
+        "rockets",
+        "saturn v"
+      ],
+      "description": "a spaceship engine",
+      "licence": "CC0-1.0",
+      "credit": "A spaceship engine 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/spaceEngine_001.ogg"
+      }
+    },
+    {
+      "name": "a-big-spaceship-engine",
+      "kind": "Effect",
+      "displayName": "A big spaceship engine",
+      "themes": [
+        "saturn v",
+        "space shuttle"
+      ],
+      "description": "a big spaceship engine",
+      "licence": "CC0-1.0",
+      "credit": "A big spaceship engine by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/spaceEngineLarge_000.ogg"
+      }
+    },
+    {
+      "name": "a-low-engine-rumble",
+      "kind": "Effect",
+      "displayName": "A low engine rumble",
+      "themes": [
+        "crawler-transporter",
+        "rockets"
+      ],
+      "description": "a low engine rumble",
+      "licence": "CC0-1.0",
+      "credit": "A low engine rumble by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/spaceEngineLow_000.ogg"
+      }
+    },
+    {
+      "name": "thrusters-1",
+      "kind": "Effect",
+      "displayName": "Thrusters 1",
+      "themes": [
+        "lunar module",
+        "spacesuits"
+      ],
+      "description": "thrusters",
+      "licence": "CC0-1.0",
+      "credit": "Thrusters 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/thrusterFire_000.ogg"
+      }
+    },
+    {
+      "name": "thrusters-2",
+      "kind": "Effect",
+      "displayName": "Thrusters 2",
+      "themes": [
+        "lunar module",
+        "spacesuits"
+      ],
+      "description": "thrusters",
+      "licence": "CC0-1.0",
+      "credit": "Thrusters 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/sci-fi-sounds/Audio/thrusterFire_001.ogg"
+      }
+    },
+    {
+      "name": "a-power-up-1",
+      "kind": "Effect",
+      "displayName": "A power-up 1",
+      "themes": [
+        "magic",
+        "robots",
+        "games"
+      ],
+      "description": "a power-up",
+      "licence": "CC0-1.0",
+      "credit": "A power-up 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/powerUp1.ogg"
+      }
+    },
+    {
+      "name": "a-power-up-2",
+      "kind": "Effect",
+      "displayName": "A power-up 2",
+      "themes": [
+        "magic",
+        "robots",
+        "games"
+      ],
+      "description": "a power-up",
+      "licence": "CC0-1.0",
+      "credit": "A power-up 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/powerUp2.ogg"
+      }
+    },
+    {
+      "name": "a-power-up-3",
+      "kind": "Effect",
+      "displayName": "A power-up 3",
+      "themes": [
+        "magic",
+        "robots",
+        "games"
+      ],
+      "description": "a power-up",
+      "licence": "CC0-1.0",
+      "credit": "A power-up 3 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/powerUp3.ogg"
+      }
+    },
+    {
+      "name": "a-power-up-4",
+      "kind": "Effect",
+      "displayName": "A power-up 4",
+      "themes": [
+        "magic",
+        "robots",
+        "games"
+      ],
+      "description": "a power-up",
+      "licence": "CC0-1.0",
+      "credit": "A power-up 4 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/powerUp4.ogg"
+      }
+    },
+    {
+      "name": "rising-and-falling-tones-1",
+      "kind": "Effect",
+      "displayName": "Rising and falling tones 1",
+      "themes": [
+        "magic",
+        "cartoon moments"
+      ],
+      "description": "rising and falling tones",
+      "licence": "CC0-1.0",
+      "credit": "Rising and falling tones 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/highDown.ogg"
+      }
+    },
+    {
+      "name": "rising-and-falling-tones-2",
+      "kind": "Effect",
+      "displayName": "Rising and falling tones 2",
+      "themes": [
+        "magic",
+        "cartoon moments"
+      ],
+      "description": "rising and falling tones",
+      "licence": "CC0-1.0",
+      "credit": "Rising and falling tones 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/highUp.ogg"
+      }
+    },
+    {
+      "name": "a-boing-phase-jump-1",
+      "kind": "Effect",
+      "displayName": "A boing (phase jump) 1",
+      "themes": [
+        "cartoon jumps",
+        "frogs",
+        "kangaroos"
+      ],
+      "description": "a boing (phase jump)",
+      "licence": "CC0-1.0",
+      "credit": "A boing (phase jump) 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/phaseJump1.ogg"
+      }
+    },
+    {
+      "name": "a-boing-phase-jump-2",
+      "kind": "Effect",
+      "displayName": "A boing (phase jump) 2",
+      "themes": [
+        "cartoon jumps",
+        "frogs",
+        "kangaroos"
+      ],
+      "description": "a boing (phase jump)",
+      "licence": "CC0-1.0",
+      "credit": "A boing (phase jump) 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/phaseJump2.ogg"
+      }
+    },
+    {
+      "name": "a-pep-sound-1",
+      "kind": "Effect",
+      "displayName": "A pep sound 1",
+      "themes": [
+        "cartoon moments"
+      ],
+      "description": "a pep sound",
+      "licence": "CC0-1.0",
+      "credit": "A pep sound 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/pepSound1.ogg"
+      }
+    },
+    {
+      "name": "a-pep-sound-2",
+      "kind": "Effect",
+      "displayName": "A pep sound 2",
+      "themes": [
+        "cartoon moments"
+      ],
+      "description": "a pep sound",
+      "licence": "CC0-1.0",
+      "credit": "A pep sound 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/pepSound2.ogg"
+      }
+    },
+    {
+      "name": "two-and-three-tones",
+      "kind": "Effect",
+      "displayName": "Two and three tones",
+      "themes": [
+        "signals",
+        "robots"
+      ],
+      "description": "two and three tones",
+      "licence": "CC0-1.0",
+      "credit": "Two and three tones by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/twoTone1.ogg"
+      }
+    },
+    {
+      "name": "three-tones",
+      "kind": "Effect",
+      "displayName": "Three tones",
+      "themes": [
+        "signals",
+        "robots"
+      ],
+      "description": "three tones",
+      "licence": "CC0-1.0",
+      "credit": "Three tones by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/threeTone1.ogg"
+      }
+    },
+    {
+      "name": "a-falling-tone",
+      "kind": "Effect",
+      "displayName": "A falling tone",
+      "themes": [
+        "a fail",
+        "a fall"
+      ],
+      "description": "a falling tone",
+      "licence": "CC0-1.0",
+      "credit": "A falling tone by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/digital-audio/Audio/lowDown.ogg"
+      }
+    },
+    {
+      "name": "a-bong",
+      "kind": "Effect",
+      "displayName": "A bong",
+      "themes": [
+        "an idea",
+        "an alarm"
+      ],
+      "description": "a bong",
+      "licence": "CC0-1.0",
+      "credit": "A bong by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/bong_001.ogg"
+      }
+    },
+    {
+      "name": "a-pluck-1",
+      "kind": "Effect",
+      "displayName": "A pluck 1",
+      "themes": [
+        "small moments"
+      ],
+      "description": "a pluck",
+      "licence": "CC0-1.0",
+      "credit": "A pluck 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/pluck_001.ogg"
+      }
+    },
+    {
+      "name": "a-pluck-2",
+      "kind": "Effect",
+      "displayName": "A pluck 2",
+      "themes": [
+        "small moments"
+      ],
+      "description": "a pluck",
+      "licence": "CC0-1.0",
+      "credit": "A pluck 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/pluck_002.ogg"
+      }
+    },
+    {
+      "name": "a-drop-1",
+      "kind": "Effect",
+      "displayName": "A drop 1",
+      "themes": [
+        "water drips",
+        "caves"
+      ],
+      "description": "a drop",
+      "licence": "CC0-1.0",
+      "credit": "A drop 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/drop_001.ogg"
+      }
+    },
+    {
+      "name": "a-drop-2",
+      "kind": "Effect",
+      "displayName": "A drop 2",
+      "themes": [
+        "water drips",
+        "caves"
+      ],
+      "description": "a drop",
+      "licence": "CC0-1.0",
+      "credit": "A drop 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/drop_002.ogg"
+      }
+    },
+    {
+      "name": "a-glass-ping-1",
+      "kind": "Effect",
+      "displayName": "A glass ping 1",
+      "themes": [
+        "magic",
+        "ideas"
+      ],
+      "description": "a glass ping",
+      "licence": "CC0-1.0",
+      "credit": "A glass ping 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/glass_001.ogg"
+      }
+    },
+    {
+      "name": "a-glass-ping-2",
+      "kind": "Effect",
+      "displayName": "A glass ping 2",
+      "themes": [
+        "magic",
+        "ideas"
+      ],
+      "description": "a glass ping",
+      "licence": "CC0-1.0",
+      "credit": "A glass ping 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/glass_002.ogg"
+      }
+    },
+    {
+      "name": "a-question",
+      "kind": "Effect",
+      "displayName": "A question",
+      "themes": [
+        "puzzled characters"
+      ],
+      "description": "a question",
+      "licence": "CC0-1.0",
+      "credit": "A question by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/question_001.ogg"
+      }
+    },
+    {
+      "name": "a-scratch-1",
+      "kind": "Effect",
+      "displayName": "A scratch 1",
+      "themes": [
+        "drawing",
+        "writing",
+        "mice"
+      ],
+      "description": "a scratch",
+      "licence": "CC0-1.0",
+      "credit": "A scratch 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/scratch_001.ogg"
+      }
+    },
+    {
+      "name": "a-scratch-2",
+      "kind": "Effect",
+      "displayName": "A scratch 2",
+      "themes": [
+        "drawing",
+        "writing",
+        "mice"
+      ],
+      "description": "a scratch",
+      "licence": "CC0-1.0",
+      "credit": "A scratch 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/scratch_002.ogg"
+      }
+    },
+    {
+      "name": "a-tick-1",
+      "kind": "Effect",
+      "displayName": "A tick 1",
+      "themes": [
+        "clocks",
+        "alarm clock"
+      ],
+      "description": "a tick",
+      "licence": "CC0-1.0",
+      "credit": "A tick 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/tick_001.ogg"
+      }
+    },
+    {
+      "name": "a-tick-2",
+      "kind": "Effect",
+      "displayName": "A tick 2",
+      "themes": [
+        "clocks",
+        "alarm clock"
+      ],
+      "description": "a tick",
+      "licence": "CC0-1.0",
+      "credit": "A tick 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/tick_002.ogg"
+      }
+    },
+    {
+      "name": "a-right-answer",
+      "kind": "Effect",
+      "displayName": "A right answer",
+      "themes": [
+        "school",
+        "quizzes"
+      ],
+      "description": "a right answer",
+      "licence": "CC0-1.0",
+      "credit": "A right answer by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/confirmation_001.ogg"
+      }
+    },
+    {
+      "name": "a-wrong-answer",
+      "kind": "Effect",
+      "displayName": "A wrong answer",
+      "themes": [
+        "school",
+        "quizzes"
+      ],
+      "description": "a wrong answer",
+      "licence": "CC0-1.0",
+      "credit": "A wrong answer by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/error_001.ogg"
+      }
+    },
+    {
+      "name": "a-switch-1",
+      "kind": "Effect",
+      "displayName": "A switch 1",
+      "themes": [
+        "lamp",
+        "television",
+        "computer"
+      ],
+      "description": "a switch",
+      "licence": "CC0-1.0",
+      "credit": "A switch 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/switch_001.ogg"
+      }
+    },
+    {
+      "name": "a-switch-2",
+      "kind": "Effect",
+      "displayName": "A switch 2",
+      "themes": [
+        "lamp",
+        "television",
+        "computer"
+      ],
+      "description": "a switch",
+      "licence": "CC0-1.0",
+      "credit": "A switch 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/interface-sounds/Audio/switch_002.ogg"
+      }
+    },
+    {
+      "name": "a-light-switch-1",
+      "kind": "Effect",
+      "displayName": "A light switch 1",
+      "themes": [
+        "floor lamp",
+        "home"
+      ],
+      "description": "a light switch",
+      "licence": "CC0-1.0",
+      "credit": "A light switch 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/ui-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/ui-audio/Audio/switch1.ogg"
+      }
+    },
+    {
+      "name": "a-light-switch-2",
+      "kind": "Effect",
+      "displayName": "A light switch 2",
+      "themes": [
+        "floor lamp",
+        "home"
+      ],
+      "description": "a light switch",
+      "licence": "CC0-1.0",
+      "credit": "A light switch 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/ui-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/ui-audio/Audio/switch2.ogg"
+      }
+    },
+    {
+      "name": "a-click",
+      "kind": "Effect",
+      "displayName": "A click",
+      "themes": [
+        "telephone",
+        "camera"
+      ],
+      "description": "a click",
+      "licence": "CC0-1.0",
+      "credit": "A click by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/ui-audio",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/ui-audio/Audio/click1.ogg"
+      }
+    },
+    {
+      "name": "8-bit-jingles-1",
+      "kind": "Music",
+      "displayName": "8-bit jingles 1",
+      "themes": [
+        "games",
+        "robots"
+      ],
+      "description": "8-bit jingles",
+      "licence": "CC0-1.0",
+      "credit": "8-bit jingles 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/8-Bit jingles/jingles_NES00.ogg"
+      }
+    },
+    {
+      "name": "8-bit-jingles-2",
+      "kind": "Music",
+      "displayName": "8-bit jingles 2",
+      "themes": [
+        "games",
+        "robots"
+      ],
+      "description": "8-bit jingles",
+      "licence": "CC0-1.0",
+      "credit": "8-bit jingles 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/8-Bit jingles/jingles_NES01.ogg"
+      }
+    },
+    {
+      "name": "8-bit-jingles-3",
+      "kind": "Music",
+      "displayName": "8-bit jingles 3",
+      "themes": [
+        "games",
+        "robots"
+      ],
+      "description": "8-bit jingles",
+      "licence": "CC0-1.0",
+      "credit": "8-bit jingles 3 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/8-Bit jingles/jingles_NES02.ogg"
+      }
+    },
+    {
+      "name": "hit-jingles-1",
+      "kind": "Music",
+      "displayName": "Hit jingles 1",
+      "themes": [
+        "a big moment"
+      ],
+      "description": "hit jingles",
+      "licence": "CC0-1.0",
+      "credit": "Hit jingles 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Hit jingles/jingles_HIT00.ogg"
+      }
+    },
+    {
+      "name": "hit-jingles-2",
+      "kind": "Music",
+      "displayName": "Hit jingles 2",
+      "themes": [
+        "a big moment"
+      ],
+      "description": "hit jingles",
+      "licence": "CC0-1.0",
+      "credit": "Hit jingles 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Hit jingles/jingles_HIT01.ogg"
+      }
+    },
+    {
+      "name": "hit-jingles-3",
+      "kind": "Music",
+      "displayName": "Hit jingles 3",
+      "themes": [
+        "a big moment"
+      ],
+      "description": "hit jingles",
+      "licence": "CC0-1.0",
+      "credit": "Hit jingles 3 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Hit jingles/jingles_HIT02.ogg"
+      }
+    },
+    {
+      "name": "pizzicato-jingles-1",
+      "kind": "Music",
+      "displayName": "Pizzicato jingles 1",
+      "themes": [
+        "sneaking",
+        "funny moments"
+      ],
+      "description": "pizzicato jingles",
+      "licence": "CC0-1.0",
+      "credit": "Pizzicato jingles 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Pizzicato jingles/jingles_PIZZI00.ogg"
+      }
+    },
+    {
+      "name": "pizzicato-jingles-2",
+      "kind": "Music",
+      "displayName": "Pizzicato jingles 2",
+      "themes": [
+        "sneaking",
+        "funny moments"
+      ],
+      "description": "pizzicato jingles",
+      "licence": "CC0-1.0",
+      "credit": "Pizzicato jingles 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Pizzicato jingles/jingles_PIZZI01.ogg"
+      }
+    },
+    {
+      "name": "pizzicato-jingles-3",
+      "kind": "Music",
+      "displayName": "Pizzicato jingles 3",
+      "themes": [
+        "sneaking",
+        "funny moments"
+      ],
+      "description": "pizzicato jingles",
+      "licence": "CC0-1.0",
+      "credit": "Pizzicato jingles 3 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Pizzicato jingles/jingles_PIZZI02.ogg"
+      }
+    },
+    {
+      "name": "pizzicato-jingles-4",
+      "kind": "Music",
+      "displayName": "Pizzicato jingles 4",
+      "themes": [
+        "sneaking",
+        "funny moments"
+      ],
+      "description": "pizzicato jingles",
+      "licence": "CC0-1.0",
+      "credit": "Pizzicato jingles 4 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Pizzicato jingles/jingles_PIZZI03.ogg"
+      }
+    },
+    {
+      "name": "sax-jingles-1",
+      "kind": "Music",
+      "displayName": "Sax jingles 1",
+      "themes": [
+        "town",
+        "detectives"
+      ],
+      "description": "sax jingles",
+      "licence": "CC0-1.0",
+      "credit": "Sax jingles 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Sax jingles/jingles_SAX00.ogg"
+      }
+    },
+    {
+      "name": "sax-jingles-2",
+      "kind": "Music",
+      "displayName": "Sax jingles 2",
+      "themes": [
+        "town",
+        "detectives"
+      ],
+      "description": "sax jingles",
+      "licence": "CC0-1.0",
+      "credit": "Sax jingles 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Sax jingles/jingles_SAX01.ogg"
+      }
+    },
+    {
+      "name": "sax-jingles-3",
+      "kind": "Music",
+      "displayName": "Sax jingles 3",
+      "themes": [
+        "town",
+        "detectives"
+      ],
+      "description": "sax jingles",
+      "licence": "CC0-1.0",
+      "credit": "Sax jingles 3 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Sax jingles/jingles_SAX02.ogg"
+      }
+    },
+    {
+      "name": "steel-drum-jingles-1",
+      "kind": "Music",
+      "displayName": "Steel drum jingles 1",
+      "themes": [
+        "the beach",
+        "palm trees"
+      ],
+      "description": "steel drum jingles",
+      "licence": "CC0-1.0",
+      "credit": "Steel drum jingles 1 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Steel jingles/jingles_STEEL00.ogg"
+      }
+    },
+    {
+      "name": "steel-drum-jingles-2",
+      "kind": "Music",
+      "displayName": "Steel drum jingles 2",
+      "themes": [
+        "the beach",
+        "palm trees"
+      ],
+      "description": "steel drum jingles",
+      "licence": "CC0-1.0",
+      "credit": "Steel drum jingles 2 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Steel jingles/jingles_STEEL01.ogg"
+      }
+    },
+    {
+      "name": "steel-drum-jingles-3",
+      "kind": "Music",
+      "displayName": "Steel drum jingles 3",
+      "themes": [
+        "the beach",
+        "palm trees"
+      ],
+      "description": "steel drum jingles",
+      "licence": "CC0-1.0",
+      "credit": "Steel drum jingles 3 by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/music-jingles/Audio/Steel jingles/jingles_STEEL02.ogg"
+      }
+    },
+    {
+      "name": "voice-1-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"1\" (man)",
+      "themes": [
+        "saturn v",
+        "rockets",
+        "races"
+      ],
+      "description": "a countdown, 1 to 10 (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"1\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/1.ogg"
+      }
+    },
+    {
+      "name": "voice-2-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"2\" (man)",
+      "themes": [
+        "saturn v",
+        "rockets",
+        "races"
+      ],
+      "description": "a countdown, 1 to 10 (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"2\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/2.ogg"
+      }
+    },
+    {
+      "name": "voice-3-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"3\" (man)",
+      "themes": [
+        "saturn v",
+        "rockets",
+        "races"
+      ],
+      "description": "a countdown, 1 to 10 (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"3\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/3.ogg"
+      }
+    },
+    {
+      "name": "voice-4-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"4\" (man)",
+      "themes": [
+        "saturn v",
+        "rockets",
+        "races"
+      ],
+      "description": "a countdown, 1 to 10 (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"4\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/4.ogg"
+      }
+    },
+    {
+      "name": "voice-5-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"5\" (man)",
+      "themes": [
+        "saturn v",
+        "rockets",
+        "races"
+      ],
+      "description": "a countdown, 1 to 10 (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"5\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/5.ogg"
+      }
+    },
+    {
+      "name": "voice-6-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"6\" (man)",
+      "themes": [
+        "saturn v",
+        "rockets",
+        "races"
+      ],
+      "description": "a countdown, 1 to 10 (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"6\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/6.ogg"
+      }
+    },
+    {
+      "name": "voice-7-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"7\" (man)",
+      "themes": [
+        "saturn v",
+        "rockets",
+        "races"
+      ],
+      "description": "a countdown, 1 to 10 (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"7\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/7.ogg"
+      }
+    },
+    {
+      "name": "voice-8-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"8\" (man)",
+      "themes": [
+        "saturn v",
+        "rockets",
+        "races"
+      ],
+      "description": "a countdown, 1 to 10 (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"8\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/8.ogg"
+      }
+    },
+    {
+      "name": "voice-9-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"9\" (man)",
+      "themes": [
+        "saturn v",
+        "rockets",
+        "races"
+      ],
+      "description": "a countdown, 1 to 10 (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"9\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/9.ogg"
+      }
+    },
+    {
+      "name": "voice-10-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"10\" (man)",
+      "themes": [
+        "saturn v",
+        "rockets",
+        "races"
+      ],
+      "description": "a countdown, 1 to 10 (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"10\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/10.ogg"
+      }
+    },
+    {
+      "name": "voice-ready-woman",
+      "kind": "Effect",
+      "displayName": "Voice: \"ready\" (woman)",
+      "themes": [
+        "races",
+        "sport"
+      ],
+      "description": "ready, set, go (woman)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"ready\" (woman) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Female/ready.ogg"
+      }
+    },
+    {
+      "name": "voice-set-woman",
+      "kind": "Effect",
+      "displayName": "Voice: \"set\" (woman)",
+      "themes": [
+        "races",
+        "sport"
+      ],
+      "description": "ready, set, go (woman)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"set\" (woman) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Female/set.ogg"
+      }
+    },
+    {
+      "name": "voice-go-woman",
+      "kind": "Effect",
+      "displayName": "Voice: \"go\" (woman)",
+      "themes": [
+        "races",
+        "sport"
+      ],
+      "description": "ready, set, go (woman)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"go\" (woman) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Female/go.ogg"
+      }
+    },
+    {
+      "name": "voice-ready-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"ready\" (man)",
+      "themes": [
+        "races",
+        "sport"
+      ],
+      "description": "ready, set, go (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"ready\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/ready.ogg"
+      }
+    },
+    {
+      "name": "voice-set-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"set\" (man)",
+      "themes": [
+        "races",
+        "sport"
+      ],
+      "description": "ready, set, go (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"set\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/set.ogg"
+      }
+    },
+    {
+      "name": "voice-go-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"go\" (man)",
+      "themes": [
+        "races",
+        "sport"
+      ],
+      "description": "ready, set, go (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"go\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/go.ogg"
+      }
+    },
+    {
+      "name": "voice-congratulations-woman",
+      "kind": "Effect",
+      "displayName": "Voice: \"congratulations\" (woman)",
+      "themes": [
+        "quizzes",
+        "games"
+      ],
+      "description": "well done (woman)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"congratulations\" (woman) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Female/congratulations.ogg"
+      }
+    },
+    {
+      "name": "voice-you-win-woman",
+      "kind": "Effect",
+      "displayName": "Voice: \"you win\" (woman)",
+      "themes": [
+        "quizzes",
+        "games"
+      ],
+      "description": "well done (woman)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"you win\" (woman) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Female/you_win.ogg"
+      }
+    },
+    {
+      "name": "voice-hurry-up-woman",
+      "kind": "Effect",
+      "displayName": "Voice: \"hurry up\" (woman)",
+      "themes": [
+        "quizzes",
+        "games"
+      ],
+      "description": "well done (woman)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"hurry up\" (woman) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Female/hurry_up.ogg"
+      }
+    },
+    {
+      "name": "voice-congratulations-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"congratulations\" (man)",
+      "themes": [
+        "quizzes",
+        "games"
+      ],
+      "description": "well done (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"congratulations\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/congratulations.ogg"
+      }
+    },
+    {
+      "name": "voice-you-win-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"you win\" (man)",
+      "themes": [
+        "quizzes",
+        "games"
+      ],
+      "description": "well done (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"you win\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/you_win.ogg"
+      }
+    },
+    {
+      "name": "voice-hurry-up-man",
+      "kind": "Effect",
+      "displayName": "Voice: \"hurry up\" (man)",
+      "themes": [
+        "quizzes",
+        "games"
+      ],
+      "description": "well done (man)",
+      "licence": "CC0-1.0",
+      "credit": "Voice: \"hurry up\" (man) by Kenney (CC0)",
+      "page": "https://kenney.nl/assets/voiceover-pack",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/kenney-audio/voiceover-pack/Male/hurry_up.ogg"
+      }
+    }
+  ]
+}

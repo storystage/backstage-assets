@@ -1,0 +1,41 @@
+{
+  "source": "fma",
+  "sounds": [
+    {
+      "name": "mama-afriqa",
+      "kind": "Music",
+      "displayName": "Mama Afriqa",
+      "themes": [
+        "afrobeat",
+        "upbeat",
+        "around the world"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Mama Afriqa by Tadz (CC0), via Free Music Archive",
+      "page": "https://freemusicarchive.org/music/tadz/the-motherland/mama-afriqa/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/fma/tadz-mama-afriqa.mp3"
+      }
+    },
+    {
+      "name": "pineapples-and-coconuts",
+      "kind": "Music",
+      "displayName": "Pineapples & Coconuts",
+      "themes": [
+        "afrobeat",
+        "playful",
+        "beach"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Pineapples & Coconuts by Tadz (CC0), via Free Music Archive",
+      "page": "https://freemusicarchive.org/music/tadz/ryencleurlpss/pineapples-coconuts/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/fma/tadz-pineapples-and-coconuts.mp3"
+      }
+    }
+  ]
+}

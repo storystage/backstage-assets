@@ -1,0 +1,193 @@
+{
+  "source": "commons",
+  "sounds": [
+    {
+      "name": "aldahre-kata-awsali",
+      "kind": "Music",
+      "displayName": "Aldahre Kata Awsali",
+      "themes": [
+        "around the world",
+        "egypt",
+        "singing"
+      ],
+      "description": "warm, singing, old-time",
+      "licence": "public-domain",
+      "credit": "Aldahre Kata Awsali by Munira al-Mahdiyya (about 1914), public domain, via Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Aldahre_Kata_Awsali_(c._1914).ogg",
+      "publicDomain": "docs/legal/public-domain/recordings.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Aldahre_Kata_Awsali_%28c._1914%29.ogg",
+        "sha256": "e7172338f072466707724707500673c6df6242f7b7bf05a7b8b0f299dbabc909"
+      }
+    },
+    {
+      "name": "lagu-nuri-terbang-malam",
+      "kind": "Music",
+      "displayName": "Lagu Nuri Terbang Malam",
+      "themes": [
+        "around the world",
+        "malaysia",
+        "singing"
+      ],
+      "description": "light, singing, curious",
+      "licence": "public-domain",
+      "credit": "Lagu Nuri Terbang Malam (1903), public domain, via Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Lagu_Nuri_Terbang_Malam.ogg",
+      "publicDomain": "docs/legal/public-domain/recordings.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lagu_Nuri_Terbang_Malam.ogg",
+        "sha256": "022962ffb910ef709e27e3c2ceacb1feb5e9edcf2ff2514b9782b965b1088880"
+      }
+    },
+    {
+      "name": "doraji-taryeong",
+      "kind": "Music",
+      "displayName": "Doraji Taryeong",
+      "themes": [
+        "around the world",
+        "korea",
+        "folk"
+      ],
+      "description": "gentle, folk, sunny",
+      "licence": "CC-BY-4.0",
+      "credit": "Doraji Taryeong, Korea Copyright Commission, CC BY 4.0, via Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Doraji_Taryeong.wav",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Doraji_Taryeong.wav",
+        "sha256": "08fa8898cc87382f949589b6d8bf832bb7cffc4e7de0e4ab924256ecffc694be"
+      }
+    },
+    {
+      "name": "ganggangsullae",
+      "kind": "Music",
+      "displayName": "Ganggangsullae",
+      "themes": [
+        "around the world",
+        "korea",
+        "dance"
+      ],
+      "description": "lively, circle dance",
+      "licence": "CC-BY-4.0",
+      "credit": "Ganggangsullae (accompaniment), Korea Copyright Commission, CC BY 4.0, via Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Ganggangsullae.wav",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ganggangsullae.wav",
+        "sha256": "1c13b8a5d877d28976b6eb06224be57299508f324c6c8f796409cf47bdc5c7bf"
+      }
+    },
+    {
+      "name": "aloha-oe-waltz-medley",
+      "kind": "Music",
+      "displayName": "Aloha ʻOe waltz medley",
+      "themes": [
+        "around the world",
+        "hawaii",
+        "island"
+      ],
+      "description": "dreamy, swaying, island",
+      "licence": "public-domain",
+      "credit": "Aloha ʻOe waltz medley by William Smith and Walter K. Kolomoku (1915), public domain, via Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Aloha_oe_waltz_medley.ogg",
+      "publicDomain": "docs/legal/public-domain/recordings.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Aloha_oe_waltz_medley.ogg",
+        "sha256": "5e5bdfaa81ba8ef13ec7926bb01b2979d7fe2dbe1fa37254e408d2937409c581"
+      }
+    },
+    {
+      "name": "hawaiian-portuguese-tango",
+      "kind": "Music",
+      "displayName": "Hawaiian Portuguese Tango",
+      "themes": [
+        "around the world",
+        "hawaii",
+        "tango"
+      ],
+      "description": "playful, strolling, tango",
+      "licence": "public-domain",
+      "credit": "Hawaiian Portuguese Tango by Frank Ferera and Helen Louise (1916), public domain, via Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Frank_Ferera,_Helen_Louise_-_Hawaiian_Portuguese_Tango.ogg",
+      "publicDomain": "docs/legal/public-domain/recordings.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Frank_Ferera%2C_Helen_Louise_-_Hawaiian_Portuguese_Tango.ogg",
+        "sha256": "285d322396395aa592a91daf2fe9168fe311e0f64b06c203ec99f42c53757df5"
+      }
+    },
+    {
+      "name": "brian-boru-s-march",
+      "kind": "Music",
+      "displayName": "Brian Boru's March",
+      "themes": [
+        "around the world",
+        "ireland",
+        "march"
+      ],
+      "description": "marching, bold, adventure",
+      "licence": "public-domain",
+      "credit": "Brian Boru's March by the United States Marine Band, public domain, via Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Brian_Boru%27s_March_-_U.S._Marine_Band.ogg",
+      "publicDomain": "docs/legal/public-domain/recordings.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Brian_Boru%27s_March_-_U.S._Marine_Band.ogg",
+        "sha256": "064b91e3895868c287afd5dd675dd596f69bdf1aec1a50787113505274f0f385"
+      }
+    },
+    {
+      "name": "guabina",
+      "kind": "Music",
+      "displayName": "Guabina",
+      "themes": [
+        "around the world",
+        "cuba",
+        "singing"
+      ],
+      "description": "cheerful, singing, Latin",
+      "licence": "public-domain",
+      "credit": "Guabina by Carlos Pous, Art Pages and Ramon Bermudez (1939), public domain, via Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Guabina.ogg",
+      "publicDomain": "docs/legal/public-domain/recordings.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Guabina.ogg",
+        "sha256": "104cc6085f35d9e9a4219a7d601a055f2d87fc70d245e44851fc003c9a046e7c"
+      }
+    },
+    {
+      "name": "trinidad-paseo",
+      "kind": "Music",
+      "displayName": "Trinidad (paseo)",
+      "themes": [
+        "around the world",
+        "trinidad",
+        "dance"
+      ],
+      "description": "lively, dance, festive",
+      "licence": "public-domain",
+      "credit": "Trinidad by Lovey's Trinidad String Band (1912), public domain, via Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Lovey%27s_Trinidad_String_Band_-_Trinidad_(Trinidad_paseo)_-_1912.mp3",
+      "publicDomain": "docs/legal/public-domain/recordings.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lovey%27s_Trinidad_String_Band_-_Trinidad_%28Trinidad_paseo%29_-_1912.mp3",
+        "sha256": "2a499289af94583a63b584bfd10e87a13c71ca25c7ae5dfdaa37f5bf96fe8335"
+      }
+    },
+    {
+      "name": "la-favorita-waltz",
+      "kind": "Music",
+      "displayName": "La favorita (waltz)",
+      "themes": [
+        "around the world",
+        "trinidad",
+        "waltz"
+      ],
+      "description": "swaying, waltz, sunny",
+      "licence": "public-domain",
+      "credit": "La favorita by Lovey's Band (1914), public domain, via Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Tipical_Orchestra_of_Trinidad_-_La_favorita.mp3",
+      "publicDomain": "docs/legal/public-domain/recordings.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tipical_Orchestra_of_Trinidad_-_La_favorita.mp3",
+        "sha256": "ee64fc407788282365c0e4190d0a4dbf3ffd9885f7723adcce96fd0d592f5c15"
+      }
+    }
+  ]
+}
