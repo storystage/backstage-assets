@@ -19,7 +19,10 @@
     {
       "name": "gingerbread-man",
       "file": "gingerbread.glb",
-      "turn": -90
+      "turn": -90,
+      "landmarks": {
+        "legWidth": 0.27
+      }
     }
   ]
 }
