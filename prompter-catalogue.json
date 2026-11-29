@@ -1176,6 +1176,37 @@
     "J30": [
       "spineBase",
       "spineMiddle",
+      "spineUpper",
+      "neck",
+      "upperNeck",
+      "head",
+      "jaw",
+      "leftEye",
+      "rightEye",
+      "leftWingShoulder",
+      "leftWingElbow",
+      "leftWingWrist",
+      "leftWingTip",
+      "rightWingShoulder",
+      "rightWingElbow",
+      "rightWingWrist",
+      "rightWingTip",
+      "pelvis",
+      "tail",
+      "tail2",
+      "tail3",
+      "leftHip",
+      "leftKnee",
+      "leftAnkle",
+      "leftFoot",
+      "rightHip",
+      "rightKnee",
+      "rightAnkle",
+      "rightFoot"
+    ],
+    "J31": [
+      "spineBase",
+      "spineMiddle",
       "neck",
       "head",
       "jaw",
@@ -1193,7 +1224,32 @@
       "rightHip",
       "rightFoot"
     ],
-    "J31": [
+    "J32": [
+      "spineBase",
+      "spineMiddle",
+      "spineUpper",
+      "head",
+      "jaw",
+      "leftEye",
+      "leftEyelid",
+      "rightEye",
+      "rightEyelid",
+      "leftWingShoulder",
+      "leftWingElbow",
+      "rightWingShoulder",
+      "rightWingElbow",
+      "pelvis",
+      "tail",
+      "tail2",
+      "tail3",
+      "leftHip",
+      "leftKnee",
+      "leftAnkle",
+      "rightHip",
+      "rightKnee",
+      "rightAnkle"
+    ],
+    "J33": [
       "spineBase",
       "spineMiddle",
       "head",
@@ -1202,7 +1258,7 @@
       "rightWingShoulder",
       "rightWingTip"
     ],
-    "J32": [
+    "J34": [
       "spineBase",
       "spineMiddle",
       "neck",
@@ -1219,13 +1275,13 @@
       "rightKnee",
       "rightAnkle"
     ],
-    "J33": [
+    "J35": [
       "spineBase",
       "head",
       "leftWingShoulder",
       "rightWingShoulder"
     ],
-    "J34": [
+    "J36": [
       "spineBase",
       "neck",
       "head",
@@ -1238,7 +1294,7 @@
       "rightHip",
       "rightFoot"
     ],
-    "J35": [
+    "J37": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1268,7 +1324,7 @@
       "backRightHock",
       "backRightAnkle"
     ],
-    "J36": [
+    "J38": [
       "spineBase",
       "spineUpper",
       "head",
@@ -1283,7 +1339,7 @@
       "backRightHip",
       "backRightKnee"
     ],
-    "J37": [
+    "J39": [
       "spineBase",
       "spineUpper",
       "neck",
@@ -1311,7 +1367,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J38": [
+    "J40": [
       "spineBase",
       "spineUpper",
       "neck",
@@ -1334,7 +1390,7 @@
       "trunk2",
       "trunk3"
     ],
-    "J39": [
+    "J41": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1369,7 +1425,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J40": [
+    "J42": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1387,7 +1443,7 @@
       "backRightHip",
       "backRightKnee"
     ],
-    "J41": [
+    "J43": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1417,7 +1473,7 @@
       "backRightHock",
       "backRightToe"
     ],
-    "J42": [
+    "J44": [
       "spineBase",
       "spineUpper",
       "head",
@@ -1439,7 +1495,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J43": [
+    "J45": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1460,7 +1516,7 @@
       "backRightKnee",
       "backRightHock"
     ],
-    "J44": [
+    "J46": [
       "spineBase",
       "spineUpper",
       "head",
@@ -1487,7 +1543,7 @@
       "backRightHock",
       "backRightFoot"
     ],
-    "J45": [
+    "J47": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1512,7 +1568,7 @@
       "backRightKnee",
       "backRightHock"
     ],
-    "J46": [
+    "J48": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1548,7 +1604,7 @@
       "rightEarTip",
       "tailTip"
     ],
-    "J47": [
+    "J49": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1575,7 +1631,7 @@
       "backRightHock",
       "backRightFoot"
     ],
-    "J48": [
+    "J50": [
       "spineBase",
       "spineUpper",
       "neck",
@@ -1592,7 +1648,7 @@
       "backRightHip",
       "backRightKnee"
     ],
-    "J49": [
+    "J51": [
       "spineBase",
       "spineUpper",
       "neck",
@@ -1611,7 +1667,7 @@
       "backRightHip",
       "backRightKnee"
     ],
-    "J50": [
+    "J52": [
       "head",
       "jaw",
       "frontLeftFin",
@@ -1627,13 +1683,13 @@
       "frontRightFinTip",
       "backRightFin"
     ],
-    "J51": [
+    "J53": [
       "head",
       "spineBase",
       "spineMiddle",
       "tail"
     ],
-    "J52": [
+    "J54": [
       "head",
       "jaw",
       "frontLeftFin",
@@ -1650,7 +1706,7 @@
       "frontRightFinTip",
       "backRightFin"
     ],
-    "J53": [
+    "J55": [
       "head",
       "frontLeftFin",
       "frontRightFin",
@@ -1667,7 +1723,7 @@
       "frontRightFinTip",
       "backRightFin"
     ],
-    "J54": [
+    "J56": [
       "neck",
       "head",
       "jaw",
@@ -4832,6 +4888,33 @@
       ]
     },
     {
+      "id": "polypizza/Biped/gingerbread-man",
+      "section": "cast",
+      "class": "Biped",
+      "name": "The Gingerbread Man",
+      "joints": "J26",
+      "line": "polypizza/Biped/gingerbread-man: The Gingerbread Man, the Gingerbread Man, a smiling gingerbread biscuit with white icing, green buttons and a red bow tie [storybook, fairy tale, food] 0.4 m, joints J26",
+      "short": "polypizza/Biped/gingerbread-man: The Gingerbread Man (J26)",
+      "words": [
+        "gingerbread",
+        "man",
+        "smiling",
+        "biscuit",
+        "white",
+        "icing",
+        "green",
+        "buttons",
+        "red",
+        "bow",
+        "tie",
+        "storybook",
+        "fairy",
+        "tale",
+        "food",
+        "biped"
+      ]
+    },
+    {
       "id": "sketchfab/Biped/grandmother",
       "section": "cast",
       "class": "Biped",
@@ -4961,16 +5044,12 @@
       "id": "storybook/Biped/doctor-watson",
       "section": "cast",
       "class": "Biped",
-      "name": "Dr Watson",
+      "name": "The doctor",
       "joints": "J1",
-      "line": "storybook/Biped/doctor-watson: Dr Watson, Dr Watson, Sherlock Holmes's friend, with a grey beard and moustache, in a black bowler hat and a green coat [storybook, mystery, Victorian] 2.25 m, joints J1",
-      "short": "storybook/Biped/doctor-watson: Dr Watson (J1)",
+      "line": "storybook/Biped/doctor-watson: The doctor, a doctor with a grey beard and moustache, in a black bowler hat and a green coat [storybook, mystery, Victorian] 2.25 m, joints J1",
+      "short": "storybook/Biped/doctor-watson: The doctor (J1)",
       "words": [
-        "dr",
-        "watson",
-        "sherlock",
-        "holmes",
-        "friend",
+        "doctor",
         "grey",
         "beard",
         "moustache",
@@ -5165,13 +5244,11 @@
       "id": "storybook/Biped/sherlock-holmes",
       "section": "cast",
       "class": "Biped",
-      "name": "Sherlock Holmes",
+      "name": "The detective",
       "joints": "J1",
-      "line": "storybook/Biped/sherlock-holmes: Sherlock Holmes, Sherlock Holmes the detective, with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass [storybook, mystery, Victorian] 2.2 m, joints J1",
-      "short": "storybook/Biped/sherlock-holmes: Sherlock Holmes (J1)",
+      "line": "storybook/Biped/sherlock-holmes: The detective, a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass [storybook, mystery, Victorian] 2.2 m, joints J1",
+      "short": "storybook/Biped/sherlock-holmes: The detective (J1)",
       "words": [
-        "sherlock",
-        "holmes",
         "detective",
         "black",
         "hair",
@@ -5512,13 +5589,42 @@
       ]
     },
     {
+      "id": "sketchfab/Flyer/european-dragon",
+      "section": "cast",
+      "class": "Flyer",
+      "name": "Dragon",
+      "joints": "J30",
+      "line": "sketchfab/Flyer/european-dragon: Dragon, a large dark grey dragon with bat-like wings, horns, four clawed legs and a long tail [storybook, fantasy, myths and legends] 3 m, joints J30",
+      "short": "sketchfab/Flyer/european-dragon: Dragon (J30)",
+      "words": [
+        "dragon",
+        "large",
+        "dark",
+        "grey",
+        "bat",
+        "like",
+        "wings",
+        "horns",
+        "four",
+        "clawed",
+        "legs",
+        "long",
+        "tail",
+        "storybook",
+        "fantasy",
+        "myths",
+        "legends",
+        "flyer"
+      ]
+    },
+    {
       "id": "sketchfab/Flyer/penguin",
       "section": "cast",
       "class": "Flyer",
       "name": "Penguin",
-      "joints": "J30",
-      "line": "sketchfab/Flyer/penguin: Penguin, a round cartoon penguin, black and white with orange flippers, beak and feet [animals, polar, sea] 0.7 m, joints J30",
-      "short": "sketchfab/Flyer/penguin: Penguin (J30)",
+      "joints": "J31",
+      "line": "sketchfab/Flyer/penguin: Penguin, a round cartoon penguin, black and white with orange flippers, beak and feet [animals, polar, sea] 0.7 m, joints J31",
+      "short": "sketchfab/Flyer/penguin: Penguin (J31)",
       "words": [
         "penguin",
         "round",
@@ -5536,13 +5642,42 @@
       ]
     },
     {
+      "id": "sketchfab/Flyer/toy-dragon",
+      "section": "cast",
+      "class": "Flyer",
+      "name": "Little dragon",
+      "joints": "J32",
+      "line": "sketchfab/Flyer/toy-dragon: Little dragon, a small, friendly red dragon like a cuddly toy, with big eyes, yellow horns and little wings [storybook, fantasy, myths and legends] 1 m, joints J32",
+      "short": "sketchfab/Flyer/toy-dragon: Little dragon (J32)",
+      "words": [
+        "little",
+        "dragon",
+        "small",
+        "friendly",
+        "red",
+        "like",
+        "cuddly",
+        "toy",
+        "big",
+        "eyes",
+        "yellow",
+        "horns",
+        "wings",
+        "storybook",
+        "fantasy",
+        "myths",
+        "legends",
+        "flyer"
+      ]
+    },
+    {
       "id": "styloo/Flyer/butterfly",
       "section": "cast",
       "class": "Flyer",
       "name": "Butterfly",
-      "joints": "J31",
-      "line": "styloo/Flyer/butterfly: Butterfly, an orange and black butterfly with white spots, its wings open [animals, minibeasts, garden] 0.6 m, joints J31",
-      "short": "styloo/Flyer/butterfly: Butterfly (J31)",
+      "joints": "J33",
+      "line": "styloo/Flyer/butterfly: Butterfly, an orange and black butterfly with white spots, its wings open [animals, minibeasts, garden] 0.6 m, joints J33",
+      "short": "styloo/Flyer/butterfly: Butterfly (J33)",
       "words": [
         "butterfly",
         "orange",
@@ -5562,9 +5697,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Chicken",
-      "joints": "J32",
-      "line": "styloo/Flyer/chicken: Chicken, a brown hen with a red comb [animals, farm] 0.45 m, joints J32",
-      "short": "styloo/Flyer/chicken: Chicken (J32)",
+      "joints": "J34",
+      "line": "styloo/Flyer/chicken: Chicken, a brown hen with a red comb [animals, farm] 0.45 m, joints J34",
+      "short": "styloo/Flyer/chicken: Chicken (J34)",
       "words": [
         "chicken",
         "brown",
@@ -5581,9 +5716,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Ladybird",
-      "joints": "J33",
-      "line": "styloo/Flyer/ladybird: Ladybird, a red ladybird with a black head and six legs [animals, minibeasts, garden] 0.06 m, joints J33",
-      "short": "styloo/Flyer/ladybird: Ladybird (J33)",
+      "joints": "J35",
+      "line": "styloo/Flyer/ladybird: Ladybird, a red ladybird with a black head and six legs [animals, minibeasts, garden] 0.06 m, joints J35",
+      "short": "styloo/Flyer/ladybird: Ladybird (J35)",
       "words": [
         "ladybird",
         "red",
@@ -5602,9 +5737,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Owl",
-      "joints": "J34",
-      "line": "vuena/Flyer/owl: Owl, a chunky toy-style brown owl with big round eyes [animals, woodland] 0.4 m, joints J34",
-      "short": "vuena/Flyer/owl: Owl (J34)",
+      "joints": "J36",
+      "line": "vuena/Flyer/owl: Owl, a chunky toy-style brown owl with big round eyes [animals, woodland] 0.4 m, joints J36",
+      "short": "vuena/Flyer/owl: Owl (J36)",
       "words": [
         "owl",
         "chunky",
@@ -5624,9 +5759,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Autumn",
-      "joints": "J35",
-      "line": "blender-studio/Quadruped/autumn: Autumn, a small black dog with big ears and a red scarf [animals, pets, storybook] 0.41 m, joints J35",
-      "short": "blender-studio/Quadruped/autumn: Autumn (J35)",
+      "joints": "J37",
+      "line": "blender-studio/Quadruped/autumn: Autumn, a small black dog with big ears and a red scarf [animals, pets, storybook] 0.41 m, joints J37",
+      "short": "blender-studio/Quadruped/autumn: Autumn (J37)",
       "words": [
         "autumn",
         "small",
@@ -6483,9 +6618,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Buffalo",
-      "joints": "J36",
-      "line": "sketchfab/Quadruped/buffalo: Buffalo, a blocky dark grey buffalo with big white curved horns [animals, savanna] 1.5 m, joints J36",
-      "short": "sketchfab/Quadruped/buffalo: Buffalo (J36)",
+      "joints": "J38",
+      "line": "sketchfab/Quadruped/buffalo: Buffalo, a blocky dark grey buffalo with big white curved horns [animals, savanna] 1.5 m, joints J38",
+      "short": "sketchfab/Quadruped/buffalo: Buffalo (J38)",
       "words": [
         "buffalo",
         "blocky",
@@ -6505,9 +6640,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Deer",
-      "joints": "J37",
-      "line": "sketchfab/Quadruped/deer: Deer, a brown deer grazing, with a white tail [animals, woodland] 1.3 m, joints J37",
-      "short": "sketchfab/Quadruped/deer: Deer (J37)",
+      "joints": "J39",
+      "line": "sketchfab/Quadruped/deer: Deer, a brown deer grazing, with a white tail [animals, woodland] 1.3 m, joints J39",
+      "short": "sketchfab/Quadruped/deer: Deer (J39)",
       "words": [
         "deer",
         "brown",
@@ -6524,9 +6659,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Elephant",
-      "joints": "J38",
-      "line": "sketchfab/Quadruped/elephant: Elephant, a blocky grey elephant with big square ears, tusks and a trunk [animals, savanna] 3 m, joints J38",
-      "short": "sketchfab/Quadruped/elephant: Elephant (J38)",
+      "joints": "J40",
+      "line": "sketchfab/Quadruped/elephant: Elephant, a blocky grey elephant with big square ears, tusks and a trunk [animals, savanna] 3 m, joints J40",
+      "short": "sketchfab/Quadruped/elephant: Elephant (J40)",
       "words": [
         "elephant",
         "blocky",
@@ -6568,9 +6703,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "German shepherd",
-      "joints": "J39",
-      "line": "sketchfab/Quadruped/german-shepherd: German shepherd, a tan German shepherd dog with a black face and back, and tall ears [animals, pets] 0.6 m, joints J39",
-      "short": "sketchfab/Quadruped/german-shepherd: German shepherd (J39)",
+      "joints": "J41",
+      "line": "sketchfab/Quadruped/german-shepherd: German shepherd, a tan German shepherd dog with a black face and back, and tall ears [animals, pets] 0.6 m, joints J41",
+      "short": "sketchfab/Quadruped/german-shepherd: German shepherd (J41)",
       "words": [
         "german",
         "shepherd",
@@ -6591,9 +6726,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Giraffe",
-      "joints": "J40",
-      "line": "sketchfab/Quadruped/giraffe: Giraffe, a blocky giraffe with orange-brown patches and a long neck [animals, savanna] 4.5 m, joints J40",
-      "short": "sketchfab/Quadruped/giraffe: Giraffe (J40)",
+      "joints": "J42",
+      "line": "sketchfab/Quadruped/giraffe: Giraffe, a blocky giraffe with orange-brown patches and a long neck [animals, savanna] 4.5 m, joints J42",
+      "short": "sketchfab/Quadruped/giraffe: Giraffe (J42)",
       "words": [
         "giraffe",
         "blocky",
@@ -6612,9 +6747,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Horse",
-      "joints": "J41",
-      "line": "sketchfab/Quadruped/horse: Horse, a brown horse with a saddle, stirrups and reins [animals, farm, wild west] 1.9 m, joints J41",
-      "short": "sketchfab/Quadruped/horse: Horse (J41)",
+      "joints": "J43",
+      "line": "sketchfab/Quadruped/horse: Horse, a brown horse with a saddle, stirrups and reins [animals, farm, wild west] 1.9 m, joints J43",
+      "short": "sketchfab/Quadruped/horse: Horse (J43)",
       "words": [
         "horse",
         "brown",
@@ -6633,9 +6768,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Rabbit",
-      "joints": "J42",
-      "line": "sketchfab/Quadruped/rabbit: Rabbit, a brown rabbit with a white chest and long ears [animals, pets, woodland] 0.4 m, joints J42",
-      "short": "sketchfab/Quadruped/rabbit: Rabbit (J42)",
+      "joints": "J44",
+      "line": "sketchfab/Quadruped/rabbit: Rabbit, a brown rabbit with a white chest and long ears [animals, pets, woodland] 0.4 m, joints J44",
+      "short": "sketchfab/Quadruped/rabbit: Rabbit (J44)",
       "words": [
         "rabbit",
         "brown",
@@ -6654,9 +6789,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Sheep",
-      "joints": "J43",
-      "line": "sketchfab/Quadruped/sheep: Sheep, a woolly cream sheep with a pale face [animals, farm] 0.9 m, joints J43",
-      "short": "sketchfab/Quadruped/sheep: Sheep (J43)",
+      "joints": "J45",
+      "line": "sketchfab/Quadruped/sheep: Sheep, a woolly cream sheep with a pale face [animals, farm] 0.9 m, joints J45",
+      "short": "sketchfab/Quadruped/sheep: Sheep (J45)",
       "words": [
         "sheep",
         "woolly",
@@ -6673,9 +6808,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Snake-wolf",
-      "joints": "J44",
-      "line": "sketchfab/Quadruped/snake-wolf: Snake-wolf, a made-up beast with a green scaly back, shaggy blue-green legs, claws and yellow eyes [animals, fantasy, monsters] 1 m, joints J44",
-      "short": "sketchfab/Quadruped/snake-wolf: Snake-wolf (J44)",
+      "joints": "J46",
+      "line": "sketchfab/Quadruped/snake-wolf: Snake-wolf, a made-up beast with a green scaly back, shaggy blue-green legs, claws and yellow eyes [animals, fantasy, monsters] 1 m, joints J46",
+      "short": "sketchfab/Quadruped/snake-wolf: Snake-wolf (J46)",
       "words": [
         "snake",
         "wolf",
@@ -6702,9 +6837,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stripe the cat",
-      "joints": "J45",
-      "line": "sketchfab/Quadruped/stripe-the-cat: Stripe the cat, a grey cat with big green eyes and a red collar [animals, pets] 0.3 m, joints J45",
-      "short": "sketchfab/Quadruped/stripe-the-cat: Stripe the cat (J45)",
+      "joints": "J47",
+      "line": "sketchfab/Quadruped/stripe-the-cat: Stripe the cat, a grey cat with big green eyes and a red collar [animals, pets] 0.3 m, joints J47",
+      "short": "sketchfab/Quadruped/stripe-the-cat: Stripe the cat (J47)",
       "words": [
         "stripe",
         "cat",
@@ -6724,9 +6859,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Tuxedo cat",
-      "joints": "J46",
-      "line": "sketchfab/Quadruped/tuxedo-cat: Tuxedo cat, a black and white cat with green eyes and a blue collar [animals, pets] 0.3 m, joints J46",
-      "short": "sketchfab/Quadruped/tuxedo-cat: Tuxedo cat (J46)",
+      "joints": "J48",
+      "line": "sketchfab/Quadruped/tuxedo-cat: Tuxedo cat, a black and white cat with green eyes and a blue collar [animals, pets] 0.3 m, joints J48",
+      "short": "sketchfab/Quadruped/tuxedo-cat: Tuxedo cat (J48)",
       "words": [
         "tuxedo",
         "cat",
@@ -6746,9 +6881,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Wolf",
-      "joints": "J47",
-      "line": "sketchfab/Quadruped/wolf: Wolf, a grey wolf with a pale face and a bushy tail [animals, woodland, fairy tale] 0.85 m, joints J47",
-      "short": "sketchfab/Quadruped/wolf: Wolf (J47)",
+      "joints": "J49",
+      "line": "sketchfab/Quadruped/wolf: Wolf, a grey wolf with a pale face and a bushy tail [animals, woodland, fairy tale] 0.85 m, joints J49",
+      "short": "sketchfab/Quadruped/wolf: Wolf (J49)",
       "words": [
         "wolf",
         "grey",
@@ -6768,9 +6903,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Zebra",
-      "joints": "J48",
-      "line": "sketchfab/Quadruped/zebra: Zebra, a blocky black and white striped zebra [animals, savanna] 1.6 m, joints J48",
-      "short": "sketchfab/Quadruped/zebra: Zebra (J48)",
+      "joints": "J50",
+      "line": "sketchfab/Quadruped/zebra: Zebra, a blocky black and white striped zebra [animals, savanna] 1.6 m, joints J50",
+      "short": "sketchfab/Quadruped/zebra: Zebra (J50)",
       "words": [
         "zebra",
         "blocky",
@@ -6787,9 +6922,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Cat",
-      "joints": "J41",
-      "line": "styloo/Quadruped/cat: Cat, a cream cat with light brown legs, ears and face, and blue eyes [animals, pets] 0.3 m, joints J41",
-      "short": "styloo/Quadruped/cat: Cat (J41)",
+      "joints": "J43",
+      "line": "styloo/Quadruped/cat: Cat, a cream cat with light brown legs, ears and face, and blue eyes [animals, pets] 0.3 m, joints J43",
+      "short": "styloo/Quadruped/cat: Cat (J43)",
       "words": [
         "cat",
         "cream",
@@ -6810,9 +6945,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Cow",
-      "joints": "J41",
-      "line": "styloo/Quadruped/cow: Cow, a black and white cow with a pink nose [animals, farm] 1.6 m, joints J41",
-      "short": "styloo/Quadruped/cow: Cow (J41)",
+      "joints": "J43",
+      "line": "styloo/Quadruped/cow: Cow, a black and white cow with a pink nose [animals, farm] 1.6 m, joints J43",
+      "short": "styloo/Quadruped/cow: Cow (J43)",
       "words": [
         "cow",
         "black",
@@ -6829,9 +6964,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dog",
-      "joints": "J41",
-      "line": "styloo/Quadruped/dog: Dog, a grey dog with a black and white head and floppy ears [animals, pets] 0.65 m, joints J41",
-      "short": "styloo/Quadruped/dog: Dog (J41)",
+      "joints": "J43",
+      "line": "styloo/Quadruped/dog: Dog, a grey dog with a black and white head and floppy ears [animals, pets] 0.65 m, joints J43",
+      "short": "styloo/Quadruped/dog: Dog (J43)",
       "words": [
         "dog",
         "grey",
@@ -6850,9 +6985,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Giraffe",
-      "joints": "J41",
-      "line": "styloo/Quadruped/giraffe: Giraffe, a tall giraffe with orange-brown patches and a long neck [animals, savanna] 5 m, joints J41",
-      "short": "styloo/Quadruped/giraffe: Giraffe (J41)",
+      "joints": "J43",
+      "line": "styloo/Quadruped/giraffe: Giraffe, a tall giraffe with orange-brown patches and a long neck [animals, savanna] 5 m, joints J43",
+      "short": "styloo/Quadruped/giraffe: Giraffe (J43)",
       "words": [
         "giraffe",
         "tall",
@@ -6871,9 +7006,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Cat",
-      "joints": "J49",
-      "line": "vuena/Quadruped/cat: Cat, a chunky toy-style ginger cat with a white chest and big green eyes [animals, pets] 0.35 m, joints J49",
-      "short": "vuena/Quadruped/cat: Cat (J49)",
+      "joints": "J51",
+      "line": "vuena/Quadruped/cat: Cat, a chunky toy-style ginger cat with a white chest and big green eyes [animals, pets] 0.35 m, joints J51",
+      "short": "vuena/Quadruped/cat: Cat (J51)",
       "words": [
         "cat",
         "chunky",
@@ -6895,9 +7030,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Fox",
-      "joints": "J49",
-      "line": "vuena/Quadruped/fox: Fox, a chunky toy-style orange fox with a white face and dark paws [animals, woodland] 0.45 m, joints J49",
-      "short": "vuena/Quadruped/fox: Fox (J49)",
+      "joints": "J51",
+      "line": "vuena/Quadruped/fox: Fox, a chunky toy-style orange fox with a white face and dark paws [animals, woodland] 0.45 m, joints J51",
+      "short": "vuena/Quadruped/fox: Fox (J51)",
       "words": [
         "fox",
         "chunky",
@@ -7191,9 +7326,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Dolphin",
-      "joints": "J50",
-      "line": "sketchfab/Swimmer/dolphin: Dolphin, a dark grey dolphin with an orange stripe and a white belly [animals, sea] 0.35 m, joints J50",
-      "short": "sketchfab/Swimmer/dolphin: Dolphin (J50)",
+      "joints": "J52",
+      "line": "sketchfab/Swimmer/dolphin: Dolphin, a dark grey dolphin with an orange stripe and a white belly [animals, sea] 0.35 m, joints J52",
+      "short": "sketchfab/Swimmer/dolphin: Dolphin (J52)",
       "words": [
         "dolphin",
         "dark",
@@ -7212,9 +7347,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Fish",
-      "joints": "J51",
-      "line": "sketchfab/Swimmer/fish: Fish, a small silver fish [animals, sea, pond] 0.1 m, joints J51",
-      "short": "sketchfab/Swimmer/fish: Fish (J51)",
+      "joints": "J53",
+      "line": "sketchfab/Swimmer/fish: Fish, a small silver fish [animals, sea, pond] 0.1 m, joints J53",
+      "short": "sketchfab/Swimmer/fish: Fish (J53)",
       "words": [
         "fish",
         "small",
@@ -7230,9 +7365,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Humpback whale",
-      "joints": "J52",
-      "line": "sketchfab/Swimmer/humpback-whale: Humpback whale, a dark humpback whale with very long flippers and a striped pale throat [animals, sea] 1.2 m, joints J52",
-      "short": "sketchfab/Swimmer/humpback-whale: Humpback whale (J52)",
+      "joints": "J54",
+      "line": "sketchfab/Swimmer/humpback-whale: Humpback whale, a dark humpback whale with very long flippers and a striped pale throat [animals, sea] 1.2 m, joints J54",
+      "short": "sketchfab/Swimmer/humpback-whale: Humpback whale (J54)",
       "words": [
         "humpback",
         "whale",
@@ -7253,9 +7388,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Koi carp",
-      "joints": "J53",
-      "line": "sketchfab/Swimmer/koi: Koi carp, a cartoon koi, grey and black with yellow fins, long whiskers and big yellow eyes [animals, pond, garden] 0.2 m, joints J53",
-      "short": "sketchfab/Swimmer/koi: Koi carp (J53)",
+      "joints": "J55",
+      "line": "sketchfab/Swimmer/koi: Koi carp, a cartoon koi, grey and black with yellow fins, long whiskers and big yellow eyes [animals, pond, garden] 0.2 m, joints J55",
+      "short": "sketchfab/Swimmer/koi: Koi carp (J55)",
       "words": [
         "koi",
         "carp",
@@ -7279,9 +7414,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Narwhal",
-      "joints": "J50",
-      "line": "sketchfab/Swimmer/narwhal: Narwhal, a deep blue narwhal speckled with stars, with a long tusk [animals, sea, fantasy] 0.7 m, joints J50",
-      "short": "sketchfab/Swimmer/narwhal: Narwhal (J50)",
+      "joints": "J52",
+      "line": "sketchfab/Swimmer/narwhal: Narwhal, a deep blue narwhal speckled with stars, with a long tusk [animals, sea, fantasy] 0.7 m, joints J52",
+      "short": "sketchfab/Swimmer/narwhal: Narwhal (J52)",
       "words": [
         "narwhal",
         "deep",
@@ -7301,9 +7436,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Shark",
-      "joints": "J54",
-      "line": "sketchfab/Swimmer/shark: Shark, a grey cartoon shark with a big toothy grin [animals, sea] 0.8 m, joints J54",
-      "short": "sketchfab/Swimmer/shark: Shark (J54)",
+      "joints": "J56",
+      "line": "sketchfab/Swimmer/shark: Shark, a grey cartoon shark with a big toothy grin [animals, sea] 0.8 m, joints J56",
+      "short": "sketchfab/Swimmer/shark: Shark (J56)",
       "words": [
         "shark",
         "grey",
@@ -8238,6 +8373,33 @@
         "pink",
         "plants",
         "garden",
+        "prop"
+      ]
+    },
+    {
+      "id": "poly-google/Prop/turnip",
+      "section": "props",
+      "class": "Prop",
+      "name": "Turnip",
+      "joints": "none",
+      "line": "poly-google/Prop/turnip: Turnip, a round turnip, purple at the top and white below, with green leaves (scale it up for The Enormous Turnip) [food, plants, farm, storybook] 0.35 m, no joints",
+      "short": "poly-google/Prop/turnip: Turnip (no joints)",
+      "words": [
+        "turnip",
+        "round",
+        "purple",
+        "top",
+        "white",
+        "below",
+        "green",
+        "leaves",
+        "scale",
+        "up",
+        "enormous",
+        "food",
+        "plants",
+        "farm",
+        "storybook",
         "prop"
       ]
     },
