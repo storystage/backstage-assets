@@ -14,6 +14,10 @@ The tools that build this repository live in [storystage/storystage2](https://gi
 | `sketches/` | Storyboard sketches for every model (generated), and `touch-up.md`, the list of sketches a person should look at. Hand-drawn replacements are named in `sketches/touch-up.json`. |
 | `provenance.json` | What was fetched for each item, from where, with SHA-256s and the date (generated). |
 | `sources-report.md` | A table for whoever reviews a build: sizes, skeletons, formats (generated). |
+| `shelf/*.json` | The sound shelf's lists: music and sound effects, each with its licence, credit line, own page and pinned file. Edit these to add or change sounds. |
+| `sounds/` | The shelf's MP3s (generated): music at 160 kbps and effects at 128, each measured exactly for gapless playing. |
+| `shelf-provenance.json` | What was fetched for each sound and what the build made of it, with SHA-256s (generated). |
+| `originals/` | Files kept as fetched where the build can't fetch them from their source: hand-downloaded models and sounds, each with its SHA-256 (`originals/shelf-originals.json` for sounds). |
 
 ## How a build works
 

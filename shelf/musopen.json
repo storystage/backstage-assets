@@ -1,0 +1,252 @@
+{
+  "source": "musopen",
+  "sounds": [
+    {
+      "name": "grieg-peer-gynt-morning-mood",
+      "kind": "Music",
+      "displayName": "Peer Gynt: Morning Mood (Grieg)",
+      "themes": [
+        "sunrise",
+        "a calm start"
+      ],
+      "description": "sunrise, a calm start",
+      "licence": "public-domain",
+      "credit": "Peer Gynt: Morning Mood by Edvard Grieg, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_I._Morning_Mood_(Musopen_Symphony).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_I._Morning_Mood_(Musopen_Symphony).flac",
+        "sha256": "b667041ee4766e81b77e062e8fb1861c8aae418b4747fb0e3fec1dc0c80e3292"
+      }
+    },
+    {
+      "name": "grieg-peer-gynt-in-the-hall-of-the-mountain-king",
+      "kind": "Music",
+      "displayName": "Peer Gynt: In the Hall of the Mountain King (Grieg)",
+      "themes": [
+        "creeping",
+        "then a chase"
+      ],
+      "description": "creeping, then a chase",
+      "licence": "public-domain",
+      "credit": "Peer Gynt: In the Hall of the Mountain King by Edvard Grieg, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_IV._In_the_Hall_of_the_Mountain_King_(Musopen_Symphony).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_IV._In_the_Hall_of_the_Mountain_King_(Musopen_Symphony).flac",
+        "sha256": "1c1be6b3e0042ee031cee42a8d151b04c78bfccf3126c4de6271e7b2fdcb6937"
+      }
+    },
+    {
+      "name": "grieg-peer-gynt-ase-s-death",
+      "kind": "Music",
+      "displayName": "Peer Gynt: Åse's Death (Grieg)",
+      "themes": [
+        "a sad scene"
+      ],
+      "description": "a sad scene",
+      "licence": "public-domain",
+      "credit": "Peer Gynt: Åse's Death by Edvard Grieg, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_II._The_Death_of_Aase_(Musopen_Symphony).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_II._The_Death_of_Aase_(Musopen_Symphony).flac",
+        "sha256": "5010b1911dd02d63731c21cb6ecd7914a7cdb17acf844a6418264716ce562335"
+      }
+    },
+    {
+      "name": "mozart-the-marriage-of-figaro-overture",
+      "kind": "Music",
+      "displayName": "The Marriage of Figaro, overture (Mozart)",
+      "themes": [
+        "busy",
+        "funny"
+      ],
+      "description": "busy, funny",
+      "licence": "public-domain",
+      "credit": "The Marriage of Figaro, overture by Wolfgang Amadeus Mozart, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Mozart_-_Le_nozze_di_Figaro,_K492_-_Overture_(Musopen_Symphony).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Mozart_-_Le_nozze_di_Figaro,_K492_-_Overture_(Musopen_Symphony).flac",
+        "sha256": "484cb77a1a5ba764c17128e385058baefc0cf2076c542bc07cb91b05450d121d"
+      }
+    },
+    {
+      "name": "mendelssohn-italian-symphony-iv-saltarello",
+      "kind": "Music",
+      "displayName": "Italian Symphony: IV, Saltarello (Mendelssohn)",
+      "themes": [
+        "a fast chase"
+      ],
+      "description": "a fast chase",
+      "licence": "public-domain",
+      "credit": "Italian Symphony: IV, Saltarello by Felix Mendelssohn, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Mendelssohn_-_Symphony_No._4_in_A_major,_Op._90_'Italian'_-_IV._Saltarello._Presto_(Musopen_Symphony).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Mendelssohn_-_Symphony_No._4_in_A_major,_Op._90_'Italian'_-_IV._Saltarello._Presto_(Musopen_Symphony).flac",
+        "sha256": "d0fbce0b48b50bbbc51568b483ea4dd14126acf284b6dfc9444b82ac3818ff86"
+      }
+    },
+    {
+      "name": "borodin-in-the-steppes-of-central-asia",
+      "kind": "Music",
+      "displayName": "In the Steppes of Central Asia (Borodin)",
+      "themes": [
+        "a long journey over open land",
+        "camels"
+      ],
+      "description": "a long journey over open land, camels",
+      "licence": "public-domain",
+      "credit": "In the Steppes of Central Asia by Alexander Borodin, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Borodin_-_In_the_Steppes_of_Central_Asia_(Musopen_Symphony).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Borodin_-_In_the_Steppes_of_Central_Asia_(Musopen_Symphony).flac",
+        "sha256": "6e53a2e3b48b070ef8abe95a9d411d29be68d7b2163347360405f33072648857"
+      }
+    },
+    {
+      "name": "borodin-string-quartet-no-1-iii-scherzo",
+      "kind": "Music",
+      "displayName": "String Quartet No. 1: III, Scherzo (Borodin)",
+      "themes": [
+        "scurrying mice",
+        "minibeasts"
+      ],
+      "description": "scurrying mice and minibeasts",
+      "licence": "public-domain",
+      "credit": "String Quartet No. 1: III, Scherzo by Alexander Borodin, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Borodin_-_String_Quartet_No._1_in_A_major_-_III._Scherzo._Prestissimo_(Musopen_String_Quartet).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Borodin_-_String_Quartet_No._1_in_A_major_-_III._Scherzo._Prestissimo_(Musopen_String_Quartet).flac",
+        "sha256": "72065126cd6e23cde69901e9bc07f36bf39c97571ef537f8a4e683abcb4799d1"
+      }
+    },
+    {
+      "name": "beethoven-eroica-symphony-iii-scherzo",
+      "kind": "Music",
+      "displayName": "Eroica Symphony: III, Scherzo (Beethoven)",
+      "themes": [
+        "excitement"
+      ],
+      "description": "excitement",
+      "licence": "public-domain",
+      "credit": "Eroica Symphony: III, Scherzo by Ludwig van Beethoven, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Symphony_No._3_in_E_flat_major,_Op._55_'Eroica'_-_III._Scherzo._Allegro_vivace_(Musopen_Symphony).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Beethoven_-_Symphony_No._3_in_E_flat_major,_Op._55_'Eroica'_-_III._Scherzo._Allegro_vivace_(Musopen_Symphony).flac",
+        "sha256": "3e2aa89f9b54a48ec38550091d887090647ef9a554219e2259d2ed5162e67eba"
+      }
+    },
+    {
+      "name": "brahms-symphony-no-3-iii",
+      "kind": "Music",
+      "displayName": "Symphony No. 3: III (Brahms)",
+      "themes": [
+        "sad",
+        "tender"
+      ],
+      "description": "sad, tender",
+      "licence": "public-domain",
+      "credit": "Symphony No. 3: III by Johannes Brahms, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Brahms_-_Symphony_No._3_in_F_major,_Op._90_-_III._Poco_allegretto_(Musopen_Symphony).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Brahms_-_Symphony_No._3_in_F_major,_Op._90_-_III._Poco_allegretto_(Musopen_Symphony).flac",
+        "sha256": "c8dc985872aed9497f0429d8655a98092d8cab4ac54fc54d662b37c2072afd60"
+      }
+    },
+    {
+      "name": "bach-goldberg-variations-aria",
+      "kind": "Music",
+      "displayName": "Goldberg Variations: Aria (Bach)",
+      "themes": [
+        "calm piano"
+      ],
+      "description": "calm piano",
+      "licence": "public-domain",
+      "credit": "Goldberg Variations: Aria by Johann Sebastian Bach, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Bach,_J_S_-_Goldberg_Variations,_BWV988_-_01._Aria_(Shelley_Katz).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bach,_J_S_-_Goldberg_Variations,_BWV988_-_01._Aria_(Shelley_Katz).flac",
+        "sha256": "1ebc90d079dd76009b871b4cd962e243a5f0e055e7c3e49441ec291e589d25d4"
+      }
+    },
+    {
+      "name": "haydn-string-quartet-the-lark-iv",
+      "kind": "Music",
+      "displayName": "String Quartet \"The Lark\": IV (Haydn)",
+      "themes": [
+        "quick",
+        "cheerful"
+      ],
+      "description": "quick, cheerful",
+      "licence": "public-domain",
+      "credit": "String Quartet \"The Lark\": IV by Joseph Haydn, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Haydn_-_String_Quartet,_Op._64_No._5_in_D_major_'The_Lark'_-_IV._Finale._Vivace_(Musopen_String_Quartet).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Haydn_-_String_Quartet,_Op._64_No._5_in_D_major_'The_Lark'_-_IV._Finale._Vivace_(Musopen_String_Quartet).flac",
+        "sha256": "987f7cb9a4ea194e23e29efaea8c57a3a37685c4f117deee8a98b9219b24c16c"
+      }
+    },
+    {
+      "name": "dvorak-american-quartet-iii",
+      "kind": "Music",
+      "displayName": "\"American\" Quartet: III (Dvořák)",
+      "themes": [
+        "lively",
+        "birdsong"
+      ],
+      "description": "lively, birdsong",
+      "licence": "public-domain",
+      "credit": "\"American\" Quartet: III by Antonín Dvořák, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Dvo%C5%99%C3%A1k_-_String_Quartet_No._12_in_F_major,_Op._96_'American'_-_III._Molto_vivace_(Musopen_String_Quartet).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Dvo%C5%99%C3%A1k_-_String_Quartet_No._12_in_F_major,_Op._96_'American'_-_III._Molto_vivace_(Musopen_String_Quartet).flac",
+        "sha256": "7cecc875156fb7bc5c46ca3852cf6f4a534f19ff355d24d91185b124686e1f65"
+      }
+    },
+    {
+      "name": "suk-meditation-on-an-old-czech-hymn",
+      "kind": "Music",
+      "displayName": "Meditation on an Old Czech Hymn (Suk)",
+      "themes": [
+        "solemn: history",
+        "museums"
+      ],
+      "description": "solemn: history, museums",
+      "licence": "public-domain",
+      "credit": "Meditation on an Old Czech Hymn by Josef Suk, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Suk_-_Meditation_on_the_Old_Czech_Chorale_Saint_Wenceslas,_Op._35a_(Musopen_String_Quartet).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Suk_-_Meditation_on_the_Old_Czech_Chorale_Saint_Wenceslas,_Op._35a_(Musopen_String_Quartet).flac",
+        "sha256": "6a8015cef8733a9755eec9ac7ac23a1afa90fc8bdae605e8c64d0855248e9e92"
+      }
+    },
+    {
+      "name": "schubert-piano-sonata-in-a-d-664-ii",
+      "kind": "Music",
+      "displayName": "Piano Sonata in A, D. 664: II (Schubert)",
+      "themes": [
+        "gentle piano"
+      ],
+      "description": "gentle piano",
+      "licence": "public-domain",
+      "credit": "Piano Sonata in A, D. 664: II by Franz Schubert, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
+        "sha256": "bb043879de6339173c31b0549f686ce0961610acc9584eb5eb06c3f3f5ee0040"
+      }
+    }
+  ]
+}

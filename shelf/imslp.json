@@ -1,0 +1,130 @@
+{
+  "source": "imslp",
+  "sounds": [
+    {
+      "name": "notturno-hensel",
+      "kind": "Music",
+      "displayName": "Notturno (Hensel)",
+      "themes": [
+        "calm",
+        "night",
+        "piano"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Notturno by Fanny Hensel, played by Chris Breemer (CC0), via IMSLP",
+      "page": "https://imslp.org/wiki/Notturno,_H.337_(Hensel,_Fanny)",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/imslp/hensel-notturno-breemer.mp3"
+      }
+    },
+    {
+      "name": "phoebe-bonis",
+      "kind": "Music",
+      "displayName": "Phoebé (Bonis)",
+      "themes": [
+        "gentle",
+        "moonlight",
+        "piano"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Phoebé by Mel Bonis, played by Chris Breemer (CC0), via IMSLP",
+      "page": "https://imslp.org/wiki/Phoeb%C3%A9,_Op.30_(Bonis,_Mel)",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/imslp/bonis-phoebe-breemer.mp3"
+      }
+    },
+    {
+      "name": "sevilliana-bonis",
+      "kind": "Music",
+      "displayName": "Sevilliana (Bonis)",
+      "themes": [
+        "lively",
+        "dance",
+        "piano"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Sevilliana by Mel Bonis, played by Chris Breemer (CC0), via IMSLP",
+      "page": "https://imslp.org/wiki/Sevilliana,_Op.125_(Bonis,_Mel)",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/imslp/bonis-sevilliana-breemer.mp3"
+      }
+    },
+    {
+      "name": "prelude-bonis",
+      "kind": "Music",
+      "displayName": "Prélude (Bonis)",
+      "themes": [
+        "thoughtful",
+        "piano"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Prélude by Mel Bonis, played by Chris Breemer (CC0), via IMSLP",
+      "page": "https://imslp.org/wiki/Pr%C3%A9lude,_Op.10_(Bonis,_Mel)",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/imslp/bonis-prelude-breemer.mp3"
+      }
+    },
+    {
+      "name": "cortege-boulanger",
+      "kind": "Music",
+      "displayName": "Cortège (Boulanger)",
+      "themes": [
+        "cheerful",
+        "procession",
+        "piano"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Cortège by Lili Boulanger, synthesized by Lucas-coelho (CC0), via IMSLP",
+      "page": "https://imslp.org/wiki/3_Morceaux_(Boulanger,_Lili)",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/imslp/boulanger-cortege-synthesized.mp3"
+      }
+    },
+    {
+      "name": "d-un-vieux-jardin-boulanger",
+      "kind": "Music",
+      "displayName": "D'un vieux jardin (Boulanger)",
+      "themes": [
+        "quiet",
+        "garden",
+        "piano"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "D'un vieux jardin by Lili Boulanger, synthesized by Lucas-coelho (CC0), via IMSLP",
+      "page": "https://imslp.org/wiki/3_Morceaux_(Boulanger,_Lili)",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/imslp/boulanger-dun-vieux-jardin-synthesized.mp3"
+      }
+    },
+    {
+      "name": "automne-chaminade",
+      "kind": "Music",
+      "displayName": "Automne (Chaminade)",
+      "themes": [
+        "autumn",
+        "dramatic",
+        "piano"
+      ],
+      "licence": "CC-BY-3.0",
+      "credit": "Automne by Cécile Chaminade, played by Takashi Sato, CC BY 3.0, via IMSLP",
+      "page": "https://imslp.org/wiki/6_%C3%89tudes_de_concert,_Op.35_(Chaminade,_C%C3%A9cile)",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
+        "path": "originals/imslp/chaminade-automne-sato.mp3"
+      }
+    }
+  ]
+}

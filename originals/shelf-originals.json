@@ -1,0 +1,999 @@
+[
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/footstep_carpet_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "b9524658b52a99a20590f8feefc103088637fd13ea8ec35811aee785e1f2f330"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/footstep_carpet_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "9af3c3f76705107339e72036e4053bdca3eaa50ad31c8c929f42ce8d40e5d781"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/footstep_concrete_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/footstep_concrete_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/footstep_grass_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "9d49497777405d78d7cf7f2888e28277f3a23192300cfd1d79d54876b20f479f"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/footstep_grass_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "fb28781bd22b2eefdc14077f1adf5c94d7fe9c3a130194633b55f3e0d39d9f04"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/footstep_snow_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "c05fa4a9dc9a7aabc04996466fb589537e49af76de9998d8f9e6270ec92dcef7"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/footstep_snow_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "980fb9a1c9227aed7995067b0357f373053337f2416316db8ea0438418542fb4"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/footstep_wood_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "5f1c252942a220d658121bd9417448cd19649ded9fff2ff15f6e50899373ce8e"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/footstep_wood_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "e4f68e1c9fd55b4dc8ca89ed2bbab6f200171bc54bdc18aa96b80d8e7336f462"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/footstep00.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "6fe61ef1fc3bcf0e253bf2eb64759db6cb69e2fe452f4d88cc597ecf78a3d601"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/footstep01.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "313472dba31fd0c855376069fa368bb5a198c27251cc8398ef464578b7047a4c"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactBell_heavy_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactBell_heavy_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "9df61e3ae9a83dc65e5a1fd3ed19d480876f3b22b963a1b9ef6fa293592dcec4"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactGeneric_light_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "f0e982611e97512fee5f777986b67e8b435434b601f94992ec044f7e89fb5acb"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactGeneric_light_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "c3cd1c073d186ae8fa35788ba94de581f1826e7427a7bb26490b2695fac18efa"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactGlass_heavy_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "b44b39a940e8948e74b9bd3776bff980df43cf220abdaf0d467dc4c43c0244a5"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactGlass_light_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "d750cf88097d0c3e69920e6e14496e1444e1a9da01aa4cca8f5ec8cb44c57b4f"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactGlass_light_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "05e513fbd42829060eb37855f8c3866722ec5c39a8937c9bfde518cc609effa2"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactMetal_heavy_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "e07045693e4a2b3d165c424e3dab4c781d9ff8880a386880ac89a51315d7f831"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactMetal_heavy_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "83554049f81f4db9209379e103c30bfa63f65c42189a03f300b045c2c82e23ae"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactMetal_light_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "33b5e6e37c6e9d54e07bf5a89b12c76e879f40c1ea83cdd82714df1d6f9fec6d"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactMining_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "36b4ea107222d073c67ca64dde26944975609202d5090b2f2021213c1a7e35cd"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactMining_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "61235a18de3f3d92118235398222dbf51d448f1be70b1c8bc962b10b86f2d9c6"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactPlank_medium_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactPlate_light_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "6e797cf8a5bfc52d7ed5eb47c227974c1cf2a674954fec5b539cea7d62c7282c"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactSoft_heavy_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "49e7ca88743fca974bb8676ea138b751cfd8f9033b5e7af8736c2a215d6edbc1"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactSoft_heavy_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "4d0096364ba9e46119d2ff6df493fdc101bd2e1efae061da5e5f77a53b3fdcb6"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactSoft_medium_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "7d3ba0bb5e60a11b5d3e558c141303dcf494256675fbf753c0d252d2cf0481e3"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactTin_medium_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "f4bbee66ca191ec744b84fc07ac9ed2a6fda955d51cfed8360f12b62815d3cbd"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactWood_heavy_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "15ff82332f342c30e469215539e1cc57e11b221aa2cf7e11e811d313a9927f3d"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactWood_heavy_001.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "f1b07a53ac10c615fff9ba470511fdeb722b5902e1a8520759fc20ad6f546015"
+ },
+ {
+  "path": "originals/kenney-audio/impact-sounds/Audio/impactWood_light_000.ogg",
+  "from": "Kenney impact-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/bookClose.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "81e976532565f4372abd14e83d2684195fa548d0a28d345de221e56052454f32"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/bookFlip1.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "fa81ac2fedc8c641661b87e349630a36c9800e795e0c800e029214efdbe26a7d"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/bookFlip2.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "3409042acbfaebc24c1a6327dc073e36f9250841712e96c5040da566a97df73c"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/bookOpen.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "953390534377222bee89ac8cd9e60a58fdc037c71a4d7c18c43cd647c7f34ba8"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/bookPlace1.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "26f3ce60fbde85b678b0ad7f6624d80535fe540d88232ad1e38e47a96662d977"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/chop.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "d00c2b3c9fff07e376145c8c8c45c90e5084ec192f6ce0387db233f7b86f1486"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/cloth1.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/cloth2.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "8a7451193c38bc05483aec25dd193e163a15d44cf7fff04ac7912573231b0201"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/creak1.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "8a346186fd297254248cab8e8117060a52a5cf2a84f603153a762108550ea95e"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/creak2.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "8a990afdc03aebb91d528f5385e2f95582dbfa8e2c12c71098ab01be9142294a"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/creak3.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "f9638787f95004b9d2d06f8eff8e99d4e594c21b51947daf562856fbcec905d1"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/doorClose_1.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "834d29c60a8a8bfb50b158cdb6b7dfa8f02812a408a1ee9703d038dfab0b1aeb"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/doorClose_2.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "4aa4fe79836c53cd6d0cb0b22ddc33b9901429463ae1bb75131f072683f63f21"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/doorOpen_1.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "4ab93bab96522d8eb109ff96dc57cb6765deb02448fe14c10472084be5bb2a0b"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/doorOpen_2.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "68962fb0458c9bac59dec3adefa9849703c7c89d34712de03dd0075d095e79e9"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/dropLeather.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "097e1d3b74949b0145fda0519d40b7e0773ab82ec4858727f95be830927e1a45"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/handleCoins.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "8a91f969e932df709df80ee124d86a51389eed9b67f22e5e716bc2bbf60d8dab"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/handleCoins2.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "4b857968d64f9ac9336a10ffac6694d7547e1f01566ad6857b30bc8db3ee6c32"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/metalClick.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "9851a69d0c613e13bceef08060ecc4148f098ef487927cbebe270d642398a3b3"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/metalLatch.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "ba9ba60b172b3ebc131a940f25793cd2e207aca7af73dc80d637277f060f1708"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/metalPot1.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "159def979e8e386c2c539f5e99cc30a080eb2dcb6c911fa2e4ccc0785b2522fd"
+ },
+ {
+  "path": "originals/kenney-audio/rpg-audio/Audio/metalPot2.ogg",
+  "from": "Kenney rpg-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "8e1f820d217d380fde10e969d109db34303e3f4d11c3951926eddef813d04ae2"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/computerNoise_000.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "1527944e16eb14b48ee03fe3e7ce6aae94262833a4e1f83928d451a7414fe4e1"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/computerNoise_001.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "29b4842f6d8c0ba2b0cb00bfaff3b852b492bb43197a82e697917aacbe106757"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/doorClose_000.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "c9134651ebbd7c016f90393aee495ff8120bd343bb7569b689a7506987ebd6c2"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/doorOpen_000.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "5b7e07eccd4413ad9ef3720c2d14f9cc699f4c50111e9b2f48bd60e6f1a164c3"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/engineCircular_000.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "8ab85f9fa85e9e692287f98acb36b9ac3ba15313b007c039055e286b736f4e3a"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/forceField_000.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "c2916f2a062c8ddd1aca2826d134fe90847037db31342726ffb0f9097afe339c"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/forceField_001.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "5574e69dd04e5f59322c5ddffde5978f077b09170ae5e29cec0bd9901828cd90"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/slime_000.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "480ee82b690136ea9db6966a3c3033356b8274752795c4e37afd6b6defcfacff"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/slime_001.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "822ca475d71e18ef6bba707dbe6bff2bd493d3457b2552f7473d23022c1257ca"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/spaceEngine_000.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "c06e84fb6734ddd0ce7242351e0952d560b3b3e47430172e8944f761d7bb1fc8"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/spaceEngine_001.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "ee53af299758b664c086d9ca99efecb41168596ea9fb1c5c24ac4389f94aea6b"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/spaceEngineLarge_000.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "885aeda16116b715be5e8fd03d0d77959761015e1ca5823fd3b53d4fd965107f"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/spaceEngineLow_000.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "d7deee8d7217ce63aab802ad7365a59cacfd243392dc1bd03b0a9d454aa494df"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/thrusterFire_000.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "0fdc474d93f209debf1fc4ea77765a669dcb7676db31b4d8a0a509685bccf374"
+ },
+ {
+  "path": "originals/kenney-audio/sci-fi-sounds/Audio/thrusterFire_001.ogg",
+  "from": "Kenney sci-fi-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "924636edc923fe4aab5829b69dc5dc1c5d659dec5739865434dabee752a3bb79"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/powerUp1.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "8c361b624b560c0bc30ea3063b71212bc30caebf425c9df2481c13b25561485c"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/powerUp2.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "83786b43d828a399e14ac20604b63a60ca05385977f5477d00304c2adc696204"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/powerUp3.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "59e7591f7a068882767bc1fd61edabf479b78787466d3a70bc49dfa0533777d2"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/powerUp4.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "df6992456056af760815460b66d2ca1c3a07c200cca26325db5820b90104d177"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/highDown.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "cdbea353b2e435b4f869c7b045af81079c5d5eb81cfbbc805013ccc3a7a0f36a"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/highUp.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "cbc1c3c7ccf5d7903818144a4c3f5b2ed2385095792f29d8d7c76360ba4fa559"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/phaseJump1.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "c60069ed7108678dd6a1306404d168a93cc2575cda37b06add9dd6c4d46352a3"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/phaseJump2.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "5d85717cfca231f7da7887cef5f44b2131bbe3308eb0c1fee0b4f9e61d59b571"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/pepSound1.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "f2f44effce087e47683f0fea05a71002bd8dca78fb10bf93d9f0b38d49f9590e"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/pepSound2.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "5a33494e622c15c4587e0a19447cf55c86283faac0e6c1238b550f43a30f16a3"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/twoTone1.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "8732f14d6398407a8f1df77b986c2099cfd88f6583e1272cb60497cb2fe8da1d"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/threeTone1.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "bdf21eb12e65507f091d074886fdac820e1ccae51d060caa168e5567acadb84b"
+ },
+ {
+  "path": "originals/kenney-audio/digital-audio/Audio/lowDown.ogg",
+  "from": "Kenney digital-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "e0215fcfd8b9d7877f74d5c46b239a13d7db0d25998da97b80404931ef9eef5d"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/bong_001.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/pluck_001.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "be97ec4893a02d6eccfb678daa76c83e34cb2583b834ec2593d2641def739fa4"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/pluck_002.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "c977fe249ff42d1c93a552b33abc13a8399df3879fa510475426e5c4bbac1da9"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/drop_001.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "692ee3a6f1821402ca649ff735bee9591dc4846c8098fc7d6a90fd15fa57c1af"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/drop_002.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "4ac4d1cef7e936965cbf795852ca2020300b9e2ba7daa59f2bf4f1f7bf416218"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/glass_001.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "183eebee20eb0a532b0b85104d139cbf2673eb66d95c3cc733ac9ea98362e7e8"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/glass_002.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/question_001.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "abb8f9e4eb2071491b0b15f84ee302386b1847609310c1b000ae174639a6cc5a"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/scratch_001.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "5c294d2e1a6b6d07ee2d75b17105a55ad3527e5482dd60652dc49c2ea4c70096"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/scratch_002.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "2b07edafc1f3f49c4813f2b0ae9481c566c1f9962a22d5f5b79da7111e058e56"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/tick_001.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/tick_002.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/confirmation_001.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/error_001.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "46e67425d16339772e8d328fb36a49426c9467418686e11beeb71ff84b0f6433"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/switch_001.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa"
+ },
+ {
+  "path": "originals/kenney-audio/interface-sounds/Audio/switch_002.ogg",
+  "from": "Kenney interface-sounds pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "6fc395be2ad1f99ce318a5d28f98fb76dbeb676d83a0b28239d8c1fb90736180"
+ },
+ {
+  "path": "originals/kenney-audio/ui-audio/Audio/switch1.ogg",
+  "from": "Kenney ui-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "efdd1d1e2904fb2d81259cd96bb80101caceae94be02baa4b5310714a6708b19"
+ },
+ {
+  "path": "originals/kenney-audio/ui-audio/Audio/switch2.ogg",
+  "from": "Kenney ui-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "aa8ad6e4745e87c84c24a0335e0e0f8629ccbbc474ccfd544fe07d7f3a1b2280"
+ },
+ {
+  "path": "originals/kenney-audio/ui-audio/Audio/click1.ogg",
+  "from": "Kenney ui-audio pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "59175ac17cd49a68dd736285738441287636112a84a6f7ce0d89921bda5a5360"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/8-Bit jingles/jingles_NES00.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "1010c9b566d6c090ff03a4aaaf7439e26eb4cc4f20373800d0b7e6a9057b795d"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/8-Bit jingles/jingles_NES01.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "dac403c193e8b6277375c25182ba75bb6868e0e453f0ac2de368d079016e0476"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/8-Bit jingles/jingles_NES02.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "2c0b9dcc14bdae6d66ecb40d0351e61b4b2fc570e7b13821974e2057f07c93e7"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Hit jingles/jingles_HIT00.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "e23d8c9e971a4e34484bc834a3ec1d560811ec6f5edd5efa2c61e583c18c504a"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Hit jingles/jingles_HIT01.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "ddca9df332d7cdab525bbbe62ca26e9d61aa64bfa626d9516d5c53eb91c45322"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Hit jingles/jingles_HIT02.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "1ebd52ba108c0e749d2814c54e44bba6c39d111fa30d025fddfac70538e0e241"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Pizzicato jingles/jingles_PIZZI00.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "b442ade3308a2bbda4b8c572c86f9f1071c7bdbcfb1e6f915d35c605b61bd475"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Pizzicato jingles/jingles_PIZZI01.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "3f8f2534a297d19386c233a7ee4fa8737cc40870dd206010263760e1983dde46"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Pizzicato jingles/jingles_PIZZI02.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "4967dc3cd31257716f455ef50f8980378726ce086954c7a5563c0c57ee129e3e"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Pizzicato jingles/jingles_PIZZI03.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "88da900ec74a79fb845f2dcf2068383998833a9ee1b87a23f074924781af5700"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Sax jingles/jingles_SAX00.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "f87605d2a3c717e6a26e584f57d24eac44e47f5a01470dad18809e5d6c9eb618"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Sax jingles/jingles_SAX01.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "272b8160616d0f924f447df3f8543ab83440c5e41168107bd5abe1140894122b"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Sax jingles/jingles_SAX02.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "70a6c8cf7d2d391eededdb6121371e01f859130595da08413a28ea0608a82e3f"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Steel jingles/jingles_STEEL00.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "8799eb726d784ae0aa1a9df80648a873ac60015bc00aea12c8e2dd1431a2bd7d"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Steel jingles/jingles_STEEL01.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "099b192f120f7eb7c24613be277428628b9ec9c81e1f8420254abce336fbe7e5"
+ },
+ {
+  "path": "originals/kenney-audio/music-jingles/Audio/Steel jingles/jingles_STEEL02.ogg",
+  "from": "Kenney music-jingles pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "891c2b48d3586744b38be18b8c5a35f46ac30fe06efb48f70f3f5528a0cec0c3"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/1.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "58ecc2a3d1528f75ee74d1fed84586afbafce5134a27e1ba1dcc3dcd42074d4d"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/2.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "9a1577f2e8f3ca95d959bf542553aceb69c4a4d6872d21e862dbf30992472454"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/3.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "83de2bbeae91edb680df856a947a7f781a737bc20702ebe29acd388541e68b62"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/4.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "2f42f3f53c59e3bf9c04a1f0e80911b706a1928462b2c4f255b0510fae71a770"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/5.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "d1722ed4735469edf5271f8b578e331e9a54f9a62e3e8162591a1b54b65a4630"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/6.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "5a80c1af8ee5e6ed0e90406cca5012b129571068918b86c2248891ced1409231"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/7.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "814fbcff692186336a01e4bba085b8fbd6273993c639f1f8657ef723ccbdd918"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/8.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "17c1ee85df6e488cda27fa983968b5ebfe62b4ee830402332d90cc4c650a40a0"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/9.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "b4af936b4a8d5b89483373119bd304eee7091b9fd42edbb2d31fbb782f3901e5"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/10.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "cc322a3a06323264862301664dcfd4e0dc53d27f65d5717d2d3977f62be433b4"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Female/ready.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "4a49258fab1f84b00d0060e1535218b22a3b4bba61ef4d989b82e4cab15d69b3"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Female/set.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "70480d6bc7b48ddd14b3c9a3d1f9ec3b4dca13fce3596cff4229ed60f2f3d98e"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Female/go.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "1ba6aa2cb3710fd7c6e021622b4ef0428a0107c8f2db2e0dda8de8bcbdb56fd3"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/ready.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "64e189a22bcf6768a46d34bdade886e7698502d1e2864a9407c29638199c5f1c"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/set.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "bf1995b0ea70de3c8c1c3a64e52abc9d841f13f614e93b6a79406ad94752baca"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/go.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "35c7b85d74935a2718e067ba26cdddbb114ccea23fa7253ad2586a9065f1bec1"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Female/congratulations.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "a2a09925af456d0b20c017cf57d217a18ccf4d6c95beed245acc54aa63c92c98"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Female/you_win.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "18907e24f8cbd0751831eed8d2dd1c2501ed587da6a7451404edf0876aa56150"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Female/hurry_up.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "afbbe16160541929d7565f4fd7c81b61b2c873aceb6478cc0ba2058c5aa80b41"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/congratulations.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "9e8421f498ec6434a7c3d5101e29960e13301154076b927180a25fb6d6578e26"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/you_win.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "21ee1909734144ee0ad29fbdf8eda5c06fd360862f46ab89234d2d23af3fdead"
+ },
+ {
+  "path": "originals/kenney-audio/voiceover-pack/Male/hurry_up.ogg",
+  "from": "Kenney voiceover-pack pack (downloaded by the owner, 22 Nov 2026)",
+  "sha256": "f5b03e3c048fa951ab41be56b4441e3714c44e98e3f33327a065692c1e8c9411"
+ },
+ {
+  "path": "originals/freesound/413544__tec_studio__dog-bark.flac",
+  "from": "https://freesound.org/people/tec_studio/sounds/413544/",
+  "downloaded": {
+   "file": "413544__tec_studio__dog-bark.wav",
+   "sha256": "b24a8f8a657e670475ce656f201d9f73253d6fd92620f5aa4201e57beb13b783"
+  },
+  "sha256": "2240abce1a87c5786ebe57ce212e0b7513f00e348859ef881ba6df992280a666"
+ },
+ {
+  "path": "originals/freesound/262312__steffcaffrey__cat-meow1.flac",
+  "from": "https://freesound.org/people/steffcaffrey/sounds/262312/",
+  "downloaded": {
+   "file": "262312__steffcaffrey__cat-meow1.wav",
+   "sha256": "afe10e1d976d4094aa5f46d085116f996f321ba02e075d5798721ec9b35a335e"
+  },
+  "sha256": "5ed008fdd29d0a54f89f9e56ae4f8b255480c0468abfce23747685fb456b0c35"
+ },
+ {
+  "path": "originals/freesound/233130__jarredgibb__cow-moo-1-96khz.flac",
+  "from": "https://freesound.org/people/JarredGibb/sounds/233130/",
+  "downloaded": {
+   "file": "233130__jarredgibb__cow-moo-1-96khz.wav",
+   "sha256": "bc80c8bd7918fea0c56200f142cfe342b212653895b0b18860d724d380ae91bc"
+  },
+  "sha256": "4a58106276fe3f47d477db1a80f7a73b7607a254bef6b23f2f559093507ea4ac"
+ },
+ {
+  "path": "originals/freesound/172712__gitanki__sheep.flac",
+  "from": "https://freesound.org/people/Gitanki/sounds/172712/",
+  "downloaded": {
+   "file": "172712__gitanki__sheep.wav",
+   "sha256": "82af04f935b710f295d9af81e266b0809d17d318f46d4b59ede745237743230d"
+  },
+  "sha256": "7b1b141b1669df2158e134aa55789d2358c89411610a71d59235b030435fd497"
+ },
+ {
+  "path": "originals/freesound/347036__kubuzz__horses-whinny.flac",
+  "from": "https://freesound.org/people/Kubuzz/sounds/347036/",
+  "downloaded": {
+   "file": "347036__kubuzz__horses-whinny.wav",
+   "sha256": "42fe24b535edae4fc7c15970b3af01c5f4edfd88b709f75515f266d808599091"
+  },
+  "sha256": "de580062b9bbd3b2809449655008c5048b9f53de38e7ca470fb9d7e30a8ccf24"
+ },
+ {
+  "path": "originals/freesound/435506__benjaminnelan__rooster-crow-3.flac",
+  "from": "https://freesound.org/people/BenjaminNelan/sounds/435506/",
+  "downloaded": {
+   "file": "435506__benjaminnelan__rooster-crow-3.wav",
+   "sha256": "9e1441bdf0d060175ee038f6dda4066284cc7ac4947397ca854cae88bbc8952a"
+  },
+  "sha256": "35e5613a11b361229e827e650e5d353b0f8db2e6543ecb740c3692ab2be5dcbe"
+ },
+ {
+  "path": "originals/freesound/365133__gibarroule__duck-quack.flac",
+  "from": "https://freesound.org/people/gibarroule/sounds/365133/",
+  "downloaded": {
+   "file": "365133__gibarroule__duck-quack.wav",
+   "sha256": "2f4b6c7de6394d40252f174444e01c814ab39aa3d6b7283598cfd7689e73635e"
+  },
+  "sha256": "261d80e239e06531d35de379848b10eb5a19b7f81d97d7901059d23ce12f6b1d"
+ },
+ {
+  "path": "originals/freesound/465697__breviceps__owl-hoot.flac",
+  "from": "https://freesound.org/people/Breviceps/sounds/465697/",
+  "downloaded": {
+   "file": "465697__breviceps__owl-hoot.wav",
+   "sha256": "e11488296a582ad64cd42b526b5fdb11b45ac57afcee2d5a4b89a16318b03709"
+  },
+  "sha256": "7742807ed401b1ad155fbcaea8d59e9fe8e0fccd3ebcc06c8b59ff7328c8c4d1"
+ },
+ {
+  "path": "originals/freesound/398430__naturestemper__wolf-howl.mp3",
+  "from": "https://freesound.org/people/NaturesTemper/sounds/398430/",
+  "downloaded": {
+   "file": "398430__naturestemper__wolf-howl.mp3",
+   "sha256": "57095fd18dad317c0829bdeb1739e551e1b97c8f7af444088b42ce5a5f7f8e93"
+  },
+  "sha256": "57095fd18dad317c0829bdeb1739e551e1b97c8f7af444088b42ce5a5f7f8e93"
+ },
+ {
+  "path": "originals/freesound/69572__bidone__lion-roaring.mp3",
+  "from": "https://freesound.org/people/Bidone/sounds/69572/",
+  "downloaded": {
+   "file": "69572__bidone__lion-roaring.mp3",
+   "sha256": "6bc01b2c2aaa083a28560fb0f7721cc5bb325b8f37c960ae8807bd688af6a51d"
+  },
+  "sha256": "6bc01b2c2aaa083a28560fb0f7721cc5bb325b8f37c960ae8807bd688af6a51d"
+ },
+ {
+  "path": "originals/freesound/798842__whisperingearth__morning-birds-in-a-quiet-urban-garden.mp3",
+  "from": "https://freesound.org/people/WhisperingEarth/sounds/798842/",
+  "downloaded": {
+   "file": "798842__whisperingearth__morning-birds-in-a-quiet-urban-garden.mp3",
+   "sha256": "dabf3e3723d2ead9e966796652fa1b9e34d101e69b3a6044368a32ee4e47bbf6"
+  },
+  "sha256": "dabf3e3723d2ead9e966796652fa1b9e34d101e69b3a6044368a32ee4e47bbf6"
+ },
+ {
+  "path": "originals/freesound/210540__sclolex__crickets.flac",
+  "from": "https://freesound.org/people/Sclolex/sounds/210540/",
+  "downloaded": {
+   "file": "210540__sclolex__crickets.wav",
+   "sha256": "cfba00fcf5b764e33e8fa846cf5f8182e846800ad99fb7bd14b3426e309177b3"
+  },
+  "sha256": "0db46d5ed9a94fd80ab825fd4f97c3af9d5336029454f3df51a1f4414965ddb1"
+ },
+ {
+  "path": "originals/freesound/723703__orb1t__rain-sound-loop-no-thunder.flac",
+  "from": "https://freesound.org/people/orb1t/sounds/723703/",
+  "downloaded": {
+   "file": "723703__orb1t__rain-sound-loop-no-thunder.wav",
+   "sha256": "5eeaa82ad878ea6d23ec465e12ddf5f9ea9f8fc8f7a57a3b701a56970c2ef7d9"
+  },
+  "sha256": "c42eb6dbc624b20d3c08989c8f61cc5732e1db6ce990c26ab0fa780e652256e5"
+ },
+ {
+  "path": "originals/freesound/458015__seth-m__big-thunder-clap.flac",
+  "from": "https://freesound.org/people/seth-m/sounds/458015/",
+  "downloaded": {
+   "file": "458015__seth-m__big-thunder-clap.wav",
+   "sha256": "53a235370aff2131e00bba3dd885b7e1b05a5181a755bc851ef8cd3cfed9b2ae"
+  },
+  "sha256": "d99f5c620686f14e9703952b0ac30645802b2fef7219ec739ef7c7c9fbb8b60a"
+ },
+ {
+  "path": "originals/freesound/117610__swiftoid__wind_howl2_mono.flac",
+  "from": "https://freesound.org/people/swiftoid/sounds/117610/",
+  "downloaded": {
+   "file": "117610__swiftoid__wind_howl2_mono.wav",
+   "sha256": "461fefd497ffac38c33d04c27df2a37714fde35074b7b277329b3b0bd4ac3288"
+  },
+  "sha256": "ed560407e3d05608e6584ad59f85681355d3e223b16b62e0daa6ef0166ec9027"
+ },
+ {
+  "path": "originals/freesound/231536__vkproduktion__creek-06-loop.flac",
+  "from": "https://freesound.org/people/VKProduktion/sounds/231536/",
+  "downloaded": {
+   "file": "231536__vkproduktion__creek-06-loop.wav",
+   "sha256": "9eb7ffae87a848b482edd038937b249b1f9d48582af4b315f3daa9406681abe5"
+  },
+  "sha256": "d3b257bee536348eee2ac7f2f26e547334c308943f3057cca6f068ebeb1b68a3"
+ },
+ {
+  "path": "originals/freesound/124405__keithpeter__sea-waves.flac",
+  "from": "https://freesound.org/people/keithpeter/sounds/124405/",
+  "downloaded": {
+   "file": "124405__keithpeter__sea-waves.wav",
+   "sha256": "552f63bedfd8b16d4a22c23aca24e36eb99955ef60a341f939c531dcfad60025"
+  },
+  "sha256": "fa27dc07d5ac52362bae389dda72966e444ec6186f53cddd0c81dd911d3c2c3f"
+ },
+ {
+  "path": "originals/freesound/370938__jmehlferber__fire-crackling.flac",
+  "from": "https://freesound.org/people/jmehlferber/sounds/370938/",
+  "downloaded": {
+   "file": "370938__jmehlferber__fire-crackling.wav",
+   "sha256": "73a30a55976fe7ec2ac5bf9f12fdeeb7989b1d87dc83e5bcdcc01b698c7f1d92"
+  },
+  "sha256": "31b631b252830db69cb492e0d3c1d1b1cefa4cc196c82b04b78647c8e397faf7"
+ },
+ {
+  "path": "originals/freesound/462362__breviceps__small-applause.flac",
+  "from": "https://freesound.org/people/Breviceps/sounds/462362/",
+  "downloaded": {
+   "file": "462362__breviceps__small-applause.wav",
+   "sha256": "fe7f882ecc761e8e6ed77e054b289695c2791cfa6ed10f4302b94ff379a5a643"
+  },
+  "sha256": "45f8b45c7c1425ff11c2f08c152fbbd078f0b88b0c230b3b7496f2a4f450f535"
+ },
+ {
+  "path": "originals/freesound/138112__snakebarney__small-crowd-laughing.flac",
+  "from": "https://freesound.org/people/snakebarney/sounds/138112/",
+  "downloaded": {
+   "file": "138112__snakebarney__small-crowd-laughing.aiff",
+   "sha256": "516b8909db211c88a0e06d619bb996415d4f8c475b20ba7b405593a091db51e2"
+  },
+  "sha256": "1675df71004b798ae7a0ba1524570009a3595ba3c52fa3922573b961629469b5"
+ },
+ {
+  "path": "originals/freesound/157252__baujahr66__dingdong1.flac",
+  "from": "https://freesound.org/people/baujahr66/sounds/157252/",
+  "downloaded": {
+   "file": "157252__baujahr66__dingdong1.wav",
+   "sha256": "cf6ff0a105663436507e5d4e830b3ee388d81d41074f335d567d93a3e5d31f1a"
+  },
+  "sha256": "8dec2faf546c5288147f532e59b98e8f77d276283c3b3e1f92b367910f2066d4"
+ },
+ {
+  "path": "originals/freesound/620392__civvy__school-bell.mp3",
+  "from": "https://freesound.org/people/civvy/sounds/620392/",
+  "downloaded": {
+   "file": "620392__civvy__school-bell.mp3",
+   "sha256": "4a826b2c11cef738fafafcaffa327676f429bdbab2547a76709dbb826476aa91"
+  },
+  "sha256": "4a826b2c11cef738fafafcaffa327676f429bdbab2547a76709dbb826476aa91"
+ },
+ {
+  "path": "originals/freesound/434878__mickthemicguy__car-honking.flac",
+  "from": "https://freesound.org/people/MicktheMicGuy/sounds/434878/",
+  "downloaded": {
+   "file": "434878__mickthemicguy__car-honking.wav",
+   "sha256": "3a21d12761ca810b2584b08bf9d5708716b5b7b5a7bca0f67011e269056828a5"
+  },
+  "sha256": "ef4b4d7133b338d7eb5fb40bd0068ad4c633be336ee9a1e1223133fc0853186c"
+ },
+ {
+  "path": "originals/freesound/71778__bidone__steam-whistle.mp3",
+  "from": "https://freesound.org/people/Bidone/sounds/71778/",
+  "downloaded": {
+   "file": "71778__bidone__steam-whistle.mp3",
+   "sha256": "fe5dc77e9a8e2d96a84bad70e1e797b7382108259a43b228edf85ee797cebf8b"
+  },
+  "sha256": "fe5dc77e9a8e2d96a84bad70e1e797b7382108259a43b228edf85ee797cebf8b"
+ },
+ {
+  "path": "originals/imslp/hensel-notturno-breemer.mp3",
+  "from": "https://imslp.org/wiki/Notturno,_H.337_(Hensel,_Fanny)",
+  "downloaded": {
+   "file": "PMLP1229005-fanny-mendelssohn-notturno-breemer.mp3",
+   "by": "the owner, 29 Nov 2026"
+  },
+  "sha256": "53dca448949e370351ac3183cb1b7f874ef21533c8483b0ada11d19410373c8c"
+ },
+ {
+  "path": "originals/imslp/bonis-phoebe-breemer.mp3",
+  "from": "https://imslp.org/wiki/Phoeb%C3%A9,_Op.30_(Bonis,_Mel)",
+  "downloaded": {
+   "file": "PMLP68561-bonis-phoebe-breemer.mp3",
+   "by": "the owner, 29 Nov 2026"
+  },
+  "sha256": "4a4344a38db7e436119964f5b955552450371980d4f158b6bfcae18962eddc1c"
+ },
+ {
+  "path": "originals/imslp/bonis-sevilliana-breemer.mp3",
+  "from": "https://imslp.org/wiki/Sevilliana,_Op.125_(Bonis,_Mel)",
+  "downloaded": {
+   "file": "PMLP68551-bonis-sevilliana-breemer.mp3",
+   "by": "the owner, 29 Nov 2026"
+  },
+  "sha256": "0009d443ca57090cf308e697e92492577488d542494dbbd525c2a9ee871fb22c"
+ },
+ {
+  "path": "originals/imslp/bonis-prelude-breemer.mp3",
+  "from": "https://imslp.org/wiki/Pr%C3%A9lude,_Op.10_(Bonis,_Mel)",
+  "downloaded": {
+   "file": "PMLP1333681-bonis-prelude-breemer.mp3",
+   "by": "the owner, 29 Nov 2026"
+  },
+  "sha256": "8fe41a64f42cc86bea431e7e2e3166827041fea72f77b3f59824503d8e2701f3"
+ },
+ {
+  "path": "originals/imslp/boulanger-cortege-synthesized.mp3",
+  "from": "https://imslp.org/wiki/3_Morceaux_(Boulanger,_Lili)",
+  "downloaded": {
+   "file": "PMLP32360-Cortge_for_piano_-_Lili_Boulanger.mp3",
+   "by": "the owner, 29 Nov 2026"
+  },
+  "sha256": "6a016b8e2211e999ad639a870bfe68c0ef3b7c47f636f6eabf034a7bb216e804"
+ },
+ {
+  "path": "originals/imslp/boulanger-dun-vieux-jardin-synthesized.mp3",
+  "from": "https://imslp.org/wiki/3_Morceaux_(Boulanger,_Lili)",
+  "downloaded": {
+   "file": "PMLP32360-Dun_vieux_jardin_-_Lili_Boulanger.mp3",
+   "by": "the owner, 29 Nov 2026"
+  },
+  "sha256": "7d70e89012eb16886c71de804597cb18073aaac386f1112a4026ba1c328f3416"
+ },
+ {
+  "path": "originals/imslp/chaminade-automne-sato.mp3",
+  "from": "https://imslp.org/wiki/6_%C3%89tudes_de_concert,_Op.35_(Chaminade,_C%C3%A9cile)",
+  "downloaded": {
+   "file": "PMLP07098-chaminade_automne_mitaka.mp3",
+   "by": "the owner, 29 Nov 2026"
+  },
+  "sha256": "852b2aede6f4de195c0b8b9908f39b6be8ad87cf328f0f1b6a1024c01b1dde13"
+ },
+ {
+  "path": "originals/fma/tadz-mama-afriqa.mp3",
+  "from": "https://freemusicarchive.org/music/tadz/the-motherland/mama-afriqa/",
+  "downloaded": {
+   "file": "Tadz - Mama Afriqa.mp3",
+   "by": "the owner, 29 Nov 2026"
+  },
+  "sha256": "6e18b3305b406b995c0fa4db5ab3f3bcf0a5504d0565c35933c9502724368d76"
+ },
+ {
+  "path": "originals/fma/tadz-pineapples-and-coconuts.mp3",
+  "from": "https://freemusicarchive.org/music/tadz/ryencleurlpss/pineapples-coconuts/",
+  "downloaded": {
+   "file": "Tadz - Pineapples & Coconuts.mp3",
+   "by": "the owner, 29 Nov 2026"
+  },
+  "sha256": "8d649a8bafd7cd6823dda559b5e002b5aeffe912c8bc774eb737979f12277593"
+ }
+]

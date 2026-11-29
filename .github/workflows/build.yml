@@ -1,6 +1,7 @@
 # Builds Backstage from sources/*.json with the tools in storystage/storystage2 (WP3.7):
 # fetches every item (pinned), writes models/, backstage.json, provenance.json, the sketches and
-# sources-report.md, and opens a pull request for a person to review.
+# sources-report.md; then the sound shelf from shelf/*.json (sounds/, the manifest's sounds and
+# shelf-provenance.json); and opens a pull request for a person to review.
 name: Build Backstage
 
 on:
@@ -18,7 +19,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # The sound shelf fetches its music one file at a time, politely, after the models.
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -41,6 +43,12 @@ jobs:
       - name: Build Backstage
         working-directory: storystage2
         run: node tools/backstage-sources/src/cli.ts ../assets
+      # The sound shelf (spec 17 section 2b): ffmpeg is a build tool only, never part of the app.
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg && ffmpeg -hide_banner -version | head -1
+      - name: Build the sound shelf
+        working-directory: storystage2
+        run: node tools/backstage-sources/src/shelf-cli.ts ../assets
       - name: Open a pull request
         working-directory: assets
         env:

@@ -1,0 +1,252 @@
+{
+  "source": "macleod",
+  "sounds": [
+    {
+      "name": "fluffing-a-duck",
+      "kind": "Music",
+      "displayName": "Fluffing a Duck",
+      "themes": [
+        "funny",
+        "farm"
+      ],
+      "description": "funny, farm",
+      "licence": "CC-BY-4.0",
+      "credit": "Fluffing a Duck Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fluffing%20a%20Duck.mp3",
+        "sha256": "cb23b1833c35e391de10d998d6a40cfc760565ce31d23014c86025523ca8239b"
+      }
+    },
+    {
+      "name": "monkeys-spinning-monkeys",
+      "kind": "Music",
+      "displayName": "Monkeys Spinning Monkeys",
+      "themes": [
+        "funny",
+        "jungle"
+      ],
+      "description": "funny, jungle",
+      "licence": "CC-BY-4.0",
+      "credit": "Monkeys Spinning Monkeys Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3",
+        "sha256": "a5bb345c23849ad0786aa0bc5157a9f2d4039660fe00282e55754d475f36dc14"
+      }
+    },
+    {
+      "name": "miri-s-magic-dance",
+      "kind": "Music",
+      "displayName": "Miri's Magic Dance",
+      "themes": [
+        "spooky (not too scary)",
+        "spooky",
+        "not too scary"
+      ],
+      "description": "spooky, not too scary",
+      "licence": "CC-BY-4.0",
+      "credit": "Miri's Magic Dance Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100157",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Miris%20Magic%20Dance.mp3",
+        "sha256": "913442955316f8b833aaf07c1870fae587d9bf0b667253c29d7d70b39d34d9c2"
+      }
+    },
+    {
+      "name": "mystery",
+      "kind": "Music",
+      "displayName": "Mystery!",
+      "themes": [
+        "mysterious",
+        "mystery sting"
+      ],
+      "description": "mystery sting",
+      "licence": "CC-BY-4.0",
+      "credit": "Mystery! Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100142",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/mystery.mp3",
+        "sha256": "26c3628436af80a5fe3a7b8d9588c1eb6e0e674389b77414ee50f15db58cd49c"
+      }
+    },
+    {
+      "name": "investigations",
+      "kind": "Music",
+      "displayName": "Investigations",
+      "themes": [
+        "mysterious",
+        "detectives"
+      ],
+      "description": "detectives",
+      "licence": "CC-BY-4.0",
+      "credit": "Investigations Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100646",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3",
+        "sha256": "699f7a3cd227dfe5c1e88099b45af57202bfe9d56f86b8b43e4252b65dd96768"
+      }
+    },
+    {
+      "name": "heroic-age",
+      "kind": "Music",
+      "displayName": "Heroic Age",
+      "themes": [
+        "adventure",
+        "heroes"
+      ],
+      "description": "heroes",
+      "licence": "CC-BY-4.0",
+      "credit": "Heroic Age Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100848",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3",
+        "sha256": "d0bbd367ab8c6d744e18f317df12de67e1b40f8b5d1c3812d7025eec9e9a0e7b"
+      }
+    },
+    {
+      "name": "fanfare-for-space",
+      "kind": "Music",
+      "displayName": "Fanfare for Space",
+      "themes": [
+        "adventure",
+        "heroes",
+        "space",
+        "a launch"
+      ],
+      "description": "space, a launch",
+      "licence": "CC-BY-4.0",
+      "credit": "Fanfare for Space Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300026",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fanfare%20for%20Space.mp3",
+        "sha256": "a0f05d7bc8ffa08a4c1cc18003a2e69bd1a05e7d1b77a68cf1706c4e316390f6"
+      }
+    },
+    {
+      "name": "new-hero-in-town",
+      "kind": "Music",
+      "displayName": "New Hero in Town",
+      "themes": [
+        "chase",
+        "action"
+      ],
+      "description": "action",
+      "licence": "CC-BY-4.0",
+      "credit": "New Hero in Town Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900050",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/New%20Hero%20in%20Town.mp3",
+        "sha256": "a9741a04989484ce01c0614dda5215dfd572540eca0089d00e4b2002dba8fb52"
+      }
+    },
+    {
+      "name": "feral-chase",
+      "kind": "Music",
+      "displayName": "Feral Chase",
+      "themes": [
+        "chase",
+        "action",
+        "a chase",
+        "wild animals"
+      ],
+      "description": "a chase, wild animals",
+      "licence": "CC-BY-4.0",
+      "credit": "Feral Chase Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100229",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Feral%20Chase.mp3",
+        "sha256": "8055d5ef526a83713afa9c4a425a15ec33a07d7073a5271bb5cb2ac6dc59805e"
+      }
+    },
+    {
+      "name": "sneaky-adventure",
+      "kind": "Music",
+      "displayName": "Sneaky Adventure",
+      "themes": [
+        "sneaky",
+        "sneaking"
+      ],
+      "description": "sneaking",
+      "licence": "CC-BY-4.0",
+      "credit": "Sneaky Adventure Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100644",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Adventure.mp3",
+        "sha256": "8514529e33cc05ee25a1ccddbe83cea8afea91e8b8e1261eaa4b85438bf6475e"
+      }
+    },
+    {
+      "name": "comfortable-mystery-2",
+      "kind": "Music",
+      "displayName": "Comfortable Mystery 2",
+      "themes": [
+        "sleepy",
+        "gentle",
+        "bedtime"
+      ],
+      "description": "bedtime",
+      "licence": "CC-BY-4.0",
+      "credit": "Comfortable Mystery 2 Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100537",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Comfortable%20Mystery%202.mp3",
+        "sha256": "de8d0f0b4b3070094ae950a260547adaaf21a645ddcee0b2eb490568c45c0f48"
+      }
+    },
+    {
+      "name": "night-cave",
+      "kind": "Music",
+      "displayName": "Night Cave",
+      "themes": [
+        "sleepy",
+        "gentle",
+        "night",
+        "caves"
+      ],
+      "description": "night, caves",
+      "licence": "CC-BY-4.0",
+      "credit": "Night Cave Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100446",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20Cave.mp3",
+        "sha256": "b8a80bbf0fc66db1758acdec416a219c10d7546ec4e2ac33c5f78c35f7a77534"
+      }
+    },
+    {
+      "name": "space-x-plorers",
+      "kind": "Music",
+      "displayName": "Space X-plorers",
+      "themes": [
+        "space",
+        "robots"
+      ],
+      "description": "space, robots",
+      "licence": "CC-BY-4.0",
+      "credit": "Space X-plorers Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100064",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/space%20explorers.mp3",
+        "sha256": "5df16b00e7627c557201fce3330641c6012d2fde85b58c03d9ea64979a6b347e"
+      }
+    },
+    {
+      "name": "hamster-march",
+      "kind": "Music",
+      "displayName": "Hamster March",
+      "themes": [
+        "short stings",
+        "fanfares",
+        "a short sting"
+      ],
+      "description": "a short sting",
+      "licence": "CC-BY-4.0",
+      "credit": "Hamster March Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100212",
+      "fetch": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hamster%20March.mp3",
+        "sha256": "4122b46dcaadedac5f423b5bc1575bdd4b170ea067545b210e2de72c7ac54dd9"
+      }
+    }
+  ]
+}
