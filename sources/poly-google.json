@@ -1522,6 +1522,28 @@
         "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
         "path": "originals/poly-google/map.glb"
       }
+    },
+    {
+      "id": "poly-google/Prop/turnip",
+      "displayName": "Turnip",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "food",
+        "plants",
+        "farm",
+        "storybook"
+      ],
+      "description": "a round turnip, purple at the top and white below, with green leaves (scale it up for The Enormous Turnip)",
+      "licence": "CC-BY-3.0",
+      "credit": "Turnip by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/5brWxvZdGsz",
+      "height": 0.35,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "f3f13854aafa1fb457b80e7bc801c6e3ff8d9550",
+        "path": "originals/poly-google/turnip.glb"
+      }
     }
   ]
 }
