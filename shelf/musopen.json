@@ -175,6 +175,10 @@
       "fetch": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bach,_J_S_-_Goldberg_Variations,_BWV988_-_01._Aria_(Shelley_Katz).flac",
         "sha256": "1ebc90d079dd76009b871b4cd962e243a5f0e055e7c3e49441ec291e589d25d4"
+      },
+      "trim": {
+        "start": 3.837,
+        "end": 292.427
       }
     },
     {
@@ -246,7 +250,49 @@
       "fetch": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_II._Andante_(Paul_Pitman).flac",
         "sha256": "bb043879de6339173c31b0549f686ce0961610acc9584eb5eb06c3f3f5ee0040"
+      },
+      "trim": {
+        "start": 1.819,
+        "end": 290.84
       }
+    },
+    {
+      "name": "smetana-ma-vlast-vltava-the-moldau",
+      "kind": "Music",
+      "displayName": "Má vlast: Vltava (The Moldau) (Smetana)",
+      "themes": [
+        "a river journey"
+      ],
+      "description": "a river journey",
+      "licence": "public-domain",
+      "credit": "Má vlast: Vltava (The Moldau) by Bedřich Smetana, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Smetana_-_M%C3%A1_Vlast_-_Vltava_(Musopen_Symphony).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Smetana_-_M%C3%A1_Vlast_-_Vltava_(Musopen_Symphony).flac",
+        "sha256": "eaba28529d19169d1685f9fc047bd911ac42ee58184ef0655f359f6e8322a761"
+      },
+      "overLimit": "the owner, 29 Nov 2026 (storystage2#801): at full length, past an import's 10 minutes"
+    },
+    {
+      "name": "mendelssohn-the-hebrides-fingal-s-cave",
+      "kind": "Music",
+      "displayName": "The Hebrides (Fingal's Cave) (Mendelssohn)",
+      "themes": [
+        "the sea",
+        "the lighthouse",
+        "boats"
+      ],
+      "description": "the sea, the lighthouse, boats",
+      "licence": "public-domain",
+      "credit": "The Hebrides (Fingal's Cave) by Felix Mendelssohn, recording by Musopen, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Mendelssohn_-_Hebrides_Overture,_Op._26_(Musopen_Symphony).flac",
+      "publicDomain": "docs/legal/public-domain/musopen.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Mendelssohn_-_Hebrides_Overture,_Op._26_(Musopen_Symphony).flac",
+        "sha256": "48e0ed748a461e1f8a04686f438477ac181390c2dc870788f8d3dfda88416952"
+      },
+      "overLimit": "the owner, 29 Nov 2026 (storystage2#801): at full length, past an import's 10 minutes"
     }
   ]
 }

@@ -188,6 +188,25 @@
         "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tipical_Orchestra_of_Trinidad_-_La_favorita.mp3",
         "sha256": "ee64fc407788282365c0e4190d0a4dbf3ffd9885f7723adcce96fd0d592f5c15"
       }
+    },
+    {
+      "name": "libertad",
+      "kind": "Music",
+      "displayName": "Libertad",
+      "themes": [
+        "around the world",
+        "argentina",
+        "folk"
+      ],
+      "description": "folk, gentle, nostalgic",
+      "licence": "public-domain",
+      "credit": "Libertad by Rafael Iriarte and Rosendo Pesoa (about 1925), public domain, via Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Libertad_(c._1925).ogg",
+      "publicDomain": "docs/legal/public-domain/recordings.md",
+      "fetch": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Libertad_%28c._1925%29.ogg",
+        "sha256": "ffad4a9adab4f5f5bd360ae3c263c8f75bae3d3fe218fdacb76f7cf2bcb93c65"
+      }
     }
   ]
 }

@@ -995,5 +995,1075 @@
    "by": "the owner, 29 Nov 2026"
   },
   "sha256": "8d649a8bafd7cd6823dda559b5e002b5aeffe912c8bc774eb737979f12277593"
+ },
+ {
+  "path": "originals/freesound/233159__jarredgibb__pig-snort-8-96khz.flac",
+  "from": "https://freesound.org/people/JarredGibb/sounds/233159/",
+  "downloaded": {
+   "file": "233159__jarredgibb__pig-snort-8-96khz.wav",
+   "sha256": "ebbba7663409e598df3a7db73b5e41c38bc4ac8f9f3160367e9cde73221e8a8e"
+  },
+  "changed": "96 kHz to 48 kHz",
+  "sha256": "0833cfcd8b4fb464468bb8ed1690424341915609bda8c9f98f44f86b80452f1b"
+ },
+ {
+  "path": "originals/freesound/188182__erokia__goat-sound-2.flac",
+  "from": "https://freesound.org/people/Erokia/sounds/188182/",
+  "downloaded": {
+   "file": "188182__erokia__goat-sound-2.wav",
+   "sha256": "1745ca38b5daeb398bbf1f105fd7529bc77b15b7d86babf84bba6294518f96b3"
+  },
+  "changed": "flt 32-bit to 24-bit",
+  "sha256": "c95ab46ddbd2e5eca341a8f44d4dfade0f8857d16f13bb9cccac95b26118411b"
+ },
+ {
+  "path": "originals/freesound/423346__kinoton__canada-geese-honks.flac",
+  "from": "https://freesound.org/people/Kinoton/sounds/423346/",
+  "downloaded": {
+   "file": "423346__kinoton__canada-geese-honks.wav",
+   "sha256": "b31252e0589d7092f1680b9983a7c405b8a3623456a4c56ce514cf66f9e1ca07"
+  },
+  "sha256": "a7d868fc8166f90fc6f11620a7a8f4b73ad521133175031bbc8b8f202974cecf"
+ },
+ {
+  "path": "originals/freesound/139325__oscar-de-avila__trotting-horse-in-rural-road.mp3",
+  "from": "https://freesound.org/people/Oscar%20de%20%C3%81vila/sounds/139325/",
+  "downloaded": {
+   "file": "139325__oscar-de-avila__trotting-horse-in-rural-road.mp3",
+   "sha256": "91e8d22e9c35ff55d5a2710f1f5f7894d6fc827ec48b6566359a76e191e2854f"
+  },
+  "sha256": "91e8d22e9c35ff55d5a2710f1f5f7894d6fc827ec48b6566359a76e191e2854f"
+ },
+ {
+  "path": "originals/freesound/479792__craigsmith__r23-49-horse-breathing.flac",
+  "from": "https://freesound.org/people/craigsmith/sounds/479792/",
+  "downloaded": {
+   "file": "479792__craigsmith__r23-49-horse-breathing.wav",
+   "sha256": "7c8331d714e2d0adece6b669d6240d4d32b018647210ee1f5bf1e6a3bf0e53eb"
+  },
+  "sha256": "a70eb43756bcf3fdb98f7ba25939b41c8273a978e217e850323561f829fef7cb"
+ },
+ {
+  "path": "originals/freesound/683258__saha213131__farm.mp3",
+  "from": "https://freesound.org/people/saha213131/sounds/683258/",
+  "downloaded": {
+   "file": "683258__saha213131__farm.mp3",
+   "sha256": "44e81a5ee7b6588d575779ebf37bede5f4455cac353c88b81c87722b4e42fd9a"
+  },
+  "sha256": "44e81a5ee7b6588d575779ebf37bede5f4455cac353c88b81c87722b4e42fd9a"
+ },
+ {
+  "path": "originals/freesound/466073__samuelgremaud__birds-in-countryside-2.flac",
+  "from": "https://freesound.org/people/SamuelGremaud/sounds/466073/",
+  "downloaded": {
+   "file": "466073__samuelgremaud__birds-in-countryside-2.wav",
+   "sha256": "96619a3e904bab95c86f85ce57facbe1aa71b43f5f0e2d094e637562d6f68dc2"
+  },
+  "sha256": "58503a1aca241e68199ac64d53c13d30a218a759902c5e425831de1d399f978c"
+ },
+ {
+  "path": "originals/freesound/446928__sofial1224__32-perro-grunido-consolidated-02.flac",
+  "from": "https://freesound.org/people/sofial1224/sounds/446928/",
+  "downloaded": {
+   "file": "446928__sofial1224__32-perro-grunido-consolidated-02.wav",
+   "sha256": "2c2f7cec2c15db639f0f118c5e31c2382e65284112bdf27e9cae2449a87876d4"
+  },
+  "sha256": "344b6a4b78abf0b0697da871811d1e3183c050efbd1a0ebd653a2c0c2a52cd3b"
+ },
+ {
+  "path": "originals/freesound/495656__aunrea__dog-whimper-1.flac",
+  "from": "https://freesound.org/people/aunrea/sounds/495656/",
+  "downloaded": {
+   "file": "495656__aunrea__dog-whimper-1.wav",
+   "sha256": "2f17de0733fdf9bd8ac4bfb7f02022b2bb7cf81d16691a04e3ff45057de3d332"
+  },
+  "sha256": "b9863257dc7fe9171e792d3346f100920a33d7152c93675704919ff60c4cfcd7"
+ },
+ {
+  "path": "originals/freesound/260881__trautwein__cat-purr.flac",
+  "from": "https://freesound.org/people/Trautwein/sounds/260881/",
+  "downloaded": {
+   "file": "260881__trautwein__cat-purr.wav",
+   "sha256": "86e061e81be12384ed3d9edd202b028811d88b901cabc6e141f215df63d69c75"
+  },
+  "sha256": "8d888da3859acac2f46022ac4c992a583e12ae3290827f0b9805fca0f4fdfd46"
+ },
+ {
+  "path": "originals/freesound/146960__zabuhailo__cathisses.flac",
+  "from": "https://freesound.org/people/Zabuhailo/sounds/146960/",
+  "downloaded": {
+   "file": "146960__zabuhailo__cathisses.wav",
+   "sha256": "ffbc639ecce3731c33f89da5b5fb6a829b7f8df916ce6ac7d628e79dd062d304"
+  },
+  "changed": "96 kHz to 48 kHz",
+  "sha256": "fb474affeb0237d4bb2716e1b531a5ebf1137b63496eccb5799e7c4773bf2cc6"
+ },
+ {
+  "path": "originals/freesound/557703__adamamazing__mice-sqeak.flac",
+  "from": "https://freesound.org/people/adamamazing/sounds/557703/",
+  "downloaded": {
+   "file": "557703__adamamazing__mice-sqeak.wav",
+   "sha256": "ed9399deaba7e0aefa05f6f59043e57984468c464103b7fc331d293e0040e2ec"
+  },
+  "sha256": "e2ca195acd3beb2574e4fe289fed8de541aad5fb3f4d00755e6f908747adb8b9"
+ },
+ {
+  "path": "originals/freesound/879960__thekingofgeeks360__parrots-blue-and-gold-macaw-squawk.flac",
+  "from": "https://freesound.org/people/TheKingOfGeeks360/sounds/879960/",
+  "downloaded": {
+   "file": "879960__thekingofgeeks360__parrots-blue-and-gold-macaw-squawk.wav",
+   "sha256": "d9607bfb65088c2765dd885205ff48ade6d50f0ea2eba29539d44957f0b83f2d"
+  },
+  "sha256": "bb7175b7b0664dc67b4bd81caa423fd2b8f6c9127de38af899cfb2bb4a483c1f"
+ },
+ {
+  "path": "originals/freesound/240100__squashy555__budgie-chirping.flac",
+  "from": "https://freesound.org/people/squashy555/sounds/240100/",
+  "downloaded": {
+   "file": "240100__squashy555__budgie-chirping.wav",
+   "sha256": "10c637fb98175693ea3a62a85514346177c54e507ff0b5a9975c34f6131d2f10"
+  },
+  "sha256": "c799302d912504ba450441d672c3d8ff7cd556335e54becb85d85d37327ccf60"
+ },
+ {
+  "path": "originals/freesound/437949__craigsmith__g12-17-elephant-trumpeting.flac",
+  "from": "https://freesound.org/people/craigsmith/sounds/437949/",
+  "downloaded": {
+   "file": "437949__craigsmith__g12-17-elephant-trumpeting.wav",
+   "sha256": "381112c82df763a2c57f3e72f37edd13603baf8caa73e7a90acb0c3abffdf6af"
+  },
+  "sha256": "34f48a76d74e6036be4baf166e2230860f60d336d4cf55a147b899708658b6a0"
+ },
+ {
+  "path": "originals/freesound/67361__bidone__affen-schreit.mp3",
+  "from": "https://freesound.org/people/Bidone/sounds/67361/",
+  "downloaded": {
+   "file": "67361__bidone__affen-schreit.mp3",
+   "sha256": "2c3a50737dd5a16a2cad01e3edb42df8bea6d8b1afa021ec1d8b3a81bb9df41e"
+  },
+  "sha256": "2c3a50737dd5a16a2cad01e3edb42df8bea6d8b1afa021ec1d8b3a81bb9df41e"
+ },
+ {
+  "path": "originals/freesound/519599__nivatius__grizzly-bear-growl-eating.mp3",
+  "from": "https://freesound.org/people/Nivatius/sounds/519599/",
+  "downloaded": {
+   "file": "519599__nivatius__grizzly-bear-growl-eating.mp3",
+   "sha256": "0ec94dd0c9442b9eb1890e6b004bdabf542273cf9375c04c3cd422f0cb887050"
+  },
+  "sha256": "0ec94dd0c9442b9eb1890e6b004bdabf542273cf9375c04c3cd422f0cb887050"
+ },
+ {
+  "path": "originals/freesound/263115__lauramellis__tiger-roar.flac",
+  "from": "https://freesound.org/people/lauramellis/sounds/263115/",
+  "downloaded": {
+   "file": "263115__lauramellis__tiger-roar.wav",
+   "sha256": "b53c404961088931c2c944426b7ce74deb4bf7880b1ffcb1076f587a7b72a504"
+  },
+  "sha256": "2cb64f5ea3a62ca072d81f8b2ab64850818cf39b2320fcf2c6c6f4c2ee0cea13"
+ },
+ {
+  "path": "originals/freesound/850661__thekingofgeeks360__zebras-grants-zebra-braying.flac",
+  "from": "https://freesound.org/people/TheKingOfGeeks360/sounds/850661/",
+  "downloaded": {
+   "file": "850661__thekingofgeeks360__zebras-grants-zebra-braying.wav",
+   "sha256": "d041174f3ac3220b306df16690a3c3119137e23ec732f22861e05017fc718557"
+  },
+  "sha256": "910448bc90411f15e4760e3d0c55e8157fab903a8a9b3548ed9a42dae08f5d36"
+ },
+ {
+  "path": "originals/freesound/685761__jlseagull__camel.mp3",
+  "from": "https://freesound.org/people/jlseagull/sounds/685761/",
+  "downloaded": {
+   "file": "685761__jlseagull__camel.mp3",
+   "sha256": "664919e16aeffb07dab929747c9c03ce58cea8718ebed9bdcc9e196b58592151"
+  },
+  "sha256": "664919e16aeffb07dab929747c9c03ce58cea8718ebed9bdcc9e196b58592151"
+ },
+ {
+  "path": "originals/freesound/511318__onehugeeye__landing-on-grass.flac",
+  "from": "https://freesound.org/people/onehugeeye/sounds/511318/",
+  "downloaded": {
+   "file": "511318__onehugeeye__landing-on-grass.wav",
+   "sha256": "331c8a49217f4f4216415db3e4df12d7ed9725fb1e68a43849a3a73d99feab69"
+  },
+  "changed": "flt 32-bit to 24-bit",
+  "sha256": "8553cd34dd587467374933da780ec1573a8aa7eb62f3304506909fbbb1b5ae63"
+ },
+ {
+  "path": "originals/freesound/519594__nivatius__bison-bellowing-yellowstone-national-park.mp3",
+  "from": "https://freesound.org/people/Nivatius/sounds/519594/",
+  "downloaded": {
+   "file": "519594__nivatius__bison-bellowing-yellowstone-national-park.mp3",
+   "sha256": "238a3857b5088e05b2437d97f6edf38329e9fd8ae4596941032c587f80c47334"
+  },
+  "sha256": "238a3857b5088e05b2437d97f6edf38329e9fd8ae4596941032c587f80c47334"
+ },
+ {
+  "path": "originals/freesound/431302__simon-spiers__fox-cry.flac",
+  "from": "https://freesound.org/people/Simon%20Spiers/sounds/431302/",
+  "downloaded": {
+   "file": "431302__simon-spiers__fox-cry.wav",
+   "sha256": "613d147252f4bccde50da64dcde8cc643d69591ce2ec7b1ad33c8bc20d863f03"
+  },
+  "sha256": "3c30e2d678584a0e7cc68bd34b6aa9280e265384595473ebff19c8c681856e1e"
+ },
+ {
+  "path": "originals/freesound/622061__ravenwolfprods__barking-squirrel-in-the-city.flac",
+  "from": "https://freesound.org/people/RavenWolfProds/sounds/622061/",
+  "downloaded": {
+   "file": "622061__ravenwolfprods__barking-squirrel-in-the-city.wav",
+   "sha256": "8a5e1ea256f47f203db1be59a7d32fd86fcfaeb58c8e6c48091387e64def7bfe"
+  },
+  "sha256": "20cfe402ed1013841f5adcf2843b63b11b2f42258ecc2ec691a9ed064240dfca"
+ },
+ {
+  "path": "originals/freesound/437957__craigsmith__g12-25-rattlesnake-hiss.flac",
+  "from": "https://freesound.org/people/craigsmith/sounds/437957/",
+  "downloaded": {
+   "file": "437957__craigsmith__g12-25-rattlesnake-hiss.wav",
+   "sha256": "1423d6bfa4a222e4427e42917757d6416b80c5b139720726822026f17ea7394c"
+  },
+  "sha256": "702d81c8be9b8ab7e505eba06801ac20a628159d971645c04c3b802cb09cc2d2"
+ },
+ {
+  "path": "originals/freesound/188195__splicesound__green-frog-croaking.flac",
+  "from": "https://freesound.org/people/SpliceSound/sounds/188195/",
+  "downloaded": {
+   "file": "188195__splicesound__green-frog-croaking.wav",
+   "sha256": "a04f8bb76b0cb2749a8957fd4a5d6f4cbe9236ec2e5f84023d72ff7706e34d65"
+  },
+  "sha256": "0b2e877a5e581b1dcd6898bdc4c303de4a0b15d4096557f925f088e30648a332"
+ },
+ {
+  "path": "originals/freesound/135561__felixblume__toads-and-frogs-are-singing-at-night-in-the-pond-in-the-center-of-the-small-village-of-diafarabe-on-the-niger-river.flac",
+  "from": "https://freesound.org/people/felix.blume/sounds/135561/",
+  "downloaded": {
+   "file": "135561__felixblume__toads-and-frogs-are-singing-at-night-in-the-pond-in-the-center-of-the-small-village-of-diafarabe-on-the-niger-river.wav",
+   "sha256": "1af499116dded9ba731d6c937109e731a096e31591d9903e9b4085c1fddc28da"
+  },
+  "sha256": "c8707bb3e31798a6714c95465d3eca34f8478aedf56f815cf3fab9607d9e4139"
+ },
+ {
+  "path": "originals/freesound/75162__nigelcoop__crow.flac",
+  "from": "https://freesound.org/people/nigelcoop/sounds/75162/",
+  "downloaded": {
+   "file": "75162__nigelcoop__crow.wav",
+   "sha256": "93608d8296d19f43b902b6babb2a57b05b7a873bea8e17f559d079d1f1b59035"
+  },
+  "sha256": "e205ff3364294427aaecbd789965e20af8f45b7c8204c5b46d09e834a95a3cc7"
+ },
+ {
+  "path": "originals/freesound/784947__nomentero__seagull-cry-close.flac",
+  "from": "https://freesound.org/people/nomentero/sounds/784947/",
+  "downloaded": {
+   "file": "784947__nomentero__seagull-cry-close.wav",
+   "sha256": "501dd10135b2607219206dc2a45b5675a077d51a62e6c591ead191b5e645c36b"
+  },
+  "sha256": "0edffb6341522593429c677b89e44176bc6c38d4bd4bb9d375b6145052bf1203"
+ },
+ {
+  "path": "originals/freesound/271038__fairhavencollection__cooing-doves.flac",
+  "from": "https://freesound.org/people/FairhavenCollection/sounds/271038/",
+  "downloaded": {
+   "file": "271038__fairhavencollection__cooing-doves.wav",
+   "sha256": "9fef114996235db90815fe62c8aa91a7b7cfc4e58daf3023763fce6f598f5aba"
+  },
+  "sha256": "cad3d0a67e4adb315d2ce2759a799c2f174938bf3a7c2f592c8b69e431608b8f"
+ },
+ {
+  "path": "originals/freesound/752526__tatanoff__woodpecker.flac",
+  "from": "https://freesound.org/people/tatanoff/sounds/752526/",
+  "downloaded": {
+   "file": "752526__tatanoff__woodpecker.wav",
+   "sha256": "2f71971ad94e877c055a79d9e990b2cb3cad35d08c47b106b8826fc74bbc9a63"
+  },
+  "sha256": "fd837a3adbb7f2770386ca4d92ee74f855b86d76d128d1a52175d3eff0b6c087"
+ },
+ {
+  "path": "originals/freesound/377213__jaromarsalek__cuckoo.flac",
+  "from": "https://freesound.org/people/jaromarsalek/sounds/377213/",
+  "downloaded": {
+   "file": "377213__jaromarsalek__cuckoo.wav",
+   "sha256": "05100880b62eb62a6c31b2dc0dbbf3dccfa28fa574e36f0d1fcbd68482ec6652"
+  },
+  "sha256": "d8dac78bf325474c36aa99c7cd27d859199ac5356801a8f7043e2ba62dedf1ef"
+ },
+ {
+  "path": "originals/freesound/150865__albarbosa__penguin-colony-at-danco-island-at-antarctica-peninsula.flac",
+  "from": "https://freesound.org/people/al.barbosa/sounds/150865/",
+  "downloaded": {
+   "file": "150865__albarbosa__penguin-colony-at-danco-island-at-antarctica-peninsula.wav",
+   "sha256": "76ffaecb4e1a739d463acf9597fb4a1da8acfa0dcb362897dca35eafa70718bb"
+  },
+  "sha256": "27b6c82efe4ef3b1746ea6265fa635bd8dc460279c14ae3a34d7ca453e808019"
+ },
+ {
+  "path": "originals/freesound/263483__lwdickens__crow-wings-flutter.flac",
+  "from": "https://freesound.org/people/lwdickens/sounds/263483/",
+  "downloaded": {
+   "file": "263483__lwdickens__crow-wings-flutter.wav",
+   "sha256": "ade034fdf7a3ab835510162e79476e08420a7732a3588b2cafc12e1600430bb0"
+  },
+  "sha256": "95d4846eafafa08afe139c6c289b7456b198c64d7cb8938eae8c5c08b5f9df60"
+ },
+ {
+  "path": "originals/freesound/117145__cognito-perceptu__buzzing-bee-2-flyby.flac",
+  "from": "https://freesound.org/people/cognito%20perceptu/sounds/117145/",
+  "downloaded": {
+   "file": "117145__cognito-perceptu__buzzing-bee-2-flyby.wav",
+   "sha256": "a5375c0a9af97ee00319f888e2c3014513a677b3d28b44b8fcf73ece2f5aaa81"
+  },
+  "sha256": "5de74546f6803d6b5025a89331b0d5712f4bd1e8c1adace6b7dfdf72e42c9556"
+ },
+ {
+  "path": "originals/freesound/352057__kinoton__single-house-fly.flac",
+  "from": "https://freesound.org/people/Kinoton/sounds/352057/",
+  "downloaded": {
+   "file": "352057__kinoton__single-house-fly.wav",
+   "sha256": "d0cb217f57277180baf060c4ea08bd57f4ba1073b5350d280b585ad07de5b6de"
+  },
+  "sha256": "b82b876a02ecbc8359a0e07f137ab60b72b4f8f28d814cdcb6c5c410c6fea17d"
+ },
+ {
+  "path": "originals/freesound/662970__ianfsa__mosquito-1-edit.flac",
+  "from": "https://freesound.org/people/IanFSA/sounds/662970/",
+  "downloaded": {
+   "file": "662970__ianfsa__mosquito-1-edit.wav",
+   "sha256": "833fb556e6c993dd5fe2737dc67a1a4336b75a406a7341e4504f43919df84cc6"
+  },
+  "sha256": "d3e3b937460d19a4bb978b26e7d96f3b891ad00ab1860a30f880d07d56ac60d3"
+ },
+ {
+  "path": "originals/freesound/434675__fraska2__cicadas.flac",
+  "from": "https://freesound.org/people/fraska2/sounds/434675/",
+  "downloaded": {
+   "file": "434675__fraska2__cicadas.wav",
+   "sha256": "14e97bb689245c911a327b5481bf84f328fe973ab3dd1bde0420bbdc5c33199a"
+  },
+  "sha256": "1ab33cae96fb64ae885e9abf5c6a91da2cb97164ed3a0d5882e5925a767cd071"
+ },
+ {
+  "path": "originals/freesound/437967__craigsmith__g12-35-bats-chirping.flac",
+  "from": "https://freesound.org/people/craigsmith/sounds/437967/",
+  "downloaded": {
+   "file": "437967__craigsmith__g12-35-bats-chirping.wav",
+   "sha256": "3cd52e60ca071d607a4a757e2aedba3acac8a6f5e49ca6afdd868df1628e19bb"
+  },
+  "sha256": "e5e4493d0ea5e25baf52493bc9901b29739c18d2d476708fe1609d1a11c6222b"
+ },
+ {
+  "path": "originals/freesound/853612__oldome__vegetation-grass-moss-foliage-handling-rustling-bushes-light_footsteps.flac",
+  "from": "https://freesound.org/people/Oldome/sounds/853612/",
+  "downloaded": {
+   "file": "853612__oldome__vegetation-grass-moss-foliage-handling-rustling-bushes-light_footsteps.wav",
+   "sha256": "a33436d7d84d42cab149ecfd27d85f0af93a203b5bae4e66b26dfd84f986ac6f"
+  },
+  "changed": "96 kHz to 48 kHz; flt 32-bit to 24-bit",
+  "sha256": "32a654bc15c79340736c418a4c30154f855567fee6ce9f9e63771ec0966cf070"
+ },
+ {
+  "path": "originals/freesound/161691__felixblume__dolphin-screaming-underwater-in-caribbean-sea-mexico.flac",
+  "from": "https://freesound.org/people/felix.blume/sounds/161691/",
+  "downloaded": {
+   "file": "161691__felixblume__dolphin-screaming-underwater-in-caribbean-sea-mexico.wav",
+   "sha256": "bb98f461869b359b30d51146b8bf164bd77bf216e8c4d1e76e24ea896bb8e62b"
+  },
+  "sha256": "598a95e4a40eceed3a4d651f6ae6f7345811f06d3db5fd339f4320ba2ad1134c"
+ },
+ {
+  "path": "originals/freesound/82325__kevoy__diving-with-whales.flac",
+  "from": "https://freesound.org/people/KEVOY/sounds/82325/",
+  "downloaded": {
+   "file": "82325__kevoy__diving-with-whales.wav",
+   "sha256": "89587ba50c888901f60fbb9dbbfb73b7c69eeafa02fec617b5fdaf429eff18ba"
+  },
+  "sha256": "996847f34ff3f420c6f3b9e8a623f580452457a465ffc561407f6460e0dbed98"
+ },
+ {
+  "path": "originals/freesound/450751__florianreichelt__sound-of-a-seal.flac",
+  "from": "https://freesound.org/people/florianreichelt/sounds/450751/",
+  "downloaded": {
+   "file": "450751__florianreichelt__sound-of-a-seal.wav",
+   "sha256": "8ad2462148d0bb629e0944b259aabcc40c58d95bee6a58189b8949ed33bc35ef"
+  },
+  "sha256": "683fb0e9dc8b9540143ad14fe2edc25a4efe5e56e04970d26ce74d68642f9eca"
+ },
+ {
+  "path": "originals/freesound/395556__kinoton__single-water-bubbles.flac",
+  "from": "https://freesound.org/people/Kinoton/sounds/395556/",
+  "downloaded": {
+   "file": "395556__kinoton__single-water-bubbles.wav",
+   "sha256": "a7b8c8f955754229c6e1b2ce410e1e8f290dfd33c919e18f628ec8e36a45d4e7"
+  },
+  "sha256": "e087cd353b0cbd7ebe349e635e7e20828a8a37a4182ef6fe55f52fbc1dc9add9"
+ },
+ {
+  "path": "originals/freesound/482167__tim_verberne__underwater-ambience.flac",
+  "from": "https://freesound.org/people/Tim_Verberne/sounds/482167/",
+  "downloaded": {
+   "file": "482167__tim_verberne__underwater-ambience.wav",
+   "sha256": "05042be769341240ca448241ef00f79f7cccdf48b3836f61b785f10f5e4c6bfa"
+  },
+  "sha256": "96b7f61561fe1e8fcdb48f9fd874decdb8ef17f9bca88c7c9a61b8068691e188"
+ },
+ {
+  "path": "originals/freesound/444017__lurpsis__splash-1.flac",
+  "from": "https://freesound.org/people/lurpsis/sounds/444017/",
+  "downloaded": {
+   "file": "444017__lurpsis__splash-1.flac",
+   "sha256": "4380b357fb54a84c6e2c2b2ed34b4a5c19e0800bbe6d0676ef1c731849bafb70"
+  },
+  "changed": "96 kHz to 48 kHz",
+  "sha256": "9b7680b3936e70d7287ef92e6f2d982f50a2dffb18564334b39b6adc4850c531"
+ },
+ {
+  "path": "originals/freesound/588307__fenodyrie__rowing-boat-from-inside.flac",
+  "from": "https://freesound.org/people/Fenodyrie/sounds/588307/",
+  "downloaded": {
+   "file": "588307__fenodyrie__rowing-boat-from-inside.wav",
+   "sha256": "4d9c46fa431559b64772ece723de3b86cf4547ee5aeae2b421ef7291f37c84a5"
+  },
+  "sha256": "eebfcdc62b9a9dc4ddbf7f7b5db93aa6ca4627fea483f45f6c9fd5e9cb42c78e"
+ },
+ {
+  "path": "originals/freesound/35675__bansemer__nantucket-fog-horn.mp3",
+  "from": "https://freesound.org/people/Bansemer/sounds/35675/",
+  "downloaded": {
+   "file": "35675__bansemer__nantucket-fog-horn.mp3",
+   "sha256": "9e309ebbbcc50d536a04ef9fb9cfb258ce16a27c2d385782e04924352c5fc994"
+  },
+  "sha256": "9e309ebbbcc50d536a04ef9fb9cfb258ce16a27c2d385782e04924352c5fc994"
+ },
+ {
+  "path": "originals/freesound/353233__sojan__ship-bell-single-ring.flac",
+  "from": "https://freesound.org/people/Sojan/sounds/353233/",
+  "downloaded": {
+   "file": "353233__sojan__ship-bell-single-ring.wav",
+   "sha256": "cc18faedd437485f4e7f860d05c7f89b7bfda1b3ad022b737c65a0a44b5b8c8e"
+  },
+  "sha256": "afffe37d7e6ebdf1a497954e73a447e9d98655fb48c694af5cb3ab5811942404"
+ },
+ {
+  "path": "originals/freesound/724054__paulprit__jungle-sounds-background-ambience-1.flac",
+  "from": "https://freesound.org/people/paulprit/sounds/724054/",
+  "downloaded": {
+   "file": "724054__paulprit__jungle-sounds-background-ambience-1.wav",
+   "sha256": "dfb125a2ec19cf493488ab56529fc17624f46bec7249ae552f549f82cb91cd2b"
+  },
+  "sha256": "a5380256b3af701ea4f0d270203441ade79c56629ff2a0d63cd2c873c2cab480"
+ },
+ {
+  "path": "originals/freesound/723913__magnesus__forest-birds-ambient-seamless-loop.flac",
+  "from": "https://freesound.org/people/Magnesus/sounds/723913/",
+  "downloaded": {
+   "file": "723913__magnesus__forest-birds-ambient-seamless-loop.wav",
+   "sha256": "6a6fcb1466baba33f8ca2dfcdbaac24dcb5f5b2c440a5839a48b717896d07755"
+  },
+  "sha256": "608455515be4f58ae6668ab83ef2bc8a8071e369dd7dbbe3ac2ec875a3f551ff"
+ },
+ {
+  "path": "originals/freesound/719558__fribergmusic2024__forest-at-night-ambience.flac",
+  "from": "https://freesound.org/people/fribergmusic2024/sounds/719558/",
+  "downloaded": {
+   "file": "719558__fribergmusic2024__forest-at-night-ambience.wav",
+   "sha256": "ca87dfec10cd41ff7cc2da5de3bd35494bbf8cbdc4cdabe99d7c9260ef0ebfad"
+  },
+  "sha256": "33576467524abfab3b210b63e2b058f92d96d95a1b8783e31d17322aa06ff3fa"
+ },
+ {
+  "path": "originals/freesound/142335__felixblume__wind-is-blowing-and-howling-in-the-salt-desert-of-atacama-chili.flac",
+  "from": "https://freesound.org/people/felix.blume/sounds/142335/",
+  "downloaded": {
+   "file": "142335__felixblume__wind-is-blowing-and-howling-in-the-salt-desert-of-atacama-chili.wav",
+   "sha256": "54a1fb408e6b940dc0e44035b21cdf271c96d8fc5f0b7dd7e807822f820dde6f"
+  },
+  "sha256": "60c20c3c7b234961ced3917a8fd95f088874146efd3761a1bfb9c1695ae81d18"
+ },
+ {
+  "path": "originals/freesound/351609__dsebeste__prairiesummer_ambience.flac",
+  "from": "https://freesound.org/people/dsebeste/sounds/351609/",
+  "downloaded": {
+   "file": "351609__dsebeste__prairiesummer_ambience.wav",
+   "sha256": "0191092f4f19507ab2155913f17f76666e6e76f174fc475ccadf98b28437dc26"
+  },
+  "changed": "96 kHz to 48 kHz",
+  "sha256": "6cc456c2ae231c444dfeee9cf2a4c8d74c410401b90766542ca6cd7ff71fcb92"
+ },
+ {
+  "path": "originals/freesound/135095__mzui__street-city-traffic-busy-london.flac",
+  "from": "https://freesound.org/people/mzui/sounds/135095/",
+  "downloaded": {
+   "file": "135095__mzui__street-city-traffic-busy-london.wav",
+   "sha256": "a3a54919bbae937d41ca3f123c84449b7c4e01ed8c66b507c9c4054a4a4f672d"
+  },
+  "sha256": "6edccf2a8fd69a0d9c977fb36e82f53b7486d9384510cac575a82dd2486b4569"
+ },
+ {
+  "path": "originals/freesound/798750__youmightlikethis__ambpark-ext_atmosphere-ambience-of-birds-cars-rustling-leafs-and-coversations-at-a-park-up-in-a-tree_ymlt_none_00863951.flac",
+  "from": "https://freesound.org/people/YouMightLikeThis/sounds/798750/",
+  "downloaded": {
+   "file": "798750__youmightlikethis__ambpark-ext_atmosphere-ambience-of-birds-cars-rustling-leafs-and-coversations-at-a-park-up-in-a-tree_ymlt_none_00863951.wav",
+   "sha256": "43e7fc63bc0e7a5fe0600d9325e11bd20fb36842b95b0f29db23c0b235f217d3"
+  },
+  "changed": "flt 32-bit to 24-bit",
+  "sha256": "1484ff58fcacfd65adc9147df0d79230f191db73227ffcc4f101d79bb35075b5"
+ },
+ {
+  "path": "originals/freesound/162318__mxsmanic__playground-noises-in-luxembourg-gardens.flac",
+  "from": "https://freesound.org/people/Mxsmanic/sounds/162318/",
+  "downloaded": {
+   "file": "162318__mxsmanic__playground-noises-in-luxembourg-gardens.flac",
+   "sha256": "bfc4eb3f68d3872e02547164823220c5c034e92214a2476ac8532c2be7be0d2b"
+  },
+  "changed": "96 kHz to 48 kHz",
+  "sha256": "ab9c175c5ea8229ee825db565129203b87fae40a4e89f1860f7ce0cfd5770b38"
+ },
+ {
+  "path": "originals/freesound/258094__joedeshon__classroom_ambiance.flac",
+  "from": "https://freesound.org/people/joedeshon/sounds/258094/",
+  "downloaded": {
+   "file": "258094__joedeshon__classroom_ambiance.wav",
+   "sha256": "fc040c40fdbbc43aa630b5378e8d1db61344c183521f6120602d8cc8cbc6417d"
+  },
+  "sha256": "2eb4825987e567d4c617cc660470c0cf4404000991e0f8d6ac4e65d655e47e38"
+ },
+ {
+  "path": "originals/freesound/177958__sclolex__water-dripping-in-cave.flac",
+  "from": "https://freesound.org/people/Sclolex/sounds/177958/",
+  "downloaded": {
+   "file": "177958__sclolex__water-dripping-in-cave.wav",
+   "sha256": "2a3dd32b702fecc3d7485c47c74d2fcb8c43134afcba2ad06ee2154584a72242"
+  },
+  "sha256": "f7ee0aca3a25e20bbf107973e181cf65eb6934d9fe5d93b1b73315eccbf4f346"
+ },
+ {
+  "path": "originals/freesound/557380__tonmeister88__amb_wind_howling_empty-church-close-to-window_48khz.flac",
+  "from": "https://freesound.org/people/Tonmeister88/sounds/557380/",
+  "downloaded": {
+   "file": "557380__tonmeister88__amb_wind_howling_empty-church-close-to-window_48khz.wav",
+   "sha256": "ec45809c70fdbbd14b4d1e237821c08de383bafa7d84a1acdfa4282002e9a693"
+  },
+  "sha256": "9a443d9854ec68f990658e2197d2c8c781d294c0c6b5e04fd4ee28bbf7033aec"
+ },
+ {
+  "path": "originals/freesound/569166__gravity_proof__museum-ambience.m4a",
+  "from": "https://freesound.org/people/gravity_proof/sounds/569166/",
+  "downloaded": {
+   "file": "569166__gravity_proof__museum-ambience.m4a",
+   "sha256": "ed8e0f28f41e03e42868b85136fce96e82949b1932eb01cb5e8bd03fb3a3d763"
+  },
+  "sha256": "ed8e0f28f41e03e42868b85136fce96e82949b1932eb01cb5e8bd03fb3a3d763"
+ },
+ {
+  "path": "originals/freesound/697217__dhallcomposer__looping-gentle-wind-ambience-on-an-open-desert-plain.flac",
+  "from": "https://freesound.org/people/dhallcomposer/sounds/697217/",
+  "downloaded": {
+   "file": "697217__dhallcomposer__looping-gentle-wind-ambience-on-an-open-desert-plain.wav",
+   "sha256": "a91051711ef394dc4fbc60925e78e39fae98f1dde0c6d11e141042aaf9be3e4d"
+  },
+  "sha256": "3ab8aec37cffce2ecb68c1a1f2210c18efc424a11eb9c1b6cc1979942507ad05"
+ },
+ {
+  "path": "originals/freesound/132340__playpauseandrewind__old-alarm-clock-ticking-and-ringing.flac",
+  "from": "https://freesound.org/people/PlayPauseAndRewind/sounds/132340/",
+  "downloaded": {
+   "file": "132340__playpauseandrewind__old-alarm-clock-ticking-and-ringing.wav",
+   "sha256": "a8f4796fdbbc007a7732a77c4454c9cde688065d7b92bb32538e042d40509b68"
+  },
+  "sha256": "db2ed7004e15ba81683b1aa9e679dcbc350de9d83f796870ac2fe0fe30f0cb69"
+ },
+ {
+  "path": "originals/freesound/345810__knufds__ringtone-kitchen-phone-take-2.flac",
+  "from": "https://freesound.org/people/knufds/sounds/345810/",
+  "downloaded": {
+   "file": "345810__knufds__ringtone-kitchen-phone-take-2.wav",
+   "sha256": "33fc60c4cb1f57c8234b28194eba52e858fbb2d410553d4b8986d7b15249db07"
+  },
+  "sha256": "0585d1e32e5fb6a12f18a760bf8c10332d0c8cfca54111cc5abb4ef390049552"
+ },
+ {
+  "path": "originals/freesound/217208__soundeffects4you__001-electric-kettle-boiling-water.flac",
+  "from": "https://freesound.org/people/Soundeffects4You/sounds/217208/",
+  "downloaded": {
+   "file": "217208__soundeffects4you__001-electric-kettle-boiling-water.wav",
+   "sha256": "a332c4475dcc7751ba1e8f2d71dc23f7cd5d2c2b0ef699baabfa2a35c7de81dd"
+  },
+  "sha256": "f7b5b6b3af0d1ac32de3f38a35fbfca13c33546669c8838402f4a5fed24a3231"
+ },
+ {
+  "path": "originals/freesound/469701__florianreichelt__pouring-tea-into-a-cup-in-morocco.flac",
+  "from": "https://freesound.org/people/florianreichelt/sounds/469701/",
+  "downloaded": {
+   "file": "469701__florianreichelt__pouring-tea-into-a-cup-in-morocco.wav",
+   "sha256": "84d51583b8e3a3d80791fe434641ca6524d10728aefc558691ae9d4dbe27b95c"
+  },
+  "sha256": "a9ce7f94b0a0c3218b4c47be4ad08795091a9cf69e90b707a27a87a560f90485"
+ },
+ {
+  "path": "originals/freesound/324666__kentspublicdomain__refridgerator-electric-machine-engine-noise.flac",
+  "from": "https://freesound.org/people/kentspublicdomain/sounds/324666/",
+  "downloaded": {
+   "file": "324666__kentspublicdomain__refridgerator-electric-machine-engine-noise.wav",
+   "sha256": "1a2abda0fbff4d2dd0aff43af85d656202d3d81c63720cc6b60bf7324c178ac1"
+  },
+  "sha256": "fa30189dbe7c3a0bba4a824eafa8c08dd9ab8d4c76fd6e429985aaf46c7a9685"
+ },
+ {
+  "path": "originals/freesound/450798__kyles__gas-stove-burner-light-burn-and-switch-off-close.flac",
+  "from": "https://freesound.org/people/kyles/sounds/450798/",
+  "downloaded": {
+   "file": "450798__kyles__gas-stove-burner-light-burn-and-switch-off-close.wav",
+   "sha256": "c496e678d249ec6699d17d6757c5f9d3ba3c1c0d1a4d3fe6a22712886ad4a166"
+  },
+  "sha256": "167bd8d439749a795d728db918aa205d25213175aee26ba2b2bf1a25a0ddd727"
+ },
+ {
+  "path": "originals/freesound/116395__diarchangeli__tv-static.flac",
+  "from": "https://freesound.org/people/DiArchangeli/sounds/116395/",
+  "downloaded": {
+   "file": "116395__diarchangeli__tv-static.wav",
+   "sha256": "346015348b343911f4bae246ddd0796e873dee3b62e18ce58a5d69dbd978b377"
+  },
+  "changed": "96 kHz to 48 kHz; s32 32-bit to 24-bit",
+  "sha256": "95af06de74b542fee892fb9eff8afe96cf093e6812e260628480feba0e0e52fd"
+ },
+ {
+  "path": "originals/freesound/426872__katfolker__keyboard-typing.flac",
+  "from": "https://freesound.org/people/katfolker/sounds/426872/",
+  "downloaded": {
+   "file": "426872__katfolker__keyboard-typing.wav",
+   "sha256": "e1df7f38455b10a73cc072393698f37b264ee4a08ec2a3ffaf70aa55d50a522f"
+  },
+  "sha256": "0cbe9ccefd3457e0ea4766f51c8f0331abdf19addbd1837df593fdc9a4e4a064"
+ },
+ {
+  "path": "originals/freesound/408741__straget__alarm-clock-ticking.flac",
+  "from": "https://freesound.org/people/straget/sounds/408741/",
+  "downloaded": {
+   "file": "408741__straget__alarm-clock-ticking.wav",
+   "sha256": "66cf63db6ec1898cb4673ce4eb36c4ab2a7fd1474892615ea606ed30c282786d"
+  },
+  "sha256": "f48ae957e948544a2c14a95c2b321926364e6d2bebac8ef970c9dfa2dbfe735d"
+ },
+ {
+  "path": "originals/freesound/35033__moxobna__chair.flac",
+  "from": "https://freesound.org/people/moxobna/sounds/35033/",
+  "downloaded": {
+   "file": "35033__moxobna__chair.wav",
+   "sha256": "c394ac566767a3b8d97281adeb26adb188b9e4616ff85507acd7dc5ec0312698"
+  },
+  "sha256": "00e6bd4a77dc169b3560bb6d7319ae507476bdd479e613a4001123ea9bfd8ae1"
+ },
+ {
+  "path": "originals/freesound/233049__lukeupf__chalk.flac",
+  "from": "https://freesound.org/people/LukeUPF/sounds/233049/",
+  "downloaded": {
+   "file": "233049__lukeupf__chalk.wav",
+   "sha256": "52decd2f35b66c26b3b47f95c428226e5ed7d102ed75c844da804f01e1a690e2"
+  },
+  "sha256": "a221ef4f31cced39c7caf4b5e1df924ceeabbce8dd017ec694bc5a201e3abf52"
+ },
+ {
+  "path": "originals/freesound/738631__waheegle__writing-on-paper.flac",
+  "from": "https://freesound.org/people/waheegle/sounds/738631/",
+  "downloaded": {
+   "file": "738631__waheegle__writing-on-paper.wav",
+   "sha256": "d1a8e274655099af7ba92ff7ac152e7b0b097dc3a4f6679a3dcef90e3ff63f99"
+  },
+  "changed": "flt 32-bit to 24-bit",
+  "sha256": "c44ace8ccf0fbd799291452d3be262113dd0c5c1fd68c0306c466f6a89b768aa"
+ },
+ {
+  "path": "originals/freesound/51175__rutgermuller__zipper-unzip-2-fast.flac",
+  "from": "https://freesound.org/people/RutgerMuller/sounds/51175/",
+  "downloaded": {
+   "file": "51175__rutgermuller__zipper-unzip-2-fast.wav",
+   "sha256": "2bdf06c97cfd0064d5ba69256972970523c98f425c3fceb21aca6842d069075d"
+  },
+  "sha256": "a93996e2b29f389e8737fc042525cfbcbfd3046e9055dc5fcbae1e872c4ded42"
+ },
+ {
+  "path": "originals/freesound/587851__nolhananas__umbrella-clicks-and-clacks.flac",
+  "from": "https://freesound.org/people/nolhananas/sounds/587851/",
+  "downloaded": {
+   "file": "587851__nolhananas__umbrella-clicks-and-clacks.wav",
+   "sha256": "0f8ab58911ccaaeb2b99262b5a2066c0da188e1d4b6a6e34900feea86609253b"
+  },
+  "sha256": "368b29b40d6471e2e3a61ad1067efa5b56f0c212779bfae27c219cf5841031fe"
+ },
+ {
+  "path": "originals/freesound/467227__derjuli__watering-the-garden.flac",
+  "from": "https://freesound.org/people/derjuli/sounds/467227/",
+  "downloaded": {
+   "file": "467227__derjuli__watering-the-garden.wav",
+   "sha256": "b2d4c0f6af28e069445d27c45a4cd32da3a5d3ad4a0ab4abf2030251f87881cf"
+  },
+  "sha256": "8ff909dcc9ce8eeae3ab65ff70114772c0403ae4dc12bf600dfb3d08347aa5b6"
+ },
+ {
+  "path": "originals/freesound/333825__sonicmariobrotha__apple-bite.flac",
+  "from": "https://freesound.org/people/sonicmariobrotha/sounds/333825/",
+  "downloaded": {
+   "file": "333825__sonicmariobrotha__apple-bite.wav",
+   "sha256": "caa4698a86aa6ca0921973740137fd0b4aa99322e8814b4d0d8f57414bc4062a"
+  },
+  "sha256": "ba8e094a149e3086f8d7d2b44b637889073a3775b1e65d3129eec5fec90a1eda"
+ },
+ {
+  "path": "originals/freesound/344965__beerre__spanish-party-noisemaker.flac",
+  "from": "https://freesound.org/people/beerre/sounds/344965/",
+  "downloaded": {
+   "file": "344965__beerre__spanish-party-noisemaker.wav",
+   "sha256": "16b4a19a7a4fd1338b7931f0a4d4fd0bd8b8d6bac2d1f97c1813fb1800a90e6b"
+  },
+  "changed": "flt 32-bit to 24-bit",
+  "sha256": "5e48dffcfcfcd11c86fff089c2ecb1ef248c228a843352b7fe8d5a0438d2bf36"
+ },
+ {
+  "path": "originals/freesound/448536__tedagame__b4.ogg",
+  "from": "https://freesound.org/people/TEDAgame/sounds/448536/",
+  "downloaded": {
+   "file": "448536__tedagame__b4.ogg",
+   "sha256": "9dd01009f19f9280b0442ace42b75b6787b806f30a8c31a8c5bc4e198ae23e33"
+  },
+  "sha256": "9dd01009f19f9280b0442ace42b75b6787b806f30a8c31a8c5bc4e198ae23e33"
+ },
+ {
+  "path": "originals/freesound/683953__eqavox__acoustic-guitar-chords.flac",
+  "from": "https://freesound.org/people/eqavox/sounds/683953/",
+  "downloaded": {
+   "file": "683953__eqavox__acoustic-guitar-chords.wav",
+   "sha256": "133e64c58b09a85a3ac5a46f6acc7c6523cae64f965d691f7b912929759d2b62"
+  },
+  "sha256": "39e609c2fa6c44e2b4ed6f33aa9e1be093341c9bc344ec03d8ada756e9262b62"
+ },
+ {
+  "path": "originals/freesound/396309__cribbler__basketball-bounce.flac",
+  "from": "https://freesound.org/people/cribbler/sounds/396309/",
+  "downloaded": {
+   "file": "396309__cribbler__basketball-bounce.wav",
+   "sha256": "c85b9c88270a5fc8a92fa90e2cfbb736d76a529b4838ecb1d35a76e9d481ffd2"
+  },
+  "sha256": "83c8f7c5486048cc0ea5a542c1f043519fe89c29d700d2cc4ce38ea2b7d3764e"
+ },
+ {
+  "path": "originals/freesound/569537__bmacphail__tent-fabric-flapping-in-wind-ambient.flac",
+  "from": "https://freesound.org/people/bmacphail/sounds/569537/",
+  "downloaded": {
+   "file": "569537__bmacphail__tent-fabric-flapping-in-wind-ambient.wav",
+   "sha256": "7de7bea3ff4111348488e3810052fdbae8cf263da4d021c7efdd58af3d68059b"
+  },
+  "changed": "flt 32-bit to 24-bit",
+  "sha256": "85f0d1264ff751874b7c0fd007bb9786deca98b0ca53a43dcfeb378067597c70"
+ },
+ {
+  "path": "originals/freesound/201285__panmaterac__rubber-duck-toy-squeaking.flac",
+  "from": "https://freesound.org/people/panmaterac/sounds/201285/",
+  "downloaded": {
+   "file": "201285__panmaterac__rubber-duck-toy-squeaking.wav",
+   "sha256": "c7ee4db329f1c7647933845c475742272b56ebdc8e35ec09222da7cc1ac0f4a1"
+  },
+  "sha256": "55541a3b2780ee0301ac971f125e7bede6ea1566a7d67886b17f6b785e587151"
+ },
+ {
+  "path": "originals/freesound/397435__foolboymedia__crowd-cheer-ii.flac",
+  "from": "https://freesound.org/people/FoolBoyMedia/sounds/397435/",
+  "downloaded": {
+   "file": "397435__foolboymedia__crowd-cheer-ii.wav",
+   "sha256": "d0a83b875adbc517f4d52cc202759922f50d8f4f3db7db7132bc19cfa2d821b2"
+  },
+  "sha256": "2c51e93df68e2fe71f4008dd487e5089a70bace527b98a40da611617ffcac61d"
+ },
+ {
+  "path": "originals/freesound/405572__lechufly__bicycle-ring-bell.flac",
+  "from": "https://freesound.org/people/lechufly/sounds/405572/",
+  "downloaded": {
+   "file": "405572__lechufly__bicycle-ring-bell.wav",
+   "sha256": "939f73837d0b2ad6a0540616ce1523dfe4921825ee02d1775fae02013b9ad20b"
+  },
+  "sha256": "01ae622cbdd34898f51a5ec8ccbf806c188af23dacceb5274b441d24577752c7"
+ },
+ {
+  "path": "originals/freesound/629313__greatsoundstube__ignition-turn-car-start.flac",
+  "from": "https://freesound.org/people/greatsoundstube/sounds/629313/",
+  "downloaded": {
+   "file": "629313__greatsoundstube__ignition-turn-car-start.wav",
+   "sha256": "a8ee472a03c35062104edb1a3196c731b3d73b667d9052f5229e6219374bdb58"
+  },
+  "sha256": "f34f6a9fd13259ea41def82a5b5106370b0a8544d0a9758e317fe5350a8d2a6f"
+ },
+ {
+  "path": "originals/freesound/396811__jedo__bus-doors-open-close.flac",
+  "from": "https://freesound.org/people/Jedo/sounds/396811/",
+  "downloaded": {
+   "file": "396811__jedo__bus-doors-open-close.wav",
+   "sha256": "86a0e582f68ec3dabbb8e36cdbe846205abafe861c9d9e6efb75c01fd97b505f"
+  },
+  "sha256": "ac85ad96a47785590d49ae575329e9a2869a0ce12560030f555afafa4b30b74d"
+ },
+ {
+  "path": "originals/freesound/251966__clif_creates__jet-plane-8.flac",
+  "from": "https://freesound.org/people/clif_creates/sounds/251966/",
+  "downloaded": {
+   "file": "251966__clif_creates__jet-plane-8.wav",
+   "sha256": "21b6f1baba30820d826ebf751d3d6fab8178dd651dab8b3c6b1c55124addaa14"
+  },
+  "sha256": "37e8a6c9a4ae8e720ac09865efcc7440d496c37bbfa6676b8efff351798fb2e8"
+ },
+ {
+  "path": "originals/freesound/251971__clif_creates__propeller-plane.flac",
+  "from": "https://freesound.org/people/clif_creates/sounds/251971/",
+  "downloaded": {
+   "file": "251971__clif_creates__propeller-plane.wav",
+   "sha256": "47b8de8d5634de47a62ebb364421c778df8002825e8e261d46670e6acc7fca01"
+  },
+  "sha256": "3b7311fe3f96d73359337d445277f61edcedb2a932d467806cd80b07e0bc1d58"
+ },
+ {
+  "path": "originals/freesound/438756__craigsmith__g47-07-steam-train-starts-away.flac",
+  "from": "https://freesound.org/people/craigsmith/sounds/438756/",
+  "downloaded": {
+   "file": "438756__craigsmith__g47-07-steam-train-starts-away.wav",
+   "sha256": "9296615a6fc55a4dc1d5ce54e2f3fe9b999fbe58e69d6fd3a5bccf6367d6c4d2"
+  },
+  "sha256": "bad5d72b33af343df90e379a5d47a409bfe7c0417f72dc7b67842385e02159be"
+ },
+ {
+  "path": "originals/freesound/387985__dcpoke__uas-drone-hover-01.flac",
+  "from": "https://freesound.org/people/DCPoke/sounds/387985/",
+  "downloaded": {
+   "file": "387985__dcpoke__uas-drone-hover-01.wav",
+   "sha256": "113e685e62d6b5a70a25582ab346572c129a40c9495d00b51dd9ea10c2afc70d"
+  },
+  "changed": "dbl 64-bit to 24-bit",
+  "sha256": "c36777e2077637c04d625f6756fec55c6ad904c8850d29a6de5be9101430a289"
+ },
+ {
+  "path": "originals/freesound/538438__brunoauzet__horse-with-old-cart.flac",
+  "from": "https://freesound.org/people/bruno.auzet/sounds/538438/",
+  "downloaded": {
+   "file": "538438__brunoauzet__horse-with-old-cart.wav",
+   "sha256": "1d8be7ea719d69ae91b92bc8dc1eaaaab1a80cf53140b04c22b45493b3ed348b"
+  },
+  "sha256": "2c98847290258ece57eb7dea7b4fa481b9cbc436c9635c1f219c992b4cf6ce52"
+ },
+ {
+  "path": "originals/freesound/220127__klangfabrik__shuttlelaunch.flac",
+  "from": "https://freesound.org/people/klangfabrik/sounds/220127/",
+  "downloaded": {
+   "file": "220127__klangfabrik__shuttlelaunch.wav",
+   "sha256": "a57d2d4c924c27a1772d13033454de3123e0d0c4adc2a51f9d1348de0abd1e78"
+  },
+  "sha256": "333e8d4407483e4dcb3ee91de1c4662bf089a470345960bec5492ab1230dfca1"
+ },
+ {
+  "path": "originals/freesound/792464__hz37__quindar-tones.flac",
+  "from": "https://freesound.org/people/hz37/sounds/792464/",
+  "downloaded": {
+   "file": "792464__hz37__quindar-tones.wav",
+   "sha256": "45cbf822822e85f3cff90bf6e3b05f69f1e2e0bb2534f1b93bade0088c08bfb4"
+  },
+  "sha256": "1e1054753712b693315e0d1ffb8cc57203e05916023298bd4139abd276895d2d"
+ },
+ {
+  "path": "originals/freesound/256519__kodack__mask-breathing-sound.flac",
+  "from": "https://freesound.org/people/Kodack/sounds/256519/",
+  "downloaded": {
+   "file": "256519__kodack__mask-breathing-sound.wav",
+   "sha256": "c4f1244b2c6b0755d2b0f0db9b590bbaf6cffb45766a22206099d6e99a7221a6"
+  },
+  "sha256": "384adda09c22c5a2fc6196617c85c0db2afb5286db73628878e6a7ec77246c52"
+ },
+ {
+  "path": "originals/freesound/437881__craigsmith__g08-18-aircraft-sonic-boom.flac",
+  "from": "https://freesound.org/people/craigsmith/sounds/437881/",
+  "downloaded": {
+   "file": "437881__craigsmith__g08-18-aircraft-sonic-boom.wav",
+   "sha256": "dcc4a34221d40794ff98b52a381d159bda6892e3dd9f3639ed49b5b288ddd0de"
+  },
+  "sha256": "014b73d8b7e6c570b111f76eac9c0d1d30754243a0006f7fdb1e1bc09eaad4a5"
+ },
+ {
+  "path": "originals/freesound/88469__davidou__morse.flac",
+  "from": "https://freesound.org/people/davidou/sounds/88469/",
+  "downloaded": {
+   "file": "88469__davidou__morse.wav",
+   "sha256": "2afca8c732d706078752a7b3c82a6233dfcae53323c3f43bf801ac27c3f84e24"
+  },
+  "sha256": "98bf42c66da150f449246f67cb0a7c476c7a189f89ccf93f3c08722d67ab137e"
+ },
+ {
+  "path": "originals/freesound/386375__ldezem__power-hammer-billeter-klunz-50kg-flat-belt-drive-full-cycle.flac",
+  "from": "https://freesound.org/people/ldezem/sounds/386375/",
+  "downloaded": {
+   "file": "386375__ldezem__power-hammer-billeter-klunz-50kg-flat-belt-drive-full-cycle.wav",
+   "sha256": "21fe21953c0e06e9870bdae9bda4f67a9cbec440a2f4b22a165b281a001778a7"
+  },
+  "changed": "96 kHz to 48 kHz",
+  "sha256": "e3f05be5b4a4df52b55a0ed095022dc678b1d624f83b47476f3a460e52d25218"
+ },
+ {
+  "path": "originals/freesound/334458__evsecrets__typing-on-a-typewriter-with-ding-at-end-of-each-line.flac",
+  "from": "https://freesound.org/people/evsecrets/sounds/334458/",
+  "downloaded": {
+   "file": "334458__evsecrets__typing-on-a-typewriter-with-ding-at-end-of-each-line.wav",
+   "sha256": "9f666a48beecfee42e42b81929dc03502ac840e1ecb1b6c362f5a856870977ed"
+  },
+  "changed": "flt 32-bit to 24-bit",
+  "sha256": "39d08a10211f63eb5b7ec626e78a7263116de266784a0b082f17938ef6a43518"
+ },
+ {
+  "path": "originals/freesound/467185__thunderquads__vintage-kodak-camera-shutter.flac",
+  "from": "https://freesound.org/people/ThunderQuads/sounds/467185/",
+  "downloaded": {
+   "file": "467185__thunderquads__vintage-kodak-camera-shutter.wav",
+   "sha256": "13cf1643e52d424f8f4f1224a3d293df7148ef6a409de6675e6eb2e0e2d13763"
+  },
+  "sha256": "8d1aec4d29f4328de226282e169950a76314a661bf9c930b66e32fe59d32fe71"
+ },
+ {
+  "path": "originals/freesound/353907__dr19__shovel_dirt.flac",
+  "from": "https://freesound.org/people/dr19/sounds/353907/",
+  "downloaded": {
+   "file": "353907__dr19__shovel_dirt.wav",
+   "sha256": "f859fa6849044723ba0e840efe697494243024dab4444caca988a12245085ee7"
+  },
+  "sha256": "2ca7bb7f843726eab034d1e1cb0ac9030c83fcded4a23717bb9c8cb1b837805e"
+ },
+ {
+  "path": "originals/freesound/539973__za-games__flint-strike.flac",
+  "from": "https://freesound.org/people/Za-Games/sounds/539973/",
+  "downloaded": {
+   "file": "539973__za-games__flint-strike.wav",
+   "sha256": "a62fa8970bd0d9cd9addb0c3675ecc179e8139145c60781585f5c52a85a034d6"
+  },
+  "sha256": "4780a5593f209406bd37dda00052cd776a5783d62bfd5df9f1b8ee2f47a0a3f4"
+ },
+ {
+  "path": "originals/freesound/199282__qubodup__big-metal-chain.flac",
+  "from": "https://freesound.org/people/qubodup/sounds/199282/",
+  "downloaded": {
+   "file": "199282__qubodup__big-metal-chain.flac",
+   "sha256": "a9731a4347880d54b227907dc09e0d477f5a29f13da8b2c0c46e19a8c6e5ff07"
+  },
+  "sha256": "4a80c715c60ddfab456c67b75f860351a10a8aa5a77270a60babc9fed5f7b0e5"
+ },
+ {
+  "path": "originals/freesound/425172__audeption__church-bell.flac",
+  "from": "https://freesound.org/people/Audeption/sounds/425172/",
+  "downloaded": {
+   "file": "425172__audeption__church-bell.wav",
+   "sha256": "6f166b9eeb6add79eefc28eec87e3059e93d35f3b767251d887086804aef846f"
+  },
+  "sha256": "111f4e79e2301981928044bc2b5fa3864f89030689a21c588c879e73aee65818"
+ },
+ {
+  "path": "originals/freesound/704440__roemergruft__viking-horn-in-d.flac",
+  "from": "https://freesound.org/people/roemergruft/sounds/704440/",
+  "downloaded": {
+   "file": "704440__roemergruft__viking-horn-in-d.wav",
+   "sha256": "e5938bafa34b9f803f8c5de230959517750d16d5c0f1dd7bcad7cfb1abdb27f7"
+  },
+  "sha256": "69d6edb408c5c6c2f37aa89f2e5c75e22e3b74725f07a150f91d0e1771c1dcc4"
+ },
+ {
+  "path": "originals/freesound/448975__georgehopkins__flag.flac",
+  "from": "https://freesound.org/people/GeorgeHopkins/sounds/448975/",
+  "downloaded": {
+   "file": "448975__georgehopkins__flag.wav",
+   "sha256": "89f6b7024b848ab35348296bfcdca85b5ac03c82e90a9e6db71a9fbcfea8828c"
+  },
+  "sha256": "feb01475430e0098f967a1a161d3004c383722afacb26653618990268db5ef03"
+ },
+ {
+  "path": "originals/freesound/738784__cheatinsloth__heavy-stone-scraping-being-dragged.flac",
+  "from": "https://freesound.org/people/CheatinSloth/sounds/738784/",
+  "downloaded": {
+   "file": "738784__cheatinsloth__heavy-stone-scraping-being-dragged.wav",
+   "sha256": "6bdc7606e16196763729d1908de7311c047c0493c8652f6e430616609b0cf5c7"
+  },
+  "sha256": "31d52c7480b9710ed148f20e26476dd2e3a276333368811d5063ddce3556bc94"
+ },
+ {
+  "path": "originals/freesound/457529__breviceps__opening-the-sarcophagus.flac",
+  "from": "https://freesound.org/people/Breviceps/sounds/457529/",
+  "downloaded": {
+   "file": "457529__breviceps__opening-the-sarcophagus.wav",
+   "sha256": "eaf688b392dff6407bbc5abfc6ab3896db5a1484cc36ff81bb1aa3ca518093b0"
+  },
+  "sha256": "245014bdaabdd8aa7b819b995c5b7e86677e66cc590507f78e74f229180405bc"
+ },
+ {
+  "path": "originals/freesound/234317__nick121087__rain-ambience.flac",
+  "from": "https://freesound.org/people/nick121087/sounds/234317/",
+  "downloaded": {
+   "file": "234317__nick121087__rain-ambience.wav",
+   "sha256": "858ad44bb73d5616e3a58ad05b3e6d234336609ab8a1cfc524d949fde46458d1"
+  },
+  "sha256": "38c6bbbbcfa2cdf7096d4b2a23d04dbcfe34f9d363571fce438ace50cae6e614"
+ },
+ {
+  "path": "originals/freesound/263913__jarredgibb__ice-2.flac",
+  "from": "https://freesound.org/people/JarredGibb/sounds/263913/",
+  "downloaded": {
+   "file": "263913__jarredgibb__ice-2.wav",
+   "sha256": "ef37d7f9bb966a6abce8db18d2dc441bf273b498b9d36ff5ff093a00e55403c9"
+  },
+  "sha256": "5695f46f4535dddf9bb94cb3cfd1fdc130f7107aa9f7bcb912cc38f964500fc3"
+ },
+ {
+  "path": "originals/freesound/437356__giddster__rustling-leaves.flac",
+  "from": "https://freesound.org/people/giddster/sounds/437356/",
+  "downloaded": {
+   "file": "437356__giddster__rustling-leaves.wav",
+   "sha256": "5063d558de75eb2be0e13014789733c176cdcf6b868421f5ebf82b0ebc40fddc"
+  },
+  "changed": "flt 32-bit to 24-bit",
+  "sha256": "8b022160791fcfecf9b80e47716fb24bddc6bb0e727e1f7ca5541de784bc919b"
+ },
+ {
+  "path": "originals/freesound/767220__wigglesworth__rustling-grass.flac",
+  "from": "https://freesound.org/people/Wigglesworth/sounds/767220/",
+  "downloaded": {
+   "file": "767220__wigglesworth__rustling-grass.wav",
+   "sha256": "e217b9d1df7fee5939a6056a9a8551461990d3adaf1edf55703d3d039ed179f4"
+  },
+  "sha256": "8668338e4d4b434da06fdd50c826e0854b412281ee9001e6e0f8032f9acfdfba"
+ },
+ {
+  "path": "originals/freesound/452570__kyles__branch-breaking-forest-twig-snap-crunch.flac",
+  "from": "https://freesound.org/people/kyles/sounds/452570/",
+  "downloaded": {
+   "file": "452570__kyles__branch-breaking-forest-twig-snap-crunch.wav",
+   "sha256": "fabec41071d6b0ac566271987cb2888989f19018e2d5843de00e23d0ab3f3c3b"
+  },
+  "sha256": "e6a727b2dd4824b0ab4eaa9d2c95cf279529b53a33e58e224a4d72073f3fec2b"
+ },
+ {
+  "path": "originals/freesound/511076__nox_sound__ambiance_waterfall_loop_03.flac",
+  "from": "https://freesound.org/people/Nox_Sound/sounds/511076/",
+  "downloaded": {
+   "file": "511076__nox_sound__ambiance_waterfall_loop_03.wav",
+   "sha256": "8b8c7b38f719e10d4fe675d91880cd163a47c4b0b9cbb498454c818ad62e69c1"
+  },
+  "sha256": "48b54b4d1a3942934087fd916bca0209a98a58ce19aa0f85887562fde56515cc"
+ },
+ {
+  "path": "originals/freesound/260677__ivolipa__fountain.flac",
+  "from": "https://freesound.org/people/ivolipa/sounds/260677/",
+  "downloaded": {
+   "file": "260677__ivolipa__fountain.wav",
+   "sha256": "e9cdcfa4db33aadc0878678064e20ace4b5c3e4e9673bf71ecead9d2badf9641"
+  },
+  "sha256": "7a8db31c5e21876c0ce17129111aee22850c7c5d8f81503cbcddc182d3274ffa"
+ },
+ {
+  "path": "originals/freesound/448115__indirect__bucket-drop-into-the-well-with-water-spilling-far.flac",
+  "from": "https://freesound.org/people/indirect/sounds/448115/",
+  "downloaded": {
+   "file": "448115__indirect__bucket-drop-into-the-well-with-water-spilling-far.wav",
+   "sha256": "0126f854ff472be9900b92c919ce3f761e381dc5622220add965c4eb36b009cb"
+  },
+  "sha256": "2f20d9d6607f6052c4c076481341a8bb5c86f9373df9e0f8175535d7e2958a9b"
  }
 ]
