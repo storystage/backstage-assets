@@ -9514,6 +9514,46 @@
       "animations": []
     }
   },
+  "polyhaven/Quadruped/rat": {
+    "source": "polyhaven",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/a26da4f7af2b067f09c6c2dd51f01a7e43362fca/originals/polyhaven/street_rat/street_rat_1k.gltf",
+        "sha256": "66d822f0828838a5ffd1f82b846bdf90c962c73781bf8f1da22b487eef6950b2"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/a26da4f7af2b067f09c6c2dd51f01a7e43362fca/originals/polyhaven/street_rat/street_rat.bin",
+        "sha256": "8b7a6b9bba805537b2009a5e3f7678558edc8a365fb8e5ee2af8dc7ed0bf9f56"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/a26da4f7af2b067f09c6c2dd51f01a7e43362fca/originals/polyhaven/street_rat/textures/street_rat_nor_gl_1k.jpg",
+        "sha256": "22b82eb903e46be050c454903879d0ff867b8cbc58f2c3e8c87b52085154f8b9"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/a26da4f7af2b067f09c6c2dd51f01a7e43362fca/originals/polyhaven/street_rat/textures/street_rat_diff_1k.jpg",
+        "sha256": "afdbbe2bb1dd7176561c2dce1bf401930e109c5669ad6496384d0fbae24d62a7"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/a26da4f7af2b067f09c6c2dd51f01a7e43362fca/originals/polyhaven/street_rat/textures/street_rat_arm_1k.jpg",
+        "sha256": "c511beb5d626f9fc9ec02be9d96322d309904f50746146b7ec1188200e7582c2"
+      }
+    ],
+    "retrieved": "2026-11-30",
+    "vrm": null,
+    "triangles": 19999,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 57216,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "polypizza/Biped/gingerbread-man": {
     "source": "polypizza",
     "fetched": [
@@ -12479,7 +12519,7 @@
     ],
     "retrieved": "2026-11-30",
     "vrm": null,
-    "triangles": 19999,
+    "triangles": 7998,
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 19999,

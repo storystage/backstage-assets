@@ -6614,6 +6614,26 @@
       ]
     },
     {
+      "id": "polyhaven/Quadruped/rat",
+      "section": "cast",
+      "class": "Quadruped",
+      "name": "Rat",
+      "joints": "none",
+      "line": "polyhaven/Quadruped/rat: Rat, a dark brown rat with a long thin tail [animals, town] 0.08 m, no joints",
+      "short": "polyhaven/Quadruped/rat: Rat (no joints)",
+      "words": [
+        "rat",
+        "dark",
+        "brown",
+        "long",
+        "thin",
+        "tail",
+        "animals",
+        "town",
+        "quadruped"
+      ]
+    },
+    {
       "id": "sketchfab/Quadruped/buffalo",
       "section": "cast",
       "class": "Quadruped",
@@ -7452,207 +7472,6 @@
       ]
     },
     {
-      "id": "kaykit-forest/Prop/grass-2-a",
-      "section": "props",
-      "class": "Prop",
-      "name": "Blade of grass",
-      "joints": "none",
-      "line": "kaykit-forest/Prop/grass-2-a: Blade of grass, a cartoon blade of grass [nature, garden] 0.92 m, no joints",
-      "short": "kaykit-forest/Prop/grass-2-a: Blade of grass (no joints)",
-      "words": [
-        "blade",
-        "grass",
-        "cartoon",
-        "nature",
-        "garden",
-        "prop"
-      ]
-    },
-    {
-      "id": "kaykit-forest/Prop/grass-2-b",
-      "section": "props",
-      "class": "Prop",
-      "name": "Two blades of grass",
-      "joints": "none",
-      "line": "kaykit-forest/Prop/grass-2-b: Two blades of grass, two cartoon blades of grass [nature, garden] 0.92 m, no joints",
-      "short": "kaykit-forest/Prop/grass-2-b: Two blades of grass (no joints)",
-      "words": [
-        "two",
-        "blades",
-        "grass",
-        "cartoon",
-        "nature",
-        "garden",
-        "prop"
-      ]
-    },
-    {
-      "id": "kaykit-forest/Prop/grass-2-c",
-      "section": "props",
-      "class": "Prop",
-      "name": "Tuft of grass",
-      "joints": "none",
-      "line": "kaykit-forest/Prop/grass-2-c: Tuft of grass, a thick cartoon tuft of grass [nature, garden] 0.94 m, no joints",
-      "short": "kaykit-forest/Prop/grass-2-c: Tuft of grass (no joints)",
-      "words": [
-        "tuft",
-        "grass",
-        "thick",
-        "cartoon",
-        "nature",
-        "garden",
-        "prop"
-      ]
-    },
-    {
-      "id": "kaykit-forest/Prop/grass-2-d",
-      "section": "props",
-      "class": "Prop",
-      "name": "Spread tuft of grass",
-      "joints": "none",
-      "line": "kaykit-forest/Prop/grass-2-d: Spread tuft of grass, a spread cartoon tuft of grass [nature, garden] 0.94 m, no joints",
-      "short": "kaykit-forest/Prop/grass-2-d: Spread tuft of grass (no joints)",
-      "words": [
-        "spread",
-        "tuft",
-        "grass",
-        "cartoon",
-        "nature",
-        "garden",
-        "prop"
-      ]
-    },
-    {
-      "id": "kaykit-forest/Prop/rock-3-a",
-      "section": "props",
-      "class": "Prop",
-      "name": "Grey rock A",
-      "joints": "none",
-      "line": "kaykit-forest/Prop/rock-3-a: Grey rock A, a small rounded grey rock, wide at the top [nature] 0.86 m, no joints",
-      "short": "kaykit-forest/Prop/rock-3-a: Grey rock A (no joints)",
-      "words": [
-        "grey",
-        "rock",
-        "small",
-        "rounded",
-        "wide",
-        "top",
-        "nature",
-        "prop"
-      ]
-    },
-    {
-      "id": "kaykit-forest/Prop/rock-3-b",
-      "section": "props",
-      "class": "Prop",
-      "name": "Grey rock B",
-      "joints": "none",
-      "line": "kaykit-forest/Prop/rock-3-b: Grey rock B, a small egg-shaped grey rock [nature] 1.03 m, no joints",
-      "short": "kaykit-forest/Prop/rock-3-b: Grey rock B (no joints)",
-      "words": [
-        "grey",
-        "rock",
-        "small",
-        "egg",
-        "shaped",
-        "nature",
-        "prop"
-      ]
-    },
-    {
-      "id": "kaykit-forest/Prop/rock-3-c",
-      "section": "props",
-      "class": "Prop",
-      "name": "Grey rock C",
-      "joints": "none",
-      "line": "kaykit-forest/Prop/rock-3-c: Grey rock C, a small oval grey rock, narrow at the bottom [nature] 0.97 m, no joints",
-      "short": "kaykit-forest/Prop/rock-3-c: Grey rock C (no joints)",
-      "words": [
-        "grey",
-        "rock",
-        "small",
-        "oval",
-        "narrow",
-        "bottom",
-        "nature",
-        "prop"
-      ]
-    },
-    {
-      "id": "kaykit-forest/Prop/rock-3-d",
-      "section": "props",
-      "class": "Prop",
-      "name": "Grey rock D",
-      "joints": "none",
-      "line": "kaykit-forest/Prop/rock-3-d: Grey rock D, a small oval grey rock, leaning a little [nature] 0.97 m, no joints",
-      "short": "kaykit-forest/Prop/rock-3-d: Grey rock D (no joints)",
-      "words": [
-        "grey",
-        "rock",
-        "small",
-        "oval",
-        "leaning",
-        "little",
-        "nature",
-        "prop"
-      ]
-    },
-    {
-      "id": "kaykit-forest/Prop/rock-3-e",
-      "section": "props",
-      "class": "Prop",
-      "name": "Grey rock E",
-      "joints": "none",
-      "line": "kaykit-forest/Prop/rock-3-e: Grey rock E, a grey rock shaped like a rounded triangle [nature] 1.29 m, no joints",
-      "short": "kaykit-forest/Prop/rock-3-e: Grey rock E (no joints)",
-      "words": [
-        "grey",
-        "rock",
-        "shaped",
-        "like",
-        "rounded",
-        "triangle",
-        "nature",
-        "prop"
-      ]
-    },
-    {
-      "id": "kaykit-forest/Prop/rock-3-f",
-      "section": "props",
-      "class": "Prop",
-      "name": "Grey rock F",
-      "joints": "none",
-      "line": "kaykit-forest/Prop/rock-3-f: Grey rock F, a broad, round grey rock [nature] 1.18 m, no joints",
-      "short": "kaykit-forest/Prop/rock-3-f: Grey rock F (no joints)",
-      "words": [
-        "grey",
-        "rock",
-        "broad",
-        "round",
-        "nature",
-        "prop"
-      ]
-    },
-    {
-      "id": "kaykit-forest/Prop/rock-3-j",
-      "section": "props",
-      "class": "Prop",
-      "name": "Grey rock J",
-      "joints": "none",
-      "line": "kaykit-forest/Prop/rock-3-j: Grey rock J, a big slanting grey rock with a flat top [nature] 1.9 m, no joints",
-      "short": "kaykit-forest/Prop/rock-3-j: Grey rock J (no joints)",
-      "words": [
-        "grey",
-        "rock",
-        "big",
-        "slanting",
-        "flat",
-        "top",
-        "nature",
-        "prop"
-      ]
-    },
-    {
       "id": "kaykit/Prop/mug",
       "section": "props",
       "class": "Prop",
@@ -7908,25 +7727,6 @@
         "plants",
         "pond",
         "river",
-        "prop"
-      ]
-    },
-    {
-      "id": "poly-google/Prop/bush",
-      "section": "props",
-      "class": "Prop",
-      "name": "Bush",
-      "joints": "none",
-      "line": "poly-google/Prop/bush: Bush, a round leafy green bush [plants, garden, woodland] 1.2 m, no joints",
-      "short": "poly-google/Prop/bush: Bush (no joints)",
-      "words": [
-        "bush",
-        "round",
-        "leafy",
-        "green",
-        "plants",
-        "garden",
-        "woodland",
         "prop"
       ]
     },
@@ -8202,26 +8002,6 @@
       ]
     },
     {
-      "id": "poly-google/Prop/prickly-pear",
-      "section": "props",
-      "class": "Prop",
-      "name": "Prickly pear",
-      "joints": "none",
-      "line": "poly-google/Prop/prickly-pear: Prickly pear, a prickly pear cactus with flat paddles and a flower [plants, desert] 1 m, no joints",
-      "short": "poly-google/Prop/prickly-pear: Prickly pear (no joints)",
-      "words": [
-        "prickly",
-        "pear",
-        "cactus",
-        "flat",
-        "paddles",
-        "flower",
-        "plants",
-        "desert",
-        "prop"
-      ]
-    },
-    {
       "id": "poly-google/Prop/pumpkin",
       "section": "props",
       "class": "Prop",
@@ -8236,27 +8016,6 @@
         "plants",
         "farm",
         "autumn",
-        "prop"
-      ]
-    },
-    {
-      "id": "poly-google/Prop/rose-bush",
-      "section": "props",
-      "class": "Prop",
-      "name": "Rose bush",
-      "joints": "none",
-      "line": "poly-google/Prop/rose-bush: Rose bush, a climbing rose with red flowers [plants, garden, fairy tale] 0.8 m, no joints",
-      "short": "poly-google/Prop/rose-bush: Rose bush (no joints)",
-      "words": [
-        "rose",
-        "bush",
-        "climbing",
-        "red",
-        "flowers",
-        "plants",
-        "garden",
-        "fairy",
-        "tale",
         "prop"
       ]
     },
@@ -9952,27 +9711,6 @@
       ]
     },
     {
-      "id": "sketchfab-history/Prop/bust-of-tranquillina",
-      "section": "props",
-      "class": "Prop",
-      "name": "Bust of Tranquillina",
-      "joints": "none",
-      "line": "sketchfab-history/Prop/bust-of-tranquillina: Bust of Tranquillina, a marble bust of a Roman empress on a grey stand [history, romans] 1.2 m, no joints",
-      "short": "sketchfab-history/Prop/bust-of-tranquillina: Bust of Tranquillina (no joints)",
-      "words": [
-        "bust",
-        "tranquillina",
-        "marble",
-        "roman",
-        "empress",
-        "grey",
-        "stand",
-        "history",
-        "romans",
-        "prop"
-      ]
-    },
-    {
       "id": "sketchfab-history/Prop/canopic-jar-falcon",
       "section": "props",
       "class": "Prop",
@@ -10058,28 +9796,6 @@
         "protection",
         "history",
         "egyptians",
-        "prop"
-      ]
-    },
-    {
-      "id": "sketchfab-history/Prop/head-of-maximian",
-      "section": "props",
-      "class": "Prop",
-      "name": "Head of Maximian",
-      "joints": "none",
-      "line": "sketchfab-history/Prop/head-of-maximian: Head of Maximian, a marble head of a bearded Roman emperor on a grey stand [history, romans] 1 m, no joints",
-      "short": "sketchfab-history/Prop/head-of-maximian: Head of Maximian (no joints)",
-      "words": [
-        "head",
-        "maximian",
-        "marble",
-        "bearded",
-        "roman",
-        "emperor",
-        "grey",
-        "stand",
-        "history",
-        "romans",
         "prop"
       ]
     },
@@ -10640,6 +10356,29 @@
       ]
     },
     {
+      "id": "sketchfab-history/Transport/log-boat",
+      "section": "props",
+      "class": "Transport",
+      "name": "Log boat",
+      "joints": "none",
+      "line": "sketchfab-history/Transport/log-boat: Log boat, a long narrow boat hollowed out of a single tree trunk [history, boats] 0.5 m, no joints",
+      "short": "sketchfab-history/Transport/log-boat: Log boat (no joints)",
+      "words": [
+        "log",
+        "boat",
+        "long",
+        "narrow",
+        "hollowed",
+        "out",
+        "single",
+        "tree",
+        "trunk",
+        "history",
+        "boats",
+        "transport"
+      ]
+    },
+    {
       "id": "kaykit-forest/Prop/bare-tree-1-a",
       "section": "set",
       "class": "Prop",
@@ -10772,6 +10511,188 @@
       ]
     },
     {
+      "id": "kaykit-forest/Prop/grass-2-a",
+      "section": "set",
+      "class": "Prop",
+      "name": "Blade of grass",
+      "joints": "none",
+      "line": "kaykit-forest/Prop/grass-2-a: Blade of grass, a cartoon blade of grass [nature, garden] 0.92 m, no joints",
+      "short": "kaykit-forest/Prop/grass-2-a: Blade of grass (no joints)",
+      "words": [
+        "blade",
+        "grass",
+        "cartoon",
+        "nature",
+        "garden",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit-forest/Prop/grass-2-b",
+      "section": "set",
+      "class": "Prop",
+      "name": "Two blades of grass",
+      "joints": "none",
+      "line": "kaykit-forest/Prop/grass-2-b: Two blades of grass, two cartoon blades of grass [nature, garden] 0.92 m, no joints",
+      "short": "kaykit-forest/Prop/grass-2-b: Two blades of grass (no joints)",
+      "words": [
+        "two",
+        "blades",
+        "grass",
+        "cartoon",
+        "nature",
+        "garden",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit-forest/Prop/grass-2-c",
+      "section": "set",
+      "class": "Prop",
+      "name": "Tuft of grass",
+      "joints": "none",
+      "line": "kaykit-forest/Prop/grass-2-c: Tuft of grass, a thick cartoon tuft of grass [nature, garden] 0.94 m, no joints",
+      "short": "kaykit-forest/Prop/grass-2-c: Tuft of grass (no joints)",
+      "words": [
+        "tuft",
+        "grass",
+        "thick",
+        "cartoon",
+        "nature",
+        "garden",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit-forest/Prop/grass-2-d",
+      "section": "set",
+      "class": "Prop",
+      "name": "Spread tuft of grass",
+      "joints": "none",
+      "line": "kaykit-forest/Prop/grass-2-d: Spread tuft of grass, a spread cartoon tuft of grass [nature, garden] 0.94 m, no joints",
+      "short": "kaykit-forest/Prop/grass-2-d: Spread tuft of grass (no joints)",
+      "words": [
+        "spread",
+        "tuft",
+        "grass",
+        "cartoon",
+        "nature",
+        "garden",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit-forest/Prop/rock-3-a",
+      "section": "set",
+      "class": "Prop",
+      "name": "Grey rock A",
+      "joints": "none",
+      "line": "kaykit-forest/Prop/rock-3-a: Grey rock A, a small rounded grey rock, wide at the top [nature] 0.86 m, no joints",
+      "short": "kaykit-forest/Prop/rock-3-a: Grey rock A (no joints)",
+      "words": [
+        "grey",
+        "rock",
+        "small",
+        "rounded",
+        "wide",
+        "top",
+        "nature",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit-forest/Prop/rock-3-b",
+      "section": "set",
+      "class": "Prop",
+      "name": "Grey rock B",
+      "joints": "none",
+      "line": "kaykit-forest/Prop/rock-3-b: Grey rock B, a small egg-shaped grey rock [nature] 1.03 m, no joints",
+      "short": "kaykit-forest/Prop/rock-3-b: Grey rock B (no joints)",
+      "words": [
+        "grey",
+        "rock",
+        "small",
+        "egg",
+        "shaped",
+        "nature",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit-forest/Prop/rock-3-c",
+      "section": "set",
+      "class": "Prop",
+      "name": "Grey rock C",
+      "joints": "none",
+      "line": "kaykit-forest/Prop/rock-3-c: Grey rock C, a small oval grey rock, narrow at the bottom [nature] 0.97 m, no joints",
+      "short": "kaykit-forest/Prop/rock-3-c: Grey rock C (no joints)",
+      "words": [
+        "grey",
+        "rock",
+        "small",
+        "oval",
+        "narrow",
+        "bottom",
+        "nature",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit-forest/Prop/rock-3-d",
+      "section": "set",
+      "class": "Prop",
+      "name": "Grey rock D",
+      "joints": "none",
+      "line": "kaykit-forest/Prop/rock-3-d: Grey rock D, a small oval grey rock, leaning a little [nature] 0.97 m, no joints",
+      "short": "kaykit-forest/Prop/rock-3-d: Grey rock D (no joints)",
+      "words": [
+        "grey",
+        "rock",
+        "small",
+        "oval",
+        "leaning",
+        "little",
+        "nature",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit-forest/Prop/rock-3-e",
+      "section": "set",
+      "class": "Prop",
+      "name": "Grey rock E",
+      "joints": "none",
+      "line": "kaykit-forest/Prop/rock-3-e: Grey rock E, a grey rock shaped like a rounded triangle [nature] 1.29 m, no joints",
+      "short": "kaykit-forest/Prop/rock-3-e: Grey rock E (no joints)",
+      "words": [
+        "grey",
+        "rock",
+        "shaped",
+        "like",
+        "rounded",
+        "triangle",
+        "nature",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit-forest/Prop/rock-3-f",
+      "section": "set",
+      "class": "Prop",
+      "name": "Grey rock F",
+      "joints": "none",
+      "line": "kaykit-forest/Prop/rock-3-f: Grey rock F, a broad, round grey rock [nature] 1.18 m, no joints",
+      "short": "kaykit-forest/Prop/rock-3-f: Grey rock F (no joints)",
+      "words": [
+        "grey",
+        "rock",
+        "broad",
+        "round",
+        "nature",
+        "prop"
+      ]
+    },
+    {
       "id": "kaykit-forest/Prop/rock-3-g",
       "section": "set",
       "class": "Prop",
@@ -10826,6 +10747,25 @@
         "leaning",
         "one",
         "side",
+        "nature",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit-forest/Prop/rock-3-j",
+      "section": "set",
+      "class": "Prop",
+      "name": "Grey rock J",
+      "joints": "none",
+      "line": "kaykit-forest/Prop/rock-3-j: Grey rock J, a big slanting grey rock with a flat top [nature] 1.9 m, no joints",
+      "short": "kaykit-forest/Prop/rock-3-j: Grey rock J (no joints)",
+      "words": [
+        "grey",
+        "rock",
+        "big",
+        "slanting",
+        "flat",
+        "top",
         "nature",
         "prop"
       ]
@@ -11033,6 +10973,25 @@
       ]
     },
     {
+      "id": "poly-google/Prop/bush",
+      "section": "set",
+      "class": "Prop",
+      "name": "Bush",
+      "joints": "none",
+      "line": "poly-google/Prop/bush: Bush, a round leafy green bush [plants, garden, woodland] 1.2 m, no joints",
+      "short": "poly-google/Prop/bush: Bush (no joints)",
+      "words": [
+        "bush",
+        "round",
+        "leafy",
+        "green",
+        "plants",
+        "garden",
+        "woodland",
+        "prop"
+      ]
+    },
+    {
       "id": "poly-google/Prop/field-of-corn",
       "section": "set",
       "class": "Prop",
@@ -11068,6 +11027,47 @@
         "plants",
         "farm",
         "countryside",
+        "prop"
+      ]
+    },
+    {
+      "id": "poly-google/Prop/prickly-pear",
+      "section": "set",
+      "class": "Prop",
+      "name": "Prickly pear",
+      "joints": "none",
+      "line": "poly-google/Prop/prickly-pear: Prickly pear, a prickly pear cactus with flat paddles and a flower [plants, desert] 1 m, no joints",
+      "short": "poly-google/Prop/prickly-pear: Prickly pear (no joints)",
+      "words": [
+        "prickly",
+        "pear",
+        "cactus",
+        "flat",
+        "paddles",
+        "flower",
+        "plants",
+        "desert",
+        "prop"
+      ]
+    },
+    {
+      "id": "poly-google/Prop/rose-bush",
+      "section": "set",
+      "class": "Prop",
+      "name": "Rose bush",
+      "joints": "none",
+      "line": "poly-google/Prop/rose-bush: Rose bush, a climbing rose with red flowers [plants, garden, fairy tale] 0.8 m, no joints",
+      "short": "poly-google/Prop/rose-bush: Rose bush (no joints)",
+      "words": [
+        "rose",
+        "bush",
+        "climbing",
+        "red",
+        "flowers",
+        "plants",
+        "garden",
+        "fairy",
+        "tale",
         "prop"
       ]
     },
@@ -11667,6 +11667,27 @@
       ]
     },
     {
+      "id": "sketchfab-history/Prop/bust-of-tranquillina",
+      "section": "set",
+      "class": "Prop",
+      "name": "Bust of Tranquillina",
+      "joints": "none",
+      "line": "sketchfab-history/Prop/bust-of-tranquillina: Bust of Tranquillina, a marble bust of a Roman empress on a grey stand [history, romans] 1.2 m, no joints",
+      "short": "sketchfab-history/Prop/bust-of-tranquillina: Bust of Tranquillina (no joints)",
+      "words": [
+        "bust",
+        "tranquillina",
+        "marble",
+        "roman",
+        "empress",
+        "grey",
+        "stand",
+        "history",
+        "romans",
+        "prop"
+      ]
+    },
+    {
       "id": "sketchfab-history/Prop/carnfree-standing-stone",
       "section": "set",
       "class": "Prop",
@@ -11818,6 +11839,28 @@
         "head",
         "history",
         "egyptians",
+        "prop"
+      ]
+    },
+    {
+      "id": "sketchfab-history/Prop/head-of-maximian",
+      "section": "set",
+      "class": "Prop",
+      "name": "Head of Maximian",
+      "joints": "none",
+      "line": "sketchfab-history/Prop/head-of-maximian: Head of Maximian, a marble head of a bearded Roman emperor on a grey stand [history, romans] 1 m, no joints",
+      "short": "sketchfab-history/Prop/head-of-maximian: Head of Maximian (no joints)",
+      "words": [
+        "head",
+        "maximian",
+        "marble",
+        "bearded",
+        "roman",
+        "emperor",
+        "grey",
+        "stand",
+        "history",
+        "romans",
         "prop"
       ]
     },
@@ -12594,29 +12637,6 @@
         "sea",
         "boats",
         "history",
-        "transport"
-      ]
-    },
-    {
-      "id": "sketchfab-history/Transport/log-boat",
-      "section": "set",
-      "class": "Transport",
-      "name": "Log boat",
-      "joints": "none",
-      "line": "sketchfab-history/Transport/log-boat: Log boat, a long narrow boat hollowed out of a single tree trunk [history, boats] 0.5 m, no joints",
-      "short": "sketchfab-history/Transport/log-boat: Log boat (no joints)",
-      "words": [
-        "log",
-        "boat",
-        "long",
-        "narrow",
-        "hollowed",
-        "out",
-        "single",
-        "tree",
-        "trunk",
-        "history",
-        "boats",
         "transport"
       ]
     },

@@ -1819,7 +1819,7 @@
     },
     {
       "id": "kaykit-forest/Prop/grass-2-a",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Blade of grass",
       "themes": [
@@ -1867,7 +1867,7 @@
     },
     {
       "id": "kaykit-forest/Prop/grass-2-b",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Two blades of grass",
       "themes": [
@@ -1915,7 +1915,7 @@
     },
     {
       "id": "kaykit-forest/Prop/grass-2-c",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Tuft of grass",
       "themes": [
@@ -1963,7 +1963,7 @@
     },
     {
       "id": "kaykit-forest/Prop/grass-2-d",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Spread tuft of grass",
       "themes": [
@@ -2011,7 +2011,7 @@
     },
     {
       "id": "kaykit-forest/Prop/rock-3-a",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Grey rock A",
       "themes": [
@@ -2058,7 +2058,7 @@
     },
     {
       "id": "kaykit-forest/Prop/rock-3-b",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Grey rock B",
       "themes": [
@@ -2105,7 +2105,7 @@
     },
     {
       "id": "kaykit-forest/Prop/rock-3-c",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Grey rock C",
       "themes": [
@@ -2152,7 +2152,7 @@
     },
     {
       "id": "kaykit-forest/Prop/rock-3-d",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Grey rock D",
       "themes": [
@@ -2199,7 +2199,7 @@
     },
     {
       "id": "kaykit-forest/Prop/rock-3-e",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Grey rock E",
       "themes": [
@@ -2246,7 +2246,7 @@
     },
     {
       "id": "kaykit-forest/Prop/rock-3-f",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Grey rock F",
       "themes": [
@@ -2434,7 +2434,7 @@
     },
     {
       "id": "kaykit-forest/Prop/rock-3-j",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Grey rock J",
       "themes": [
@@ -26030,7 +26030,7 @@
     },
     {
       "id": "poly-google/Prop/bush",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Bush",
       "themes": [
@@ -26900,7 +26900,7 @@
     },
     {
       "id": "poly-google/Prop/prickly-pear",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Prickly pear",
       "themes": [
@@ -26997,7 +26997,7 @@
     },
     {
       "id": "poly-google/Prop/rose-bush",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Rose bush",
       "themes": [
@@ -31052,6 +31052,54 @@
       ]
     },
     {
+      "id": "polyhaven/Quadruped/rat",
+      "section": "cast",
+      "class": "Quadruped",
+      "displayName": "Rat",
+      "themes": [
+        "animals",
+        "town"
+      ],
+      "description": "a dark brown rat with a long thin tail",
+      "files": {
+        "model": "models/polyhaven/Quadruped/rat.glb",
+        "thumbnail": "thumbnails/polyhaven/Quadruped/rat.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.08
+      },
+      "budget": {
+        "triangles": 19999,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Street Rat by Sean Buckley, Poly Haven (CC0)",
+      "source": {
+        "url": "https://polyhaven.com/a/street_rat",
+        "retrieved": "2026-11-30"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polyhaven/Quadruped/rat/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polyhaven/Quadruped/rat/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polyhaven/Quadruped/rat/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polyhaven/Quadruped/rat/back.svg"
+        }
+      ]
+    },
+    {
       "id": "polypizza/Biped/gingerbread-man",
       "section": "cast",
       "class": "Biped",
@@ -35046,7 +35094,7 @@
     },
     {
       "id": "sketchfab-history/Prop/bust-of-tranquillina",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Bust of Tranquillina",
       "themes": [
@@ -35622,7 +35670,7 @@
     },
     {
       "id": "sketchfab-history/Prop/head-of-maximian",
-      "section": "props",
+      "section": "set",
       "class": "Prop",
       "displayName": "Head of Maximian",
       "themes": [
@@ -37016,7 +37064,7 @@
     },
     {
       "id": "sketchfab-history/Transport/log-boat",
-      "section": "set",
+      "section": "props",
       "class": "Transport",
       "displayName": "Log boat",
       "themes": [
@@ -37033,7 +37081,7 @@
         "height": 0.5
       },
       "budget": {
-        "triangles": 19999,
+        "triangles": 7998,
         "textureMaxPx": 1024
       },
       "licence": "CC0-1.0",

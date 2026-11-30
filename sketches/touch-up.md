@@ -1,6 +1,6 @@
 # Sketches to touch up
 
-Written by `tools/make-sketches`: 4019 sketches, 0 replaced by hand, 38 to look at.
+Written by `tools/make-sketches`: 4023 sketches, 0 replaced by hand, 38 to look at.
 
 To replace a sketch, draw it in the same style (black lines 3 units wide on a white shape, the model facing left in side and three-quarter views), save it beside this file, and name it in `touch-up.json` under `overrides`. To draw one simplified (its outer edge and only its long, deep inner lines), name it under `simplified`; to keep one as it is, under `kept`.
 
@@ -121,6 +121,7 @@ Their skeletons don't map onto the joint map (spec 17, section 2a), so they have
 - `poly-google/Swimmer/octopus`
 - `poly-google/Swimmer/sea-lion`
 - `poly-google/Swimmer/sea-turtle`
+- `polyhaven/Quadruped/rat`
 - `sketchfab/Flyer/african-penguin`
 - `sketchfab/Flyer/bee`
 - `sketchfab/Flyer/chick`
