@@ -440,6 +440,2130 @@
         "path": "originals/freesound/71778__bidone__steam-whistle.mp3"
       },
       "level": "even"
+    },
+    {
+      "name": "pig-grunt",
+      "kind": "Effect",
+      "displayName": "Pig grunt",
+      "themes": [
+        "pig",
+        "lord piggington"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Pig - Snort 8 - 96kHz by JarredGibb (CC0), via Freesound",
+      "page": "https://freesound.org/people/JarredGibb/sounds/233159/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/233159__jarredgibb__pig-snort-8-96khz.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "goat-bleat",
+      "kind": "Effect",
+      "displayName": "Goat bleat",
+      "themes": [
+        "goat"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Goat Sound 2 by Erokia (CC0), via Freesound",
+      "page": "https://freesound.org/people/Erokia/sounds/188182/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/188182__erokia__goat-sound-2.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "wild-canada-geese",
+      "kind": "Effect",
+      "displayName": "Wild Canada geese",
+      "themes": [
+        "goose"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Canada Geese Honks by Kinoton (CC0), via Freesound",
+      "page": "https://freesound.org/people/Kinoton/sounds/423346/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/423346__kinoton__canada-geese-honks.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "horse-hooves-trotting",
+      "kind": "Effect",
+      "displayName": "Horse hooves trotting",
+      "themes": [
+        "horse"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "trotting horse in rural road by Oscar de Ávila (CC0), via Freesound",
+      "page": "https://freesound.org/people/Oscar%20de%20%C3%81vila/sounds/139325/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/139325__oscar-de-avila__trotting-horse-in-rural-road.mp3"
+      },
+      "level": "even"
+    },
+    {
+      "name": "horse-snort",
+      "kind": "Effect",
+      "displayName": "Horse snort",
+      "themes": [
+        "horse"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "R23-49-Horse Breathing by craigsmith (CC0), via Freesound",
+      "page": "https://freesound.org/people/craigsmith/sounds/479792/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/479792__craigsmith__r23-49-horse-breathing.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "farmyard",
+      "kind": "Effect",
+      "displayName": "Farmyard",
+      "themes": [
+        "barn",
+        "farmhouse",
+        "field of wheat",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "farm by saha213131 (CC0), via Freesound",
+      "page": "https://freesound.org/people/saha213131/sounds/683258/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/683258__saha213131__farm.mp3"
+      },
+      "level": "even"
+    },
+    {
+      "name": "countryside",
+      "kind": "Effect",
+      "displayName": "Countryside",
+      "themes": [
+        "field of corn",
+        "well",
+        "wooden fence",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "BIRDS IN COUNTRYSIDE – 2 by SamuelGremaud (CC0), via Freesound",
+      "page": "https://freesound.org/people/SamuelGremaud/sounds/466073/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/466073__samuelgremaud__birds-in-countryside-2.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "dog-growl",
+      "kind": "Effect",
+      "displayName": "Dog growl",
+      "themes": [
+        "german shepherd",
+        "wolf"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "32-Perro gruñido-consolidated-02 by sofial1224 (CC0), via Freesound",
+      "page": "https://freesound.org/people/sofial1224/sounds/446928/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/446928__sofial1224__32-perro-grunido-consolidated-02.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "puppy-whimper",
+      "kind": "Effect",
+      "displayName": "Puppy whimper",
+      "themes": [
+        "corgi",
+        "autumn"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Dog Whimper 1 by aunrea (CC0), via Freesound",
+      "page": "https://freesound.org/people/aunrea/sounds/495656/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/495656__aunrea__dog-whimper-1.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "cat-purr",
+      "kind": "Effect",
+      "displayName": "Cat purr",
+      "themes": [
+        "stripe the cat",
+        "tuxedo cat"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Cat purr by Trautwein (CC0), via Freesound",
+      "page": "https://freesound.org/people/Trautwein/sounds/260881/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/260881__trautwein__cat-purr.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "cat-hiss",
+      "kind": "Effect",
+      "displayName": "Cat hiss",
+      "themes": [
+        "two-tails",
+        "weird cat"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "catHisses by Zabuhailo (CC0), via Freesound",
+      "page": "https://freesound.org/people/Zabuhailo/sounds/146960/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/146960__zabuhailo__cathisses.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "mouse-squeak",
+      "kind": "Effect",
+      "displayName": "Mouse squeak",
+      "themes": [
+        "mouse",
+        "rat"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Mice Sqeak by adamamazing (CC0), via Freesound",
+      "page": "https://freesound.org/people/adamamazing/sounds/557703/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/557703__adamamazing__mice-sqeak.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "parrot-squawk",
+      "kind": "Effect",
+      "displayName": "Parrot squawk",
+      "themes": [
+        "parrot"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Parrots - Blue-and-Gold Macaw, Squawk by TheKingOfGeeks360 (CC0), via Freesound",
+      "page": "https://freesound.org/people/TheKingOfGeeks360/sounds/879960/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/879960__thekingofgeeks360__parrots-blue-and-gold-macaw-squawk.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "budgie-chirp",
+      "kind": "Effect",
+      "displayName": "Budgie chirp",
+      "themes": [
+        "blue bird",
+        "quail"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Budgie chirping by squashy555 (CC0), via Freesound",
+      "page": "https://freesound.org/people/squashy555/sounds/240100/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/240100__squashy555__budgie-chirping.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "elephant-trumpet",
+      "kind": "Effect",
+      "displayName": "Elephant trumpet",
+      "themes": [
+        "elephant"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "G12-17-Elephant Trumpeting by craigsmith (CC0), via Freesound",
+      "page": "https://freesound.org/people/craigsmith/sounds/437949/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/437949__craigsmith__g12-17-elephant-trumpeting.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "monkey-calls",
+      "kind": "Effect",
+      "displayName": "Monkey calls",
+      "themes": [
+        "monkey",
+        "chimpanzee"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Affen schreit by Bidone (CC0), via Freesound",
+      "page": "https://freesound.org/people/Bidone/sounds/67361/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/67361__bidone__affen-schreit.mp3"
+      },
+      "level": "even"
+    },
+    {
+      "name": "bear-growl",
+      "kind": "Effect",
+      "displayName": "Bear growl",
+      "themes": [
+        "brown bear",
+        "black bear",
+        "bear cub"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Grizzly Bear growl eating by Nivatius (CC0), via Freesound",
+      "page": "https://freesound.org/people/Nivatius/sounds/519599/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/519599__nivatius__grizzly-bear-growl-eating.mp3"
+      },
+      "level": "even"
+    },
+    {
+      "name": "tiger-growl",
+      "kind": "Effect",
+      "displayName": "Tiger growl",
+      "themes": [
+        "tiger",
+        "cool tiger",
+        "jaguar"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Tiger Roar by lauramellis (CC0), via Freesound",
+      "page": "https://freesound.org/people/lauramellis/sounds/263115/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/263115__lauramellis__tiger-roar.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "zebra-bark",
+      "kind": "Effect",
+      "displayName": "Zebra bark",
+      "themes": [
+        "zebra"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Zebras - Grant's Zebra Braying by TheKingOfGeeks360 (CC0), via Freesound",
+      "page": "https://freesound.org/people/TheKingOfGeeks360/sounds/850661/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/850661__thekingofgeeks360__zebras-grants-zebra-braying.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "camel-grunt",
+      "kind": "Effect",
+      "displayName": "Camel grunt",
+      "themes": [
+        "camel",
+        "bactrian camel"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Camel by jlseagull (CC0), via Freesound",
+      "page": "https://freesound.org/people/jlseagull/sounds/685761/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/685761__jlseagull__camel.mp3"
+      },
+      "level": "even"
+    },
+    {
+      "name": "kangaroo-hop",
+      "kind": "Effect",
+      "displayName": "Kangaroo hop",
+      "themes": [
+        "kangaroo"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Landing on grass by onehugeeye (CC0), via Freesound",
+      "page": "https://freesound.org/people/onehugeeye/sounds/511318/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/511318__onehugeeye__landing-on-grass.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "buffalo-snort",
+      "kind": "Effect",
+      "displayName": "Buffalo snort",
+      "themes": [
+        "buffalo",
+        "boar"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Bison bellowing - Yellowstone National Park by Nivatius (CC0), via Freesound",
+      "page": "https://freesound.org/people/Nivatius/sounds/519594/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/519594__nivatius__bison-bellowing-yellowstone-national-park.mp3"
+      },
+      "level": "even"
+    },
+    {
+      "name": "fox-scream",
+      "kind": "Effect",
+      "displayName": "Fox scream",
+      "themes": [
+        "megan the fox",
+        "dingo"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Fox Cry by Simon Spiers (CC0), via Freesound",
+      "page": "https://freesound.org/people/Simon%20Spiers/sounds/431302/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/431302__simon-spiers__fox-cry.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "squirrel-chatter",
+      "kind": "Effect",
+      "displayName": "Squirrel chatter",
+      "themes": [
+        "red squirrel",
+        "mr squirrel",
+        "marmot"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Barking Squirrel in the City by RavenWolfProds (CC0), via Freesound",
+      "page": "https://freesound.org/people/RavenWolfProds/sounds/622061/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/622061__ravenwolfprods__barking-squirrel-in-the-city.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "snake-hiss",
+      "kind": "Effect",
+      "displayName": "Snake hiss",
+      "themes": [
+        "cool snake",
+        "snake-wolf",
+        "scorpion"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "G12-25-Rattlesnake Hiss by craigsmith (CC0), via Freesound",
+      "page": "https://freesound.org/people/craigsmith/sounds/437957/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/437957__craigsmith__g12-25-rattlesnake-hiss.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "frog-croak",
+      "kind": "Effect",
+      "displayName": "Frog croak",
+      "themes": [
+        "frog",
+        "stingcake",
+        "ajo majo"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Green frog, croaking by SpliceSound (CC0), via Freesound",
+      "page": "https://freesound.org/people/SpliceSound/sounds/188195/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/188195__splicesound__green-frog-croaking.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "toad-and-pond",
+      "kind": "Effect",
+      "displayName": "Toad and pond",
+      "themes": [
+        "bulrushes",
+        "swamp",
+        "poison swamp",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Toads and frogs are singing at night in the pond, in the center of the small village of Diafarabe, on the Niger river. (Africa, Mali) by felix.blume (CC0), via Freesound",
+      "page": "https://freesound.org/people/felix.blume/sounds/135561/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/135561__felixblume__toads-and-frogs-are-singing-at-night-in-the-pond-in-the-center-of-the-small-village-of-diafarabe-on-the-niger-river.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "crow-caw",
+      "kind": "Effect",
+      "displayName": "Crow caw",
+      "themes": [
+        "spooky",
+        "bare twisted tree"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "crow by nigelcoop (CC0), via Freesound",
+      "page": "https://freesound.org/people/nigelcoop/sounds/75162/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/75162__nigelcoop__crow.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "seagull-cries",
+      "kind": "Effect",
+      "displayName": "Seagull cries",
+      "themes": [
+        "seagull",
+        "lighthouse",
+        "beach"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Seagull Cry Close by nomentero (CC0), via Freesound",
+      "page": "https://freesound.org/people/nomentero/sounds/784947/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/784947__nomentero__seagull-cry-close.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "pigeon-or-dove-coo",
+      "kind": "Effect",
+      "displayName": "Pigeon or dove coo",
+      "themes": [
+        "town building",
+        "fountain"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Cooing Doves by FairhavenCollection (CC0), via Freesound",
+      "page": "https://freesound.org/people/FairhavenCollection/sounds/271038/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/271038__fairhavencollection__cooing-doves.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "woodpecker",
+      "kind": "Effect",
+      "displayName": "Woodpecker",
+      "themes": [
+        "tree",
+        "woodland"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Woodpecker by tatanoff (CC0), via Freesound",
+      "page": "https://freesound.org/people/tatanoff/sounds/752526/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/752526__tatanoff__woodpecker.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "cuckoo",
+      "kind": "Effect",
+      "displayName": "Cuckoo",
+      "themes": [
+        "woodland",
+        "alarm clock"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "cuckoo by jaromarsalek (CC0), via Freesound",
+      "page": "https://freesound.org/people/jaromarsalek/sounds/377213/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/377213__jaromarsalek__cuckoo.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "penguin-colony",
+      "kind": "Effect",
+      "displayName": "Penguin colony",
+      "themes": [
+        "penguin",
+        "african penguin"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Penguin Colony at Danco Island at Antarctica Peninsula by al.barbosa (CC0), via Freesound",
+      "page": "https://freesound.org/people/al.barbosa/sounds/150865/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/150865__albarbosa__penguin-colony-at-danco-island-at-antarctica-peninsula.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "wings-flapping",
+      "kind": "Effect",
+      "displayName": "Wings flapping",
+      "themes": [
+        "bird",
+        "bat"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "crow wings flutter by lwdickens (CC0), via Freesound",
+      "page": "https://freesound.org/people/lwdickens/sounds/263483/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/263483__lwdickens__crow-wings-flutter.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "bee-buzz",
+      "kind": "Effect",
+      "displayName": "Bee buzz",
+      "themes": [
+        "bee",
+        "cool bee"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "buzzing bee 2 flyby by cognito perceptu (CC0), via Freesound",
+      "page": "https://freesound.org/people/cognito%20perceptu/sounds/117145/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/117145__cognito-perceptu__buzzing-bee-2-flyby.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "fly-buzz",
+      "kind": "Effect",
+      "displayName": "Fly buzz",
+      "themes": [
+        "cat moth",
+        "cute moth"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Single House Fly by Kinoton (CC0), via Freesound",
+      "page": "https://freesound.org/people/Kinoton/sounds/352057/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/352057__kinoton__single-house-fly.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "mosquito-whine",
+      "kind": "Effect",
+      "displayName": "Mosquito whine",
+      "themes": [
+        "swamp",
+        "jungle"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Mosquito 1 Edit by IanFSA (CC0), via Freesound",
+      "page": "https://freesound.org/people/IanFSA/sounds/662970/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/662970__ianfsa__mosquito-1-edit.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "cicadas",
+      "kind": "Effect",
+      "displayName": "Cicadas",
+      "themes": [
+        "desert",
+        "savanna"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "cicadas by fraska2 (CC0), via Freesound",
+      "page": "https://freesound.org/people/fraska2/sounds/434675/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/434675__fraska2__cicadas.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "bat-squeaks",
+      "kind": "Effect",
+      "displayName": "Bat squeaks",
+      "themes": [
+        "bat",
+        "bat pot"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "G12-35-Bats Chirping by craigsmith (CC0), via Freesound",
+      "page": "https://freesound.org/people/craigsmith/sounds/437967/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/437967__craigsmith__g12-35-bats-chirping.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "soft-rustle",
+      "kind": "Effect",
+      "displayName": "Soft rustle (ant or worm)",
+      "themes": [
+        "ant",
+        "earthworm",
+        "snail"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Vegetation, grass, moss, foliage, handling, rustling, bushes, light_footsteps by Oldome (CC0), via Freesound",
+      "page": "https://freesound.org/people/Oldome/sounds/853612/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/853612__oldome__vegetation-grass-moss-foliage-handling-rustling-bushes-light_footsteps.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "dolphin-clicks",
+      "kind": "Effect",
+      "displayName": "Dolphin clicks",
+      "themes": [
+        "dolphin"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Dolphin screaming underwater in Caribbean Sea (Mexico) by felix.blume (CC0), via Freesound",
+      "page": "https://freesound.org/people/felix.blume/sounds/161691/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/161691__felixblume__dolphin-screaming-underwater-in-caribbean-sea-mexico.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "whale-song",
+      "kind": "Effect",
+      "displayName": "Whale song",
+      "themes": [
+        "whale",
+        "humpback whale",
+        "narwhal"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Diving with whales by KEVOY (CC0), via Freesound",
+      "page": "https://freesound.org/people/KEVOY/sounds/82325/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/82325__kevoy__diving-with-whales.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "seal-and-sea-lion-bark",
+      "kind": "Effect",
+      "displayName": "Seal and sea lion bark",
+      "themes": [
+        "seal",
+        "sea lion",
+        "sea otter"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Sound of a Seal by florianreichelt (CC0), via Freesound",
+      "page": "https://freesound.org/people/florianreichelt/sounds/450751/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/450751__florianreichelt__sound-of-a-seal.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "bubbles",
+      "kind": "Effect",
+      "displayName": "Bubbles",
+      "themes": [
+        "sea floor",
+        "goldfish",
+        "pufferfish",
+        "octopus"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Single Water Bubbles by Kinoton (CC0), via Freesound",
+      "page": "https://freesound.org/people/Kinoton/sounds/395556/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/395556__kinoton__single-water-bubbles.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "underwater",
+      "kind": "Effect",
+      "displayName": "Underwater",
+      "themes": [
+        "sea floor",
+        "shark",
+        "jellyfish",
+        "anglerfish",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Underwater Ambience by Tim_Verberne (CC0), via Freesound",
+      "page": "https://freesound.org/people/Tim_Verberne/sounds/482167/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/482167__tim_verberne__underwater-ambience.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "splash",
+      "kind": "Effect",
+      "displayName": "Splash",
+      "themes": [
+        "rowing boat",
+        "sea turtle",
+        "crab"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Splash 1 by lurpsis (CC0), via Freesound",
+      "page": "https://freesound.org/people/lurpsis/sounds/444017/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/444017__lurpsis__splash-1.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "oars-rowing",
+      "kind": "Effect",
+      "displayName": "Oars rowing",
+      "themes": [
+        "rowing boat",
+        "shetland rowing boat",
+        "viking longship"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "rowing boat from inside by Fenodyrie (CC0), via Freesound",
+      "page": "https://freesound.org/people/Fenodyrie/sounds/588307/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/588307__fenodyrie__rowing-boat-from-inside.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "foghorn",
+      "kind": "Effect",
+      "displayName": "Foghorn",
+      "themes": [
+        "lighthouse",
+        "wrecked puffer ship",
+        "lifeboat"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Nantucket fog horn by Bansemer (CC0), via Freesound",
+      "page": "https://freesound.org/people/Bansemer/sounds/35675/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/35675__bansemer__nantucket-fog-horn.mp3"
+      },
+      "level": "even"
+    },
+    {
+      "name": "ship-bell",
+      "kind": "Effect",
+      "displayName": "Ship bell",
+      "themes": [
+        "lifeboat",
+        "boats"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Ship Bell Single Ring by Sojan (CC0), via Freesound",
+      "page": "https://freesound.org/people/Sojan/sounds/353233/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/353233__sojan__ship-bell-single-ring.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "jungle",
+      "kind": "Effect",
+      "displayName": "Jungle",
+      "themes": [
+        "jungle",
+        "bamboo",
+        "hibiscus",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Jungle Sounds Background Ambience 1 by paulprit (CC0), via Freesound",
+      "page": "https://freesound.org/people/paulprit/sounds/724054/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/724054__paulprit__jungle-sounds-background-ambience-1.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "woodland-by-day",
+      "kind": "Effect",
+      "displayName": "Woodland by day",
+      "themes": [
+        "forest floor",
+        "tree",
+        "fern",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Forest birds - ambient seamless loop by Magnesus (CC0), via Freesound",
+      "page": "https://freesound.org/people/Magnesus/sounds/723913/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/723913__magnesus__forest-birds-ambient-seamless-loop.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "night-woods",
+      "kind": "Effect",
+      "displayName": "Night woods",
+      "themes": [
+        "dark forest floor",
+        "spooky",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Forest At Night Ambience by fribergmusic2024 (CC0), via Freesound",
+      "page": "https://freesound.org/people/fribergmusic2024/sounds/719558/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/719558__fribergmusic2024__forest-at-night-ambience.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "desert-wind",
+      "kind": "Effect",
+      "displayName": "Desert wind",
+      "themes": [
+        "desert",
+        "saguaro cactus",
+        "pyramids",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Wind is blowing and howling in the salt desert of Atacama (Chili) by felix.blume (CC0), via Freesound",
+      "page": "https://freesound.org/people/felix.blume/sounds/142335/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/142335__felixblume__wind-is-blowing-and-howling-in-the-salt-desert-of-atacama-chili.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "savanna",
+      "kind": "Effect",
+      "displayName": "Savanna",
+      "themes": [
+        "brown savanna grass",
+        "lion",
+        "giraffe",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "PrairieSummer_ambience by dsebeste (CC0), via Freesound",
+      "page": "https://freesound.org/people/dsebeste/sounds/351609/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/351609__dsebeste__prairiesummer_ambience.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "busy-town-street",
+      "kind": "Effect",
+      "displayName": "Busy town street",
+      "themes": [
+        "town building",
+        "corner shop",
+        "bus",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Street City Traffic Busy London by mzui (CC0), via Freesound",
+      "page": "https://freesound.org/people/mzui/sounds/135095/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/135095__mzui__street-city-traffic-busy-london.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "park",
+      "kind": "Effect",
+      "displayName": "Park",
+      "themes": [
+        "bench",
+        "picnic table",
+        "fountain",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "AMBPark-EXT_ATMOSPHERE-Ambience Of Birds Cars Rustling Leafs And Coversations At A Park Up In A Tree_YMLT_NONE_00863951 by YouMightLikeThis (CC0), via Freesound",
+      "page": "https://freesound.org/people/YouMightLikeThis/sounds/798750/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/798750__youmightlikethis__ambpark-ext_atmosphere-ambience-of-birds-cars-rustling-leafs-and-coversations-at-a-park-up-in-a-tree_ymlt_none_00863951.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "playground",
+      "kind": "Effect",
+      "displayName": "Playground",
+      "themes": [
+        "schoolhouse",
+        "basketball",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Playground noises in Luxembourg Gardens by Mxsmanic (CC0), via Freesound",
+      "page": "https://freesound.org/people/Mxsmanic/sounds/162318/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/162318__mxsmanic__playground-noises-in-luxembourg-gardens.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "classroom-murmur",
+      "kind": "Effect",
+      "displayName": "Classroom murmur",
+      "themes": [
+        "school desk",
+        "desk",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "classroom_ambiance by joedeshon (CC0), via Freesound",
+      "page": "https://freesound.org/people/joedeshon/sounds/258094/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/258094__joedeshon__classroom_ambiance.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "cave-drips",
+      "kind": "Effect",
+      "displayName": "Cave drips",
+      "themes": [
+        "mining",
+        "mossy rock",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Water Dripping in Cave by Sclolex (CC0), via Freesound",
+      "page": "https://freesound.org/people/Sclolex/sounds/177958/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/177958__sclolex__water-dripping-in-cave.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "snowy-wind",
+      "kind": "Effect",
+      "displayName": "Snowy wind",
+      "themes": [
+        "snow",
+        "ice",
+        "fir tree",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "AMB_Wind_Howling_empty Church close to window_48kHz by Tonmeister88 (CC0), via Freesound",
+      "page": "https://freesound.org/people/Tonmeister88/sounds/557380/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/557380__tonmeister88__amb_wind_howling_empty-church-close-to-window_48khz.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "museum-hush",
+      "kind": "Effect",
+      "displayName": "Museum hush",
+      "themes": [
+        "triceratops skeleton",
+        "woolly mammoth skeleton",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Museum Ambience by gravity_proof (CC0), via Freesound",
+      "page": "https://freesound.org/people/gravity_proof/sounds/569166/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/569166__gravity_proof__museum-ambience.m4a"
+      },
+      "level": "even"
+    },
+    {
+      "name": "mars-wind",
+      "kind": "Effect",
+      "displayName": "Mars wind",
+      "themes": [
+        "mars",
+        "perseverance rover",
+        "ingenuity",
+        "ambience"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Looping Gentle Wind Ambience on an Open Desert Plain by dhallcomposer (CC0), via Freesound",
+      "page": "https://freesound.org/people/dhallcomposer/sounds/697217/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/697217__dhallcomposer__looping-gentle-wind-ambience-on-an-open-desert-plain.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "alarm-clock-ringing",
+      "kind": "Effect",
+      "displayName": "Alarm clock ringing",
+      "themes": [
+        "alarm clock"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Old alarm clock (ticking and ringing) by PlayPauseAndRewind (CC0), via Freesound",
+      "page": "https://freesound.org/people/PlayPauseAndRewind/sounds/132340/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/132340__playpauseandrewind__old-alarm-clock-ticking-and-ringing.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "old-telephone-ringing",
+      "kind": "Effect",
+      "displayName": "Old telephone ringing",
+      "themes": [
+        "telephone"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Ringtone: Kitchen phone (take 2) by knufds (CC0), via Freesound",
+      "page": "https://freesound.org/people/knufds/sounds/345810/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/345810__knufds__ringtone-kitchen-phone-take-2.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "kettle-boiling-and-click",
+      "kind": "Effect",
+      "displayName": "Kettle boiling and click",
+      "themes": [
+        "kettle"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "001 - Electric kettle boiling water by Soundeffects4You (CC0), via Freesound",
+      "page": "https://freesound.org/people/Soundeffects4You/sounds/217208/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/217208__soundeffects4you__001-electric-kettle-boiling-water.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "tea-pouring",
+      "kind": "Effect",
+      "displayName": "Tea pouring",
+      "themes": [
+        "teapot",
+        "cup of tea"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Pouring Tea into a cup in Morocco by florianreichelt (CC0), via Freesound",
+      "page": "https://freesound.org/people/florianreichelt/sounds/469701/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/469701__florianreichelt__pouring-tea-into-a-cup-in-morocco.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "fridge-hum",
+      "kind": "Effect",
+      "displayName": "Fridge hum",
+      "themes": [
+        "fridge"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Refridgerator electric machine engine noise by kentspublicdomain (CC0), via Freesound",
+      "page": "https://freesound.org/people/kentspublicdomain/sounds/324666/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/324666__kentspublicdomain__refridgerator-electric-machine-engine-noise.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "cooker-ticking-and-whoosh",
+      "kind": "Effect",
+      "displayName": "Cooker ticking and whoosh",
+      "themes": [
+        "cooker"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "gas stove burner light, burn, and switch off close by kyles (CC0), via Freesound",
+      "page": "https://freesound.org/people/kyles/sounds/450798/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/450798__kyles__gas-stove-burner-light-burn-and-switch-off-close.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "television-static",
+      "kind": "Effect",
+      "displayName": "Television static",
+      "themes": [
+        "television"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "TV Static by DiArchangeli (CC0), via Freesound",
+      "page": "https://freesound.org/people/DiArchangeli/sounds/116395/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/116395__diarchangeli__tv-static.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "typing-on-a-keyboard",
+      "kind": "Effect",
+      "displayName": "Typing on a keyboard",
+      "themes": [
+        "computer",
+        "desk"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Keyboard Typing by katfolker (CC0), via Freesound",
+      "page": "https://freesound.org/people/katfolker/sounds/426872/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/426872__katfolker__keyboard-typing.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "clock-ticking",
+      "kind": "Effect",
+      "displayName": "Clock ticking",
+      "themes": [
+        "alarm clock",
+        "schoolhouse"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Alarm clock ticking by straget (CC0), via Freesound",
+      "page": "https://freesound.org/people/straget/sounds/408741/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/408741__straget__alarm-clock-ticking.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "chair-scrape",
+      "kind": "Effect",
+      "displayName": "Chair scrape",
+      "themes": [
+        "desk chair",
+        "school desk"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "chair by moxobna (CC0), via Freesound",
+      "page": "https://freesound.org/people/moxobna/sounds/35033/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/35033__moxobna__chair.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "writing-with-chalk",
+      "kind": "Effect",
+      "displayName": "Writing with chalk",
+      "themes": [
+        "school desk",
+        "schoolhouse"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Chalk by LukeUPF (CC0), via Freesound",
+      "page": "https://freesound.org/people/LukeUPF/sounds/233049/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/233049__lukeupf__chalk.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "pencil-writing",
+      "kind": "Effect",
+      "displayName": "Pencil writing",
+      "themes": [
+        "desk",
+        "pile of books"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "writing on paper by waheegle (CC0), via Freesound",
+      "page": "https://freesound.org/people/waheegle/sounds/738631/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/738631__waheegle__writing-on-paper.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "zip",
+      "kind": "Effect",
+      "displayName": "Zip",
+      "themes": [
+        "backpack",
+        "tent"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Zipper Unzip 2 (Fast) by RutgerMuller (CC0), via Freesound",
+      "page": "https://freesound.org/people/RutgerMuller/sounds/51175/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/51175__rutgermuller__zipper-unzip-2-fast.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "umbrella-opening",
+      "kind": "Effect",
+      "displayName": "Umbrella opening",
+      "themes": [
+        "umbrella"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "umbrella clicks and clacks by nolhananas (CC0), via Freesound",
+      "page": "https://freesound.org/people/nolhananas/sounds/587851/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/587851__nolhananas__umbrella-clicks-and-clacks.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "watering-can-pouring",
+      "kind": "Effect",
+      "displayName": "Watering can pouring",
+      "themes": [
+        "watering can",
+        "planter box"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Watering the garden by derjuli (CC0), via Freesound",
+      "page": "https://freesound.org/people/derjuli/sounds/467227/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/467227__derjuli__watering-the-garden.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "bite-and-crunch",
+      "kind": "Effect",
+      "displayName": "Bite and crunch",
+      "themes": [
+        "apple",
+        "carrot",
+        "pizza"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "apple bite by sonicmariobrotha (CC0), via Freesound",
+      "page": "https://freesound.org/people/sonicmariobrotha/sounds/333825/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/333825__sonicmariobrotha__apple-bite.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "party-popper-and-blowers",
+      "kind": "Effect",
+      "displayName": "Party popper and blowers",
+      "themes": [
+        "birthday cake"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "spanish party noisemaker by beerre (CC0), via Freesound",
+      "page": "https://freesound.org/people/beerre/sounds/344965/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/344965__beerre__spanish-party-noisemaker.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "piano-notes-and-a-chord",
+      "kind": "Effect",
+      "displayName": "Piano notes and a chord",
+      "themes": [
+        "grand piano"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "B4 by TEDAgame (CC0), via Freesound",
+      "page": "https://freesound.org/people/TEDAgame/sounds/448536/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/448536__tedagame__b4.ogg"
+      },
+      "level": "even"
+    },
+    {
+      "name": "guitar-strum",
+      "kind": "Effect",
+      "displayName": "Guitar strum",
+      "themes": [
+        "guitar"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Acoustic Guitar Chords by eqavox (CC0), via Freesound",
+      "page": "https://freesound.org/people/eqavox/sounds/683953/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/683953__eqavox__acoustic-guitar-chords.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "ball-bouncing",
+      "kind": "Effect",
+      "displayName": "Ball bouncing",
+      "themes": [
+        "basketball",
+        "beach ball"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Basketball bounce by cribbler (CC0), via Freesound",
+      "page": "https://freesound.org/people/cribbler/sounds/396309/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/396309__cribbler__basketball-bounce.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "kite-flapping",
+      "kind": "Effect",
+      "displayName": "Kite flapping",
+      "themes": [
+        "kite"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Tent Fabric Flapping in Wind Ambient by bmacphail (CC0), via Freesound",
+      "page": "https://freesound.org/people/bmacphail/sounds/569537/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/569537__bmacphail__tent-fabric-flapping-in-wind-ambient.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "toy-squeak",
+      "kind": "Effect",
+      "displayName": "Toy squeak",
+      "themes": [
+        "teddy bear",
+        "rubber duck"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Rubber duck toy squeaking by panmaterac (CC0), via Freesound",
+      "page": "https://freesound.org/people/panmaterac/sounds/201285/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/201285__panmaterac__rubber-duck-toy-squeaking.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "crowd-cheering",
+      "kind": "Effect",
+      "displayName": "Crowd cheering",
+      "themes": [
+        "sport",
+        "party"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Crowd Cheer II by FoolBoyMedia (CC0), via Freesound",
+      "page": "https://freesound.org/people/FoolBoyMedia/sounds/397435/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/397435__foolboymedia__crowd-cheer-ii.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "bicycle-bell",
+      "kind": "Effect",
+      "displayName": "Bicycle bell",
+      "themes": [
+        "bicycle"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Bicycle ring bell by lechufly (CC0), via Freesound",
+      "page": "https://freesound.org/people/lechufly/sounds/405572/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/405572__lechufly__bicycle-ring-bell.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "car-engine-starting",
+      "kind": "Effect",
+      "displayName": "Car engine starting",
+      "themes": [
+        "car"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "ignition turn car start by greatsoundstube (CC0), via Freesound",
+      "page": "https://freesound.org/people/greatsoundstube/sounds/629313/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/629313__greatsoundstube__ignition-turn-car-start.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "bus-doors-and-engine",
+      "kind": "Effect",
+      "displayName": "Bus doors and engine",
+      "themes": [
+        "bus"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Bus doors open-close by Jedo (CC0), via Freesound",
+      "page": "https://freesound.org/people/Jedo/sounds/396811/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/396811__jedo__bus-doors-open-close.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "aeroplane-flying-over",
+      "kind": "Effect",
+      "displayName": "Aeroplane flying over",
+      "themes": [
+        "aeroplane"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Jet Plane 8 by clif_creates (CC0), via Freesound",
+      "page": "https://freesound.org/people/clif_creates/sounds/251966/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/251966__clif_creates__jet-plane-8.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "propeller-plane",
+      "kind": "Effect",
+      "displayName": "Propeller plane",
+      "themes": [
+        "bell x-1",
+        "aeroplane"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Propeller Plane by clif_creates (CC0), via Freesound",
+      "page": "https://freesound.org/people/clif_creates/sounds/251971/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/251971__clif_creates__propeller-plane.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "steam-train-chugging",
+      "kind": "Effect",
+      "displayName": "Steam train chugging",
+      "themes": [
+        "steam train"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "G47-07-Steam Train Starts Away by craigsmith (CC0), via Freesound",
+      "page": "https://freesound.org/people/craigsmith/sounds/438756/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/438756__craigsmith__g47-07-steam-train-starts-away.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "drone-hovering",
+      "kind": "Effect",
+      "displayName": "Drone hovering",
+      "themes": [
+        "ingenuity mars helicopter"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "UAS Drone Hover 01 by DCPoke (CC0), via Freesound",
+      "page": "https://freesound.org/people/DCPoke/sounds/387985/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/387985__dcpoke__uas-drone-hover-01.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "horse-and-cart",
+      "kind": "Effect",
+      "displayName": "Horse and cart",
+      "themes": [
+        "horse",
+        "long ago"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "horse with old cart by bruno.auzet (CC0), via Freesound",
+      "page": "https://freesound.org/people/bruno.auzet/sounds/538438/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/538438__brunoauzet__horse-with-old-cart.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "rocket-launch",
+      "kind": "Effect",
+      "displayName": "Rocket launch",
+      "themes": [
+        "saturn v",
+        "jupiter-c",
+        "space shuttle"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "shuttlelaunch by klangfabrik (CC0), via Freesound",
+      "page": "https://freesound.org/people/klangfabrik/sounds/220127/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/220127__klangfabrik__shuttlelaunch.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "radio-beeps",
+      "kind": "Effect",
+      "displayName": "Radio beeps",
+      "themes": [
+        "apollo 11 command module",
+        "apollo lunar module"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Quindar tones by hz37 (CC0), via Freesound",
+      "page": "https://freesound.org/people/hz37/sounds/792464/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/792464__hz37__quindar-tones.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "breathing-in-a-spacesuit",
+      "kind": "Effect",
+      "displayName": "Breathing in a spacesuit",
+      "themes": [
+        "spacesuit",
+        "space helmet"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Mask Breathing Sound by Kodack (CC0), via Freesound",
+      "page": "https://freesound.org/people/Kodack/sounds/256519/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/256519__kodack__mask-breathing-sound.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "sonic-boom",
+      "kind": "Effect",
+      "displayName": "Sonic boom",
+      "themes": [
+        "bell x-1",
+        "space shuttle"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "G08-18-Aircraft-Sonic Boom by craigsmith (CC0), via Freesound",
+      "page": "https://freesound.org/people/craigsmith/sounds/437881/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/437881__craigsmith__g08-18-aircraft-sonic-boom.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "morse-code-beep-tone",
+      "kind": "Effect",
+      "displayName": "Morse code - beep tone",
+      "themes": [
+        "morse telegraph key"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Morse by davidou (CC0), via Freesound",
+      "page": "https://freesound.org/people/davidou/sounds/88469/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/88469__davidou__morse.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "power-hammer",
+      "kind": "Effect",
+      "displayName": "Power hammer",
+      "themes": [
+        "steam hammer"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Power hammer - Billeter Klunz 50kg - Flat belt drive full cycle by ldezem (CC0), via Freesound",
+      "page": "https://freesound.org/people/ldezem/sounds/386375/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/386375__ldezem__power-hammer-billeter-klunz-50kg-flat-belt-drive-full-cycle.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "typewriter",
+      "kind": "Effect",
+      "displayName": "Typewriter",
+      "themes": [
+        "computer",
+        "history"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Typing on a typewriter with ding at end of each line by evsecrets (CC0), via Freesound",
+      "page": "https://freesound.org/people/evsecrets/sounds/334458/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/334458__evsecrets__typing-on-a-typewriter-with-ding-at-end-of-each-line.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "old-camera-shutter",
+      "kind": "Effect",
+      "displayName": "Old camera shutter",
+      "themes": [
+        "history",
+        "victorian"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Vintage Kodak Camera Shutter by ThunderQuads (CC0), via Freesound",
+      "page": "https://freesound.org/people/ThunderQuads/sounds/467185/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/467185__thunderquads__vintage-kodak-camera-shutter.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "digging-with-a-spade",
+      "kind": "Effect",
+      "displayName": "Digging with a spade",
+      "themes": [
+        "museum",
+        "archaeology",
+        "stone age"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Shovel_dirt by dr19 (CC0), via Freesound",
+      "page": "https://freesound.org/people/dr19/sounds/353907/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/353907__dr19__shovel_dirt.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "flint-knapping",
+      "kind": "Effect",
+      "displayName": "Flint knapping",
+      "themes": [
+        "stone age hand axe",
+        "polished stone axehead"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Flint Strike by Za-Games (CC0), via Freesound",
+      "page": "https://freesound.org/people/Za-Games/sounds/539973/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/539973__za-games__flint-strike.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "drawbridge-chain",
+      "kind": "Effect",
+      "displayName": "Drawbridge chain",
+      "themes": [
+        "castle"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Big Metal Chain by qubodup (CC0), via Freesound",
+      "page": "https://freesound.org/people/qubodup/sounds/199282/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/199282__qubodup__big-metal-chain.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "tower-bell",
+      "kind": "Effect",
+      "displayName": "Tower bell",
+      "themes": [
+        "tower",
+        "roman temple"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Church bell by Audeption (CC0), via Freesound",
+      "page": "https://freesound.org/people/Audeption/sounds/425172/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/425172__audeption__church-bell.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "viking-horn",
+      "kind": "Effect",
+      "displayName": "Viking horn",
+      "themes": [
+        "viking longship",
+        "viking longhouse"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Viking Horn in D by roemergruft (CC0), via Freesound",
+      "page": "https://freesound.org/people/roemergruft/sounds/704440/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/704440__roemergruft__viking-horn-in-d.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "sails-flapping",
+      "kind": "Effect",
+      "displayName": "Sails flapping",
+      "themes": [
+        "viking longship",
+        "boats"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "flag by GeorgeHopkins (CC0), via Freesound",
+      "page": "https://freesound.org/people/GeorgeHopkins/sounds/448975/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/448975__georgehopkins__flag.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "stone-grinding",
+      "kind": "Effect",
+      "displayName": "Stone grinding",
+      "themes": [
+        "stonehenge",
+        "standing stone",
+        "pyramids"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Heavy Stone Scraping, Being Dragged by CheatinSloth (CC0), via Freesound",
+      "page": "https://freesound.org/people/CheatinSloth/sounds/738784/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/738784__cheatinsloth__heavy-stone-scraping-being-dragged.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "sarcophagus-lid",
+      "kind": "Effect",
+      "displayName": "Sarcophagus lid",
+      "themes": [
+        "egyptian coffin",
+        "simpelveld sarcophagus"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Opening the sarcophagus by Breviceps (CC0), via Freesound",
+      "page": "https://freesound.org/people/Breviceps/sounds/457529/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/457529__breviceps__opening-the-sarcophagus.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "heavy-rain",
+      "kind": "Effect",
+      "displayName": "Heavy rain",
+      "themes": [
+        "cloudy",
+        "umbrella"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Rain Ambience by nick121087 (CC0), via Freesound",
+      "page": "https://freesound.org/people/nick121087/sounds/234317/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/234317__nick121087__rain-ambience.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "ice-cracking",
+      "kind": "Effect",
+      "displayName": "Ice cracking",
+      "themes": [
+        "ice",
+        "polar"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Ice 2 by JarredGibb (CC0), via Freesound",
+      "page": "https://freesound.org/people/JarredGibb/sounds/263913/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/263913__jarredgibb__ice-2.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "leaves-rustling",
+      "kind": "Effect",
+      "displayName": "Leaves rustling",
+      "themes": [
+        "bush",
+        "tree",
+        "fallen branch"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Rustling leaves by giddster (CC0), via Freesound",
+      "page": "https://freesound.org/people/giddster/sounds/437356/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/437356__giddster__rustling-leaves.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "grass-and-bushes-moving",
+      "kind": "Effect",
+      "displayName": "Grass and bushes moving",
+      "themes": [
+        "tuft of grass",
+        "bush"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Rustling grass by Wigglesworth (CC0), via Freesound",
+      "page": "https://freesound.org/people/Wigglesworth/sounds/767220/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/767220__wigglesworth__rustling-grass.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "twig-snap",
+      "kind": "Effect",
+      "displayName": "Twig snap",
+      "themes": [
+        "fallen branch",
+        "woodland"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "branch breaking forest twig snap crunch by kyles (CC0), via Freesound",
+      "page": "https://freesound.org/people/kyles/sounds/452570/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/452570__kyles__branch-breaking-forest-twig-snap-crunch.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "waterfall",
+      "kind": "Effect",
+      "displayName": "Waterfall",
+      "themes": [
+        "river",
+        "jungle"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Ambiance_Waterfall_Loop_03 by Nox_Sound (CC0), via Freesound",
+      "page": "https://freesound.org/people/Nox_Sound/sounds/511076/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/511076__nox_sound__ambiance_waterfall_loop_03.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "fountain-splashing",
+      "kind": "Effect",
+      "displayName": "Fountain splashing",
+      "themes": [
+        "fountain"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "fountain by ivolipa (CC0), via Freesound",
+      "page": "https://freesound.org/people/ivolipa/sounds/260677/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/260677__ivolipa__fountain.flac"
+      },
+      "level": "even"
+    },
+    {
+      "name": "bucket-in-a-well",
+      "kind": "Effect",
+      "displayName": "Bucket in a well",
+      "themes": [
+        "well"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Bucket drop into the well with water spilling Far by indirect (CC0), via Freesound",
+      "page": "https://freesound.org/people/indirect/sounds/448115/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
+        "path": "originals/freesound/448115__indirect__bucket-drop-into-the-well-with-water-spilling-far.flac"
+      },
+      "level": "even"
     }
   ]
 }

@@ -17,6 +17,10 @@
         "github": "storystage/backstage-assets",
         "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
         "path": "originals/imslp/hensel-notturno-breemer.mp3"
+      },
+      "trim": {
+        "start": 3.023,
+        "end": 263.053
       }
     },
     {
@@ -35,6 +39,10 @@
         "github": "storystage/backstage-assets",
         "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
         "path": "originals/imslp/bonis-phoebe-breemer.mp3"
+      },
+      "trim": {
+        "start": 3.141,
+        "end": 198.818
       }
     },
     {
@@ -53,6 +61,10 @@
         "github": "storystage/backstage-assets",
         "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
         "path": "originals/imslp/bonis-sevilliana-breemer.mp3"
+      },
+      "trim": {
+        "start": 2.975,
+        "end": 199.576
       }
     },
     {
@@ -70,6 +82,10 @@
         "github": "storystage/backstage-assets",
         "commit": "4a799e85e0eaa7e9f34b2918c5b01313e57af7a7",
         "path": "originals/imslp/bonis-prelude-breemer.mp3"
+      },
+      "trim": {
+        "start": 2.94,
+        "end": 93.884
       }
     },
     {

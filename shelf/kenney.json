@@ -1866,7 +1866,7 @@
     },
     {
       "name": "8-bit-jingles-1",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "8-bit jingles 1",
       "themes": [
         "games",
@@ -1884,7 +1884,7 @@
     },
     {
       "name": "8-bit-jingles-2",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "8-bit jingles 2",
       "themes": [
         "games",
@@ -1902,7 +1902,7 @@
     },
     {
       "name": "8-bit-jingles-3",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "8-bit jingles 3",
       "themes": [
         "games",
@@ -1920,7 +1920,7 @@
     },
     {
       "name": "hit-jingles-1",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Hit jingles 1",
       "themes": [
         "a big moment"
@@ -1937,7 +1937,7 @@
     },
     {
       "name": "hit-jingles-2",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Hit jingles 2",
       "themes": [
         "a big moment"
@@ -1954,7 +1954,7 @@
     },
     {
       "name": "hit-jingles-3",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Hit jingles 3",
       "themes": [
         "a big moment"
@@ -1971,7 +1971,7 @@
     },
     {
       "name": "pizzicato-jingles-1",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Pizzicato jingles 1",
       "themes": [
         "sneaking",
@@ -1989,7 +1989,7 @@
     },
     {
       "name": "pizzicato-jingles-2",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Pizzicato jingles 2",
       "themes": [
         "sneaking",
@@ -2007,7 +2007,7 @@
     },
     {
       "name": "pizzicato-jingles-3",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Pizzicato jingles 3",
       "themes": [
         "sneaking",
@@ -2025,7 +2025,7 @@
     },
     {
       "name": "pizzicato-jingles-4",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Pizzicato jingles 4",
       "themes": [
         "sneaking",
@@ -2043,7 +2043,7 @@
     },
     {
       "name": "sax-jingles-1",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Sax jingles 1",
       "themes": [
         "town",
@@ -2061,7 +2061,7 @@
     },
     {
       "name": "sax-jingles-2",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Sax jingles 2",
       "themes": [
         "town",
@@ -2079,7 +2079,7 @@
     },
     {
       "name": "sax-jingles-3",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Sax jingles 3",
       "themes": [
         "town",
@@ -2097,7 +2097,7 @@
     },
     {
       "name": "steel-drum-jingles-1",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Steel drum jingles 1",
       "themes": [
         "the beach",
@@ -2115,7 +2115,7 @@
     },
     {
       "name": "steel-drum-jingles-2",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Steel drum jingles 2",
       "themes": [
         "the beach",
@@ -2133,7 +2133,7 @@
     },
     {
       "name": "steel-drum-jingles-3",
-      "kind": "Music",
+      "kind": "Effect",
       "displayName": "Steel drum jingles 3",
       "themes": [
         "the beach",

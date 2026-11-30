@@ -65,6 +65,8 @@ jobs:
           git commit -m "Build Backstage from sources/ (tools: storystage2 ${TOOLS_REF})"
           git push origin "$branch"
           {
+            # The shelf report first: what the shelf kept, made, moved or took off is what a reviewer checks most.
+            if [ -f shelf-report.md ]; then cat shelf-report.md; echo; fi
             echo "Built by [this run]($RUN_URL) with the tools in storystage/storystage2 at \`$TOOLS_REF\`."
             echo
             echo "**Before merging:** look at each new item's sketches (\`sketches/<id>/\`) for respectful, age-appropriate representation (learners are 6 to 13), and at \`sketches/touch-up.md\`."
