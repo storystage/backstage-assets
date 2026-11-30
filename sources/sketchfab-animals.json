@@ -1135,6 +1135,113 @@
         "commit": "830f3cb0c2f8245b4b762e5a510a1ec5ea59847f",
         "path": "originals/sketchfab-animals/bee.glb"
       }
+    },
+    {
+      "id": "sketchfab/Flyer/european-dragon",
+      "displayName": "Dragon",
+      "class": "Flyer",
+      "section": "cast",
+      "themes": [
+        "storybook",
+        "fantasy",
+        "myths and legends"
+      ],
+      "description": "a large dark grey dragon with bat-like wings, horns, four clawed legs and a long tail",
+      "licence": "CC-BY-4.0",
+      "credit": "European Dragon by Regina Cachoa, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/european-dragon-82f393a2e6c048ad80c171ce3b3a7b87",
+      "height": 3,
+      "bones": {
+        "DEF-Spine_02": "pelvis",
+        "DEF-Spine.001_03": "spineBase",
+        "DEF-Spine.003_05": "spineMiddle",
+        "DEF-Spine.005_07": "spineUpper",
+        "DEF-neck_08": "neck",
+        "DEF-neck.002_010": "upperNeck",
+        "DEF-neck.004_012": "head",
+        "DEF-Bone_014": "jaw",
+        "DEF-eye.L_026": "leftEye",
+        "DEF-eye.R_037": "rightEye",
+        "DEF-Wing_Base.L_081": "leftWingShoulder",
+        "DEF-Wing_Fold_1.L_082": "leftWingElbow",
+        "DEF-Wing_Fold_2.L_083": "leftWingWrist",
+        "DEF-Wing_Fold_3.03.L_088": "leftWingTip",
+        "DEF-Wing_Base.R_097": "rightWingShoulder",
+        "DEF-Wing_Fold_1.R_098": "rightWingElbow",
+        "DEF-Wing_Fold_2.R_099": "rightWingWrist",
+        "DEF-Wing_Fold_3.03.R_0104": "rightWingTip",
+        "DEF-thigh.L_0112": "leftHip",
+        "DEF-shin.L_0114": "leftKnee",
+        "DEF-foot.L_0116": "leftAnkle",
+        "DEF-toe.L_0118": "leftFoot",
+        "DEF-thigh.R_0132": "rightHip",
+        "DEF-shin.R_0134": "rightKnee",
+        "DEF-foot.R_0136": "rightAnkle",
+        "DEF-toe.R_0138": "rightFoot",
+        "DEF-tail_0151": "tail",
+        "DEF-tail.005_0156": "tail2",
+        "DEF-tail.010_0161": "tail3"
+      },
+      "clips": {
+        "idle": "Idle Stand",
+        "walk": "Walk",
+        "run": "Run",
+        "fly": "Fly"
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "f3f13854aafa1fb457b80e7bc801c6e3ff8d9550",
+        "path": "originals/sketchfab-animals/european-dragon.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Flyer/toy-dragon",
+      "displayName": "Little dragon",
+      "class": "Flyer",
+      "section": "cast",
+      "themes": [
+        "storybook",
+        "fantasy",
+        "myths and legends"
+      ],
+      "description": "a small, friendly red dragon like a cuddly toy, with big eyes, yellow horns and little wings",
+      "licence": "CC-BY-4.0",
+      "credit": "Dragon Idle by kand8998, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/dragon-idle-ec2f9fd32e9148eaae2ae5110da3804f",
+      "height": 1,
+      "bones": {
+        "BaseRig:Pelvis_J_01": "pelvis",
+        "BaseRig:LowerBack_J_012": "spineBase",
+        "BaseRig:MiddleBack_j_013": "spineMiddle",
+        "BaseRig:UpperBack_j_014": "spineUpper",
+        "BaseRig:head_J_015": "head",
+        "BaseRig:Jaw_J_020": "jaw",
+        "BaseRig:Eye_J_L_017": "leftEye",
+        "BaseRig:EyeLid_J_L_016": "leftEyelid",
+        "BaseRig:Eye_J_R_019": "rightEye",
+        "BaseRig:EyeLid_J_R_018": "rightEyelid",
+        "Wing_01_J_L_030": "leftWingShoulder",
+        "Wing_01_J_L_031": "leftWingElbow",
+        "Wing_01_J_R_041": "rightWingShoulder",
+        "L_Wing_01_J_R_042": "rightWingElbow",
+        "BaseRig:Hip_J_L_RK_02": "leftHip",
+        "BaseRig:Knee_J_L_RK_03": "leftKnee",
+        "BaseRig:Ankle_J_L_RK_04": "leftAnkle",
+        "BaseRig:Hip_J_R_RK_05": "rightHip",
+        "BaseRig:Knee_J_R_RK_06": "rightKnee",
+        "BaseRig:Ankle_J_R_RK_07": "rightAnkle",
+        "Tail_01_J_08": "tail",
+        "Tail__2_J_09": "tail2",
+        "Tail_03_J_010": "tail3"
+      },
+      "clips": {
+        "idle": "Take 001"
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "f3f13854aafa1fb457b80e7bc801c6e3ff8d9550",
+        "path": "originals/sketchfab-animals/toy-dragon.glb"
+      }
     }
   ]
 }

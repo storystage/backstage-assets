@@ -6941,6 +6941,30 @@
       "animations": []
     }
   },
+  "poly-google/Prop/turnip": {
+    "source": "poly-google",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/f3f13854aafa1fb457b80e7bc801c6e3ff8d9550/originals/poly-google/turnip.glb",
+        "sha256": "42ef618bb061da6ec411e38be5091527e960193e30c41f6eb56bf15b5a84f1ba"
+      }
+    ],
+    "retrieved": "2026-11-29",
+    "vrm": null,
+    "triangles": 856,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 856,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "poly-google/Quadruped/aardvark": {
     "source": "poly-google",
     "fetched": [
@@ -9484,6 +9508,30 @@
     },
     "fitsBudget": true,
     "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "polypizza/Biped/gingerbread-man": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "generated:autorig/gingerbread-man.glb",
+        "sha256": "86bbdd36672f6965fabb6ccd6b33594478fc7878d4b898b9c4f008c5640ba845"
+      }
+    ],
+    "retrieved": "2026-11-29",
+    "vrm": null,
+    "triangles": 7024,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 7024,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -12501,7 +12549,7 @@
         "sha256": "7b667ea547f1ac3f6aab302a93cd961849e87023b5cc03157a8138a4905f976a"
       }
     ],
-    "retrieved": "2026-11-14",
+    "retrieved": "2026-11-29",
     "vrm": null,
     "triangles": 617,
     "textureMaxPx": 256,
@@ -12522,10 +12570,10 @@
     "fetched": [
       {
         "url": "generated:autorig/red-riding-hood.glb",
-        "sha256": "32a914d1265918b0c35209585b2f58e453804d384685ebc21ee691bad379e42a"
+        "sha256": "80ff724fba62512d164a7f0b79432c4af902fe02790ee32b2e42002bdda8d4ac"
       }
     ],
-    "retrieved": "2026-11-14",
+    "retrieved": "2026-11-29",
     "vrm": null,
     "triangles": 11596,
     "textureMaxPx": 0,
@@ -12615,6 +12663,30 @@
       "animations": []
     }
   },
+  "sketchfab/Flyer/european-dragon": {
+    "source": "sketchfab-animals",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/f3f13854aafa1fb457b80e7bc801c6e3ff8d9550/originals/sketchfab-animals/european-dragon.glb",
+        "sha256": "27571241712334db4f05d65623ad627024d57730554a74b7902029c9c95fd5f5"
+      }
+    ],
+    "retrieved": "2026-11-29",
+    "vrm": null,
+    "triangles": 19996,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 42338,
+      "textureMaxPx": 4096
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "sketchfab/Flyer/penguin": {
     "source": "sketchfab-animals",
     "fetched": [
@@ -12630,6 +12702,30 @@
     "fetchedSize": {
       "triangles": 3408,
       "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "sketchfab/Flyer/toy-dragon": {
+    "source": "sketchfab-animals",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/f3f13854aafa1fb457b80e7bc801c6e3ff8d9550/originals/sketchfab-animals/toy-dragon.glb",
+        "sha256": "01e9f0ec49cfe659e0660a1a7771ce4cc96dfbfdab2ea334b116c3a6ff8c772e"
+      }
+    ],
+    "retrieved": "2026-11-29",
+    "vrm": null,
+    "triangles": 6940,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 6940,
+      "textureMaxPx": 2048
     },
     "fitsBudget": true,
     "skeleton": "mapped",

@@ -1413,6 +1413,25 @@
         "commit": "8232fd4f795fe809e7c840f5a5e4673cb28f3805",
         "path": "originals/polypizza/crutches.glb"
       }
+    },
+    {
+      "id": "polypizza/Biped/gingerbread-man",
+      "displayName": "The Gingerbread Man",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "storybook",
+        "fairy tale",
+        "food"
+      ],
+      "description": "the Gingerbread Man, a smiling gingerbread biscuit with white icing, green buttons and a red bow tie",
+      "height": 0.4,
+      "licence": "CC0-1.0",
+      "credit": "Gingerbread by Polygonal Mind (CC0), via Poly Pizza; rigged for StoryStage",
+      "page": "https://poly.pizza/m/AoZ5bbpoqh",
+      "fetch": {
+        "generated": "autorig/gingerbread-man.glb"
+      }
     }
   ]
 }

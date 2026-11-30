@@ -701,7 +701,7 @@
     },
     {
       "id": "storybook/Biped/sherlock-holmes",
-      "displayName": "Sherlock Holmes",
+      "displayName": "The detective",
       "class": "Biped",
       "section": "cast",
       "themes": [
@@ -709,9 +709,9 @@
         "mystery",
         "Victorian"
       ],
-      "description": "Sherlock Holmes the detective, with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass",
+      "description": "a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass",
       "licence": "CC0-1.0",
-      "credit": "Sherlock Holmes, made from Mage by Kay Lousberg, KayKit (CC0)",
+      "credit": "The detective, made from Mage by Kay Lousberg, KayKit (CC0)",
       "page": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Mage.glb",
       "fetch": {
         "github": "KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
@@ -940,7 +940,7 @@
     },
     {
       "id": "storybook/Biped/doctor-watson",
-      "displayName": "Dr Watson",
+      "displayName": "The doctor",
       "class": "Biped",
       "section": "cast",
       "themes": [
@@ -948,9 +948,9 @@
         "mystery",
         "Victorian"
       ],
-      "description": "Dr Watson, Sherlock Holmes's friend, with a grey beard and moustache, in a black bowler hat and a green coat",
+      "description": "a doctor with a grey beard and moustache, in a black bowler hat and a green coat",
       "licence": "CC0-1.0",
-      "credit": "Dr Watson, made from Mage and Barbarian by Kay Lousberg, KayKit (CC0)",
+      "credit": "The doctor, made from Mage and Barbarian by Kay Lousberg, KayKit (CC0)",
       "page": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Mage.glb",
       "fetch": {
         "github": "KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",

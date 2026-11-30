@@ -80,3 +80,6 @@ The animals have no skeleton yet: they join the cast with no joints (they move a
 | `binoculars.glb` | Binoculars | Binoculars | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/6nj5FdUlsEW) | `https://static.poly.pizza/fffe317f-3c82-4447-a0a1-317c2972889f.glb` | `036ae3ed3486efeed1ee33387143a205a2af561f3e1edbfa8000c6e5c61dc561` |
 | `flag.glb` | Flag | Flag | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/0okBVouy3-T) | `https://static.poly.pizza/9ebdc5bf-733b-41f1-a521-17480e0e4fce.glb` | `738fcf33425641d2ca0efd9a51e16b5eee0d43a5ae5548e111c8b8d01c8f928e` |
 | `map.glb` | Map | Map | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/bU3B6P0ngfi) | `https://static.poly.pizza/c06cc95b-6a05-469c-aa4a-a44fdac2e9c0.glb` | `aca3349080f1bdff11aa6a7ea3c6c2854008b52ecb4624eefc882724986087d4` |
+| `turnip.glb` | Turnip | Turnip | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/5brWxvZdGsz) | `https://static.poly.pizza/c3283411-3bf3-43de-aa6c-250cf762f76b.glb` | `42ef618bb061da6ec411e38be5091527e960193e30c41f6eb56bf15b5a84f1ba` |
+
+**The turnip** was added on 29 November 2026 (the owner's pick of that day, from S4's sheet of Backstage gaps), for *The Enormous Turnip* in use case 1: a learner scales it up in the set-up.
