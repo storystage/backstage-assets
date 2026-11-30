@@ -5,7 +5,7 @@
       "id": "kaykit-forest/Prop/grass-2-a",
       "displayName": "Blade of grass",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "nature",
         "garden"
@@ -25,7 +25,7 @@
       "id": "kaykit-forest/Prop/grass-2-b",
       "displayName": "Two blades of grass",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "nature",
         "garden"
@@ -45,7 +45,7 @@
       "id": "kaykit-forest/Prop/grass-2-c",
       "displayName": "Tuft of grass",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "nature",
         "garden"
@@ -65,7 +65,7 @@
       "id": "kaykit-forest/Prop/grass-2-d",
       "displayName": "Spread tuft of grass",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "nature",
         "garden"
@@ -85,7 +85,7 @@
       "id": "kaykit-forest/Prop/rock-3-a",
       "displayName": "Grey rock A",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "nature"
       ],
@@ -104,7 +104,7 @@
       "id": "kaykit-forest/Prop/rock-3-b",
       "displayName": "Grey rock B",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "nature"
       ],
@@ -123,7 +123,7 @@
       "id": "kaykit-forest/Prop/rock-3-c",
       "displayName": "Grey rock C",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "nature"
       ],
@@ -142,7 +142,7 @@
       "id": "kaykit-forest/Prop/rock-3-d",
       "displayName": "Grey rock D",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "nature"
       ],
@@ -161,7 +161,7 @@
       "id": "kaykit-forest/Prop/rock-3-e",
       "displayName": "Grey rock E",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "nature"
       ],
@@ -180,7 +180,7 @@
       "id": "kaykit-forest/Prop/rock-3-f",
       "displayName": "Grey rock F",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "nature"
       ],
@@ -256,7 +256,7 @@
       "id": "kaykit-forest/Prop/rock-3-j",
       "displayName": "Grey rock J",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "nature"
       ],

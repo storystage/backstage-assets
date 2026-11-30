@@ -914,7 +914,7 @@
       "id": "poly-google/Prop/prickly-pear",
       "displayName": "Prickly pear",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "plants",
         "desert"
@@ -996,7 +996,7 @@
       "id": "poly-google/Prop/bush",
       "displayName": "Bush",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "plants",
         "garden",
@@ -1037,7 +1037,7 @@
       "id": "poly-google/Prop/rose-bush",
       "displayName": "Rose bush",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "plants",
         "garden",

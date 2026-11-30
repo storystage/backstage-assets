@@ -585,10 +585,10 @@
       }
     },
     {
-      "id": "polyhaven/Prop/rat",
+      "id": "polyhaven/Quadruped/rat",
       "displayName": "Rat",
-      "class": "Prop",
-      "section": "props",
+      "class": "Quadruped",
+      "section": "cast",
       "themes": [
         "animals",
         "town"
