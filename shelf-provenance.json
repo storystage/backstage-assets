@@ -107,6 +107,22 @@
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "commons/Music/libertad": {
+    "fetched": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Libertad_%28c._1925%29.ogg",
+      "sha256": "ffad4a9adab4f5f5bd360ae3c263c8f75bae3d3fe218fdacb76f7cf2bcb93c65"
+    },
+    "built": {
+      "sha256": "6b876371d9bbdfe85686ad38e19d0988ac3e102fbec0110f65d38f1fb3d425c0",
+      "bytes": 3610644,
+      "length": 180.48
+    },
+    "encoding": {
+      "bitrate": "160k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "commons/Music/trinidad-paseo": {
     "fetched": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lovey%27s_Trinidad_String_Band_-_Trinidad_%28Trinidad_paseo%29_-_1912.mp3",
@@ -143,6 +159,40 @@
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/aeroplane-flying-over": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/251966__clif_creates__jet-plane-8.flac",
+      "sha256": "37e8a6c9a4ae8e720ac09865efcc7440d496c37bbfa6676b8efff351798fb2e8"
+    },
+    "built": {
+      "sha256": "b2218c306a0dd458f425158fc8706a2d146c7cc2b8ade4d1a71f4f6b02b2e91f",
+      "bytes": 445961,
+      "length": 27.819
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/alarm-clock-ringing": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/132340__playpauseandrewind__old-alarm-clock-ticking-and-ringing.flac",
+      "sha256": "db2ed7004e15ba81683b1aa9e679dcbc350de9d83f796870ac2fe0fe30f0cb69"
+    },
+    "built": {
+      "sha256": "a528ac3e3563283f6966b7fd8c078e044dea909346cb58ce6778760864676e74",
+      "bytes": 264985,
+      "length": 16.486
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/applause": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/462362__breviceps__small-applause.flac",
@@ -154,6 +204,91 @@
       "length": 4.486
     },
     "level": "even",
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/ball-bouncing": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/396309__cribbler__basketball-bounce.flac",
+      "sha256": "83c8f7c5486048cc0ea5a542c1f043519fe89c29d700d2cc4ce38ea2b7d3764e"
+    },
+    "built": {
+      "sha256": "f14dacd7abb963b91a7fbe16ff7aa5159b5bc0d7904ecc9552f34999d2404963",
+      "bytes": 90696,
+      "length": 5.6
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/bat-squeaks": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/437967__craigsmith__g12-35-bats-chirping.flac",
+      "sha256": "e5e4493d0ea5e25baf52493bc9901b29739c18d2d476708fe1609d1a11c6222b"
+    },
+    "built": {
+      "sha256": "7816232feb97e8efa4886c51f707357cf87238923a5de07f11353f251beefa5f",
+      "bytes": 324335,
+      "length": 20.2
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/bear-growl": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/519599__nivatius__grizzly-bear-growl-eating.mp3",
+      "sha256": "0ec94dd0c9442b9eb1890e6b004bdabf542273cf9375c04c3cd422f0cb887050"
+    },
+    "built": {
+      "sha256": "c863cdf9da119bbc59068ec58cb9d9b7089a3001b527da5b86fa6fcf45c31a28",
+      "bytes": 866010,
+      "length": 54.048
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/bee-buzz": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/117145__cognito-perceptu__buzzing-bee-2-flyby.flac",
+      "sha256": "5de74546f6803d6b5025a89331b0d5712f4bd1e8c1adace6b7dfdf72e42c9556"
+    },
+    "built": {
+      "sha256": "454d510973e6718a1382133605cfe3bf2336d27ee5127bc10da2f60c26424be4",
+      "bytes": 57677,
+      "length": 3.538
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/bicycle-bell": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/405572__lechufly__bicycle-ring-bell.flac",
+      "sha256": "01ae622cbdd34898f51a5ec8ccbf806c188af23dacceb5274b441d24577752c7"
+    },
+    "built": {
+      "sha256": "b6e44495e2bf497216a93166348d1e720c70907f60edf89e98d7bbb7131fdc2b",
+      "bytes": 360697,
+      "length": 22.471
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
   "freesound/Effect/birdsong": {
@@ -169,6 +304,176 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/bite-and-crunch": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/333825__sonicmariobrotha__apple-bite.flac",
+      "sha256": "ba8e094a149e3086f8d7d2b44b637889073a3775b1e65d3129eec5fec90a1eda"
+    },
+    "built": {
+      "sha256": "75a38143bb5f54640be5b6f6794193418c1ffc0295c7578717baf08df28fa222",
+      "bytes": 480652,
+      "length": 29.974
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/breathing-in-a-spacesuit": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/256519__kodack__mask-breathing-sound.flac",
+      "sha256": "384adda09c22c5a2fc6196617c85c0db2afb5286db73628878e6a7ec77246c52"
+    },
+    "built": {
+      "sha256": "aca2cbc7c887c9048d580587b336107d77bb24e4402eaf1a60dc95d2c86d5c9d",
+      "bytes": 254118,
+      "length": 15.812
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/bubbles": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/395556__kinoton__single-water-bubbles.flac",
+      "sha256": "e087cd353b0cbd7ebe349e635e7e20828a8a37a4182ef6fe55f52fbc1dc9add9"
+    },
+    "built": {
+      "sha256": "b810f250a0af49f7e4b50f7eac13e00ad1e5d034526d482e5368603c712538d1",
+      "bytes": 333530,
+      "length": 20.788
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/bucket-in-a-well": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/448115__indirect__bucket-drop-into-the-well-with-water-spilling-far.flac",
+      "sha256": "2f20d9d6607f6052c4c076481341a8bb5c86f9373df9e0f8175535d7e2958a9b"
+    },
+    "built": {
+      "sha256": "d3e68e707cd6de618e0537967b8cb7ecb29a7857ec9877dc1f67777e7748397d",
+      "bytes": 727666,
+      "length": 45.412
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/budgie-chirp": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/240100__squashy555__budgie-chirping.flac",
+      "sha256": "c799302d912504ba450441d672c3d8ff7cd556335e54becb85d85d37327ccf60"
+    },
+    "built": {
+      "sha256": "f987ef629fd6590dab4a82c676415ffdabe0c8b90521a54fe8373d2b63a4e676",
+      "bytes": 648671,
+      "length": 40.476
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/buffalo-snort": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/519594__nivatius__bison-bellowing-yellowstone-national-park.mp3",
+      "sha256": "238a3857b5088e05b2437d97f6edf38329e9fd8ae4596941032c587f80c47334"
+    },
+    "built": {
+      "sha256": "ed50b0bfb80024ee993bea392edd40885956caa9666e3faa593b59d561809b0f",
+      "bytes": 486921,
+      "length": 30.38
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/bus-doors-and-engine": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/396811__jedo__bus-doors-open-close.flac",
+      "sha256": "ac85ad96a47785590d49ae575329e9a2869a0ce12560030f555afafa4b30b74d"
+    },
+    "built": {
+      "sha256": "90e10dd5df609893f5ffb1be30508e64c18cf7273504f8a6947a8be09e88550f",
+      "bytes": 1856991,
+      "length": 116
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/busy-town-street": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/135095__mzui__street-city-traffic-busy-london.flac",
+      "sha256": "6edccf2a8fd69a0d9c977fb36e82f53b7486d9384510cac575a82dd2486b4569"
+    },
+    "built": {
+      "sha256": "6d0df84c0463daf797f819924ba1bf53782e01ad735d7b6b06c72e74c07eaea2",
+      "bytes": 1311137,
+      "length": 81.887
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/camel-grunt": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/685761__jlseagull__camel.mp3",
+      "sha256": "664919e16aeffb07dab929747c9c03ce58cea8718ebed9bdcc9e196b58592151"
+    },
+    "built": {
+      "sha256": "a5d6fa3a65b2a32d9326e51997066202c1e5ff53570f960215c29347400efc6d",
+      "bytes": 353174,
+      "length": 22.021
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/car-engine-starting": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/629313__greatsoundstube__ignition-turn-car-start.flac",
+      "sha256": "f34f6a9fd13259ea41def82a5b5106370b0a8544d0a9758e317fe5350a8d2a6f"
+    },
+    "built": {
+      "sha256": "4ed11cd27f909406df5f5eb15d92a6b084f5e62dccbee1b597456ba98cb900e7",
+      "bytes": 194768,
+      "length": 12.102
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/car-horn": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/434878__mickthemicguy__car-honking.flac",
@@ -182,6 +487,23 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/cat-hiss": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/146960__zabuhailo__cathisses.flac",
+      "sha256": "fb474affeb0237d4bb2716e1b531a5ebf1137b63496eccb5799e7c4773bf2cc6"
+    },
+    "built": {
+      "sha256": "79aeff983ee0f4bf6fe1b743914dff8b77ddf5e579a8528a96c631d67aa720a1",
+      "bytes": 38033,
+      "length": 2.312
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/cat-miaowing": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/262312__steffcaffrey__cat-meow1.flac",
@@ -193,6 +515,142 @@
       "length": 0.617
     },
     "level": "even",
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/cat-purr": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/260881__trautwein__cat-purr.flac",
+      "sha256": "8d888da3859acac2f46022ac4c992a583e12ae3290827f0b9805fca0f4fdfd46"
+    },
+    "built": {
+      "sha256": "de81edca9ee2922d54b5a711fb5855468f47f86ee9b500b10d413b99a4b118e9",
+      "bytes": 962559,
+      "length": 60.103
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/cave-drips": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/177958__sclolex__water-dripping-in-cave.flac",
+      "sha256": "f7ee0aca3a25e20bbf107973e181cf65eb6934d9fe5d93b1b73315eccbf4f346"
+    },
+    "built": {
+      "sha256": "3316638b04538d764dedb3d83aca74e6bd13ad443502dc5959160ec832402ef8",
+      "bytes": 1438196,
+      "length": 89.82
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/chair-scrape": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/35033__moxobna__chair.flac",
+      "sha256": "00e6bd4a77dc169b3560bb6d7319ae507476bdd479e613a4001123ea9bfd8ae1"
+    },
+    "built": {
+      "sha256": "1319819e39449e1d4123137b2852558a91aab71191258f4fffee13c58ca535af",
+      "bytes": 855979,
+      "length": 53.425
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/cicadas": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/434675__fraska2__cicadas.flac",
+      "sha256": "1ab33cae96fb64ae885e9abf5c6a91da2cb97164ed3a0d5882e5925a767cd071"
+    },
+    "built": {
+      "sha256": "22cefcaa34d680ac81fc4f94a7d019622ca68ff323792f4776b3e9fb84890fc9",
+      "bytes": 676257,
+      "length": 42.192
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/classroom-murmur": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/258094__joedeshon__classroom_ambiance.flac",
+      "sha256": "2eb4825987e567d4c617cc660470c0cf4404000991e0f8d6ac4e65d655e47e38"
+    },
+    "built": {
+      "sha256": "0018bbde1ffb11d79ab461f94132070bbe9dc0697927888f34c02c0f40889876",
+      "bytes": 1189928,
+      "length": 74.304
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/clock-ticking": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/408741__straget__alarm-clock-ticking.flac",
+      "sha256": "f48ae957e948544a2c14a95c2b321926364e6d2bebac8ef970c9dfa2dbfe735d"
+    },
+    "built": {
+      "sha256": "5f9dcbcf43d35074be1a3c5c9ac2cb57b727367f237783d3c4e881850848593f",
+      "bytes": 161331,
+      "length": 10.009
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/cooker-ticking-and-whoosh": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/450798__kyles__gas-stove-burner-light-burn-and-switch-off-close.flac",
+      "sha256": "167bd8d439749a795d728db918aa205d25213175aee26ba2b2bf1a25a0ddd727"
+    },
+    "built": {
+      "sha256": "3d903d5bd8fbd46209b036f84121193baf05be63db3ff5fe924235dd786e608a",
+      "bytes": 1215424,
+      "length": 75.909
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/countryside": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/466073__samuelgremaud__birds-in-countryside-2.flac",
+      "sha256": "58503a1aca241e68199ac64d53c13d30a218a759902c5e425831de1d399f978c"
+    },
+    "built": {
+      "sha256": "815fc7ce726c97cef1a47c1df1661d2b0086411d141a7f153a4d77a8052daa60",
+      "bytes": 720978,
+      "length": 45
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
   "freesound/Effect/cow-mooing": {
@@ -221,6 +679,91 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/crow-caw": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/75162__nigelcoop__crow.flac",
+      "sha256": "e205ff3364294427aaecbd789965e20af8f45b7c8204c5b46d09e834a95a3cc7"
+    },
+    "built": {
+      "sha256": "e9ce18cd56398116af601ca91a5e97de977c975f266cf88912601aba06243d0b",
+      "bytes": 66454,
+      "length": 4.081
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/crowd-cheering": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/397435__foolboymedia__crowd-cheer-ii.flac",
+      "sha256": "2c51e93df68e2fe71f4008dd487e5089a70bace527b98a40da611617ffcac61d"
+    },
+    "built": {
+      "sha256": "7199599dfea55ac88b0210ff5f848ebabb5bffc2115bee463add02be9766bddf",
+      "bytes": 327679,
+      "length": 20.405
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/cuckoo": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/377213__jaromarsalek__cuckoo.flac",
+      "sha256": "d8dac78bf325474c36aa99c7cd27d859199ac5356801a8f7043e2ba62dedf1ef"
+    },
+    "built": {
+      "sha256": "0de286f935d51c3ad459fd82773e01ec2f611e4f77b9a6f07e125d3f40f8137e",
+      "bytes": 172198,
+      "length": 10.709
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/desert-wind": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/142335__felixblume__wind-is-blowing-and-howling-in-the-salt-desert-of-atacama-chili.flac",
+      "sha256": "60c20c3c7b234961ced3917a8fd95f088874146efd3761a1bfb9c1695ae81d18"
+    },
+    "built": {
+      "sha256": "43b2584923b0b40a9e4210dade62a67105ed5a1bfee2095e14eecdd1ab694bf1",
+      "bytes": 1934314,
+      "length": 120.84
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/digging-with-a-spade": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/353907__dr19__shovel_dirt.flac",
+      "sha256": "2ca7bb7f843726eab034d1e1cb0ac9030c83fcded4a23717bb9c8cb1b837805e"
+    },
+    "built": {
+      "sha256": "320adffe16dcb3f51d1d49b516693cadeae60d6f98f69cc32c5a3c122dda01c8",
+      "bytes": 145866,
+      "length": 9.053
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/dog-barking": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/413544__tec_studio__dog-bark.flac",
@@ -232,6 +775,40 @@
       "length": 1.154
     },
     "level": "even",
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/dog-growl": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/446928__sofial1224__32-perro-grunido-consolidated-02.flac",
+      "sha256": "344b6a4b78abf0b0697da871811d1e3183c050efbd1a0ebd653a2c0c2a52cd3b"
+    },
+    "built": {
+      "sha256": "5baa8db53c617b7dd0a91db1cedc965f9fe9e36812e2ea7f9c31d6e0b5bb409a",
+      "bytes": 21732,
+      "length": 1.3
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/dolphin-clicks": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/161691__felixblume__dolphin-screaming-underwater-in-caribbean-sea-mexico.flac",
+      "sha256": "598a95e4a40eceed3a4d651f6ae6f7345811f06d3db5fd339f4320ba2ad1134c"
+    },
+    "built": {
+      "sha256": "f5d40b62d88ce3f57a082ce6e2bc344c460eadf914c8ccf77d5f3c2dedb247f3",
+      "bytes": 704260,
+      "length": 43.96
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
   "freesound/Effect/doorbell": {
@@ -247,6 +824,40 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/drawbridge-chain": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/199282__qubodup__big-metal-chain.flac",
+      "sha256": "4a80c715c60ddfab456c67b75f860351a10a8aa5a77270a60babc9fed5f7b0e5"
+    },
+    "built": {
+      "sha256": "a92771da1c7dd24124a1bee886e3c8ae519e4264993d5a0b055ff5d04fc13c5f",
+      "bytes": 855143,
+      "length": 53.389
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/drone-hovering": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/387985__dcpoke__uas-drone-hover-01.flac",
+      "sha256": "c36777e2077637c04d625f6756fec55c6ad904c8850d29a6de5be9101430a289"
+    },
+    "built": {
+      "sha256": "336c2202667513c33b10d62401b9b8feead3d186d5244e88ea54fc8288130cb4",
+      "bytes": 777403,
+      "length": 48.533
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/duck-quacking": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/365133__gibarroule__duck-quack.flac",
@@ -258,6 +869,40 @@
       "length": 6.417
     },
     "level": "even",
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/elephant-trumpet": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/437949__craigsmith__g12-17-elephant-trumpeting.flac",
+      "sha256": "34f48a76d74e6036be4baf166e2230860f60d336d4cf55a147b899708658b6a0"
+    },
+    "built": {
+      "sha256": "25172761ce16e691c2f71cdb8e78f39ac485d5da67dfb7397c6800b33a9888e3",
+      "bytes": 359443,
+      "length": 22.403
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/farmyard": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/683258__saha213131__farm.mp3",
+      "sha256": "44e81a5ee7b6588d575779ebf37bede5f4455cac353c88b81c87722b4e42fd9a"
+    },
+    "built": {
+      "sha256": "cdaab749bf91fc612beea0fed679739fae20ba3ed6393016b368fe356d566c40",
+      "bytes": 653687,
+      "length": 40.795
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
   "freesound/Effect/fire": {
@@ -273,6 +918,244 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/flint-knapping": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/539973__za-games__flint-strike.flac",
+      "sha256": "4780a5593f209406bd37dda00052cd776a5783d62bfd5df9f1b8ee2f47a0a3f4"
+    },
+    "built": {
+      "sha256": "e90a99eda8f89f98df146f63af566a52a321aecccc7c0cf6883fcb54c0752aa4",
+      "bytes": 10866,
+      "length": 0.614
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/fly-buzz": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/352057__kinoton__single-house-fly.flac",
+      "sha256": "b82b876a02ecbc8359a0e07f137ab60b72b4f8f28d814cdcb6c5c410c6fea17d"
+    },
+    "built": {
+      "sha256": "c0e14e70cb485ac8e9d2965c2a287318210f547f6562510e8f4c862d5da18ef3",
+      "bytes": 494444,
+      "length": 30.849
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/foghorn": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/35675__bansemer__nantucket-fog-horn.mp3",
+      "sha256": "9e309ebbbcc50d536a04ef9fb9cfb258ce16a27c2d385782e04924352c5fc994"
+    },
+    "built": {
+      "sha256": "119f88fb627735e4f7157144d5c7c2b82f37093ccf82b0f54fc352e4291f6b29",
+      "bytes": 9365628,
+      "length": 585.3
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/fountain-splashing": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/260677__ivolipa__fountain.flac",
+      "sha256": "7a8db31c5e21876c0ce17129111aee22850c7c5d8f81503cbcddc182d3274ffa"
+    },
+    "built": {
+      "sha256": "55d0a902e4e79beae76fb1f27e346e0ee46ef03da97764661d34af08706bb6e1",
+      "bytes": 647417,
+      "length": 40.398
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/fox-scream": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/431302__simon-spiers__fox-cry.flac",
+      "sha256": "3c30e2d678584a0e7cc68bd34b6aa9280e265384595473ebff19c8c681856e1e"
+    },
+    "built": {
+      "sha256": "d571c89fc420f5805e72e080dab360d34ac8281275afeb13e390089a32304f41",
+      "bytes": 736861,
+      "length": 45.995
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/fridge-hum": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/324666__kentspublicdomain__refridgerator-electric-machine-engine-noise.flac",
+      "sha256": "fa30189dbe7c3a0bba4a824eafa8c08dd9ab8d4c76fd6e429985aaf46c7a9685"
+    },
+    "built": {
+      "sha256": "b820b985acad83b70ba356bd3bd9992ac64bee6c5b7fdc190736f60102626ea3",
+      "bytes": 217755,
+      "length": 13.548
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/frog-croak": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/188195__splicesound__green-frog-croaking.flac",
+      "sha256": "0b2e877a5e581b1dcd6898bdc4c303de4a0b15d4096557f925f088e30648a332"
+    },
+    "built": {
+      "sha256": "0e8fe31821f8124ac94d0f5df618e336262991851c036d106bd39461842a467b",
+      "bytes": 482741,
+      "length": 30.119
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/goat-bleat": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/188182__erokia__goat-sound-2.flac",
+      "sha256": "c95ab46ddbd2e5eca341a8f44d4dfade0f8857d16f13bb9cccac95b26118411b"
+    },
+    "built": {
+      "sha256": "00b4ef25c96beb53127b5a7d199f59ac3948272e489adcca4b023df8f09e27c3",
+      "bytes": 16299,
+      "length": 0.942
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/grass-and-bushes-moving": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/767220__wigglesworth__rustling-grass.flac",
+      "sha256": "8668338e4d4b434da06fdd50c826e0854b412281ee9001e6e0f8032f9acfdfba"
+    },
+    "built": {
+      "sha256": "ec9d91a3c1d78895ba3df413052fa0b898bcdf63e5b7d41c16320801b03f49ed",
+      "bytes": 340217,
+      "length": 21.192
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/guitar-strum": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/683953__eqavox__acoustic-guitar-chords.flac",
+      "sha256": "39e609c2fa6c44e2b4ed6f33aa9e1be093341c9bc344ec03d8ada756e9262b62"
+    },
+    "built": {
+      "sha256": "6e671c2fba7006765d93d38b026b0c00524a0d4ccddb2524e76f2035cb0c5208",
+      "bytes": 445125,
+      "length": 27.746
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/heavy-rain": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/234317__nick121087__rain-ambience.flac",
+      "sha256": "38c6bbbbcfa2cdf7096d4b2a23d04dbcfe34f9d363571fce438ace50cae6e614"
+    },
+    "built": {
+      "sha256": "0ace439656477ad5b62566e73f458588cc57d580e49e7623439eba2b873fa27e",
+      "bytes": 672913,
+      "length": 42
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/horse-and-cart": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/538438__brunoauzet__horse-with-old-cart.flac",
+      "sha256": "2c98847290258ece57eb7dea7b4fa481b9cbc436c9635c1f219c992b4cf6ce52"
+    },
+    "built": {
+      "sha256": "245b58e952ec5af78c94720dff98f5a2559a20cda3d0cd12a9418699c3ed3591",
+      "bytes": 534986,
+      "length": 33.36
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/horse-hooves-trotting": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/139325__oscar-de-avila__trotting-horse-in-rural-road.mp3",
+      "sha256": "91e8d22e9c35ff55d5a2710f1f5f7894d6fc827ec48b6566359a76e191e2854f"
+    },
+    "built": {
+      "sha256": "13a7d1ccc39c612c7fb3b9644c71734a7d67e2b8dcdc7e0e9f148a208d563012",
+      "bytes": 1498800,
+      "length": 93.616
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/horse-snort": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/479792__craigsmith__r23-49-horse-breathing.flac",
+      "sha256": "a70eb43756bcf3fdb98f7ba25939b41c8273a978e217e850323561f829fef7cb"
+    },
+    "built": {
+      "sha256": "2d4d1f4c3ea30c8155e9f7dbf2f1ee3bd3b062ebed054f7afac1c9bdfa3f0b2c",
+      "bytes": 514088,
+      "length": 32.058
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/horse-whinnying": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/347036__kubuzz__horses-whinny.flac",
@@ -284,6 +1167,91 @@
       "length": 10.72
     },
     "level": "even",
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/ice-cracking": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/263913__jarredgibb__ice-2.flac",
+      "sha256": "5695f46f4535dddf9bb94cb3cfd1fdc130f7107aa9f7bcb912cc38f964500fc3"
+    },
+    "built": {
+      "sha256": "6290f35f7746e670f6997c441a3ac8f94108919237b2cb357bfbcfb691620da8",
+      "bytes": 33853,
+      "length": 2.044
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/jungle": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/724054__paulprit__jungle-sounds-background-ambience-1.flac",
+      "sha256": "a5380256b3af701ea4f0d270203441ade79c56629ff2a0d63cd2c873c2cab480"
+    },
+    "built": {
+      "sha256": "fa62c3eb8dceda95720ea57b440fdb249a87cf28c6fcd6ec249a116ce7c5ae24",
+      "bytes": 651179,
+      "length": 40.641
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/kangaroo-hop": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/511318__onehugeeye__landing-on-grass.flac",
+      "sha256": "8553cd34dd587467374933da780ec1573a8aa7eb62f3304506909fbbb1b5ae63"
+    },
+    "built": {
+      "sha256": "b1c5c45ff9fadcf5e0bc58dd5c8c92fa9402fbcf3d774f992d48c21b96014bfa",
+      "bytes": 20061,
+      "length": 1.196
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/kettle-boiling-and-click": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/217208__soundeffects4you__001-electric-kettle-boiling-water.flac",
+      "sha256": "f7b5b6b3af0d1ac32de3f38a35fbfca13c33546669c8838402f4a5fed24a3231"
+    },
+    "built": {
+      "sha256": "d594569f51332382991020c1eebb6833758caa237078180d5fced4eb67deb3af",
+      "bytes": 3339492,
+      "length": 208.655
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/kite-flapping": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/569537__bmacphail__tent-fabric-flapping-in-wind-ambient.flac",
+      "sha256": "85f0d1264ff751874b7c0fd007bb9786deca98b0ca53a43dcfeb378067597c70"
+    },
+    "built": {
+      "sha256": "36c56b2e1aeaac25e15edab6651fd18583dda0f651999e01fc04762ea7f2b479",
+      "bytes": 941243,
+      "length": 58.768
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
   "freesound/Effect/laughter": {
@@ -299,6 +1267,23 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/leaves-rustling": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/437356__giddster__rustling-leaves.flac",
+      "sha256": "8b022160791fcfecf9b80e47716fb24bddc6bb0e727e1f7ca5541de784bc919b"
+    },
+    "built": {
+      "sha256": "18f7a230396920e9346404ab98aae5e7df9dbf0f32cf81ff947122eab0c48778",
+      "bytes": 128312,
+      "length": 7.962
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/lion-roaring": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/69572__bidone__lion-roaring.mp3",
@@ -310,6 +1295,176 @@
       "length": 36.101
     },
     "level": "even",
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/mars-wind": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/697217__dhallcomposer__looping-gentle-wind-ambience-on-an-open-desert-plain.flac",
+      "sha256": "3ab8aec37cffce2ecb68c1a1f2210c18efc424a11eb9c1b6cc1979942507ad05"
+    },
+    "built": {
+      "sha256": "2d771b340e705d15fb9288445532fcfd6c0e8a0f38d400875b842f503128b763",
+      "bytes": 659120,
+      "length": 41.143
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/monkey-calls": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/67361__bidone__affen-schreit.mp3",
+      "sha256": "2c3a50737dd5a16a2cad01e3edb42df8bea6d8b1afa021ec1d8b3a81bb9df41e"
+    },
+    "built": {
+      "sha256": "394aa8f466e259acf4296f8abba5d2e90e4d78a3bfe2b7b5e7fe3046089c4985",
+      "bytes": 54333,
+      "length": 3.344
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/morse-code-beep-tone": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/88469__davidou__morse.flac",
+      "sha256": "98bf42c66da150f449246f67cb0a7c476c7a189f89ccf93f3c08722d67ab137e"
+    },
+    "built": {
+      "sha256": "f941db6a0a9c15fe098cc6845bdf5ccf37cf9057e92bc7402765bb6c2c1c5447",
+      "bytes": 41377,
+      "length": 2.514
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/mosquito-whine": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/662970__ianfsa__mosquito-1-edit.flac",
+      "sha256": "d3e3b937460d19a4bb978b26e7d96f3b891ad00ab1860a30f880d07d56ac60d3"
+    },
+    "built": {
+      "sha256": "80ed6a27028978f7ebbc68820731f5af2b0f37bfd8ede9dc3d3754e98202050c",
+      "bytes": 239071,
+      "length": 14.886
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/mouse-squeak": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/557703__adamamazing__mice-sqeak.flac",
+      "sha256": "e2ca195acd3beb2574e4fe289fed8de541aad5fb3f4d00755e6f908747adb8b9"
+    },
+    "built": {
+      "sha256": "a61f978706bd9f5b19dad770eba5b01ec9ca0e2318536e14f857f13ac4a60379",
+      "bytes": 216083,
+      "length": 13.444
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/museum-hush": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/569166__gravity_proof__museum-ambience.m4a",
+      "sha256": "ed8e0f28f41e03e42868b85136fce96e82949b1932eb01cb5e8bd03fb3a3d763"
+    },
+    "built": {
+      "sha256": "b05c53a7e0281415411419c15db6d2c04a19407f8ed834a90448c1689478a4a8",
+      "bytes": 3348270,
+      "length": 209.215
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/night-woods": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/719558__fribergmusic2024__forest-at-night-ambience.flac",
+      "sha256": "33576467524abfab3b210b63e2b058f92d96d95a1b8783e31d17322aa06ff3fa"
+    },
+    "built": {
+      "sha256": "0e7cf6293ff11f0ecf188cbb95a3aac9705e6fc6bd33828100313889f493b24a",
+      "bytes": 489429,
+      "length": 30.534
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/oars-rowing": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/588307__fenodyrie__rowing-boat-from-inside.flac",
+      "sha256": "eebfcdc62b9a9dc4ddbf7f7b5db93aa6ca4627fea483f45f6c9fd5e9cb42c78e"
+    },
+    "built": {
+      "sha256": "856b4ebdf1299b0bd644d2ba657184be717874101f9758d58db9aaa7a7d923cd",
+      "bytes": 901537,
+      "length": 56.277
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/old-camera-shutter": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/467185__thunderquads__vintage-kodak-camera-shutter.flac",
+      "sha256": "8d1aec4d29f4328de226282e169950a76314a661bf9c930b66e32fe59d32fe71"
+    },
+    "built": {
+      "sha256": "8e326a06cf2916a705868218ea814d4d57f8871a17730e20929def1fc0241917",
+      "bytes": 115355,
+      "length": 7.142
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/old-telephone-ringing": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/345810__knufds__ringtone-kitchen-phone-take-2.flac",
+      "sha256": "0585d1e32e5fb6a12f18a760bf8c10332d0c8cfca54111cc5abb4ef390049552"
+    },
+    "built": {
+      "sha256": "2622a9ef6ba4493fdafe1f5313f4b3fab5b87bdbd6f31e71d51be55d61ee6e9d",
+      "bytes": 192678,
+      "length": 11.986
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
   "freesound/Effect/owl-hooting": {
@@ -325,6 +1480,227 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/park": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/798750__youmightlikethis__ambpark-ext_atmosphere-ambience-of-birds-cars-rustling-leafs-and-coversations-at-a-park-up-in-a-tree_ymlt_none_00863951.flac",
+      "sha256": "1484ff58fcacfd65adc9147df0d79230f191db73227ffcc4f101d79bb35075b5"
+    },
+    "built": {
+      "sha256": "e1cd0873955a8c0ef687b169ad1b3c6858dc8b41ce9e182a994c887d2f8be890",
+      "bytes": 691303,
+      "length": 43.136
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/parrot-squawk": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/879960__thekingofgeeks360__parrots-blue-and-gold-macaw-squawk.flac",
+      "sha256": "bb7175b7b0664dc67b4bd81caa423fd2b8f6c9127de38af899cfb2bb4a483c1f"
+    },
+    "built": {
+      "sha256": "930c015f8a6f32e5e8a533d5d47d68b14b7e28ba98c1c3422c740d5a0e4ae572",
+      "bytes": 10866,
+      "length": 0.627
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/party-popper-and-blowers": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/344965__beerre__spanish-party-noisemaker.flac",
+      "sha256": "5e48dffcfcfcd11c86fff089c2ecb1ef248c228a843352b7fe8d5a0438d2bf36"
+    },
+    "built": {
+      "sha256": "bf33cdcd809afaaaef2c5741ef433398dd839e91a9bda2f8bf148a2ebdfcbfe3",
+      "bytes": 454320,
+      "length": 28.321
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/pencil-writing": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/738631__waheegle__writing-on-paper.flac",
+      "sha256": "c44ace8ccf0fbd799291452d3be262113dd0c5c1fd68c0306c466f6a89b768aa"
+    },
+    "built": {
+      "sha256": "b0cc64cea0c8f8c765aae3c783c3d8cb66376260d6c67bdbd5b29bc09a8ac1c4",
+      "bytes": 81083,
+      "length": 5
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/penguin-colony": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/150865__albarbosa__penguin-colony-at-danco-island-at-antarctica-peninsula.flac",
+      "sha256": "27b6c82efe4ef3b1746ea6265fa635bd8dc460279c14ae3a34d7ca453e808019"
+    },
+    "built": {
+      "sha256": "f827f1431ebc84c686cdcd85f8f38abf5356151e323cd8ce21389c29b991c43f",
+      "bytes": 3075342,
+      "length": 192.153
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/piano-notes-and-a-chord": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/448536__tedagame__b4.ogg",
+      "sha256": "9dd01009f19f9280b0442ace42b75b6787b806f30a8c31a8c5bc4e198ae23e33"
+    },
+    "built": {
+      "sha256": "5e956edb6eec5d8b40bf55dd14c6aedfea62b2a5875053503d65886e92ecb3e9",
+      "bytes": 99891,
+      "length": 6.184
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/pig-grunt": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/233159__jarredgibb__pig-snort-8-96khz.flac",
+      "sha256": "0833cfcd8b4fb464468bb8ed1690424341915609bda8c9f98f44f86b80452f1b"
+    },
+    "built": {
+      "sha256": "b647e1bc144bd0fab6158cd408bd047222c3acc73cd88dc2474816568cc55ea7",
+      "bytes": 33017,
+      "length": 1.995
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/pigeon-or-dove-coo": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/271038__fairhavencollection__cooing-doves.flac",
+      "sha256": "cad3d0a67e4adb315d2ce2759a799c2f174938bf3a7c2f592c8b69e431608b8f"
+    },
+    "built": {
+      "sha256": "bac4244315280ce0c87b8aab6eff60de7003e96915a02b09dab2ac7dfb6d3fe7",
+      "bytes": 273344,
+      "length": 17.012
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/playground": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/162318__mxsmanic__playground-noises-in-luxembourg-gardens.flac",
+      "sha256": "ab9c175c5ea8229ee825db565129203b87fae40a4e89f1860f7ce0cfd5770b38"
+    },
+    "built": {
+      "sha256": "1d82712b8ef2f47f7ade2be5bd0c0b6e711f3068615e8ab9697e28c15c05eb0c",
+      "bytes": 1920939,
+      "length": 120
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/power-hammer": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/386375__ldezem__power-hammer-billeter-klunz-50kg-flat-belt-drive-full-cycle.flac",
+      "sha256": "e3f05be5b4a4df52b55a0ed095022dc678b1d624f83b47476f3a460e52d25218"
+    },
+    "built": {
+      "sha256": "11cb9df8900d99cdf03f2502588f8fb037a9b8bd2b56e773ceb30ab4cd00c52e",
+      "bytes": 282121,
+      "length": 17.561
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/propeller-plane": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/251971__clif_creates__propeller-plane.flac",
+      "sha256": "3b7311fe3f96d73359337d445277f61edcedb2a932d467806cd80b07e0bc1d58"
+    },
+    "built": {
+      "sha256": "a7668a09fbea097bc45dd8e7a76089a9f3100409251dfdb1cdfb69dbe9f9fd59",
+      "bytes": 488175,
+      "length": 30.447
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/puppy-whimper": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/495656__aunrea__dog-whimper-1.flac",
+      "sha256": "b9863257dc7fe9171e792d3346f100920a33d7152c93675704919ff60c4cfcd7"
+    },
+    "built": {
+      "sha256": "3caa1beda2e74b7e24630add7fcce65b245f388ca75bbf75754b9318df42f3eb",
+      "bytes": 164674,
+      "length": 10.231
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/radio-beeps": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/792464__hz37__quindar-tones.flac",
+      "sha256": "1e1054753712b693315e0d1ffb8cc57203e05916023298bd4139abd276895d2d"
+    },
+    "built": {
+      "sha256": "b6fe7ebce5355a0cf324f15b0793d8b2d91599d397fd9431858847a3af0b2692",
+      "bytes": 47646,
+      "length": 2.924
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/rain": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/723703__orb1t__rain-sound-loop-no-thunder.flac",
@@ -338,6 +1714,23 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/rocket-launch": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/220127__klangfabrik__shuttlelaunch.flac",
+      "sha256": "333e8d4407483e4dcb3ee91de1c4662bf089a470345960bec5492ab1230dfca1"
+    },
+    "built": {
+      "sha256": "1a2c17f6296f3379969fda00e6aae1012340b5531228b827d21acb7346e242f6",
+      "bytes": 2119888,
+      "length": 132.423
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/rooster-crowing": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/435506__benjaminnelan__rooster-crow-3.flac",
@@ -349,6 +1742,57 @@
       "length": 2.157
     },
     "level": "even",
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/sails-flapping": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/448975__georgehopkins__flag.flac",
+      "sha256": "feb01475430e0098f967a1a161d3004c383722afacb26653618990268db5ef03"
+    },
+    "built": {
+      "sha256": "d171a5236a963b22a61f1e1967c75ae366390faa52a49dfc38c64a816b047a63",
+      "bytes": 369474,
+      "length": 23.034
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/sarcophagus-lid": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/457529__breviceps__opening-the-sarcophagus.flac",
+      "sha256": "245014bdaabdd8aa7b819b995c5b7e86677e66cc590507f78e74f229180405bc"
+    },
+    "built": {
+      "sha256": "afdceb910a30ac892d2a4bcb2d8549d1bf69820a530ca33c298fc30243d0430c",
+      "bytes": 113683,
+      "length": 7.029
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/savanna": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/351609__dsebeste__prairiesummer_ambience.flac",
+      "sha256": "6cc456c2ae231c444dfeee9cf2a4c8d74c410401b90766542ca6cd7ff71fcb92"
+    },
+    "built": {
+      "sha256": "d9c1f8945582751ea5e52d2d3e4003bcff3b729c22c8238b41a930f8e7254334",
+      "bytes": 934137,
+      "length": 58.317
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
   "freesound/Effect/school-bell": {
@@ -377,6 +1821,40 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/seagull-cries": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/784947__nomentero__seagull-cry-close.flac",
+      "sha256": "0edffb6341522593429c677b89e44176bc6c38d4bd4bb9d375b6145052bf1203"
+    },
+    "built": {
+      "sha256": "aa8c17a7897b068889bcfd207eb767bf01d8570bfe7d87fdbbdf25b43f088fee",
+      "bytes": 314722,
+      "length": 19.616
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/seal-and-sea-lion-bark": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/450751__florianreichelt__sound-of-a-seal.flac",
+      "sha256": "683fb0e9dc8b9540143ad14fe2edc25a4efe5e56e04970d26ce74d68642f9eca"
+    },
+    "built": {
+      "sha256": "f477b38fc052aa4e591dc3df74a2174b51557b0a34ca07c2add606c011d1b9b8",
+      "bytes": 37197,
+      "length": 2.25
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/sheep-bleating": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/172712__gitanki__sheep.flac",
@@ -388,6 +1866,142 @@
       "length": 3.317
     },
     "level": "even",
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/ship-bell": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/353233__sojan__ship-bell-single-ring.flac",
+      "sha256": "afffe37d7e6ebdf1a497954e73a447e9d98655fb48c694af5cb3ab5811942404"
+    },
+    "built": {
+      "sha256": "78a9dfb229ee7005069812254e98a97caf69c6ac3518b4bf1781395ac03a60f3",
+      "bytes": 70634,
+      "length": 4.345
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/snake-hiss": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/437957__craigsmith__g12-25-rattlesnake-hiss.flac",
+      "sha256": "702d81c8be9b8ab7e505eba06801ac20a628159d971645c04c3b802cb09cc2d2"
+    },
+    "built": {
+      "sha256": "df7cd15b20121d969e0a3c989e04637e4a662bbcf1c82fe088bf0be8ae55d618",
+      "bytes": 799137,
+      "length": 49.893
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/snowy-wind": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/557380__tonmeister88__amb_wind_howling_empty-church-close-to-window_48khz.flac",
+      "sha256": "9a443d9854ec68f990658e2197d2c8c781d294c0c6b5e04fd4ee28bbf7033aec"
+    },
+    "built": {
+      "sha256": "ccc880d29d515c8016007934ef1a8addd1ba5bdc19357a20aaeaca780d56f362",
+      "bytes": 1734529,
+      "length": 108.337
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/soft-rustle": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/853612__oldome__vegetation-grass-moss-foliage-handling-rustling-bushes-light_footsteps.flac",
+      "sha256": "32a654bc15c79340736c418a4c30154f855567fee6ce9f9e63771ec0966cf070"
+    },
+    "built": {
+      "sha256": "7a442473afc3b26a60f64e41f3da3461d48ab0617b85d70fcfb2bc07e433d94f",
+      "bytes": 561318,
+      "length": 35.027
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/sonic-boom": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/437881__craigsmith__g08-18-aircraft-sonic-boom.flac",
+      "sha256": "014b73d8b7e6c570b111f76eac9c0d1d30754243a0006f7fdb1e1bc09eaad4a5"
+    },
+    "built": {
+      "sha256": "9e6c799cb9c2d98e34c9d4a91a595a51a8d320751cb419028a056dd6fcf288c0",
+      "bytes": 108668,
+      "length": 6.715
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/splash": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/444017__lurpsis__splash-1.flac",
+      "sha256": "9b7680b3936e70d7287ef92e6f2d982f50a2dffb18564334b39b6adc4850c531"
+    },
+    "built": {
+      "sha256": "b5dbb6f8236ebdc5598205944c44274248e35edaf4e29f8d5aa0d44112f11756",
+      "bytes": 32181,
+      "length": 1.944
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/squirrel-chatter": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/622061__ravenwolfprods__barking-squirrel-in-the-city.flac",
+      "sha256": "20cfe402ed1013841f5adcf2843b63b11b2f42258ecc2ec691a9ed064240dfca"
+    },
+    "built": {
+      "sha256": "b47c7e1b5077eb3b2d256b4d00d5f1e700879dcf61926c4faffc453dd1abc38c",
+      "bytes": 1978617,
+      "length": 123.609
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/steam-train-chugging": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/438756__craigsmith__g47-07-steam-train-starts-away.flac",
+      "sha256": "bad5d72b33af343df90e379a5d47a409bfe7c0417f72dc7b67842385e02159be"
+    },
+    "built": {
+      "sha256": "29598ffa08537bc9aaf27385683553f939b7384dc1dbeeacc0768fe3f0853093",
+      "bytes": 960887,
+      "length": 60
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
   "freesound/Effect/steam-whistle": {
@@ -403,6 +2017,23 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/stone-grinding": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/738784__cheatinsloth__heavy-stone-scraping-being-dragged.flac",
+      "sha256": "31d52c7480b9710ed148f20e26476dd2e3a276333368811d5063ddce3556bc94"
+    },
+    "built": {
+      "sha256": "15fe1d5a8dd6d2d949adbe6f39758a8230a9eb50c39d1ea519cbb69d502008c7",
+      "bytes": 445961,
+      "length": 27.795
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/stream": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/231536__vkproduktion__creek-06-loop.flac",
@@ -414,6 +2045,40 @@
       "length": 35.991
     },
     "level": "even",
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/tea-pouring": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/469701__florianreichelt__pouring-tea-into-a-cup-in-morocco.flac",
+      "sha256": "a9ce7f94b0a0c3218b4c47be4ad08795091a9cf69e90b707a27a87a560f90485"
+    },
+    "built": {
+      "sha256": "f96fe3159b949d74cca5bf60ab141c443db485389308e5c17f873557a66f9266",
+      "bytes": 234056,
+      "length": 14.563
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/television-static": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/116395__diarchangeli__tv-static.flac",
+      "sha256": "95af06de74b542fee892fb9eff8afe96cf093e6812e260628480feba0e0e52fd"
+    },
+    "built": {
+      "sha256": "928c071c856d709267eb7207b16e9154b947a56dab9127658674bb9b995078dd",
+      "bytes": 963812,
+      "length": 60.186
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
   "freesound/Effect/thunder": {
@@ -429,6 +2094,244 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/tiger-growl": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/263115__lauramellis__tiger-roar.flac",
+      "sha256": "2cb64f5ea3a62ca072d81f8b2ab64850818cf39b2320fcf2c6c6f4c2ee0cea13"
+    },
+    "built": {
+      "sha256": "fbbaa8cb3a3e8831cbbfe6e4adefa7856f7fce7921e231ef03cd298fb4765405",
+      "bytes": 182647,
+      "length": 11.355
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/toad-and-pond": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/135561__felixblume__toads-and-frogs-are-singing-at-night-in-the-pond-in-the-center-of-the-small-village-of-diafarabe-on-the-niger-river.flac",
+      "sha256": "c8707bb3e31798a6714c95465d3eca34f8478aedf56f815cf3fab9607d9e4139"
+    },
+    "built": {
+      "sha256": "3681f6d3d78621f08330a1d7469a052870ab325c6c3ab4cc81ee9ba019825da3",
+      "bytes": 967574,
+      "length": 60.416
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/tower-bell": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/425172__audeption__church-bell.flac",
+      "sha256": "111f4e79e2301981928044bc2b5fa3864f89030689a21c588c879e73aee65818"
+    },
+    "built": {
+      "sha256": "231e87d452c82425b26e8c0c986c19f54c00facbcdf2cbd4496e96701809758e",
+      "bytes": 507401,
+      "length": 31.64
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/toy-squeak": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/201285__panmaterac__rubber-duck-toy-squeaking.flac",
+      "sha256": "55541a3b2780ee0301ac971f125e7bede6ea1566a7d67886b17f6b785e587151"
+    },
+    "built": {
+      "sha256": "46c3881e6f9e5aad990e8c2715a903b09efddd651ec7cf4f8489070de8a61a11",
+      "bytes": 122043,
+      "length": 7.57
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/twig-snap": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/452570__kyles__branch-breaking-forest-twig-snap-crunch.flac",
+      "sha256": "e6a727b2dd4824b0ab4eaa9d2c95cf279529b53a33e58e224a4d72073f3fec2b"
+    },
+    "built": {
+      "sha256": "a4c09659a701de13dd70f5cff811eb2c784d90a83169d08cd90c08dd825a8ef6",
+      "bytes": 9612,
+      "length": 0.525
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/typewriter": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/334458__evsecrets__typing-on-a-typewriter-with-ding-at-end-of-each-line.flac",
+      "sha256": "39d08a10211f63eb5b7ec626e78a7263116de266784a0b082f17938ef6a43518"
+    },
+    "built": {
+      "sha256": "a30c57b589193cabcf7c0b483e9287d542992f1d4d44d752973ab39d05fab359",
+      "bytes": 1389295,
+      "length": 86.754
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/typing-on-a-keyboard": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/426872__katfolker__keyboard-typing.flac",
+      "sha256": "0cbe9ccefd3457e0ea4766f51c8f0331abdf19addbd1837df593fdc9a4e4a064"
+    },
+    "built": {
+      "sha256": "aa9a5d3bb848b0d213a0fb01ab6ae38a96f873d07c5e12eb2be4fedd9fc53deb",
+      "bytes": 2855078,
+      "length": 178.383
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/umbrella-opening": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/587851__nolhananas__umbrella-clicks-and-clacks.flac",
+      "sha256": "368b29b40d6471e2e3a61ad1067efa5b56f0c212779bfae27c219cf5841031fe"
+    },
+    "built": {
+      "sha256": "2b6a6b72a0ab08b22757d79bd87c89bff249b24a1f5c8b66ae2192503e663851",
+      "bytes": 826722,
+      "length": 51.595
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/underwater": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/482167__tim_verberne__underwater-ambience.flac",
+      "sha256": "96b7f61561fe1e8fcdb48f9fd874decdb8ef17f9bca88c7c9a61b8068691e188"
+    },
+    "built": {
+      "sha256": "643dce4a2c948865f34a72051eda96ba2bec2d83c731bde78b747da1d23050b1",
+      "bytes": 1920939,
+      "length": 120
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/viking-horn": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/704440__roemergruft__viking-horn-in-d.flac",
+      "sha256": "69d6edb408c5c6c2f37aa89f2e5c75e22e3b74725f07a150f91d0e1771c1dcc4"
+    },
+    "built": {
+      "sha256": "91d8ba43877e79038167db1e6837e79a738769324f8c0eb099aeb4780d1479ea",
+      "bytes": 201873,
+      "length": 12.545
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/waterfall": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/511076__nox_sound__ambiance_waterfall_loop_03.flac",
+      "sha256": "48b54b4d1a3942934087fd916bca0209a98a58ce19aa0f85887562fde56515cc"
+    },
+    "built": {
+      "sha256": "1207f6666c8b84b7c52e5fe557bc7abd7e6bd2fbbc5c4de44071f8d9c77afcd3",
+      "bytes": 407509,
+      "length": 25.399
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/watering-can-pouring": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/467227__derjuli__watering-the-garden.flac",
+      "sha256": "8ff909dcc9ce8eeae3ab65ff70114772c0403ae4dc12bf600dfb3d08347aa5b6"
+    },
+    "built": {
+      "sha256": "5d206a74621471d80f33f1e97b3f52a4326ccc42d49134742c5d93c4a7e01d19",
+      "bytes": 471457,
+      "length": 29.414
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/whale-song": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/82325__kevoy__diving-with-whales.flac",
+      "sha256": "996847f34ff3f420c6f3b9e8a623f580452457a465ffc561407f6460e0dbed98"
+    },
+    "built": {
+      "sha256": "7596a20510b34df890d4fcbeddd8f41e18111a3208c24dd2810b2d8190b2c839",
+      "bytes": 962559,
+      "length": 60.098
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/wild-canada-geese": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/423346__kinoton__canada-geese-honks.flac",
+      "sha256": "a7d868fc8166f90fc6f11620a7a8f4b73ad521133175031bbc8b8f202974cecf"
+    },
+    "built": {
+      "sha256": "0ec386756d876bd7d59664f07f07f0e79a1a9c8a28927fac1b0b938ace4af8d8",
+      "bytes": 656612,
+      "length": 40.983
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/wind": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/117610__swiftoid__wind_howl2_mono.flac",
@@ -442,6 +2345,23 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/wings-flapping": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/263483__lwdickens__crow-wings-flutter.flac",
+      "sha256": "95d4846eafafa08afe139c6c289b7456b198c64d7cb8938eae8c5c08b5f9df60"
+    },
+    "built": {
+      "sha256": "595c3bff7c6e1161375c11d3f23ec1aa07e89fcad5dfa92ecd88541bafac87f6",
+      "bytes": 185154,
+      "length": 11.52
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/wolf-howling": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/freesound/398430__naturestemper__wolf-howl.mp3",
@@ -453,6 +2373,91 @@
       "length": 8.057
     },
     "level": "even",
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/woodland-by-day": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/723913__magnesus__forest-birds-ambient-seamless-loop.flac",
+      "sha256": "608455515be4f58ae6668ab83ef2bc8a8071e369dd7dbbe3ac2ec875a3f551ff"
+    },
+    "built": {
+      "sha256": "9e0aa83ca61add6ea9db068601012d924044c18c01ae1e65ae3a049f0c7a2353",
+      "bytes": 433840,
+      "length": 27.052
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/woodpecker": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/752526__tatanoff__woodpecker.flac",
+      "sha256": "fd837a3adbb7f2770386ca4d92ee74f855b86d76d128d1a52175d3eff0b6c087"
+    },
+    "built": {
+      "sha256": "cf9c18869efd6e6e4b75736e78b3e398f0421d3795f005766b146e6fcbc024fc",
+      "bytes": 261641,
+      "length": 16.293
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/writing-with-chalk": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/233049__lukeupf__chalk.flac",
+      "sha256": "a221ef4f31cced39c7caf4b5e1df924ceeabbce8dd017ec694bc5a201e3abf52"
+    },
+    "built": {
+      "sha256": "2a7f8b52a0673122b52b0a6e077f677924d38b8e5b2193a7b5baeeae0654aad9",
+      "bytes": 45974,
+      "length": 2.815
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/zebra-bark": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/850661__thekingofgeeks360__zebras-grants-zebra-braying.flac",
+      "sha256": "910448bc90411f15e4760e3d0c55e8157fab903a8a9b3548ed9a42dae08f5d36"
+    },
+    "built": {
+      "sha256": "b6ba49d855ebdc4f89691c753447b64a622e526ce9cd14320f104c8597dadb52",
+      "bytes": 55169,
+      "length": 3.38
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/zip": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/51175__rutgermuller__zipper-unzip-2-fast.flac",
+      "sha256": "a93996e2b29f389e8737fc042525cfbcbfd3046e9055dc5fcbae1e872c4ded42"
+    },
+    "built": {
+      "sha256": "5e05c219bf29eef0f6f6a51b195c70431f21128ce67a19a29594276c18e40156",
+      "bytes": 10866,
+      "length": 0.623
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
   "imslp/Music/automne-chaminade": {
@@ -497,9 +2502,17 @@
       "sha256": "53dca448949e370351ac3183cb1b7f874ef21533c8483b0ada11d19410373c8c"
     },
     "built": {
-      "sha256": "904f29070de856ff78903b06910df1f7b8cad6c0b7b81234ef9517e0cd26fc40",
-      "bytes": 5262106,
-      "length": 263.053
+      "sha256": "1fe9ed4ffb4c5eb9cb0ca1dbcbaa4c797d45199f4caa76bbb75e9962ac8fa491",
+      "bytes": 5202024,
+      "length": 260.03
+    },
+    "trim": {
+      "start": 3.023,
+      "end": 263.053
+    },
+    "encoding": {
+      "bitrate": "160k",
+      "sampleRate": 44100
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
@@ -509,9 +2522,17 @@
       "sha256": "4a4344a38db7e436119964f5b955552450371980d4f158b6bfcae18962eddc1c"
     },
     "built": {
-      "sha256": "73d7fde8319abfe9a8ae7519aef40adf89140b9826fa9265bf415cc12de56a6f",
-      "bytes": 3977404,
-      "length": 198.818
+      "sha256": "5aa9fdaa43bc38c2fb98c204f8e143ed2ee0490a600fe96e0507ba36aed41303",
+      "bytes": 3914710,
+      "length": 195.677
+    },
+    "trim": {
+      "start": 3.141,
+      "end": 198.818
+    },
+    "encoding": {
+      "bitrate": "160k",
+      "sampleRate": 44100
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
@@ -521,9 +2542,17 @@
       "sha256": "8fe41a64f42cc86bea431e7e2e3166827041fea72f77b3f59824503d8e2701f3"
     },
     "built": {
-      "sha256": "78816a344a507157f8f8f920f4ea6f01a7f84d700454eef64705baf04da17ee3",
-      "bytes": 1878726,
-      "length": 93.884
+      "sha256": "d9571fc675272acc387580929ad917a56e317fffb9e982c7265e6f0e0481f3fd",
+      "bytes": 1820212,
+      "length": 90.944
+    },
+    "trim": {
+      "start": 2.94,
+      "end": 93.884
+    },
+    "encoding": {
+      "bitrate": "160k",
+      "sampleRate": 44100
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
@@ -533,9 +2562,65 @@
       "sha256": "0009d443ca57090cf308e697e92492577488d542494dbbd525c2a9ee871fb22c"
     },
     "built": {
-      "sha256": "ce5774f68cb654ec4d7470eae3ca75e4e921dac0dfaea4ef32543d0b19a05721",
-      "bytes": 3992555,
-      "length": 199.576
+      "sha256": "3170f7deea77a035fd00021e37ee6cebeed4452a1a9730312e2021f83db9142d",
+      "bytes": 3933518,
+      "length": 196.6
+    },
+    "trim": {
+      "start": 2.975,
+      "end": 199.576
+    },
+    "encoding": {
+      "bitrate": "160k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/8-bit-jingles-1": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/8-Bit%20jingles/jingles_NES00.ogg",
+      "sha256": "1010c9b566d6c090ff03a4aaaf7439e26eb4cc4f20373800d0b7e6a9057b795d"
+    },
+    "built": {
+      "sha256": "bee5570684463147fbc5c1810d919be23a7a9c559e34eb4f24f55f1716ab31c3",
+      "bytes": 29256,
+      "length": 1.758
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/8-bit-jingles-2": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/8-Bit%20jingles/jingles_NES01.ogg",
+      "sha256": "dac403c193e8b6277375c25182ba75bb6868e0e453f0ac2de368d079016e0476"
+    },
+    "built": {
+      "sha256": "f9fc92a236cb6b07ec99150adee6b3af67279b8f6a6f5e2da2a586771f7a81b6",
+      "bytes": 7522,
+      "length": 0.408
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/8-bit-jingles-3": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/8-Bit%20jingles/jingles_NES02.ogg",
+      "sha256": "2c0b9dcc14bdae6d66ecb40d0351e61b4b2fc570e7b13821974e2057f07c93e7"
+    },
+    "built": {
+      "sha256": "68fc9d467f64a4ab08478b915830b94d829ae769a55a56dddafdbffe753c013b",
+      "bytes": 7104,
+      "length": 0.391
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
@@ -1571,6 +3656,54 @@
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "kenney/Effect/hit-jingles-1": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Hit%20jingles/jingles_HIT00.ogg",
+      "sha256": "e23d8c9e971a4e34484bc834a3ec1d560811ec6f5edd5efa2c61e583c18c504a"
+    },
+    "built": {
+      "sha256": "62cdc92466509e28da7633dc506c09ffc146da358c7935db657c3cc2ae085758",
+      "bytes": 5432,
+      "length": 0.284
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/hit-jingles-2": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Hit%20jingles/jingles_HIT01.ogg",
+      "sha256": "ddca9df332d7cdab525bbbe62ca26e9d61aa64bfa626d9516d5c53eb91c45322"
+    },
+    "built": {
+      "sha256": "e095820d2dc6cc5aa5e86f18083fcb16b490fe3ab03463553b5196452adfe310",
+      "bytes": 9194,
+      "length": 0.506
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/hit-jingles-3": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Hit%20jingles/jingles_HIT02.ogg",
+      "sha256": "1ebd52ba108c0e749d2814c54e44bba6c39d111fa30d025fddfac70538e0e241"
+    },
+    "built": {
+      "sha256": "f22897302c6ad4742ffed64cab506ed2bd8cc45b2145227a0a5fe7afb36439d6",
+      "bytes": 9612,
+      "length": 0.524
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "kenney/Effect/metal-clang-1": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/impact-sounds/Audio/impactMetal_heavy_000.ogg",
@@ -1631,6 +3764,70 @@
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "kenney/Effect/pizzicato-jingles-1": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Pizzicato%20jingles/jingles_PIZZI00.ogg",
+      "sha256": "b442ade3308a2bbda4b8c572c86f9f1071c7bdbcfb1e6f915d35c605b61bd475"
+    },
+    "built": {
+      "sha256": "23d6efbce17a1e0c8b59cb42f67e6048dc2bf884575e2cc37d0fd5f05430a178",
+      "bytes": 8776,
+      "length": 0.494
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/pizzicato-jingles-2": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Pizzicato%20jingles/jingles_PIZZI01.ogg",
+      "sha256": "3f8f2534a297d19386c233a7ee4fa8737cc40870dd206010263760e1983dde46"
+    },
+    "built": {
+      "sha256": "5e59a1225b92d7b2a31fa6a63c5261ebea6a0176ad8a81b90b1e645a35e4b3c7",
+      "bytes": 17135,
+      "length": 1.002
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/pizzicato-jingles-3": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Pizzicato%20jingles/jingles_PIZZI02.ogg",
+      "sha256": "4967dc3cd31257716f455ef50f8980378726ce086954c7a5563c0c57ee129e3e"
+    },
+    "built": {
+      "sha256": "66ccdff241caf9cd75a2df1f215e09f70731a3f3b2ad0d27cc6141cc5433a9ab",
+      "bytes": 16299,
+      "length": 0.956
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/pizzicato-jingles-4": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Pizzicato%20jingles/jingles_PIZZI03.ogg",
+      "sha256": "88da900ec74a79fb845f2dcf2068383998833a9ee1b87a23f074924781af5700"
+    },
+    "built": {
+      "sha256": "eed45cee85c6807e31adc6c43cb29c0f7b897545ee1bee2eee4657b6bd4aa46c",
+      "bytes": 19225,
+      "length": 1.147
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "kenney/Effect/plank-knock": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/impact-sounds/Audio/impactPlank_medium_000.ogg",
@@ -1667,6 +3864,54 @@
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "kenney/Effect/sax-jingles-1": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Sax%20jingles/jingles_SAX00.ogg",
+      "sha256": "f87605d2a3c717e6a26e584f57d24eac44e47f5a01470dad18809e5d6c9eb618"
+    },
+    "built": {
+      "sha256": "1e052b6bf5bc15934eb7bb17f2b7945fcc9c1c797bb110efdcdc37bddb56a8a3",
+      "bytes": 7104,
+      "length": 0.391
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/sax-jingles-2": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Sax%20jingles/jingles_SAX01.ogg",
+      "sha256": "272b8160616d0f924f447df3f8543ab83440c5e41168107bd5abe1140894122b"
+    },
+    "built": {
+      "sha256": "778dce26d82e859012b865d0d53cfa7409a1fa492f8d3b8325235dd1af077acd",
+      "bytes": 15045,
+      "length": 0.888
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/sax-jingles-3": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Sax%20jingles/jingles_SAX02.ogg",
+      "sha256": "70a6c8cf7d2d391eededdb6121371e01f859130595da08413a28ea0608a82e3f"
+    },
+    "built": {
+      "sha256": "4b366903d649999cdb794178f3e7a4224ae340d960055c4bfff0b51012020bbb",
+      "bytes": 15045,
+      "length": 0.87
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "kenney/Effect/slime-1": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/sci-fi-sounds/Audio/slime_000.ogg",
@@ -1688,6 +3933,54 @@
       "sha256": "0da73c9732fb2797ba810d2b533a388c9f56881c88febf8d3d05407173e9bc22",
       "bytes": 76485,
       "length": 4.71
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/steel-drum-jingles-1": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Steel%20jingles/jingles_STEEL00.ogg",
+      "sha256": "8799eb726d784ae0aa1a9df80648a873ac60015bc00aea12c8e2dd1431a2bd7d"
+    },
+    "built": {
+      "sha256": "062afe8c996484eb8cfa08ee8ab065ac6329f72b75f29baeb76f931f56b737ec",
+      "bytes": 15881,
+      "length": 0.933
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/steel-drum-jingles-2": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Steel%20jingles/jingles_STEEL01.ogg",
+      "sha256": "099b192f120f7eb7c24613be277428628b9ec9c81e1f8420254abce336fbe7e5"
+    },
+    "built": {
+      "sha256": "ff89c96f27ba94ec91cdea1da527cd34045897112a071a650d66060781af9ef5",
+      "bytes": 22986,
+      "length": 1.375
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "kenney/Effect/steel-drum-jingles-3": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Steel%20jingles/jingles_STEEL02.ogg",
+      "sha256": "891c2b48d3586744b38be18b8c5a35f46ac30fe06efb48f70f3f5528a0cec0c3"
+    },
+    "built": {
+      "sha256": "aeb5d549936978ebf2da29163e64b273ea18738aef7e3e606a1caa87856b9b00",
+      "bytes": 23404,
+      "length": 1.387
+    },
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
@@ -2027,198 +4320,6 @@
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
-  "kenney/Music/8-bit-jingles-1": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/8-Bit%20jingles/jingles_NES00.ogg",
-      "sha256": "1010c9b566d6c090ff03a4aaaf7439e26eb4cc4f20373800d0b7e6a9057b795d"
-    },
-    "built": {
-      "sha256": "f1aa72a66b1d02b5e5661e5bc9043d020890fda3baaf4948cbfd68cf34dfa156",
-      "bytes": 36571,
-      "length": 1.758
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/8-bit-jingles-2": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/8-Bit%20jingles/jingles_NES01.ogg",
-      "sha256": "dac403c193e8b6277375c25182ba75bb6868e0e453f0ac2de368d079016e0476"
-    },
-    "built": {
-      "sha256": "584e70347cfcdb1e4cb137f090e3a6737b5c9463b523a473e5c95422052d804a",
-      "bytes": 9404,
-      "length": 0.408
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/8-bit-jingles-3": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/8-Bit%20jingles/jingles_NES02.ogg",
-      "sha256": "2c0b9dcc14bdae6d66ecb40d0351e61b4b2fc570e7b13821974e2057f07c93e7"
-    },
-    "built": {
-      "sha256": "be57a524183329f766a019fc0946bf1ef2b14d3c7e543988cde9d0b6930ef75e",
-      "bytes": 8881,
-      "length": 0.391
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/hit-jingles-1": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Hit%20jingles/jingles_HIT00.ogg",
-      "sha256": "e23d8c9e971a4e34484bc834a3ec1d560811ec6f5edd5efa2c61e583c18c504a"
-    },
-    "built": {
-      "sha256": "aac8c5acb66d87536162c4a8c44f96c496c7fcbf8aa495cda6ee0b6e062b52ff",
-      "bytes": 6791,
-      "length": 0.284
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/hit-jingles-2": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Hit%20jingles/jingles_HIT01.ogg",
-      "sha256": "ddca9df332d7cdab525bbbe62ca26e9d61aa64bfa626d9516d5c53eb91c45322"
-    },
-    "built": {
-      "sha256": "ef449cb0dd819d493b026f7e67a28702078184b7347ae42f90540ec645b08cbd",
-      "bytes": 11493,
-      "length": 0.506
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/hit-jingles-3": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Hit%20jingles/jingles_HIT02.ogg",
-      "sha256": "1ebd52ba108c0e749d2814c54e44bba6c39d111fa30d025fddfac70538e0e241"
-    },
-    "built": {
-      "sha256": "6348e75f786803578a884f4d3c141690cc1e0ae398a95ac2b53669183da82d76",
-      "bytes": 12016,
-      "length": 0.524
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/pizzicato-jingles-1": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Pizzicato%20jingles/jingles_PIZZI00.ogg",
-      "sha256": "b442ade3308a2bbda4b8c572c86f9f1071c7bdbcfb1e6f915d35c605b61bd475"
-    },
-    "built": {
-      "sha256": "7cb08056649e45acf9919fe20734839f5f5cc2cf5eec80dc9a96e446f125b1fd",
-      "bytes": 10971,
-      "length": 0.494
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/pizzicato-jingles-2": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Pizzicato%20jingles/jingles_PIZZI01.ogg",
-      "sha256": "3f8f2534a297d19386c233a7ee4fa8737cc40870dd206010263760e1983dde46"
-    },
-    "built": {
-      "sha256": "f69adadf87adf15bc3cb65326aad643caf0ea3626b628c5aa6371dca1acb54b8",
-      "bytes": 21420,
-      "length": 1.002
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/pizzicato-jingles-3": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Pizzicato%20jingles/jingles_PIZZI02.ogg",
-      "sha256": "4967dc3cd31257716f455ef50f8980378726ce086954c7a5563c0c57ee129e3e"
-    },
-    "built": {
-      "sha256": "568ddc9ae555bbbdfbc2f261ffa5709ebec7dd661815ce101f91e8343dc8e17e",
-      "bytes": 20375,
-      "length": 0.956
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/pizzicato-jingles-4": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Pizzicato%20jingles/jingles_PIZZI03.ogg",
-      "sha256": "88da900ec74a79fb845f2dcf2068383998833a9ee1b87a23f074924781af5700"
-    },
-    "built": {
-      "sha256": "51c3768aabb2f10b97f4bf38670676ca159b6f45f800d1a2c75309129aca3141",
-      "bytes": 24032,
-      "length": 1.147
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/sax-jingles-1": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Sax%20jingles/jingles_SAX00.ogg",
-      "sha256": "f87605d2a3c717e6a26e584f57d24eac44e47f5a01470dad18809e5d6c9eb618"
-    },
-    "built": {
-      "sha256": "ec41c04707b1912d928dbd19c687b0dddc71d4104868f81b3c524cc8338e0247",
-      "bytes": 8881,
-      "length": 0.391
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/sax-jingles-2": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Sax%20jingles/jingles_SAX01.ogg",
-      "sha256": "272b8160616d0f924f447df3f8543ab83440c5e41168107bd5abe1140894122b"
-    },
-    "built": {
-      "sha256": "3e1d8ae88a2df9d9c24fc868968797087e09d656865408248ff7bc259268e74c",
-      "bytes": 18808,
-      "length": 0.888
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/sax-jingles-3": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Sax%20jingles/jingles_SAX02.ogg",
-      "sha256": "70a6c8cf7d2d391eededdb6121371e01f859130595da08413a28ea0608a82e3f"
-    },
-    "built": {
-      "sha256": "eaf23e96ba935d90d8553feb405fd6619c62465011abe806e91a04462cef21bc",
-      "bytes": 18808,
-      "length": 0.87
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/steel-drum-jingles-1": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Steel%20jingles/jingles_STEEL00.ogg",
-      "sha256": "8799eb726d784ae0aa1a9df80648a873ac60015bc00aea12c8e2dd1431a2bd7d"
-    },
-    "built": {
-      "sha256": "52951f37f4d4dff406654271f40b92ce034bfa2420b68024e3eb9e48c0d7a9d5",
-      "bytes": 19853,
-      "length": 0.933
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/steel-drum-jingles-2": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Steel%20jingles/jingles_STEEL01.ogg",
-      "sha256": "099b192f120f7eb7c24613be277428628b9ec9c81e1f8420254abce336fbe7e5"
-    },
-    "built": {
-      "sha256": "e87c26db959dc4a6a5df78aedbe6381a1d588faee6507b2fb0efdec0048ef965",
-      "bytes": 28734,
-      "length": 1.375
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
-  "kenney/Music/steel-drum-jingles-3": {
-    "fetched": {
-      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4a799e85e0eaa7e9f34b2918c5b01313e57af7a7/originals/kenney-audio/music-jingles/Audio/Steel%20jingles/jingles_STEEL02.ogg",
-      "sha256": "891c2b48d3586744b38be18b8c5a35f46ac30fe06efb48f70f3f5528a0cec0c3"
-    },
-    "built": {
-      "sha256": "3c63be2160f42e297f49ba3654a3204eb268a63279108f5574d2411f0f161598",
-      "bytes": 29257,
-      "length": 1.387
-    },
-    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
-  },
   "macleod/Music/comfortable-mystery-2": {
     "fetched": {
       "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Comfortable%20Mystery%202.mp3",
@@ -2393,9 +4494,17 @@
       "sha256": "1ebc90d079dd76009b871b4cd962e243a5f0e055e7c3e49441ec291e589d25d4"
     },
     "built": {
-      "sha256": "163a68864faa2a0e04f6a79d51419fe5f9d06a7dc5cfc96f431e4406c44ce873",
-      "bytes": 5849861,
-      "length": 292.427
+      "sha256": "541d9c59ea2d5401d18e24f3d823976c2b9e216c99691c0d00d35ac50b3c5b44",
+      "bytes": 5773061,
+      "length": 288.59
+    },
+    "trim": {
+      "start": 3.837,
+      "end": 292.427
+    },
+    "encoding": {
+      "bitrate": "160k",
+      "sampleRate": 44100
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
@@ -2519,6 +4628,22 @@
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "musopen/Music/mendelssohn-the-hebrides-fingal-s-cave": {
+    "fetched": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Mendelssohn_-_Hebrides_Overture,_Op._26_(Musopen_Symphony).flac",
+      "sha256": "48e0ed748a461e1f8a04686f438477ac181390c2dc870788f8d3dfda88416952"
+    },
+    "built": {
+      "sha256": "f8025449ef6c113350837eee5815ef05504863877139468d19008f414497fa39",
+      "bytes": 13653159,
+      "length": 682.581
+    },
+    "encoding": {
+      "bitrate": "160k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "musopen/Music/mozart-the-marriage-of-figaro-overture": {
     "fetched": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Mozart_-_Le_nozze_di_Figaro,_K492_-_Overture_(Musopen_Symphony).flac",
@@ -2537,9 +4662,33 @@
       "sha256": "bb043879de6339173c31b0549f686ce0961610acc9584eb5eb06c3f3f5ee0040"
     },
     "built": {
-      "sha256": "edd31a5666b3e4372d2eab71afb0b0e9a3d84ca1dc4df052218f73cd219858ed",
-      "bytes": 5817991,
-      "length": 290.84
+      "sha256": "3f78312623a5ef8307cbe23ebe9c8efe0dbe7643796ae53fff1ed987661be303",
+      "bytes": 5781942,
+      "length": 289.021
+    },
+    "trim": {
+      "start": 1.819,
+      "end": 290.84
+    },
+    "encoding": {
+      "bitrate": "160k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "musopen/Music/smetana-ma-vlast-vltava-the-moldau": {
+    "fetched": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Smetana_-_M%C3%A1_Vlast_-_Vltava_(Musopen_Symphony).flac",
+      "sha256": "eaba28529d19169d1685f9fc047bd911ac42ee58184ef0655f359f6e8322a761"
+    },
+    "built": {
+      "sha256": "d8d03f4ff16b3c1e43d922735a1ccec30864e4230473fca2fb945e1b1755e288",
+      "bytes": 15418514,
+      "length": 770.859
+    },
+    "encoding": {
+      "bitrate": "160k",
+      "sampleRate": 44100
     },
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
