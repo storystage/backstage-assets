@@ -121,6 +121,7 @@ Their skeletons don't map onto the joint map (spec 17, section 2a), so they have
 - `poly-google/Swimmer/octopus`
 - `poly-google/Swimmer/sea-lion`
 - `poly-google/Swimmer/sea-turtle`
+- `polyhaven/Quadruped/rat`
 - `sketchfab/Flyer/african-penguin`
 - `sketchfab/Flyer/bee`
 - `sketchfab/Flyer/chick`

@@ -41,20 +41,20 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `kaykit-forest/Prop/bare-tree-2-a` | Bare tall tree, small | CC0-1.0 | set | 404 | 1024 | yes | none | 3.84 m | glTF | — | 4 |
 | `kaykit-forest/Prop/bare-tree-2-b` | Bare tall tree, medium | CC0-1.0 | set | 448 | 1024 | yes | none | 5.54 m | glTF | — | 4 |
 | `kaykit-forest/Prop/bare-tree-2-c` | Bare tall tree, large | CC0-1.0 | set | 634 | 1024 | yes | none | 7.61 m | glTF | — | 4 |
-| `kaykit-forest/Prop/grass-2-a` | Blade of grass | CC0-1.0 | props | 44 | 1024 | yes | none | 0.92 m | glTF | — | 4 |
-| `kaykit-forest/Prop/grass-2-b` | Two blades of grass | CC0-1.0 | props | 132 | 1024 | yes | none | 0.92 m | glTF | — | 4 |
-| `kaykit-forest/Prop/grass-2-c` | Tuft of grass | CC0-1.0 | props | 528 | 1024 | yes | none | 0.94 m | glTF | — | 4 |
-| `kaykit-forest/Prop/grass-2-d` | Spread tuft of grass | CC0-1.0 | props | 528 | 1024 | yes | none | 0.94 m | glTF | — | 4 |
-| `kaykit-forest/Prop/rock-3-a` | Grey rock A | CC0-1.0 | props | 84 | 1024 | yes | none | 0.86 m | glTF | — | 4 |
-| `kaykit-forest/Prop/rock-3-b` | Grey rock B | CC0-1.0 | props | 84 | 1024 | yes | none | 1.03 m | glTF | — | 4 |
-| `kaykit-forest/Prop/rock-3-c` | Grey rock C | CC0-1.0 | props | 84 | 1024 | yes | none | 0.97 m | glTF | — | 4 |
-| `kaykit-forest/Prop/rock-3-d` | Grey rock D | CC0-1.0 | props | 84 | 1024 | yes | none | 0.97 m | glTF | — | 4 |
-| `kaykit-forest/Prop/rock-3-e` | Grey rock E | CC0-1.0 | props | 84 | 1024 | yes | none | 1.29 m | glTF | — | 4 |
-| `kaykit-forest/Prop/rock-3-f` | Grey rock F | CC0-1.0 | props | 84 | 1024 | yes | none | 1.18 m | glTF | — | 4 |
+| `kaykit-forest/Prop/grass-2-a` | Blade of grass | CC0-1.0 | set | 44 | 1024 | yes | none | 0.92 m | glTF | — | 4 |
+| `kaykit-forest/Prop/grass-2-b` | Two blades of grass | CC0-1.0 | set | 132 | 1024 | yes | none | 0.92 m | glTF | — | 4 |
+| `kaykit-forest/Prop/grass-2-c` | Tuft of grass | CC0-1.0 | set | 528 | 1024 | yes | none | 0.94 m | glTF | — | 4 |
+| `kaykit-forest/Prop/grass-2-d` | Spread tuft of grass | CC0-1.0 | set | 528 | 1024 | yes | none | 0.94 m | glTF | — | 4 |
+| `kaykit-forest/Prop/rock-3-a` | Grey rock A | CC0-1.0 | set | 84 | 1024 | yes | none | 0.86 m | glTF | — | 4 |
+| `kaykit-forest/Prop/rock-3-b` | Grey rock B | CC0-1.0 | set | 84 | 1024 | yes | none | 1.03 m | glTF | — | 4 |
+| `kaykit-forest/Prop/rock-3-c` | Grey rock C | CC0-1.0 | set | 84 | 1024 | yes | none | 0.97 m | glTF | — | 4 |
+| `kaykit-forest/Prop/rock-3-d` | Grey rock D | CC0-1.0 | set | 84 | 1024 | yes | none | 0.97 m | glTF | — | 4 |
+| `kaykit-forest/Prop/rock-3-e` | Grey rock E | CC0-1.0 | set | 84 | 1024 | yes | none | 1.29 m | glTF | — | 4 |
+| `kaykit-forest/Prop/rock-3-f` | Grey rock F | CC0-1.0 | set | 84 | 1024 | yes | none | 1.18 m | glTF | — | 4 |
 | `kaykit-forest/Prop/rock-3-g` | Grey rock G | CC0-1.0 | set | 168 | 1024 | yes | none | 2 m | glTF | — | 4 |
 | `kaykit-forest/Prop/rock-3-h` | Grey rock H | CC0-1.0 | set | 168 | 1024 | yes | none | 2.06 m | glTF | — | 4 |
 | `kaykit-forest/Prop/rock-3-i` | Grey rock I | CC0-1.0 | set | 168 | 1024 | yes | none | 2.11 m | glTF | — | 4 |
-| `kaykit-forest/Prop/rock-3-j` | Grey rock J | CC0-1.0 | props | 168 | 1024 | yes | none | 1.9 m | glTF | — | 4 |
+| `kaykit-forest/Prop/rock-3-j` | Grey rock J | CC0-1.0 | set | 168 | 1024 | yes | none | 1.9 m | glTF | — | 4 |
 | `kaykit-forest/Prop/rock-3-k` | Grey rock K | CC0-1.0 | set | 168 | 1024 | yes | none | 2.22 m | glTF | — | 4 |
 | `kaykit-forest/Prop/rock-3-l` | Grey rock L | CC0-1.0 | set | 168 | 1024 | yes | none | 2.27 m | glTF | — | 4 |
 | `kaykit-forest/Prop/rock-3-m` | Grey rock M | CC0-1.0 | set | 320 | 1024 | yes | none | 3.6 m | glTF | — | 4 |
@@ -232,7 +232,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `poly-google/Prop/barrel-cactus` | Barrel cactus | CC-BY-3.0 | props | 1400 | 2048 → 1024 | yes | none | 0.5 m | glTF | — | 4 |
 | `poly-google/Prop/binoculars` | Binoculars | CC-BY-3.0 | props | 928 | — | yes | none | 0.07 m | glTF | — | 4 |
 | `poly-google/Prop/bulrushes` | Bulrushes | CC-BY-3.0 | props | 473 | 512 | yes | none | 1.5 m | glTF | — | 4 |
-| `poly-google/Prop/bush` | Bush | CC-BY-3.0 | props | 470 | 2048 → 1024 | yes | none | 1.2 m | glTF | — | 4 |
+| `poly-google/Prop/bush` | Bush | CC-BY-3.0 | set | 470 | 2048 → 1024 | yes | none | 1.2 m | glTF | — | 4 |
 | `poly-google/Prop/cabbage` | Cabbage | CC-BY-3.0 | props | 704 | — | yes | none | 0.2 m | glTF | — | 4 |
 | `poly-google/Prop/carrot` | Carrot | CC-BY-3.0 | props | 598 | — | yes | none | 0.25 m | glTF | — | 4 |
 | `poly-google/Prop/cherries` | Cherries | CC-BY-3.0 | props | 568 | — | yes | none | 0.08 m | glTF | — | 4 |
@@ -250,9 +250,9 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `poly-google/Prop/lettuce` | Lettuce | CC-BY-3.0 | props | 812 | — | yes | none | 0.25 m | glTF | — | 4 |
 | `poly-google/Prop/map` | Map | CC-BY-3.0 | props | 480 | 4096 → 1024 | yes | none | 0.01 m | glTF | — | 4 |
 | `poly-google/Prop/orchid` | Orchid | CC-BY-3.0 | props | 3497 | 2048 → 1024 | yes | none | 0.5 m | glTF | — | 4 |
-| `poly-google/Prop/prickly-pear` | Prickly pear | CC-BY-3.0 | props | 1028 | 512 | yes | none | 1 m | glTF | — | 4 |
+| `poly-google/Prop/prickly-pear` | Prickly pear | CC-BY-3.0 | set | 1028 | 512 | yes | none | 1 m | glTF | — | 4 |
 | `poly-google/Prop/pumpkin` | Pumpkin | CC-BY-3.0 | props | 912 | — | yes | none | 0.4 m | glTF | — | 4 |
-| `poly-google/Prop/rose-bush` | Rose bush | CC-BY-3.0 | props | 4336 | — | yes | none | 0.8 m | glTF | — | 4 |
+| `poly-google/Prop/rose-bush` | Rose bush | CC-BY-3.0 | set | 4336 | — | yes | none | 0.8 m | glTF | — | 4 |
 | `poly-google/Prop/saguaro-cactus` | Saguaro cactus | CC-BY-3.0 | set | 592 | 2048 → 1024 | yes | none | 3 m | glTF | — | 4 |
 | `poly-google/Prop/strawberry` | Strawberry | CC-BY-3.0 | props | 212 | — | yes | none | 0.04 m | glTF | — | 4 |
 | `poly-google/Prop/sunflower` | Sunflower | CC-BY-3.0 | props | 340 | 512 | yes | none | 1.8 m | glTF | — | 4 |
@@ -330,12 +330,12 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polyhaven/Prop/quartz-stone` | Quartz stone | CC0-1.0 | props | 53520 → 8000 | 1024 | yes | none | 0.07 m | glTF | — | 4 |
 | `polyhaven/Prop/quiver-tree` | Quiver tree | CC0-1.0 | set | 150124 → 19991 | 1024 | yes | none | 2.72 m | glTF | — | 4 |
 | `polyhaven/Prop/raised-planter` | Raised planter | CC0-1.0 | props | 13112 → 8000 | 1024 | yes | none | 0.86 m | glTF | — | 4 |
-| `polyhaven/Prop/rat` | Rat | CC0-1.0 | props | 57216 → 8000 | 1024 | yes | none | 0.08 m | glTF | — | 4 |
 | `polyhaven/Prop/red-rock` | Red rock | CC0-1.0 | props | 14844 → 8000 | 1024 | yes | none | 0.14 m | glTF | — | 4 |
 | `polyhaven/Prop/split-boulder` | Split boulder | CC0-1.0 | set | 97964 → 19991 | 1024 | yes | none | 0.88 m | glTF | — | 4 |
 | `polyhaven/Prop/sweet-potato` | Sweet potato | CC0-1.0 | props | 2042 | 1024 | yes | none | 0.1 m | glTF | — | 4 |
 | `polyhaven/Prop/tree-stump` | Tree stump | CC0-1.0 | set | 41046 → 20000 | 1024 | yes | none | 0.57 m | glTF | — | 4 |
 | `polyhaven/Prop/young-quiver-tree` | Young quiver tree | CC0-1.0 | set | 82074 → 19999 | 1024 | yes | none | 1.47 m | glTF | — | 4 |
+| `polyhaven/Quadruped/rat` | Rat | CC0-1.0 | cast | 57216 → 19999 | 1024 | yes | none | 0.08 m | glTF | — | 4 |
 | `polypizza/Biped/gingerbread-man` | The Gingerbread Man | CC0-1.0 | cast | 7024 | 512 | yes | mapped | 0.4 m | glTF | — | 16 |
 | `polypizza/Prop/alarm-clock` | Alarm clock | CC0-1.0 | props | 458 | 128 | yes | none | 0.15 m | glTF | — | 4 |
 | `polypizza/Prop/apple` | Apple | CC-BY-3.0 | props | 330 | — | yes | none | 0.08 m | glTF | — | 4 |
@@ -418,7 +418,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab-history/Prop/amphora` | Amphora | CC-BY-4.0 | props | 8000 | 1024 | yes | none | 0.7 m | glTF | — | 4 |
 | `sketchfab-history/Prop/anglo-saxon-helmet` | Anglo-Saxon helmet | CC-BY-4.0 | props | 7993 | 256 | yes | none | 0.3 m | glTF | 2 parts | 4 |
 | `sketchfab-history/Prop/bronze-horus` | Bronze Horus | CC0-1.0 | props | 7997 | 1024 | yes | none | 0.25 m | glTF | — | 4 |
-| `sketchfab-history/Prop/bust-of-tranquillina` | Bust of Tranquillina | CC0-1.0 | props | 7998 | 1024 | yes | none | 1.2 m | glTF | — | 4 |
+| `sketchfab-history/Prop/bust-of-tranquillina` | Bust of Tranquillina | CC0-1.0 | set | 7998 | 1024 | yes | none | 1.2 m | glTF | — | 4 |
 | `sketchfab-history/Prop/canopic-jar-falcon` | Canopic jar with falcon | CC0-1.0 | props | 7835 | 1024 | yes | none | 0.4 m | glTF | — | 4 |
 | `sketchfab-history/Prop/canopic-jar-human-head` | Canopic jar | CC0-1.0 | props | 7991 | 1024 | yes | none | 0.35 m | glTF | — | 4 |
 | `sketchfab-history/Prop/carnfree-standing-stone` | Standing stone | CC0-1.0 | set | 19990 | 1024 | yes | none | 1.8 m | glTF | — | 4 |
@@ -430,7 +430,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab-history/Prop/eye-of-horus` | Eye of Horus | CC0-1.0 | props | 7978 | 1024 | yes | none | 0.05 m | glTF | — | 4 |
 | `sketchfab-history/Prop/great-pyramid` | Great Pyramid of Giza | CC-BY-4.0 | set | 19892 | 1024 | yes | none | 139 m | glTF | — | 4 |
 | `sketchfab-history/Prop/great-sphinx` | Great Sphinx | CC-BY-4.0 | set | 20000 | 1024 | yes | none | 20 m | glTF | — | 4 |
-| `sketchfab-history/Prop/head-of-maximian` | Head of Maximian | CC0-1.0 | props | 7975 | 1024 | yes | none | 1 m | glTF | — | 4 |
+| `sketchfab-history/Prop/head-of-maximian` | Head of Maximian | CC0-1.0 | set | 7975 | 1024 | yes | none | 1 m | glTF | — | 4 |
 | `sketchfab-history/Prop/horus-falcon` | Horus falcon | CC0-1.0 | props | 8000 | 1024 | yes | none | 0.1 m | glTF | — | 4 |
 | `sketchfab-history/Prop/iron-age-pot` | Iron Age pot | CC0-1.0 | props | 7982 | 1024 | yes | none | 0.2 m | glTF | — | 4 |
 | `sketchfab-history/Prop/iron-age-roundhouse` | Iron Age roundhouse | CC-BY-4.0 | set | 19998 | 1024 | yes | none | 6 m | glTF | — | 4 |
@@ -459,7 +459,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab-history/Prop/temple-of-taffeh` | Temple of Taffeh | CC0-1.0 | set | 19580 | 1024 | yes | none | 5 m | glTF | — | 4 |
 | `sketchfab-history/Prop/thoth-baboon` | Thoth as a baboon | CC0-1.0 | props | 7863 | 1024 | yes | none | 0.35 m | glTF | — | 4 |
 | `sketchfab-history/Prop/viking-longhouse` | Viking longhouse | CC-BY-4.0 | set | 13582 | 1024 | yes | none | 6.5 m | glTF | — | 4 |
-| `sketchfab-history/Transport/log-boat` | Log boat | CC0-1.0 | set | 19999 | 1024 | yes | none | 0.5 m | glTF | — | 4 |
+| `sketchfab-history/Transport/log-boat` | Log boat | CC0-1.0 | props | 19999 → 7998 | 1024 | yes | none | 0.5 m | glTF | — | 4 |
 | `sketchfab-history/Transport/viking-longship` | Viking longship | CC-BY-4.0 | set | 19973 | 1024 | yes | none | 12 m | glTF | — | 4 |
 | `sketchfab-history/Transport/viking-longship-striped` | Viking longship, striped sail | CC-BY-4.0 | set | 3314 | 256 | yes | none | 12 m | glTF | — | 4 |
 | `sketchfab/Biped/grandmother` | Grandmother | CC-BY-4.0 | cast | 617 | 256 | yes | mapped | 1.55 m | glTF | — | 16 |
@@ -605,4 +605,6 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 | `storystage/Sky/night` | #1c2647 | #374d8f | #0b0f1c |
 | `storystage/Sky/sunset` | #c6c1b4 | #a6c5ea | #4f4d48 |
 
-**Prompter catalogue:** the index in its system prompt is about 9,636 of 12,000 tokens; every full line, which requests carry a few at a time, about 31,532. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Taken out:** `polyhaven/Prop/rat`. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
+
+**Prompter catalogue:** the index in its system prompt is about 9,637 of 12,000 tokens; every full line, which requests carry a few at a time, about 31,534. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
