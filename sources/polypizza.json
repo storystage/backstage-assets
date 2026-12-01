@@ -299,7 +299,7 @@
     },
     {
       "id": "polypizza/Prop/apple",
-      "displayName": "Apple",
+      "displayName": "Apple with a leaf",
       "class": "Prop",
       "section": "props",
       "themes": [
@@ -828,7 +828,7 @@
     },
     {
       "id": "polypizza/Transport/rowing-boat",
-      "displayName": "Rowing boat",
+      "displayName": "White rowing boat",
       "class": "Transport",
       "section": "props",
       "themes": [

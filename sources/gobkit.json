@@ -294,7 +294,7 @@
     },
     {
       "id": "gobkit/Swimmer/shark",
-      "displayName": "Shark",
+      "displayName": "Blue shark",
       "class": "Swimmer",
       "section": "cast",
       "themes": [
@@ -326,7 +326,7 @@
     },
     {
       "id": "gobkit/Flyer/bee",
-      "displayName": "Bee",
+      "displayName": "Orange bee",
       "class": "Flyer",
       "section": "cast",
       "themes": [
@@ -521,7 +521,7 @@
     },
     {
       "id": "gobkit/Flyer/owl",
-      "displayName": "Owl",
+      "displayName": "Tufted owl",
       "class": "Flyer",
       "section": "cast",
       "themes": [
@@ -554,7 +554,7 @@
     },
     {
       "id": "gobkit/Quadruped/rat",
-      "displayName": "Rat",
+      "displayName": "Blue rat",
       "class": "Quadruped",
       "section": "cast",
       "themes": [
@@ -651,7 +651,7 @@
     },
     {
       "id": "gobkit/Flyer/chick",
-      "displayName": "Chick",
+      "displayName": "Round chick",
       "class": "Flyer",
       "section": "cast",
       "themes": [
@@ -747,7 +747,7 @@
     },
     {
       "id": "gobkit/Swimmer/narwhal",
-      "displayName": "Narwhal",
+      "displayName": "Grey narwhal",
       "class": "Swimmer",
       "section": "cast",
       "themes": [

@@ -26,7 +26,7 @@
     },
     {
       "id": "styloo/Quadruped/cat",
-      "displayName": "Cat",
+      "displayName": "Cream cat",
       "class": "Quadruped",
       "section": "cast",
       "themes": [
@@ -69,7 +69,7 @@
     },
     {
       "id": "styloo/Quadruped/giraffe",
-      "displayName": "Giraffe",
+      "displayName": "Slender giraffe",
       "class": "Quadruped",
       "section": "cast",
       "themes": [
