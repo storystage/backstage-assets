@@ -344,7 +344,7 @@
     },
     {
       "id": "sketchfab/Flyer/chick",
-      "displayName": "Chick",
+      "displayName": "Fluffy chick",
       "class": "Flyer",
       "section": "cast",
       "themes": [
@@ -443,7 +443,7 @@
     },
     {
       "id": "sketchfab/Quadruped/giraffe",
-      "displayName": "Giraffe",
+      "displayName": "Blocky giraffe",
       "class": "Quadruped",
       "section": "cast",
       "themes": [
@@ -958,7 +958,7 @@
     },
     {
       "id": "sketchfab/Swimmer/narwhal",
-      "displayName": "Narwhal",
+      "displayName": "Starry narwhal",
       "class": "Swimmer",
       "section": "cast",
       "themes": [
@@ -1000,7 +1000,7 @@
     },
     {
       "id": "sketchfab/Swimmer/shark",
-      "displayName": "Shark",
+      "displayName": "Grinning shark",
       "class": "Swimmer",
       "section": "cast",
       "themes": [
@@ -1105,7 +1105,7 @@
     },
     {
       "id": "sketchfab/Flyer/bee",
-      "displayName": "Bee",
+      "displayName": "Smiley bee",
       "class": "Flyer",
       "section": "cast",
       "themes": [

@@ -1423,7 +1423,7 @@
     },
     {
       "id": "poly-google/Biped/astronaut",
-      "displayName": "Astronaut",
+      "displayName": "Astronaut in white",
       "class": "Biped",
       "section": "cast",
       "themes": [

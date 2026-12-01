@@ -3,7 +3,7 @@
   "items": [
     {
       "id": "vuena/Quadruped/cat",
-      "displayName": "Cat",
+      "displayName": "Ginger cat",
       "class": "Quadruped",
       "section": "cast",
       "themes": [
@@ -103,7 +103,7 @@
     },
     {
       "id": "vuena/Flyer/owl",
-      "displayName": "Owl",
+      "displayName": "Big-eyed owl",
       "class": "Flyer",
       "section": "cast",
       "themes": [
