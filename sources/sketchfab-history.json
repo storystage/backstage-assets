@@ -225,7 +225,7 @@
       "id": "sketchfab-history/Transport/log-boat",
       "displayName": "Log boat",
       "class": "Transport",
-      "section": "set",
+      "section": "props",
       "themes": [
         "history",
         "boats"
@@ -446,7 +446,7 @@
       "id": "sketchfab-history/Prop/bust-of-tranquillina",
       "displayName": "Bust of Tranquillina",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "history",
         "romans"
@@ -466,7 +466,7 @@
       "id": "sketchfab-history/Prop/head-of-maximian",
       "displayName": "Head of Maximian",
       "class": "Prop",
-      "section": "props",
+      "section": "set",
       "themes": [
         "history",
         "romans"
