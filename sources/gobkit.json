@@ -48,6 +48,10 @@
       "credit": "Bat by Gobkit, Free Animal Pack (CC0)",
       "page": "https://gobkit.com/freebies",
       "height": 0.15,
+      "bones": {
+        "LeftHand": "leftWingShoulder",
+        "RightHand": "rightWingShoulder"
+      },
       "clips": {
         "idle": {
           "clip": "clip",
@@ -113,6 +117,10 @@
       "credit": "Duck by Gobkit, Free Animal Pack (CC0)",
       "page": "https://gobkit.com/freebies",
       "height": 0.35,
+      "bones": {
+        "LeftHand": "leftWingShoulder",
+        "RightHand": "rightWingShoulder"
+      },
       "clips": {
         "idle": {
           "clip": "clip",
@@ -339,6 +347,10 @@
       "credit": "Bee by Gobkit, Free Animal Pack Vol. 2 (CC0)",
       "page": "https://gobkit.com/freebies",
       "height": 0.08,
+      "bones": {
+        "LeftHand": "leftWingShoulder",
+        "RightHand": "rightWingShoulder"
+      },
       "clips": {
         "idle": {
           "clip": "Take 001",
@@ -372,6 +384,10 @@
       "credit": "Blue bird by Gobkit, Free Animal Pack Vol. 2 (CC0)",
       "page": "https://gobkit.com/freebies",
       "height": 0.25,
+      "bones": {
+        "LeftHand": "leftWingShoulder",
+        "RightHand": "rightWingShoulder"
+      },
       "clips": {
         "idle": {
           "clip": "Take 001",
@@ -534,6 +550,10 @@
       "credit": "Owl by Gobkit, Free Animal Pack Vol. 2 (CC0)",
       "page": "https://gobkit.com/freebies",
       "height": 0.4,
+      "bones": {
+        "LeftHand": "leftWingShoulder",
+        "RightHand": "rightWingShoulder"
+      },
       "clips": {
         "idle": {
           "clip": "Take 001",
@@ -663,6 +683,10 @@
       "credit": "Chick by Gobkit, Free Animal Pack Vol. 5 (CC0)",
       "page": "https://gobkit.com/freebies",
       "height": 0.12,
+      "bones": {
+        "LeftHand": "leftWingShoulder",
+        "RightHand": "rightWingShoulder"
+      },
       "clips": {
         "idle": "idle",
         "walk": "walk"
@@ -784,6 +808,10 @@
       "credit": "Quail by Gobkit, Free Animal Pack Vol. 5 (CC0)",
       "page": "https://gobkit.com/freebies",
       "height": 0.2,
+      "bones": {
+        "LeftHand": "leftWingShoulder",
+        "RightHand": "rightWingShoulder"
+      },
       "clips": {
         "idle": "idle",
         "walk": "walk"
@@ -833,6 +861,10 @@
       "credit": "Seagull by Gobkit, Free Animal Pack Vol. 5 (CC0)",
       "page": "https://gobkit.com/freebies",
       "height": 0.35,
+      "bones": {
+        "LeftHand": "leftWingShoulder",
+        "RightHand": "rightWingShoulder"
+      },
       "clips": {
         "idle": "idle",
         "walk": "walk"
