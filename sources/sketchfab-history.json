@@ -234,6 +234,9 @@
       "licence": "CC0-1.0",
       "credit": "Lee Island Log Boat 5  Replica by Galway3D_DH_AGe (CC0), via Sketchfab",
       "page": "https://sketchfab.com/3d-models/lee-island-log-boat-5-replica-a4e28e9985954d96943279dcdefd43f6",
+      "turn": {
+        "y": 90
+      },
       "height": 0.5,
       "fetch": {
         "github": "storystage/backstage-assets",
@@ -757,6 +760,9 @@
       "licence": "CC-BY-4.0",
       "credit": "Viking longship by massive-graphisme, CC BY 4.0, via Sketchfab",
       "page": "https://sketchfab.com/3d-models/viking-longship-3d649f8373514860b69ff6f874c0efb5",
+      "turn": {
+        "y": 90
+      },
       "height": 12,
       "fetch": {
         "github": "storystage/backstage-assets",
@@ -778,6 +784,9 @@
       "licence": "CC-BY-4.0",
       "credit": "Viking Longship by Mr. The Rich, CC BY 4.0, via Sketchfab",
       "page": "https://sketchfab.com/3d-models/viking-longship-676471ccc38e4ed3beebe029551076ed",
+      "turn": {
+        "y": 180
+      },
       "height": 12,
       "fetch": {
         "github": "storystage/backstage-assets",
