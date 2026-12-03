@@ -247,6 +247,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `poly-google/Prop/grapes` | Grapes | CC-BY-3.0 | props | 2064 | — | yes | none | 0.18 m | glTF | — | 4 |
 | `poly-google/Prop/green-pepper` | Green pepper | CC-BY-3.0 | props | 630 | — | yes | none | 0.12 m | glTF | — | 4 |
 | `poly-google/Prop/hibiscus` | Hibiscus | CC-BY-3.0 | props | 1160 | 512 | yes | none | 0.25 m | glTF | — | 4 |
+| `poly-google/Prop/kelp` | Kelp | CC-BY-3.0 | set | 784 | 512 | yes | none | 2.5 m | glTF | — | 4 |
 | `poly-google/Prop/lettuce` | Lettuce | CC-BY-3.0 | props | 812 | — | yes | none | 0.25 m | glTF | — | 4 |
 | `poly-google/Prop/map` | Map | CC-BY-3.0 | props | 480 | 4096 → 1024 | yes | none | 0.01 m | glTF | — | 4 |
 | `poly-google/Prop/orchid` | Orchid | CC-BY-3.0 | props | 3497 | 2048 → 1024 | yes | none | 0.5 m | glTF | — | 4 |
@@ -417,6 +418,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab-history/Prop/acheulean-hand-axe` | Stone Age hand axe | CC0-1.0 | props | 8000 | 1024 | yes | none | 0.1 m | glTF | — | 4 |
 | `sketchfab-history/Prop/amphora` | Amphora | CC-BY-4.0 | props | 8000 | 1024 | yes | none | 0.7 m | glTF | — | 4 |
 | `sketchfab-history/Prop/anglo-saxon-helmet` | Anglo-Saxon helmet | CC-BY-4.0 | props | 7993 | 256 | yes | none | 0.3 m | glTF | 2 parts | 4 |
+| `sketchfab-history/Prop/brass-key` | Old brass key | CC-BY-4.0 | props | 2402 | 1024 | yes | none | 0.01 m | glTF | — | 4 |
 | `sketchfab-history/Prop/bronze-horus` | Bronze Horus | CC0-1.0 | props | 7997 | 1024 | yes | none | 0.25 m | glTF | — | 4 |
 | `sketchfab-history/Prop/bust-of-tranquillina` | Bust of Tranquillina | CC0-1.0 | set | 7998 | 1024 | yes | none | 1.2 m | glTF | — | 4 |
 | `sketchfab-history/Prop/canopic-jar-falcon` | Canopic jar with falcon | CC0-1.0 | props | 7835 | 1024 | yes | none | 0.4 m | glTF | — | 4 |
@@ -458,6 +460,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab-history/Prop/stonehenge-low-poly` | Stonehenge, simple | CC-BY-4.0 | set | 18402 | 1024 | yes | none | 7 m | glTF | — | 4 |
 | `sketchfab-history/Prop/temple-of-taffeh` | Temple of Taffeh | CC0-1.0 | set | 19580 | 1024 | yes | none | 5 m | glTF | — | 4 |
 | `sketchfab-history/Prop/thoth-baboon` | Thoth as a baboon | CC0-1.0 | props | 7863 | 1024 | yes | none | 0.35 m | glTF | — | 4 |
+| `sketchfab-history/Prop/tortoise-brooch` | Viking tortoise brooch | CC-BY-4.0 | props | 8000 | 1024 | yes | none | 0.03 m | glTF | — | 4 |
 | `sketchfab-history/Prop/viking-longhouse` | Viking longhouse | CC-BY-4.0 | set | 13582 | 1024 | yes | none | 6.5 m | glTF | — | 4 |
 | `sketchfab-history/Transport/log-boat` | Log boat | CC0-1.0 | props | 19999 → 7998 | 1024 | yes | none | 0.5 m | glTF | — | 4 |
 | `sketchfab-history/Transport/viking-longship` | Viking longship | CC-BY-4.0 | set | 19973 | 1024 | yes | none | 12 m | glTF | — | 4 |
@@ -484,17 +487,20 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab/Quadruped/tuxedo-cat` | Tuxedo cat | CC-BY-4.0 | cast | 6376 | — | yes | mapped | 0.3 m | glTF | 1 parts | 4 |
 | `sketchfab/Quadruped/wolf` | Wolf | CC-BY-4.0 | cast | 3880 | 1024 | yes | mapped | 0.85 m | glTF | — | 4 |
 | `sketchfab/Quadruped/zebra` | Zebra | CC-BY-4.0 | cast | 390 | 4096 → 512 | yes | mapped | 1.6 m | glTF | 3 parts | 4 |
+| `sketchfab/Swimmer/bat-star` | Bat star | CC0-1.0 | cast | 19600 | 1024 | yes | none | 0.02 m | glTF | — | 4 |
 | `sketchfab/Swimmer/dolphin` | Dolphin | CC-BY-4.0 | cast | 736 | 256 | yes | mapped | 0.35 m | glTF | 2 parts | 4 |
 | `sketchfab/Swimmer/fish` | Fish | CC-BY-4.0 | cast | 534 | 512 | yes | mapped | 0.1 m | glTF | — | 4 |
+| `sketchfab/Swimmer/happy-starfish` | Happy starfish | CC-BY-4.0 | cast | 83004 → 19994 | 1024 | yes | none | 0.4 m | glTF | — | 4 |
 | `sketchfab/Swimmer/humpback-whale` | Humpback whale | CC-BY-4.0 | cast | 616 | 256 | yes | mapped | 1.2 m | glTF | 1 parts | 4 |
 | `sketchfab/Swimmer/koi` | Koi carp | CC-BY-4.0 | cast | 4330 | — | yes | mapped | 0.2 m | glTF | — | 4 |
 | `sketchfab/Swimmer/narwhal` | Narwhal | CC-BY-4.0 | cast | 588 | 1024 | yes | mapped | 0.7 m | glTF | — | 4 |
+| `sketchfab/Swimmer/red-starfish` | Red starfish | CC-BY-4.0 | cast | 39168 → 19998 | 1024 | yes | none | 0.03 m | glTF | — | 4 |
 | `sketchfab/Swimmer/shark` | Shark | CC-BY-4.0 | cast | 3182 | 2048 → 1024 | yes | mapped | 0.8 m | glTF | — | 4 |
 | `smithsonian/Prop/lincoln-patent-model` | Lincoln's patent model | CC0-1.0 | props | 150000 → 7998 | 4096 → 1024 | yes | none | 0.25 m | glTF | — | 4 |
 | `smithsonian/Prop/morse-telegraph-key` | Morse telegraph key | CC0-1.0 | props | 150000 → 8000 | 4096 → 1024 | yes | none | 0.08 m | glTF | — | 4 |
 | `smithsonian/Prop/triceratops` | Triceratops skeleton | CC0-1.0 | set | 149998 → 19998 | 4096 → 1024 | yes | none | 1.65 m | glTF | — | 4 |
 | `smithsonian/Prop/woolly-mammoth` | Woolly mammoth skeleton | CC0-1.0 | set | 100000 → 19996 | 4096 → 1024 | yes | none | 3.4 m | glTF | — | 4 |
-| `smithsonian/Transport/apollo-11-command-module` | Apollo 11 command module | CC0-1.0 | set | 241166 → 19996 | 4096 → 1024 | yes | none | 3.2 m | glTF | — | 4 |
+| `smithsonian/Transport/apollo-11-command-module` | Apollo 11 command module | CC0-1.0 | set | 19999 | 1024 | yes | none | 3.2 m | glTF | — | 4 |
 | `smithsonian/Transport/bell-x-1` | Bell X-1 | CC0-1.0 | set | 103678 → 19622 | 4096 → 1024 | yes | none | 3.2 m | glTF | — | 4 |
 | `smithsonian/Transport/space-shuttle-discovery` | Space Shuttle Discovery | CC0-1.0 | set | 150000 → 19387 | 4096 → 1024 | yes | none | 15.8 m | glTF | — | 4 |
 | `solar-system/Prop/earth` | Earth | CC-BY-4.0 | set | 3968 | 2048 → 1024 | yes | none | 8 m | glTF | — | 4 |
@@ -605,6 +611,6 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 | `storystage/Sky/night` | #1c2647 | #374d8f | #0b0f1c |
 | `storystage/Sky/sunset` | #c6c1b4 | #a6c5ea | #4f4d48 |
 
-**Taken out:** `polyhaven/Prop/rat`. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
+**Taken out:** none. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
 
-**Prompter catalogue:** the index in its system prompt is about 9,637 of 12,000 tokens; every full line, which requests carry a few at a time, about 31,534. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 9,759 of 12,000 tokens; every full line, which requests carry a few at a time, about 31,887. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.

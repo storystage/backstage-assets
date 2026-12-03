@@ -324,11 +324,14 @@ Cast
     poly-google/Swimmer/octopus: Octopus, a pink octopus with curling arms [animals, sea] 0.4 m, no joints
     poly-google/Swimmer/sea-lion: Sea lion, a dark brown sea lion sitting up on its flippers [animals, sea, beach] 0.9 m, no joints
     poly-google/Swimmer/sea-turtle: Sea turtle, a yellow-green sea turtle with long flippers [animals, sea, beach] 0.3 m, no joints
+    sketchfab/Swimmer/bat-star: Bat star, a real orange-red bat star, a starfish with five short wide arms, scanned, lying flat [animals, sea, beach] 0.02 m, no joints
     sketchfab/Swimmer/dolphin: Dolphin, a dark grey dolphin with an orange stripe and a white belly [animals, sea] 0.35 m, joints J52
     sketchfab/Swimmer/fish: Fish, a small silver fish [animals, sea, pond] 0.1 m, joints J53
+    sketchfab/Swimmer/happy-starfish: Happy starfish, a pink cartoon starfish standing up, with big round eyes and a wide toothy grin [animals, sea, storybook] 0.4 m, no joints
     sketchfab/Swimmer/humpback-whale: Humpback whale, a dark humpback whale with very long flippers and a striped pale throat [animals, sea] 1.2 m, joints J54
     sketchfab/Swimmer/koi: Koi carp, a cartoon koi, grey and black with yellow fins, long whiskers and big yellow eyes [animals, pond, garden] 0.2 m, joints J55
     sketchfab/Swimmer/narwhal: Narwhal, a deep blue narwhal speckled with stars, with a long tusk [animals, sea, fantasy] 0.7 m, joints J52
+    sketchfab/Swimmer/red-starfish: Red starfish, a bright red starfish with five long thin arms, lying flat [animals, sea, beach] 0.03 m, no joints
     sketchfab/Swimmer/shark: Shark, a grey cartoon shark with a big toothy grin [animals, sea] 0.8 m, joints J56
 
 Props
@@ -446,6 +449,7 @@ Props
     sketchfab-history/Prop/acheulean-hand-axe: Stone Age hand axe, a flint hand axe chipped to a point, about 400,000 years old [history, stone age] 0.1 m, no joints
     sketchfab-history/Prop/amphora: Amphora, a tall pointed clay jar with two handles, for carrying wine or oil [history, romans, egyptians] 0.7 m, no joints
     sketchfab-history/Prop/anglo-saxon-helmet: Anglo-Saxon helmet, a gold and silver Anglo-Saxon helmet with a crown and a jewel [history, anglo-saxons] 0.3 m, no joints
+    sketchfab-history/Prop/brass-key: Old brass key, a large old brass door key with a round bow of three rings, lying flat [storybook, fairy tale, mystery, treasure] 0.01 m, no joints
     sketchfab-history/Prop/bronze-horus: Bronze Horus, a green bronze falcon, the Egyptian god Horus, on a wooden base [history, egyptians] 0.25 m, no joints
     sketchfab-history/Prop/canopic-jar-falcon: Canopic jar with falcon, a stone Egyptian jar for a mummy, its lid a falcon head [history, egyptians] 0.4 m, no joints
     sketchfab-history/Prop/canopic-jar-human-head: Canopic jar, an Egyptian clay jar for a mummy, its lid a human head [history, egyptians] 0.35 m, no joints
@@ -466,6 +470,7 @@ Props
     sketchfab-history/Prop/shabti-of-ramose: Shabti of Ramose, a small painted Egyptian figure, wrapped like a mummy, made to work in the afterlife [history, egyptians] 0.2 m, no joints
     sketchfab-history/Prop/statue-of-minnefer: Statue of Minnefer, a pale stone statue of an Egyptian man striding forward [history, egyptians] 0.55 m, no joints
     sketchfab-history/Prop/thoth-baboon: Thoth as a baboon, a pale stone baboon sitting, the Egyptian god Thoth [history, egyptians] 0.35 m, no joints
+    sketchfab-history/Prop/tortoise-brooch: Viking tortoise brooch, an oval domed bronze brooch with a worn pattern, worn in pairs at the shoulders by Viking women, about 1,000 years old [history, vikings, museum] 0.03 m, no joints
     smithsonian/Prop/lincoln-patent-model: Lincoln's patent model, Abraham Lincoln's wooden model of a boat with floats to lift it over shallow water [inventions, history] 0.25 m, no joints
     smithsonian/Prop/morse-telegraph-key: Morse telegraph key, an early telegraph key on a wooden base, for sending Morse code [inventions, history] 0.08 m, no joints
   Transport
@@ -516,6 +521,7 @@ Set
     poly-google/Prop/bush: Bush, a round leafy green bush [plants, garden, woodland] 1.2 m, no joints
     poly-google/Prop/field-of-corn: Field of corn, rows of tall maize plants [plants, farm, countryside] 2 m, no joints
     poly-google/Prop/field-of-wheat: Field of wheat, a patch of golden wheat [plants, farm, countryside] 1 m, no joints
+    poly-google/Prop/kelp: Kelp, tall green kelp seaweed with two long fronds, for an underwater kelp forest [sea, plants, nature] 2.5 m, no joints
     poly-google/Prop/prickly-pear: Prickly pear, a prickly pear cactus with flat paddles and a flower [plants, desert] 1 m, no joints
     poly-google/Prop/rose-bush: Rose bush, a climbing rose with red flowers [plants, garden, fairy tale] 0.8 m, no joints
     poly-google/Prop/saguaro-cactus: Saguaro cactus, a tall cactus with arms curving upwards [plants, desert, wild west] 3 m, no joints
