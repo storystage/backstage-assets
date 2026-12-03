@@ -972,6 +972,49 @@
         "commit": "18b9d1ccd37d043f95c2b0bea98bbdf8f7705fa6",
         "path": "originals/sketchfab-history/egyptian-temple.glb"
       }
+    },
+    {
+      "id": "sketchfab-history/Prop/brass-key",
+      "displayName": "Old brass key",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "storybook",
+        "fairy tale",
+        "mystery",
+        "treasure"
+      ],
+      "description": "a large old brass door key with a round bow of three rings, lying flat",
+      "licence": "CC-BY-4.0",
+      "credit": "Ornate Brass Key by Saandy, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/ornate-brass-key-1ddfbf68cf454980b14bb10910e4ba37",
+      "height": 0.012,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "eef551b87e47e89ae6b2cb3b52beeae8306e1652",
+        "path": "originals/sketchfab-history/ornate-brass-key.glb"
+      }
+    },
+    {
+      "id": "sketchfab-history/Prop/tortoise-brooch",
+      "displayName": "Viking tortoise brooch",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "history",
+        "vikings",
+        "museum"
+      ],
+      "description": "an oval domed bronze brooch with a worn pattern, worn in pairs at the shoulders by Viking women, about 1,000 years old",
+      "licence": "CC-BY-4.0",
+      "credit": "Tortoise brooch in bronze from the viking age. by Arkeologisk Museum - University of Stavanger, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/tortoise-brooch-in-bronze-from-the-viking-age-8c560c735f0d4276a18ea3238ae7528f",
+      "height": 0.028,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "eef551b87e47e89ae6b2cb3b52beeae8306e1652",
+        "path": "originals/sketchfab-history/tortoise-brooch.glb"
+      }
     }
   ]
 }
