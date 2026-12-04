@@ -121,7 +121,9 @@
       "bones": {
         "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
-        "RightHand": "rightWingShoulder"
+        "RightHand": "rightWingShoulder",
+        "LeftLegB": "leftKnee",
+        "RightLegB": "rightKnee"
       },
       "clips": {
         "idle": {
@@ -390,7 +392,9 @@
       "bones": {
         "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
-        "RightHand": "rightWingShoulder"
+        "RightHand": "rightWingShoulder",
+        "LeftLegB": "leftKnee",
+        "RightLegB": "rightKnee"
       },
       "clips": {
         "idle": {
@@ -557,7 +561,9 @@
       "bones": {
         "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
-        "RightHand": "rightWingShoulder"
+        "RightHand": "rightWingShoulder",
+        "LeftLegB": "leftKnee",
+        "RightLegB": "rightKnee"
       },
       "clips": {
         "idle": {
@@ -691,7 +697,9 @@
       "bones": {
         "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
-        "RightHand": "rightWingShoulder"
+        "RightHand": "rightWingShoulder",
+        "LeftLegB": "leftKnee",
+        "RightLegB": "rightKnee"
       },
       "clips": {
         "idle": "idle",
@@ -817,7 +825,9 @@
       "bones": {
         "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
-        "RightHand": "rightWingShoulder"
+        "RightHand": "rightWingShoulder",
+        "LeftLegB": "leftKnee",
+        "RightLegB": "rightKnee"
       },
       "clips": {
         "idle": "idle",
@@ -871,7 +881,9 @@
       "bones": {
         "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
-        "RightHand": "rightWingShoulder"
+        "RightHand": "rightWingShoulder",
+        "LeftLegB": "leftKnee",
+        "RightLegB": "rightKnee"
       },
       "clips": {
         "idle": "idle",
