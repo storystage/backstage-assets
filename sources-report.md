@@ -5,14 +5,14 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | Item | Name | Licence | Section | Triangles | Largest texture | Fits budget | Skeleton | Height | Format | Removed | Sketches |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `blender-studio/Quadruped/autumn` | Autumn | CC-BY-4.0 | cast | 19599 | 1024 | yes | mapped | 0.41 m | glTF | — | 4 |
-| `gobkit/Flyer/bat` | Bat | CC0-1.0 | cast | 376 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.15 m | glTF | — | 4 |
-| `gobkit/Flyer/bee` | Bee | CC0-1.0 | cast | 328 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.08 m | glTF | — | 4 |
-| `gobkit/Flyer/blue-bird` | Blue bird | CC0-1.0 | cast | 384 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.25 m | glTF | — | 4 |
-| `gobkit/Flyer/chick` | Chick | CC0-1.0 | cast | 316 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.12 m | glTF | — | 4 |
-| `gobkit/Flyer/duck` | Duck | CC0-1.0 | cast | 508 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.35 m | glTF | — | 4 |
-| `gobkit/Flyer/owl` | Owl | CC0-1.0 | cast | 310 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.4 m | glTF | — | 4 |
-| `gobkit/Flyer/quail` | Quail | CC0-1.0 | cast | 508 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.2 m | glTF | — | 4 |
-| `gobkit/Flyer/seagull` | Seagull | CC0-1.0 | cast | 330 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.35 m | glTF | — | 4 |
+| `gobkit/Flyer/bat` | Bat | CC0-1.0 | cast | 376 | 512 | yes | prop-only (missing spineBase) | 0.15 m | glTF | — | 4 |
+| `gobkit/Flyer/bee` | Bee | CC0-1.0 | cast | 328 | 512 | yes | prop-only (missing spineBase) | 0.08 m | glTF | — | 4 |
+| `gobkit/Flyer/blue-bird` | Blue bird | CC0-1.0 | cast | 384 | 512 | yes | prop-only (missing spineBase) | 0.25 m | glTF | — | 4 |
+| `gobkit/Flyer/chick` | Chick | CC0-1.0 | cast | 316 | 512 | yes | prop-only (missing spineBase) | 0.12 m | glTF | — | 4 |
+| `gobkit/Flyer/duck` | Duck | CC0-1.0 | cast | 508 | 512 | yes | prop-only (missing spineBase) | 0.35 m | glTF | — | 4 |
+| `gobkit/Flyer/owl` | Owl | CC0-1.0 | cast | 310 | 512 | yes | prop-only (missing spineBase) | 0.4 m | glTF | — | 4 |
+| `gobkit/Flyer/quail` | Quail | CC0-1.0 | cast | 508 | 512 | yes | prop-only (missing spineBase) | 0.2 m | glTF | — | 4 |
+| `gobkit/Flyer/seagull` | Seagull | CC0-1.0 | cast | 330 | 512 | yes | prop-only (missing spineBase) | 0.35 m | glTF | — | 4 |
 | `gobkit/Quadruped/boar` | Boar | CC0-1.0 | cast | 380 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.9 m | glTF | — | 4 |
 | `gobkit/Quadruped/corgi` | Corgi | CC0-1.0 | cast | 508 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.35 m | glTF | — | 4 |
 | `gobkit/Quadruped/dingo` | Dingo | CC0-1.0 | cast | 414 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.6 m | glTF | — | 4 |
