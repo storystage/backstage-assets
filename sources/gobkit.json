@@ -49,6 +49,7 @@
       "page": "https://gobkit.com/freebies",
       "height": 0.15,
       "bones": {
+        "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
         "RightHand": "rightWingShoulder"
       },
@@ -118,6 +119,7 @@
       "page": "https://gobkit.com/freebies",
       "height": 0.35,
       "bones": {
+        "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
         "RightHand": "rightWingShoulder"
       },
@@ -348,6 +350,7 @@
       "page": "https://gobkit.com/freebies",
       "height": 0.08,
       "bones": {
+        "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
         "RightHand": "rightWingShoulder"
       },
@@ -385,6 +388,7 @@
       "page": "https://gobkit.com/freebies",
       "height": 0.25,
       "bones": {
+        "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
         "RightHand": "rightWingShoulder"
       },
@@ -551,6 +555,7 @@
       "page": "https://gobkit.com/freebies",
       "height": 0.4,
       "bones": {
+        "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
         "RightHand": "rightWingShoulder"
       },
@@ -684,6 +689,7 @@
       "page": "https://gobkit.com/freebies",
       "height": 0.12,
       "bones": {
+        "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
         "RightHand": "rightWingShoulder"
       },
@@ -809,6 +815,7 @@
       "page": "https://gobkit.com/freebies",
       "height": 0.2,
       "bones": {
+        "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
         "RightHand": "rightWingShoulder"
       },
@@ -862,6 +869,7 @@
       "page": "https://gobkit.com/freebies",
       "height": 0.35,
       "bones": {
+        "Spine": "spineBase",
         "LeftHand": "leftWingShoulder",
         "RightHand": "rightWingShoulder"
       },
