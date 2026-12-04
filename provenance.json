@@ -11316,7 +11316,7 @@
     ],
     "retrieved": "2026-12-04",
     "vrm": null,
-    "triangles": 19543,
+    "triangles": 19283,
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 511093,
@@ -11340,7 +11340,7 @@
     ],
     "retrieved": "2026-12-04",
     "vrm": null,
-    "triangles": 19918,
+    "triangles": 20000,
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 185230,
@@ -13496,7 +13496,7 @@
     ],
     "retrieved": "2026-12-04",
     "vrm": null,
-    "triangles": 19622,
+    "triangles": 19624,
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 103678,

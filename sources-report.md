@@ -412,8 +412,8 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `scottishmaritime/Prop/snow-goggles` | Captain Scott's snow goggles | CC0-1.0 | props | 19764 → 8000 | 1024 | yes | none | 0.09 m | glTF | — | 4 |
 | `scottishmaritime/Prop/steam-hammer` | Steam hammer | CC0-1.0 | set | 70069 → 20000 | 1024 | yes | none | 3.45 m | glTF | — | 4 |
 | `scottishmaritime/Transport/mary-chalmers` | Rowing boat | CC0-1.0 | props | 79985 → 8000 | 1024 | yes | none | 0.41 m | glTF | — | 4 |
-| `scottishmaritime/Transport/mv-spartan` | Wrecked puffer ship | CC0-1.0 | set | 511093 → 19543 | 1024 | yes | none | 9.14 m | glTF | — | 4 |
-| `scottishmaritime/Transport/rnlb-jane-anne` | Lifeboat | CC0-1.0 | set | 185230 → 19918 | 1024 | yes | none | 2.74 m | glTF | — | 4 |
+| `scottishmaritime/Transport/mv-spartan` | Wrecked puffer ship | CC0-1.0 | set | 511093 → 19283 | 1024 | yes | none | 9.14 m | glTF | — | 4 |
+| `scottishmaritime/Transport/rnlb-jane-anne` | Lifeboat | CC0-1.0 | set | 185230 → 20000 | 1024 | yes | none | 2.74 m | glTF | — | 4 |
 | `scottishmaritime/Transport/venus` | Shetland rowing boat | CC0-1.0 | props | 19888 → 7839 | 1024 | yes | none | 1.62 m | glTF | — | 4 |
 | `sketchfab-history/Prop/acheulean-hand-axe` | Stone Age hand axe | CC0-1.0 | props | 8000 | 1024 | yes | none | 0.1 m | glTF | — | 4 |
 | `sketchfab-history/Prop/amphora` | Amphora | CC-BY-4.0 | props | 8000 | 1024 | yes | none | 0.7 m | glTF | — | 4 |
@@ -501,7 +501,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `smithsonian/Prop/triceratops` | Triceratops skeleton | CC0-1.0 | set | 149998 → 19998 | 4096 → 1024 | yes | none | 1.65 m | glTF | — | 4 |
 | `smithsonian/Prop/woolly-mammoth` | Woolly mammoth skeleton | CC0-1.0 | set | 100000 → 19996 | 4096 → 1024 | yes | none | 3.4 m | glTF | — | 4 |
 | `smithsonian/Transport/apollo-11-command-module` | Apollo 11 command module | CC0-1.0 | set | 19999 | 1024 | yes | none | 3.2 m | glTF | — | 4 |
-| `smithsonian/Transport/bell-x-1` | Bell X-1 | CC0-1.0 | set | 103678 → 19622 | 4096 → 1024 | yes | none | 3.2 m | glTF | — | 4 |
+| `smithsonian/Transport/bell-x-1` | Bell X-1 | CC0-1.0 | set | 103678 → 19624 | 4096 → 1024 | yes | none | 3.2 m | glTF | — | 4 |
 | `smithsonian/Transport/space-shuttle-discovery` | Space Shuttle Discovery | CC0-1.0 | set | 150000 → 19387 | 4096 → 1024 | yes | none | 15.8 m | glTF | — | 4 |
 | `solar-system/Prop/earth` | Earth | CC-BY-4.0 | set | 3968 | 2048 → 1024 | yes | none | 8 m | glTF | — | 4 |
 | `solar-system/Prop/jupiter` | Jupiter | CC-BY-4.0 | set | 3968 | 2048 → 1024 | yes | none | 10 m | glTF | — | 4 |
