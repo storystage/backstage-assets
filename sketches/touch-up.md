@@ -1,6 +1,6 @@
 # Sketches to touch up
 
-Written by `tools/make-sketches`: 4019 sketches, 0 replaced by hand, 38 to look at.
+Written by `tools/make-sketches`: 4043 sketches, 0 replaced by hand, 37 to look at.
 
 To replace a sketch, draw it in the same style (black lines 3 units wide on a white shape, the model facing left in side and three-quarter views), save it beside this file, and name it in `touch-up.json` under `overrides`. To draw one simplified (its outer edge and only its long, deep inner lines), name it under `simplified`; to keep one as it is, under `kept`.
 
@@ -45,7 +45,6 @@ To replace a sketch, draw it in the same style (black lines 3 units wide on a wh
 | `sketches/sketchfab-history/Prop/roman-temple-white/front.svg` | 18 times its outline in lines: too many small lines to read. |
 | `sketches/sketchfab-history/Prop/roman-temple-white/threeQuarter.svg` | 15 times its outline in lines: too many small lines to read. |
 | `sketches/sketchfab-history/Prop/simpelveld-sarcophagus/threeQuarter.svg` | 17 times its outline in lines: too many small lines to read. |
-| `sketches/sketchfab-history/Transport/viking-longship/threeQuarter.svg` | 15 times its outline in lines: too many small lines to read. |
 
 ## Cast drawn without poses
 
@@ -142,11 +141,14 @@ Their skeletons don't map onto the joint map (spec 17, section 2a), so they have
 - `sketchfab/Quadruped/tuxedo-cat`
 - `sketchfab/Quadruped/wolf`
 - `sketchfab/Quadruped/zebra`
+- `sketchfab/Swimmer/bat-star`
 - `sketchfab/Swimmer/dolphin`
 - `sketchfab/Swimmer/fish`
+- `sketchfab/Swimmer/happy-starfish`
 - `sketchfab/Swimmer/humpback-whale`
 - `sketchfab/Swimmer/koi`
 - `sketchfab/Swimmer/narwhal`
+- `sketchfab/Swimmer/red-starfish`
 - `sketchfab/Swimmer/shark`
 - `styloo/Flyer/butterfly`
 - `styloo/Flyer/chicken`

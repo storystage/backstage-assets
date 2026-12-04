@@ -1242,6 +1242,78 @@
         "commit": "f3f13854aafa1fb457b80e7bc801c6e3ff8d9550",
         "path": "originals/sketchfab-animals/toy-dragon.glb"
       }
+    },
+    {
+      "id": "sketchfab/Swimmer/red-starfish",
+      "displayName": "Red starfish",
+      "class": "Swimmer",
+      "section": "cast",
+      "themes": [
+        "animals",
+        "sea",
+        "beach"
+      ],
+      "description": "a bright red starfish with five long thin arms, lying flat",
+      "licence": "CC-BY-4.0",
+      "credit": "Sweet red sea star. Starfish. by little_arsh, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/sweet-red-sea-star-starfish-7df57d933e97429e914f9eadf477d403",
+      "turn": {
+        "x": -90
+      },
+      "height": 0.033,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "eef551b87e47e89ae6b2cb3b52beeae8306e1652",
+        "path": "originals/sketchfab-animals/red-starfish.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Swimmer/bat-star",
+      "displayName": "Bat star",
+      "class": "Swimmer",
+      "section": "cast",
+      "themes": [
+        "animals",
+        "sea",
+        "beach"
+      ],
+      "description": "a real orange-red bat star, a starfish with five short wide arms, scanned, lying flat",
+      "licence": "CC0-1.0",
+      "credit": "CC0 イトマキヒトデ Blue Bat Star, Patiria pectinifera by ffish.asia / floraZia.com (CC0), via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/cc0-blue-bat-star-patiria-pectinifera-9cfeaef5c08d4a889c4982318c22be5c",
+      "turn": {
+        "x": -90
+      },
+      "height": 0.022,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "eef551b87e47e89ae6b2cb3b52beeae8306e1652",
+        "path": "originals/sketchfab-animals/bat-star.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Swimmer/happy-starfish",
+      "displayName": "Happy starfish",
+      "class": "Swimmer",
+      "section": "cast",
+      "themes": [
+        "animals",
+        "sea",
+        "storybook"
+      ],
+      "description": "a pink cartoon starfish standing up, with big round eyes and a wide toothy grin",
+      "licence": "CC-BY-4.0",
+      "credit": "Happy starfish by systemmanager, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/happy-starfish-de65428a6da846a4b5f05ea4fb667b08",
+      "height": 0.4,
+      "clips": {
+        "idle": "Animation"
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "eef551b87e47e89ae6b2cb3b52beeae8306e1652",
+        "path": "originals/sketchfab-animals/happy-starfish.glb"
+      }
     }
   ]
 }

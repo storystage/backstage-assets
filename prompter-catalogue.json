@@ -7342,6 +7342,34 @@
       ]
     },
     {
+      "id": "sketchfab/Swimmer/bat-star",
+      "section": "cast",
+      "class": "Swimmer",
+      "name": "Bat star",
+      "joints": "none",
+      "line": "sketchfab/Swimmer/bat-star: Bat star, a real orange-red bat star, a starfish with five short wide arms, scanned, lying flat [animals, sea, beach] 0.02 m, no joints",
+      "short": "sketchfab/Swimmer/bat-star: Bat star (no joints)",
+      "words": [
+        "bat",
+        "star",
+        "real",
+        "orange",
+        "red",
+        "starfish",
+        "five",
+        "short",
+        "wide",
+        "arms",
+        "scanned",
+        "lying",
+        "flat",
+        "animals",
+        "sea",
+        "beach",
+        "swimmer"
+      ]
+    },
+    {
       "id": "sketchfab/Swimmer/dolphin",
       "section": "cast",
       "class": "Swimmer",
@@ -7377,6 +7405,33 @@
         "animals",
         "sea",
         "pond",
+        "swimmer"
+      ]
+    },
+    {
+      "id": "sketchfab/Swimmer/happy-starfish",
+      "section": "cast",
+      "class": "Swimmer",
+      "name": "Happy starfish",
+      "joints": "none",
+      "line": "sketchfab/Swimmer/happy-starfish: Happy starfish, a pink cartoon starfish standing up, with big round eyes and a wide toothy grin [animals, sea, storybook] 0.4 m, no joints",
+      "short": "sketchfab/Swimmer/happy-starfish: Happy starfish (no joints)",
+      "words": [
+        "happy",
+        "starfish",
+        "pink",
+        "cartoon",
+        "standing",
+        "up",
+        "big",
+        "round",
+        "eyes",
+        "wide",
+        "toothy",
+        "grin",
+        "animals",
+        "sea",
+        "storybook",
         "swimmer"
       ]
     },
@@ -7448,6 +7503,30 @@
         "animals",
         "sea",
         "fantasy",
+        "swimmer"
+      ]
+    },
+    {
+      "id": "sketchfab/Swimmer/red-starfish",
+      "section": "cast",
+      "class": "Swimmer",
+      "name": "Red starfish",
+      "joints": "none",
+      "line": "sketchfab/Swimmer/red-starfish: Red starfish, a bright red starfish with five long thin arms, lying flat [animals, sea, beach] 0.03 m, no joints",
+      "short": "sketchfab/Swimmer/red-starfish: Red starfish (no joints)",
+      "words": [
+        "red",
+        "starfish",
+        "bright",
+        "five",
+        "long",
+        "thin",
+        "arms",
+        "lying",
+        "flat",
+        "animals",
+        "sea",
+        "beach",
         "swimmer"
       ]
     },
@@ -9669,6 +9748,34 @@
       ]
     },
     {
+      "id": "sketchfab-history/Prop/brass-key",
+      "section": "props",
+      "class": "Prop",
+      "name": "Old brass key",
+      "joints": "none",
+      "line": "sketchfab-history/Prop/brass-key: Old brass key, a large old brass door key with a round bow of three rings, lying flat [storybook, fairy tale, mystery, treasure] 0.01 m, no joints",
+      "short": "sketchfab-history/Prop/brass-key: Old brass key (no joints)",
+      "words": [
+        "old",
+        "brass",
+        "key",
+        "large",
+        "door",
+        "round",
+        "bow",
+        "three",
+        "rings",
+        "lying",
+        "flat",
+        "storybook",
+        "fairy",
+        "tale",
+        "mystery",
+        "treasure",
+        "prop"
+      ]
+    },
+    {
       "id": "sketchfab-history/Prop/bronze-horus",
       "section": "props",
       "class": "Prop",
@@ -10104,6 +10211,37 @@
         "god",
         "history",
         "egyptians",
+        "prop"
+      ]
+    },
+    {
+      "id": "sketchfab-history/Prop/tortoise-brooch",
+      "section": "props",
+      "class": "Prop",
+      "name": "Viking tortoise brooch",
+      "joints": "none",
+      "line": "sketchfab-history/Prop/tortoise-brooch: Viking tortoise brooch, an oval domed bronze brooch with a worn pattern, worn in pairs at the shoulders by Viking women, about 1,000 years old [history, vikings, museum] 0.03 m, no joints",
+      "short": "sketchfab-history/Prop/tortoise-brooch: Viking tortoise brooch (no joints)",
+      "words": [
+        "viking",
+        "tortoise",
+        "brooch",
+        "oval",
+        "domed",
+        "bronze",
+        "worn",
+        "pattern",
+        "pairs",
+        "shoulders",
+        "women",
+        "about",
+        "1",
+        "000",
+        "years",
+        "old",
+        "history",
+        "vikings",
+        "museum",
         "prop"
       ]
     },
@@ -11007,6 +11145,30 @@
         "plants",
         "farm",
         "countryside",
+        "prop"
+      ]
+    },
+    {
+      "id": "poly-google/Prop/kelp",
+      "section": "set",
+      "class": "Prop",
+      "name": "Kelp",
+      "joints": "none",
+      "line": "poly-google/Prop/kelp: Kelp, tall green kelp seaweed with two long fronds, for an underwater kelp forest [sea, plants, nature] 2.5 m, no joints",
+      "short": "poly-google/Prop/kelp: Kelp (no joints)",
+      "words": [
+        "kelp",
+        "tall",
+        "green",
+        "seaweed",
+        "two",
+        "long",
+        "fronds",
+        "underwater",
+        "forest",
+        "sea",
+        "plants",
+        "nature",
         "prop"
       ]
     },

@@ -16,9 +16,9 @@
       "page": "https://3d.si.edu/object/3d/command-module-apollo-11:d8c6457e-4ebc-11ea-b77f-2e728ce88125",
       "height": 3.2,
       "fetch": {
-        "url": "https://3d-api.si.edu/content/document/3d_package:d8c6457e-4ebc-11ea-b77f-2e728ce88125/resources/apollo_exterior-150k-4096.glb",
-        "sha256": "9938e0bdbf986e5a1857a1edc2f48a5780027d7d887af8eda208520e3053e0c6",
-        "ext": "glb"
+        "github": "storystage/backstage-assets",
+        "commit": "6827f6ddbbf958ac0ee934d691673054a51034a6",
+        "path": "originals/museum/smithsonian/apollo-11-command-module.glb"
       }
     },
     {

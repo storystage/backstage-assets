@@ -1,0 +1,9 @@
+# Smithsonian originals
+
+Prepared copies of Smithsonian 3D models that `sources/museum.json` lists, kept here when the Smithsonian's own file can't be shipped as it is. The build fetches each from this repository, pinned to the commit that added it. The Smithsonian's other models are fetched from its 3D API directly.
+
+| File | Shipped as | Model | Licence | Triangles | Download SHA-256 | Prepared SHA-256 |
+|---|---|---|---|---|---|---|
+| `apollo-11-command-module.glb` | Apollo 11 command module | [Command Module, Apollo 11](https://3d.si.edu/object/3d/command-module-apollo-11:d8c6457e-4ebc-11ea-b77f-2e728ce88125), Smithsonian National Air and Space Museum (`apollo_exterior-150k-4096.glb`) | CC0 | 241,166 → 19,999 | `9938e0bdbf986e5a1857a1edc2f48a5780027d7d887af8eda208520e3053e0c6` | `9d7154941cf8944495b8dc5756c54bc2538a846904dc6c5d89ad36c5e6a832ef` |
+
+**The Apollo 11 command module is levelled.** The scan's own "up" is about 26° off the module's axis, so built as it was it leaned with its heat shield tipped to one side (reported by S3 on 3 December 2026, in the Splashdown starter). A real command module sits on its heat shield with its hatch upright. Its axis was found from its points as the direction it is least wide in (the module is 3.2 m high and 3.9 m across, so that is the axis), with its narrow (hatch) end up, and the whole model was turned by the smallest rotation taking that axis upright, under one new node, `storystage-level`, so the side facing the camera (the hatch and its window) stays the same. Its glTF `extras` were stripped, its pieces of one material joined, and it was reduced to the set's budget (20,000 triangles, pictures at most 1,024 px, as WebP) by storystage2's own `reduceModel`, which the build would do anyway. Measured again afterwards it stands within 1° of upright. The download is kept outside every repository.

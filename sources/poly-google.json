@@ -1544,6 +1544,27 @@
         "commit": "f3f13854aafa1fb457b80e7bc801c6e3ff8d9550",
         "path": "originals/poly-google/turnip.glb"
       }
+    },
+    {
+      "id": "poly-google/Prop/kelp",
+      "displayName": "Kelp",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "sea",
+        "plants",
+        "nature"
+      ],
+      "description": "tall green kelp seaweed with two long fronds, for an underwater kelp forest",
+      "licence": "CC-BY-3.0",
+      "credit": "Kelp by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/4cFllH6Iazk",
+      "height": 2.5,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "eef551b87e47e89ae6b2cb3b52beeae8306e1652",
+        "path": "originals/poly-google/kelp.glb"
+      }
     }
   ]
 }
