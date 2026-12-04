@@ -5,14 +5,14 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | Item | Name | Licence | Section | Triangles | Largest texture | Fits budget | Skeleton | Height | Format | Removed | Sketches |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `blender-studio/Quadruped/autumn` | Autumn | CC-BY-4.0 | cast | 19599 | 1024 | yes | mapped | 0.41 m | glTF | — | 4 |
-| `gobkit/Flyer/bat` | Bat | CC0-1.0 | cast | 376 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.15 m | glTF | — | 4 |
-| `gobkit/Flyer/bee` | Bee | CC0-1.0 | cast | 328 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.08 m | glTF | — | 4 |
-| `gobkit/Flyer/blue-bird` | Blue bird | CC0-1.0 | cast | 384 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.25 m | glTF | — | 4 |
-| `gobkit/Flyer/chick` | Chick | CC0-1.0 | cast | 316 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.12 m | glTF | — | 4 |
-| `gobkit/Flyer/duck` | Duck | CC0-1.0 | cast | 508 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.35 m | glTF | — | 4 |
-| `gobkit/Flyer/owl` | Owl | CC0-1.0 | cast | 310 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.4 m | glTF | — | 4 |
-| `gobkit/Flyer/quail` | Quail | CC0-1.0 | cast | 508 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.2 m | glTF | — | 4 |
-| `gobkit/Flyer/seagull` | Seagull | CC0-1.0 | cast | 330 | 512 | yes | prop-only (missing spineBase, leftWingShoulder, rightWingShoulder) | 0.35 m | glTF | — | 4 |
+| `gobkit/Flyer/bat` | Bat | CC0-1.0 | cast | 376 | 512 | yes | mapped | 0.15 m | glTF | — | 4 |
+| `gobkit/Flyer/bee` | Bee | CC0-1.0 | cast | 328 | 512 | yes | mapped | 0.08 m | glTF | — | 4 |
+| `gobkit/Flyer/blue-bird` | Blue bird | CC0-1.0 | cast | 384 | 512 | yes | mapped | 0.25 m | glTF | — | 4 |
+| `gobkit/Flyer/chick` | Chick | CC0-1.0 | cast | 316 | 512 | yes | mapped | 0.12 m | glTF | — | 4 |
+| `gobkit/Flyer/duck` | Duck | CC0-1.0 | cast | 508 | 512 | yes | mapped | 0.35 m | glTF | — | 4 |
+| `gobkit/Flyer/owl` | Owl | CC0-1.0 | cast | 310 | 512 | yes | mapped | 0.4 m | glTF | — | 4 |
+| `gobkit/Flyer/quail` | Quail | CC0-1.0 | cast | 508 | 512 | yes | mapped | 0.2 m | glTF | — | 4 |
+| `gobkit/Flyer/seagull` | Seagull | CC0-1.0 | cast | 330 | 512 | yes | mapped | 0.35 m | glTF | — | 4 |
 | `gobkit/Quadruped/boar` | Boar | CC0-1.0 | cast | 380 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.9 m | glTF | — | 4 |
 | `gobkit/Quadruped/corgi` | Corgi | CC0-1.0 | cast | 508 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.35 m | glTF | — | 4 |
 | `gobkit/Quadruped/dingo` | Dingo | CC0-1.0 | cast | 414 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.6 m | glTF | — | 4 |
@@ -613,4 +613,4 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 
 **Taken out:** none. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
 
-**Prompter catalogue:** the index in its system prompt is about 9,759 of 12,000 tokens; every full line, which requests carry a few at a time, about 31,887. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 9,743 of 12,000 tokens; every full line, which requests carry a few at a time, about 31,966. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
