@@ -111,16 +111,16 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `makehuman/Biped/p36` | Poppy | CC0-1.0 | cast | 39104 → 19999 | 1024 | yes | mapped | 1.03 m | glTF | — | 16 |
 | `makehuman/Biped/p37` | George | CC0-1.0 | cast | 46784 → 19985 | 1024 | yes | mapped | 1.74 m | glTF | — | 16 |
 | `nasa/Prop/gemini-spacesuit` | Gemini spacesuit | public-domain | props | 114463 → 7986 | — | yes | none | 1.8 m | glTF | — | 4 |
-| `nasa/Prop/mark-iii-spacesuit` | Mark III spacesuit | public-domain | props | 69202 → 7877 | 700 → 0 | yes | none | 1.9 m | glTF | — | 4 |
-| `nasa/Prop/mercury-spacesuit` | Mercury spacesuit | public-domain | props | 110252 → 7988 | — | yes | none | 1.8 m | glTF | — | 4 |
-| `nasa/Prop/robonaut-2` | Robonaut 2 | public-domain | props | 213244 → 8028 | — | **no** | none | 2.4 m | glTF | — | 4 |
+| `nasa/Prop/mark-iii-spacesuit` | Mark III spacesuit | public-domain | props | 69202 → 7942 | 700 → 0 | yes | none | 1.9 m | glTF | — | 4 |
+| `nasa/Prop/mercury-spacesuit` | Mercury spacesuit | public-domain | props | 110252 → 7989 | — | yes | none | 1.8 m | glTF | — | 4 |
+| `nasa/Prop/robonaut-2` | Robonaut 2 | public-domain | props | 213244 → 7840 | — | yes | none | 2.4 m | glTF | — | 4 |
 | `nasa/Prop/space-helmet` | Space helmet | public-domain | props | 64664 → 7092 | — | yes | none | 0.4 m | glTF | — | 4 |
-| `nasa/Prop/spacewalk-suit` | Spacewalk suit | public-domain | props | 343455 → 7960 | 1032 → 1024 | yes | none | 1.9 m | glTF | — | 4 |
+| `nasa/Prop/spacewalk-suit` | Spacewalk suit | public-domain | props | 343455 → 7810 | 1032 → 1024 | yes | none | 1.9 m | glTF | — | 4 |
 | `nasa/Prop/vehicle-assembly-building` | Vehicle Assembly Building | public-domain | set | 6458 | 1768 → 1024 | yes | none | 160 m | glTF | — | 4 |
 | `nasa/Prop/z2-spacesuit` | Z2 spacesuit | public-domain | props | 30904 → 8000 | 4096 → 1024 | yes | none | 1.9 m | glTF | — | 4 |
 | `nasa/Transport/apollo-lunar-module` | Apollo lunar module | public-domain | set | 97588 → 19911 | 900 | yes | none | 7 m | glTF | — | 4 |
 | `nasa/Transport/crawler-transporter` | Crawler-transporter | public-domain | set | 279800 → 19514 | — | yes | none | 6.1 m | glTF | — | 4 |
-| `nasa/Transport/ingenuity-helicopter` | Ingenuity Mars helicopter | public-domain | props | 9124 → 7995 | 1024 | yes | none | 0.49 m | glTF | — | 4 |
+| `nasa/Transport/ingenuity-helicopter` | Ingenuity Mars helicopter | public-domain | props | 9124 → 7990 | 1024 | yes | none | 0.49 m | glTF | — | 4 |
 | `nasa/Transport/jupiter-c-rocket` | Jupiter-C rocket | public-domain | set | 8933 | 1000 | yes | none | 21.2 m | glTF | — | 4 |
 | `nasa/Transport/perseverance-rover` | Perseverance rover | public-domain | set | 199521 → 19848 | 1024 | yes | none | 2.2 m | glTF | — | 4 |
 | `nasa/Transport/saturn-v` | Saturn V rocket | public-domain | set | 34814 → 19946 | 1000 | yes | none | 110.6 m | glTF | — | 4 |
@@ -258,7 +258,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `poly-google/Prop/strawberry` | Strawberry | CC-BY-3.0 | props | 212 | — | yes | none | 0.04 m | glTF | — | 4 |
 | `poly-google/Prop/sunflower` | Sunflower | CC-BY-3.0 | props | 340 | 512 | yes | none | 1.8 m | glTF | — | 4 |
 | `poly-google/Prop/telescope` | Telescope | CC-BY-3.0 | props | 3474 | — | yes | none | 1.5 m | glTF | — | 4 |
-| `poly-google/Prop/toadstools` | Toadstools | CC-BY-3.0 | props | 8088 → 7968 | — | yes | none | 0.2 m | glTF | — | 4 |
+| `poly-google/Prop/toadstools` | Toadstools | CC-BY-3.0 | props | 8088 → 8000 | — | yes | none | 0.2 m | glTF | — | 4 |
 | `poly-google/Prop/tomato` | Tomato | CC-BY-3.0 | props | 824 | — | yes | none | 0.08 m | glTF | — | 4 |
 | `poly-google/Prop/tulips` | Tulips | CC-BY-3.0 | props | 7880 | 2048 → 1024 | yes | none | 0.4 m | glTF | — | 4 |
 | `poly-google/Prop/turnip` | Turnip | CC-BY-3.0 | props | 856 | 2048 → 1024 | yes | none | 0.35 m | glTF | — | 4 |
@@ -312,7 +312,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polyhaven/Prop/gazania` | Gazania flower | CC0-1.0 | props | 3540 | 1024 | yes | none | 0.17 m | glTF | 7 parts | 4 |
 | `polyhaven/Prop/lemon` | Lemon | CC0-1.0 | props | 4012 | 1024 | yes | none | 0.1 m | glTF | — | 4 |
 | `polyhaven/Prop/money-tree` | Money tree | CC0-1.0 | set | 28105 → 19998 | 1024 | yes | none | 1.9 m | glTF | 6 parts | 4 |
-| `polyhaven/Prop/moon-rock-1` | Moon rock 1 | CC0-1.0 | props | 18668 → 7996 | 1024 | yes | none | 0.08 m | glTF | — | 4 |
+| `polyhaven/Prop/moon-rock-1` | Moon rock 1 | CC0-1.0 | props | 18668 → 8000 | 1024 | yes | none | 0.08 m | glTF | — | 4 |
 | `polyhaven/Prop/moon-rock-2` | Moon rock 2 | CC0-1.0 | props | 3304 | 1024 | yes | none | 0.2 m | glTF | — | 4 |
 | `polyhaven/Prop/moon-rock-3` | Moon rock 3 | CC0-1.0 | props | 5598 | 1024 | yes | none | 0.06 m | glTF | — | 4 |
 | `polyhaven/Prop/moon-rock-4` | Moon rock 4 | CC0-1.0 | props | 7636 | 1024 | yes | none | 0.05 m | glTF | — | 4 |
@@ -325,9 +325,9 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polyhaven/Prop/periwinkle` | Periwinkle | CC0-1.0 | props | 11252 → 8000 | 1024 | yes | none | 0.4 m | glTF | 5 parts | 4 |
 | `polyhaven/Prop/planter-box` | Planter box | CC0-1.0 | props | 8094 → 8000 | 1024 | yes | none | 0.42 m | glTF | — | 4 |
 | `polyhaven/Prop/pomegranate` | Pomegranate | CC0-1.0 | props | 8142 → 8000 | 1024 | yes | none | 0.11 m | glTF | — | 4 |
-| `polyhaven/Prop/potted-plant` | Potted plant | CC0-1.0 | props | 176226 → 7997 | 1024 | yes | none | 1.33 m | glTF | — | 4 |
-| `polyhaven/Prop/potted-plant-big-leaves` | Potted plant with big leaves | CC0-1.0 | props | 69806 → 7996 | 1024 | yes | none | 0.84 m | glTF | — | 4 |
-| `polyhaven/Prop/potted-succulent` | Potted succulent | CC0-1.0 | props | 8929 → 7999 | 1024 | yes | none | 0.27 m | glTF | — | 4 |
+| `polyhaven/Prop/potted-plant` | Potted plant | CC0-1.0 | props | 176226 → 7978 | 1024 | yes | none | 1.33 m | glTF | — | 4 |
+| `polyhaven/Prop/potted-plant-big-leaves` | Potted plant with big leaves | CC0-1.0 | props | 69806 → 7979 | 1024 | yes | none | 0.84 m | glTF | — | 4 |
+| `polyhaven/Prop/potted-succulent` | Potted succulent | CC0-1.0 | props | 8929 → 8000 | 1024 | yes | none | 0.27 m | glTF | — | 4 |
 | `polyhaven/Prop/quartz-stone` | Quartz stone | CC0-1.0 | props | 53520 → 8000 | 1024 | yes | none | 0.07 m | glTF | — | 4 |
 | `polyhaven/Prop/quiver-tree` | Quiver tree | CC0-1.0 | set | 150124 → 19991 | 1024 | yes | none | 2.72 m | glTF | — | 4 |
 | `polyhaven/Prop/raised-planter` | Raised planter | CC0-1.0 | props | 13112 → 8000 | 1024 | yes | none | 0.86 m | glTF | — | 4 |
@@ -412,8 +412,8 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `scottishmaritime/Prop/snow-goggles` | Captain Scott's snow goggles | CC0-1.0 | props | 19764 → 8000 | 1024 | yes | none | 0.09 m | glTF | — | 4 |
 | `scottishmaritime/Prop/steam-hammer` | Steam hammer | CC0-1.0 | set | 70069 → 20000 | 1024 | yes | none | 3.45 m | glTF | — | 4 |
 | `scottishmaritime/Transport/mary-chalmers` | Rowing boat | CC0-1.0 | props | 79985 → 8000 | 1024 | yes | none | 0.41 m | glTF | — | 4 |
-| `scottishmaritime/Transport/mv-spartan` | Wrecked puffer ship | CC0-1.0 | set | 511093 → 19543 | 1024 | yes | none | 9.14 m | glTF | — | 4 |
-| `scottishmaritime/Transport/rnlb-jane-anne` | Lifeboat | CC0-1.0 | set | 185230 → 19918 | 1024 | yes | none | 2.74 m | glTF | — | 4 |
+| `scottishmaritime/Transport/mv-spartan` | Wrecked puffer ship | CC0-1.0 | set | 511093 → 19283 | 1024 | yes | none | 9.14 m | glTF | — | 4 |
+| `scottishmaritime/Transport/rnlb-jane-anne` | Lifeboat | CC0-1.0 | set | 185230 → 20000 | 1024 | yes | none | 2.74 m | glTF | — | 4 |
 | `scottishmaritime/Transport/venus` | Shetland rowing boat | CC0-1.0 | props | 19888 → 7839 | 1024 | yes | none | 1.62 m | glTF | — | 4 |
 | `sketchfab-history/Prop/acheulean-hand-axe` | Stone Age hand axe | CC0-1.0 | props | 8000 | 1024 | yes | none | 0.1 m | glTF | — | 4 |
 | `sketchfab-history/Prop/amphora` | Amphora | CC-BY-4.0 | props | 8000 | 1024 | yes | none | 0.7 m | glTF | — | 4 |
@@ -462,7 +462,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab-history/Prop/thoth-baboon` | Thoth as a baboon | CC0-1.0 | props | 7863 | 1024 | yes | none | 0.35 m | glTF | — | 4 |
 | `sketchfab-history/Prop/tortoise-brooch` | Viking tortoise brooch | CC-BY-4.0 | props | 8000 | 1024 | yes | none | 0.03 m | glTF | — | 4 |
 | `sketchfab-history/Prop/viking-longhouse` | Viking longhouse | CC-BY-4.0 | set | 13582 | 1024 | yes | none | 6.5 m | glTF | — | 4 |
-| `sketchfab-history/Transport/log-boat` | Log boat | CC0-1.0 | props | 19999 → 7998 | 1024 | yes | none | 0.5 m | glTF | — | 4 |
+| `sketchfab-history/Transport/log-boat` | Log boat | CC0-1.0 | props | 19999 → 7999 | 1024 | yes | none | 0.5 m | glTF | — | 4 |
 | `sketchfab-history/Transport/viking-longship` | Viking longship | CC-BY-4.0 | set | 19973 | 1024 | yes | none | 12 m | glTF | — | 4 |
 | `sketchfab-history/Transport/viking-longship-striped` | Viking longship, striped sail | CC-BY-4.0 | set | 3314 | 256 | yes | none | 12 m | glTF | — | 4 |
 | `sketchfab/Biped/grandmother` | Grandmother | CC-BY-4.0 | cast | 617 | 256 | yes | mapped | 1.55 m | glTF | — | 16 |
@@ -501,7 +501,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `smithsonian/Prop/triceratops` | Triceratops skeleton | CC0-1.0 | set | 149998 → 19998 | 4096 → 1024 | yes | none | 1.65 m | glTF | — | 4 |
 | `smithsonian/Prop/woolly-mammoth` | Woolly mammoth skeleton | CC0-1.0 | set | 100000 → 19996 | 4096 → 1024 | yes | none | 3.4 m | glTF | — | 4 |
 | `smithsonian/Transport/apollo-11-command-module` | Apollo 11 command module | CC0-1.0 | set | 19999 | 1024 | yes | none | 3.2 m | glTF | — | 4 |
-| `smithsonian/Transport/bell-x-1` | Bell X-1 | CC0-1.0 | set | 103678 → 19622 | 4096 → 1024 | yes | none | 3.2 m | glTF | — | 4 |
+| `smithsonian/Transport/bell-x-1` | Bell X-1 | CC0-1.0 | set | 103678 → 19624 | 4096 → 1024 | yes | none | 3.2 m | glTF | — | 4 |
 | `smithsonian/Transport/space-shuttle-discovery` | Space Shuttle Discovery | CC0-1.0 | set | 150000 → 19387 | 4096 → 1024 | yes | none | 15.8 m | glTF | — | 4 |
 | `solar-system/Prop/earth` | Earth | CC-BY-4.0 | set | 3968 | 2048 → 1024 | yes | none | 8 m | glTF | — | 4 |
 | `solar-system/Prop/jupiter` | Jupiter | CC-BY-4.0 | set | 3968 | 2048 → 1024 | yes | none | 10 m | glTF | — | 4 |
