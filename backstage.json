@@ -142,7 +142,7 @@
       "id": "gobkit/Flyer/bee",
       "section": "cast",
       "class": "Flyer",
-      "displayName": "Bee",
+      "displayName": "Orange bee",
       "themes": [
         "animals",
         "minibeasts",
@@ -262,7 +262,7 @@
       "id": "gobkit/Flyer/chick",
       "section": "cast",
       "class": "Flyer",
-      "displayName": "Chick",
+      "displayName": "Round chick",
       "themes": [
         "animals",
         "farm"
@@ -383,7 +383,7 @@
       "id": "gobkit/Flyer/owl",
       "section": "cast",
       "class": "Flyer",
-      "displayName": "Owl",
+      "displayName": "Tufted owl",
       "themes": [
         "animals",
         "woodland",
@@ -998,7 +998,7 @@
       "id": "gobkit/Quadruped/rat",
       "section": "cast",
       "class": "Quadruped",
-      "displayName": "Rat",
+      "displayName": "Blue rat",
       "themes": [
         "animals",
         "town"
@@ -1383,7 +1383,7 @@
       "id": "gobkit/Swimmer/narwhal",
       "section": "cast",
       "class": "Swimmer",
-      "displayName": "Narwhal",
+      "displayName": "Grey narwhal",
       "themes": [
         "animals",
         "sea",
@@ -1529,7 +1529,7 @@
       "id": "gobkit/Swimmer/shark",
       "section": "cast",
       "class": "Swimmer",
-      "displayName": "Shark",
+      "displayName": "Blue shark",
       "themes": [
         "animals",
         "sea"
@@ -10783,7 +10783,7 @@
       "id": "nasa/Transport/space-shuttle",
       "section": "set",
       "class": "Transport",
-      "displayName": "Space Shuttle",
+      "displayName": "Space Shuttle orbiter",
       "themes": [
         "space",
         "history"
@@ -11676,7 +11676,7 @@
       "id": "osa/Biped/astronaut",
       "section": "cast",
       "class": "Biped",
-      "displayName": "Astronaut",
+      "displayName": "Astronaut in yellow",
       "themes": [
         "everyday",
         "space"
@@ -25593,7 +25593,7 @@
       "id": "poly-google/Biped/astronaut",
       "section": "cast",
       "class": "Biped",
-      "displayName": "Astronaut",
+      "displayName": "Astronaut in white",
       "themes": [
         "space",
         "adults"
@@ -29231,7 +29231,7 @@
       "id": "poly-google/Transport/space-shuttle",
       "section": "set",
       "class": "Transport",
-      "displayName": "Space shuttle",
+      "displayName": "Space shuttle at launch",
       "themes": [
         "space",
         "transport"
@@ -29327,7 +29327,7 @@
       "id": "polyhaven/Prop/apple",
       "section": "props",
       "class": "Prop",
-      "displayName": "Apple",
+      "displayName": "Round apple",
       "themes": [
         "food",
         "kitchen"
@@ -31148,7 +31148,7 @@
       "id": "polyhaven/Quadruped/rat",
       "section": "cast",
       "class": "Quadruped",
-      "displayName": "Rat",
+      "displayName": "Street rat",
       "themes": [
         "animals",
         "town"
@@ -31372,7 +31372,7 @@
       "id": "polypizza/Prop/apple",
       "section": "props",
       "class": "Prop",
-      "displayName": "Apple",
+      "displayName": "Apple with a leaf",
       "themes": [
         "food"
       ],
@@ -34508,7 +34508,7 @@
       "id": "polypizza/Transport/rowing-boat",
       "section": "props",
       "class": "Transport",
-      "displayName": "Rowing boat",
+      "displayName": "White rowing boat",
       "themes": [
         "transport",
         "sea"
@@ -34800,7 +34800,7 @@
       "id": "scottishmaritime/Transport/mary-chalmers",
       "section": "props",
       "class": "Transport",
-      "displayName": "Rowing boat",
+      "displayName": "Wooden rowing boat",
       "themes": [
         "sea",
         "boats",
@@ -37735,7 +37735,7 @@
       "id": "sketchfab/Flyer/bee",
       "section": "cast",
       "class": "Flyer",
-      "displayName": "Bee",
+      "displayName": "Smiley bee",
       "themes": [
         "animals",
         "minibeasts",
@@ -37784,7 +37784,7 @@
       "id": "sketchfab/Flyer/chick",
       "section": "cast",
       "class": "Flyer",
-      "displayName": "Chick",
+      "displayName": "Fluffy chick",
       "themes": [
         "animals",
         "farm"
@@ -38412,7 +38412,7 @@
       "id": "sketchfab/Quadruped/giraffe",
       "section": "cast",
       "class": "Quadruped",
-      "displayName": "Giraffe",
+      "displayName": "Blocky giraffe",
       "themes": [
         "animals",
         "savanna"
@@ -39406,7 +39406,7 @@
       "id": "sketchfab/Swimmer/narwhal",
       "section": "cast",
       "class": "Swimmer",
-      "displayName": "Narwhal",
+      "displayName": "Starry narwhal",
       "themes": [
         "animals",
         "sea",
@@ -39519,7 +39519,7 @@
       "id": "sketchfab/Swimmer/shark",
       "section": "cast",
       "class": "Swimmer",
-      "displayName": "Shark",
+      "displayName": "Grinning shark",
       "themes": [
         "animals",
         "sea"
@@ -43217,7 +43217,7 @@
       "id": "styloo/Quadruped/cat",
       "section": "cast",
       "class": "Quadruped",
-      "displayName": "Cat",
+      "displayName": "Cream cat",
       "themes": [
         "animals",
         "pets"
@@ -43448,7 +43448,7 @@
       "id": "styloo/Quadruped/giraffe",
       "section": "cast",
       "class": "Quadruped",
-      "displayName": "Giraffe",
+      "displayName": "Slender giraffe",
       "themes": [
         "animals",
         "savanna"
@@ -43686,7 +43686,7 @@
       "id": "vuena/Flyer/owl",
       "section": "cast",
       "class": "Flyer",
-      "displayName": "Owl",
+      "displayName": "Big-eyed owl",
       "themes": [
         "animals",
         "woodland"
@@ -43746,7 +43746,7 @@
       "id": "vuena/Quadruped/cat",
       "section": "cast",
       "class": "Quadruped",
-      "displayName": "Cat",
+      "displayName": "Ginger cat",
       "themes": [
         "animals",
         "pets"

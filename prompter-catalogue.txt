@@ -115,7 +115,7 @@ Cast
     osa/Biped/alien-teen: Alien Teen, an alien teenager with one big eye, in an orange and black top and shorts [fantasy, space] 1.34 m, joints J2
     osa/Biped/anna: Anna, a young woman with short pink hair, in a black top and red trousers [fantasy, everyday] 1.59 m, joints J2
     osa/Biped/astro-nacho: Astro Nacho, an astronaut in a yellow and black spacesuit and a round helmet [fantasy, space] 1.77 m, joints J2
-    osa/Biped/astronaut: Astronaut, an astronaut in a yellow spacesuit and a round orange helmet with an aerial [everyday, space] 1.36 m, joints J2
+    osa/Biped/astronaut: Astronaut in yellow, an astronaut in a yellow spacesuit and a round orange helmet with an aerial [everyday, space] 1.36 m, joints J2
     osa/Biped/bad-bot: Bad Bot, a thin black robot with a white face and long legs [fantasy, robots] 2.09 m, joints J4
     osa/Biped/bao-samurai: Bao Samurai, a steamed bun samurai with horns, in brown armour [fantasy, food] 1.63 m, joints J5
     osa/Biped/bat-pot: Bat Pot, a bat sitting in a black cooking pot [fantasy, animals] 1.13 m, joints J6
@@ -205,7 +205,7 @@ Cast
     osa/Biped/vladi: Vladi, a little vampire in a purple cloak [fantasy, spooky] 1.06 m, joints J4
     osa/Biped/weird-cat: Weird Cat, a cat with big round blue goggles and a brown waistcoat [fantasy, animals] 1.22 m, joints J5
     osa/Biped/yeti-dude: Yeti Dude, a white furry yeti with a long beard [fantasy, myth] 1.63 m, joints J4
-    poly-google/Biped/astronaut: Astronaut, an astronaut in a white spacesuit with a dark visor [space, adults] 1.8 m, no joints
+    poly-google/Biped/astronaut: Astronaut in white, an astronaut in a white spacesuit with a dark visor [space, adults] 1.8 m, no joints
     poly-google/Biped/chimpanzee: Chimpanzee, a black chimpanzee standing up with long arms [animals, jungle] 1.2 m, no joints
     polypizza/Biped/gingerbread-man: The Gingerbread Man, the Gingerbread Man, a smiling gingerbread biscuit with white icing, green buttons and a red bow tie [storybook, fairy tale, food] 0.4 m, joints J26
     sketchfab/Biped/grandmother: Grandmother, an old village grandmother with grey hair, in a long orange dress [storybook, fairy tale, people] 1.55 m, joints J26
@@ -225,26 +225,26 @@ Cast
     vrmc/Biped/seed-san: Seed-san, a young woman with short dark hair, in a white and blue jumpsuit, with a robot arm on her back [everyday, space] 1.58 m, joints J27
   Flyer
     gobkit/Flyer/bat: Bat, a round yellow bat with big pointed ears and purple wings [animals, night, spooky] 0.15 m, joints J28
-    gobkit/Flyer/bee: Bee, a round orange bee with black stripes and see-through wings [animals, minibeasts, garden] 0.08 m, joints J28
+    gobkit/Flyer/bee: Orange bee, a round orange bee with black stripes and see-through wings [animals, minibeasts, garden] 0.08 m, joints J28
     gobkit/Flyer/blue-bird: Blue bird, a round pale blue bird with a dark mask [animals, garden, woodland] 0.25 m, joints J29
-    gobkit/Flyer/chick: Chick, a round yellow chick with an orange beak and feet [animals, farm] 0.12 m, joints J29
+    gobkit/Flyer/chick: Round chick, a round yellow chick with an orange beak and feet [animals, farm] 0.12 m, joints J29
     gobkit/Flyer/duck: Duck, a round green duck with an orange beak and feet [animals, farm, pond] 0.35 m, joints J29
-    gobkit/Flyer/owl: Owl, a round orange-brown owl with ear tufts [animals, woodland, night] 0.4 m, joints J29
+    gobkit/Flyer/owl: Tufted owl, a round orange-brown owl with ear tufts [animals, woodland, night] 0.4 m, joints J29
     gobkit/Flyer/quail: Quail, a round blue-grey quail with a black face and a head plume [animals, farm] 0.2 m, joints J29
     gobkit/Flyer/seagull: Seagull, a round white seagull with grey wings and a yellow beak [animals, seaside] 0.35 m, joints J29
     poly-google/Flyer/emu: Emu, a tall shaggy brown emu with long legs [animals, outback] 1.7 m, no joints
     poly-google/Flyer/goose: Goose, a goose with a black neck and a white chin strap [animals, farm, pond] 0.8 m, no joints
     poly-google/Flyer/parrot: Parrot, a red parrot with blue and yellow wings [animals, jungle, pirates] 0.5 m, no joints
     sketchfab/Flyer/african-penguin: African penguin, a black and white penguin with a black stripe across its chest [animals, sea] 0.6 m, joints J30
-    sketchfab/Flyer/bee: Bee, a smiling round bee with yellow and black stripes [animals, minibeasts, garden] 0.08 m, no joints
-    sketchfab/Flyer/chick: Chick, a fluffy golden-brown chick with orange feet [animals, farm] 0.15 m, joints J31
+    sketchfab/Flyer/bee: Smiley bee, a smiling round bee with yellow and black stripes [animals, minibeasts, garden] 0.08 m, no joints
+    sketchfab/Flyer/chick: Fluffy chick, a fluffy golden-brown chick with orange feet [animals, farm] 0.15 m, joints J31
     sketchfab/Flyer/european-dragon: Dragon, a large dark grey dragon with bat-like wings, horns, four clawed legs and a long tail [storybook, fantasy, myths and legends] 3 m, joints J32
     sketchfab/Flyer/penguin: Penguin, a round cartoon penguin, black and white with orange flippers, beak and feet [animals, polar, sea] 0.7 m, joints J33
     sketchfab/Flyer/toy-dragon: Little dragon, a small, friendly red dragon like a cuddly toy, with big eyes, yellow horns and little wings [storybook, fantasy, myths and legends] 1 m, joints J34
     styloo/Flyer/butterfly: Butterfly, an orange and black butterfly with white spots, its wings open [animals, minibeasts, garden] 0.6 m, joints J35
     styloo/Flyer/chicken: Chicken, a brown hen with a red comb [animals, farm] 0.45 m, joints J36
     styloo/Flyer/ladybird: Ladybird, a red ladybird with a black head and six legs [animals, minibeasts, garden] 0.06 m, joints J37
-    vuena/Flyer/owl: Owl, a chunky toy-style brown owl with big round eyes [animals, woodland] 0.4 m, joints J38
+    vuena/Flyer/owl: Big-eyed owl, a chunky toy-style brown owl with big round eyes [animals, woodland] 0.4 m, joints J38
   Quadruped
     blender-studio/Quadruped/autumn: Autumn, a small black dog with big ears and a red scarf [animals, pets, storybook] 0.41 m, joints J39
     gobkit/Quadruped/boar: Boar, a chunky brown boar with white tusks [animals, woodland] 0.9 m, no joints
@@ -256,7 +256,7 @@ Cast
     gobkit/Quadruped/marmot: Marmot, a chunky brown marmot with a dark back [animals, mountains] 0.35 m, no joints
     gobkit/Quadruped/mole: Mole, a round dark grey mole with a pink nose and big claws [animals, garden] 0.15 m, no joints
     gobkit/Quadruped/platypus: Platypus, a round brown platypus with a flat bill [animals, river] 0.2 m, no joints
-    gobkit/Quadruped/rat: Rat, a round blue-grey rat with pink ears and whiskers [animals, town] 0.15 m, no joints
+    gobkit/Quadruped/rat: Blue rat, a round blue-grey rat with pink ears and whiskers [animals, town] 0.15 m, no joints
     gobkit/Quadruped/red-panda: Red panda, a chunky red panda with a white face and dark legs [animals, woodland] 0.4 m, no joints
     gobkit/Quadruped/rhino: Rhino, a chunky blue-grey rhino with a white horn [animals, savanna] 1.7 m, no joints
     gobkit/Quadruped/scorpion: Scorpion, a round orange-brown scorpion with a curled tail [animals, minibeasts, desert] 0.08 m, no joints
@@ -289,13 +289,13 @@ Cast
     poly-google/Quadruped/red-squirrel: Red squirrel, an orange squirrel sitting up with a big bushy tail [animals, woodland, park] 0.25 m, no joints
     poly-google/Quadruped/tiger: Tiger, an orange tiger with black stripes [animals, jungle] 1 m, no joints
     poly-google/Quadruped/tortoise: Tortoise, a tortoise with a domed brown shell [animals, pets, garden] 0.25 m, no joints
-    polyhaven/Quadruped/rat: Rat, a dark brown rat with a long thin tail [animals, town] 0.08 m, no joints
+    polyhaven/Quadruped/rat: Street rat, a dark brown rat with a long thin tail [animals, town] 0.08 m, no joints
     sketchfab/Quadruped/buffalo: Buffalo, a blocky dark grey buffalo with big white curved horns [animals, savanna] 1.5 m, joints J40
     sketchfab/Quadruped/deer: Deer, a brown deer grazing, with a white tail [animals, woodland] 1.3 m, joints J41
     sketchfab/Quadruped/elephant: Elephant, a blocky grey elephant with big square ears, tusks and a trunk [animals, savanna] 3 m, joints J42
     sketchfab/Quadruped/frog: Frog, a fat green frog with a pale belly, sitting down [animals, pond, garden] 0.12 m, no joints
     sketchfab/Quadruped/german-shepherd: German shepherd, a tan German shepherd dog with a black face and back, and tall ears [animals, pets] 0.6 m, joints J43
-    sketchfab/Quadruped/giraffe: Giraffe, a blocky giraffe with orange-brown patches and a long neck [animals, savanna] 4.5 m, joints J44
+    sketchfab/Quadruped/giraffe: Blocky giraffe, a blocky giraffe with orange-brown patches and a long neck [animals, savanna] 4.5 m, joints J44
     sketchfab/Quadruped/horse: Horse, a brown horse with a saddle, stirrups and reins [animals, farm, wild west] 1.9 m, joints J45
     sketchfab/Quadruped/rabbit: Rabbit, a brown rabbit with a white chest and long ears [animals, pets, woodland] 0.4 m, joints J46
     sketchfab/Quadruped/sheep: Sheep, a woolly cream sheep with a pale face [animals, farm] 0.9 m, joints J47
@@ -304,11 +304,11 @@ Cast
     sketchfab/Quadruped/tuxedo-cat: Tuxedo cat, a black and white cat with green eyes and a blue collar [animals, pets] 0.3 m, joints J50
     sketchfab/Quadruped/wolf: Wolf, a grey wolf with a pale face and a bushy tail [animals, woodland, fairy tale] 0.85 m, joints J51
     sketchfab/Quadruped/zebra: Zebra, a blocky black and white striped zebra [animals, savanna] 1.6 m, joints J52
-    styloo/Quadruped/cat: Cat, a cream cat with light brown legs, ears and face, and blue eyes [animals, pets] 0.3 m, joints J45
+    styloo/Quadruped/cat: Cream cat, a cream cat with light brown legs, ears and face, and blue eyes [animals, pets] 0.3 m, joints J45
     styloo/Quadruped/cow: Cow, a black and white cow with a pink nose [animals, farm] 1.6 m, joints J45
     styloo/Quadruped/dog: Dog, a grey dog with a black and white head and floppy ears [animals, pets] 0.65 m, joints J45
-    styloo/Quadruped/giraffe: Giraffe, a tall giraffe with orange-brown patches and a long neck [animals, savanna] 5 m, joints J45
-    vuena/Quadruped/cat: Cat, a chunky toy-style ginger cat with a white chest and big green eyes [animals, pets] 0.35 m, joints J53
+    styloo/Quadruped/giraffe: Slender giraffe, a tall giraffe with orange-brown patches and a long neck [animals, savanna] 5 m, joints J45
+    vuena/Quadruped/cat: Ginger cat, a chunky toy-style ginger cat with a white chest and big green eyes [animals, pets] 0.35 m, joints J53
     vuena/Quadruped/fox: Fox, a chunky toy-style orange fox with a white face and dark paws [animals, woodland] 0.45 m, joints J53
   Slitherer
     poly-google/Slitherer/earthworm: Earthworm, a pink earthworm [animals, minibeasts, garden] 0.03 m, no joints
@@ -316,10 +316,10 @@ Cast
   Swimmer
     gobkit/Swimmer/anglerfish: Anglerfish, a round pink anglerfish with a glowing lure on its head [animals, sea] 0.3 m, no joints
     gobkit/Swimmer/jellyfish: Jellyfish, a round blue jellyfish with short tentacles [animals, sea] 0.3 m, no joints
-    gobkit/Swimmer/narwhal: Narwhal, a round grey narwhal with a long tusk [animals, sea, polar] 0.7 m, no joints
+    gobkit/Swimmer/narwhal: Grey narwhal, a round grey narwhal with a long tusk [animals, sea, polar] 0.7 m, no joints
     gobkit/Swimmer/pufferfish: Pufferfish, a round dark grey and pink pufferfish with little spikes [animals, sea] 0.3 m, no joints
     gobkit/Swimmer/seal: Seal, a round lilac-grey seal with whiskers [animals, sea, polar] 0.6 m, no joints
-    gobkit/Swimmer/shark: Shark, a round blue shark with a big fin [animals, sea] 0.8 m, no joints
+    gobkit/Swimmer/shark: Blue shark, a round blue shark with a big fin [animals, sea] 0.8 m, no joints
     gobkit/Swimmer/whale: Whale, a round blue whale with a pale belly [animals, sea] 1.2 m, no joints
     poly-google/Swimmer/crayfish: Crayfish, a red crayfish with long feelers and big claws [animals, river, pond] 0.1 m, no joints
     poly-google/Swimmer/goldfish: Goldfish, a golden goldfish with a big tail [animals, pets, pond] 0.15 m, no joints
@@ -332,9 +332,9 @@ Cast
     sketchfab/Swimmer/happy-starfish: Happy starfish, a pink cartoon starfish standing up, with big round eyes and a wide toothy grin [animals, sea, storybook] 0.4 m, no joints
     sketchfab/Swimmer/humpback-whale: Humpback whale, a dark humpback whale with very long flippers and a striped pale throat [animals, sea] 1.2 m, joints J56
     sketchfab/Swimmer/koi: Koi carp, a cartoon koi, grey and black with yellow fins, long whiskers and big yellow eyes [animals, pond, garden] 0.2 m, joints J57
-    sketchfab/Swimmer/narwhal: Narwhal, a deep blue narwhal speckled with stars, with a long tusk [animals, sea, fantasy] 0.7 m, joints J54
+    sketchfab/Swimmer/narwhal: Starry narwhal, a deep blue narwhal speckled with stars, with a long tusk [animals, sea, fantasy] 0.7 m, joints J54
     sketchfab/Swimmer/red-starfish: Red starfish, a bright red starfish with five long thin arms, lying flat [animals, sea, beach] 0.03 m, no joints
-    sketchfab/Swimmer/shark: Shark, a grey cartoon shark with a big toothy grin [animals, sea] 0.8 m, joints J58
+    sketchfab/Swimmer/shark: Grinning shark, a grey cartoon shark with a big toothy grin [animals, sea] 0.8 m, joints J58
 
 Props
   Prop
@@ -375,7 +375,7 @@ Props
     poly-google/Prop/tulips: Tulips, five tulips in a row: white, red, yellow, pink and red [plants, garden] 0.4 m, no joints
     poly-google/Prop/turnip: Turnip, a round turnip, purple at the top and white below, with green leaves (scale it up for The Enormous Turnip) [food, plants, farm, storybook] 0.35 m, no joints
     polyhaven/Prop/anthurium: Anthurium, a leafy green rainforest plant with long pointed leaves [plants, jungle] 0.5 m, no joints
-    polyhaven/Prop/apple: Apple, a red apple [food, kitchen] 0.09 m, no joints
+    polyhaven/Prop/apple: Round apple, a red apple [food, kitchen] 0.09 m, no joints
     polyhaven/Prop/avocado: Avocado, a dark green avocado [food, kitchen] 0.14 m, no joints
     polyhaven/Prop/bananas: Bunch of bananas, a bunch of four yellow bananas [food, kitchen] 0.18 m, no joints
     polyhaven/Prop/calathea: Calathea, a rainforest plant with big round striped leaves [plants, jungle] 0.42 m, no joints
@@ -406,7 +406,7 @@ Props
     polyhaven/Prop/red-rock: Red rock, a small dark red rock [nature] 0.14 m, no joints
     polyhaven/Prop/sweet-potato: Sweet potato, a reddish sweet potato [food, kitchen] 0.1 m, no joints
     polypizza/Prop/alarm-clock: Alarm clock, a red alarm clock with two bells on top [home] 0.15 m, no joints
-    polypizza/Prop/apple: Apple, a shiny red apple with a stalk and a leaf [food] 0.08 m, no joints
+    polypizza/Prop/apple: Apple with a leaf, a shiny red apple with a stalk and a leaf [food] 0.08 m, no joints
     polypizza/Prop/backpack: Backpack, a brown backpack with pockets [school] 0.45 m, no joints
     polypizza/Prop/basketball: Basketball, an orange basketball with black lines [sport, toys] 0.24 m, no joints
     polypizza/Prop/beach-ball: Beach ball, a ball with blue, white, red and yellow panels [toys, beach] 0.5 m, no joints
@@ -482,9 +482,9 @@ Props
     polypizza/Transport/bus: Bus, a white and blue coach [transport, town] 3.2 m, no joints
     polypizza/Transport/car: Car, a small blue car [transport, town] 1.5 m, no joints
     polypizza/Transport/rocket: Rocket, a white rocket with red fins and a round window [space] 12 m, no joints
-    polypizza/Transport/rowing-boat: Rowing boat, a small white rowing boat [transport, sea] 0.6 m, no joints
+    polypizza/Transport/rowing-boat: White rowing boat, a small white rowing boat [transport, sea] 0.6 m, no joints
     polypizza/Transport/steam-train: Steam train, a small steam engine with its coal wagon [transport, history] 4 m, no joints
-    scottishmaritime/Transport/mary-chalmers: Rowing boat, a small red wooden rowing boat [sea, boats, history] 0.41 m, no joints
+    scottishmaritime/Transport/mary-chalmers: Wooden rowing boat, a small red wooden rowing boat [sea, boats, history] 0.41 m, no joints
     scottishmaritime/Transport/venus: Shetland rowing boat, a wooden Shetland rowing boat on a wooden stand [sea, boats, history] 1.62 m, no joints
     sketchfab-history/Transport/log-boat: Log boat, a long narrow boat hollowed out of a single tree trunk [history, boats] 0.5 m, no joints
 
@@ -598,9 +598,9 @@ Set
     nasa/Transport/jupiter-c-rocket: Jupiter-C rocket, the slim white rocket that launched the first American satellite in 1958 [space, history] 21.2 m, no joints
     nasa/Transport/perseverance-rover: Perseverance rover, the six-wheeled Mars rover with a camera mast and a robot arm [space, mars] 2.2 m, no joints
     nasa/Transport/saturn-v: Saturn V rocket, the giant white Saturn V rocket that launched the Apollo Moon missions [space, moon, history] 110.6 m, no joints
-    nasa/Transport/space-shuttle: Space Shuttle, the white space shuttle orbiter with black tiles underneath and wings like a plane [space, history] 14 m, no joints
+    nasa/Transport/space-shuttle: Space Shuttle orbiter, the white space shuttle orbiter with black tiles underneath and wings like a plane [space, history] 14 m, no joints
     nasa/Transport/viking-lander: Viking lander, the Viking lander that touched down on Mars, on three legs with a dish antenna [space, mars, history] 2.1 m, no joints
-    poly-google/Transport/space-shuttle: Space shuttle, a white space shuttle on its orange fuel tank, between two rocket boosters, ready to launch [space, transport] 56 m, no joints
+    poly-google/Transport/space-shuttle: Space shuttle at launch, a white space shuttle on its orange fuel tank, between two rocket boosters, ready to launch [space, transport] 56 m, no joints
     scottishmaritime/Transport/mv-spartan: Wrecked puffer ship, the wreck of a small old cargo ship, its hull broken and rusted [sea, boats, history] 9.14 m, no joints
     scottishmaritime/Transport/rnlb-jane-anne: Lifeboat, an old wooden lifeboat with a dark hull [sea, boats, history] 2.74 m, no joints
     sketchfab-history/Transport/viking-longship: Viking longship, a Viking longship with a dragon prow, a patterned sail, shields and oars [history, vikings, boats] 12 m, no joints
