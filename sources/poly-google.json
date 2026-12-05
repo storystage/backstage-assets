@@ -1403,7 +1403,7 @@
     },
     {
       "id": "poly-google/Transport/space-shuttle",
-      "displayName": "Space shuttle",
+      "displayName": "Space shuttle at launch",
       "class": "Transport",
       "section": "set",
       "themes": [
@@ -1423,7 +1423,7 @@
     },
     {
       "id": "poly-google/Biped/astronaut",
-      "displayName": "Astronaut",
+      "displayName": "Astronaut in white",
       "class": "Biped",
       "section": "cast",
       "themes": [

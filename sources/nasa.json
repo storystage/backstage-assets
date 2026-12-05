@@ -335,7 +335,7 @@
     },
     {
       "id": "nasa/Transport/space-shuttle",
-      "displayName": "Space Shuttle",
+      "displayName": "Space Shuttle orbiter",
       "class": "Transport",
       "section": "set",
       "themes": [

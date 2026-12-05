@@ -586,7 +586,7 @@
     },
     {
       "id": "polyhaven/Quadruped/rat",
-      "displayName": "Rat",
+      "displayName": "Street rat",
       "class": "Quadruped",
       "section": "cast",
       "themes": [
@@ -606,7 +606,7 @@
     },
     {
       "id": "polyhaven/Prop/apple",
-      "displayName": "Apple",
+      "displayName": "Round apple",
       "class": "Prop",
       "section": "props",
       "themes": [
