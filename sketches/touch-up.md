@@ -1,6 +1,6 @@
 # Sketches to touch up
 
-Written by `tools/make-sketches`: 4043 sketches, 0 replaced by hand, 37 to look at.
+Written by `tools/make-sketches`: 4043 sketches, 0 replaced by hand, 29 to look at.
 
 To replace a sketch, draw it in the same style (black lines 3 units wide on a white shape, the model facing left in side and three-quarter views), save it beside this file, and name it in `touch-up.json` under `overrides`. To draw one simplified (its outer edge and only its long, deep inner lines), name it under `simplified`; to keep one as it is, under `kept`.
 
@@ -34,17 +34,9 @@ To replace a sketch, draw it in the same style (black lines 3 units wide on a wh
 | `sketches/poly-google/Quadruped/porcupine/side.svg` | 17 times its outline in lines: too many small lines to read. |
 | `sketches/poly-google/Quadruped/porcupine/back.svg` | 20 times its outline in lines: too many small lines to read. |
 | `sketches/polyhaven/Prop/money-tree/back.svg` | 14 times its outline in lines: too many small lines to read. |
-| `sketches/sketchfab-history/Prop/canopic-jar-human-head/threeQuarter.svg` | 14 times its outline in lines: too many small lines to read. |
-| `sketches/sketchfab-history/Prop/canopic-jar-human-head/side.svg` | 16 times its outline in lines: too many small lines to read. |
-| `sketches/sketchfab-history/Prop/canopic-jar-human-head/back.svg` | 15 times its outline in lines: too many small lines to read. |
-| `sketches/sketchfab-history/Prop/daithis-pillar-stone/front.svg` | 18 times its outline in lines: too many small lines to read. |
-| `sketches/sketchfab-history/Prop/daithis-pillar-stone/threeQuarter.svg` | 16 times its outline in lines: too many small lines to read. |
-| `sketches/sketchfab-history/Prop/daithis-pillar-stone/side.svg` | 18 times its outline in lines: too many small lines to read. |
-| `sketches/sketchfab-history/Prop/daithis-pillar-stone/back.svg` | 21 times its outline in lines: too many small lines to read. |
 | `sketches/sketchfab-history/Prop/roman-temple/front.svg` | 16 times its outline in lines: too many small lines to read. |
 | `sketches/sketchfab-history/Prop/roman-temple-white/front.svg` | 18 times its outline in lines: too many small lines to read. |
 | `sketches/sketchfab-history/Prop/roman-temple-white/threeQuarter.svg` | 15 times its outline in lines: too many small lines to read. |
-| `sketches/sketchfab-history/Prop/simpelveld-sarcophagus/threeQuarter.svg` | 17 times its outline in lines: too many small lines to read. |
 
 ## Cast drawn without poses
 
