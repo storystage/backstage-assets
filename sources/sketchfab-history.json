@@ -958,7 +958,7 @@
       "height": 5,
       "fetch": {
         "github": "storystage/backstage-assets",
-        "commit": "a6b4556bb447d9542d9f3c32cdcf36cd39bc33af",
+        "commit": "e6fd62974052ca5ca08e3c4f0a9e8ffc6cc98325",
         "path": "originals/sketchfab-history/temple-of-taffeh.glb"
       }
     },
