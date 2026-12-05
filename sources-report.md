@@ -6,11 +6,11 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `blender-studio/Quadruped/autumn` | Autumn | CC-BY-4.0 | cast | 19599 | 1024 | yes | mapped | 0.41 m | glTF | — | 4 |
 | `gobkit/Flyer/bat` | Bat | CC0-1.0 | cast | 376 | 512 | yes | mapped | 0.15 m | glTF | — | 4 |
-| `gobkit/Flyer/bee` | Bee | CC0-1.0 | cast | 328 | 512 | yes | mapped | 0.08 m | glTF | — | 4 |
+| `gobkit/Flyer/bee` | Orange bee | CC0-1.0 | cast | 328 | 512 | yes | mapped | 0.08 m | glTF | — | 4 |
 | `gobkit/Flyer/blue-bird` | Blue bird | CC0-1.0 | cast | 384 | 512 | yes | mapped | 0.25 m | glTF | — | 4 |
-| `gobkit/Flyer/chick` | Chick | CC0-1.0 | cast | 316 | 512 | yes | mapped | 0.12 m | glTF | — | 4 |
+| `gobkit/Flyer/chick` | Round chick | CC0-1.0 | cast | 316 | 512 | yes | mapped | 0.12 m | glTF | — | 4 |
 | `gobkit/Flyer/duck` | Duck | CC0-1.0 | cast | 508 | 512 | yes | mapped | 0.35 m | glTF | — | 4 |
-| `gobkit/Flyer/owl` | Owl | CC0-1.0 | cast | 310 | 512 | yes | mapped | 0.4 m | glTF | — | 4 |
+| `gobkit/Flyer/owl` | Tufted owl | CC0-1.0 | cast | 310 | 512 | yes | mapped | 0.4 m | glTF | — | 4 |
 | `gobkit/Flyer/quail` | Quail | CC0-1.0 | cast | 508 | 512 | yes | mapped | 0.2 m | glTF | — | 4 |
 | `gobkit/Flyer/seagull` | Seagull | CC0-1.0 | cast | 330 | 512 | yes | mapped | 0.35 m | glTF | — | 4 |
 | `gobkit/Quadruped/boar` | Boar | CC0-1.0 | cast | 380 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.9 m | glTF | — | 4 |
@@ -22,7 +22,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `gobkit/Quadruped/marmot` | Marmot | CC0-1.0 | cast | 370 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.35 m | glTF | — | 4 |
 | `gobkit/Quadruped/mole` | Mole | CC0-1.0 | cast | 576 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.15 m | glTF | — | 4 |
 | `gobkit/Quadruped/platypus` | Platypus | CC0-1.0 | cast | 504 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.2 m | glTF | — | 4 |
-| `gobkit/Quadruped/rat` | Rat | CC0-1.0 | cast | 308 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.15 m | glTF | — | 4 |
+| `gobkit/Quadruped/rat` | Blue rat | CC0-1.0 | cast | 308 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.15 m | glTF | — | 4 |
 | `gobkit/Quadruped/red-panda` | Red panda | CC0-1.0 | cast | 470 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.4 m | glTF | — | 4 |
 | `gobkit/Quadruped/rhino` | Rhino | CC0-1.0 | cast | 464 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 1.7 m | glTF | — | 4 |
 | `gobkit/Quadruped/scorpion` | Scorpion | CC0-1.0 | cast | 720 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.08 m | glTF | — | 4 |
@@ -30,10 +30,10 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `gobkit/Quadruped/tasmanian-devil` | Tasmanian devil | CC0-1.0 | cast | 606 | 512 | yes | prop-only (missing spineBase, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.4 m | glTF | — | 4 |
 | `gobkit/Swimmer/anglerfish` | Anglerfish | CC0-1.0 | cast | 266 | 512 | yes | prop-only (missing spineBase) | 0.3 m | glTF | — | 4 |
 | `gobkit/Swimmer/jellyfish` | Jellyfish | CC0-1.0 | cast | 428 | 512 | yes | prop-only (missing spineBase) | 0.3 m | glTF | — | 4 |
-| `gobkit/Swimmer/narwhal` | Narwhal | CC0-1.0 | cast | 572 | 512 | yes | prop-only (missing spineBase) | 0.7 m | glTF | — | 4 |
+| `gobkit/Swimmer/narwhal` | Grey narwhal | CC0-1.0 | cast | 572 | 512 | yes | prop-only (missing spineBase) | 0.7 m | glTF | — | 4 |
 | `gobkit/Swimmer/pufferfish` | Pufferfish | CC0-1.0 | cast | 256 | 512 | yes | prop-only (missing spineBase) | 0.3 m | glTF | — | 4 |
 | `gobkit/Swimmer/seal` | Seal | CC0-1.0 | cast | 398 | 512 | yes | prop-only (missing spineBase) | 0.6 m | glTF | — | 4 |
-| `gobkit/Swimmer/shark` | Shark | CC0-1.0 | cast | 286 | 512 | yes | prop-only (missing spineBase) | 0.8 m | glTF | — | 4 |
+| `gobkit/Swimmer/shark` | Blue shark | CC0-1.0 | cast | 286 | 512 | yes | prop-only (missing spineBase) | 0.8 m | glTF | — | 4 |
 | `gobkit/Swimmer/whale` | Whale | CC0-1.0 | cast | 272 | 512 | yes | prop-only (missing spineBase) | 1.2 m | glTF | — | 4 |
 | `kaykit-forest/Prop/bare-tree-1-a` | Bare twisted tree, small | CC0-1.0 | set | 324 | 1024 | yes | none | 2.86 m | glTF | — | 4 |
 | `kaykit-forest/Prop/bare-tree-1-b` | Bare twisted tree, medium | CC0-1.0 | set | 332 | 1024 | yes | none | 3.25 m | glTF | — | 4 |
@@ -124,14 +124,14 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `nasa/Transport/jupiter-c-rocket` | Jupiter-C rocket | public-domain | set | 8933 | 1000 | yes | none | 21.2 m | glTF | — | 4 |
 | `nasa/Transport/perseverance-rover` | Perseverance rover | public-domain | set | 199521 → 19848 | 1024 | yes | none | 2.2 m | glTF | — | 4 |
 | `nasa/Transport/saturn-v` | Saturn V rocket | public-domain | set | 34814 → 19946 | 1000 | yes | none | 110.6 m | glTF | — | 4 |
-| `nasa/Transport/space-shuttle` | Space Shuttle | public-domain | set | 19378 | 664 | yes | none | 14 m | glTF | — | 4 |
+| `nasa/Transport/space-shuttle` | Space Shuttle orbiter | public-domain | set | 19378 | 664 | yes | none | 14 m | glTF | — | 4 |
 | `nasa/Transport/viking-lander` | Viking lander | public-domain | set | 99526 → 19982 | — | yes | none | 2.1 m | glTF | — | 4 |
 | `osa/Biped/agnes` | Agnes | CC0-1.0 | cast | 11210 | 2048 → 1024 | yes | mapped | 1.73 m | VRM 0 | — | 16 |
 | `osa/Biped/ajo-majo` | Ajo Majo | CC0-1.0 | cast | 7666 | 2048 → 1024 | yes | mapped | 0.88 m | VRM 0 | — | 16 |
 | `osa/Biped/alien-teen` | Alien Teen | CC0-1.0 | cast | 10340 | 2048 → 1024 | yes | mapped | 1.34 m | VRM 0 | — | 16 |
 | `osa/Biped/anna` | Anna | CC0-1.0 | cast | 11698 | 2048 → 1024 | yes | mapped | 1.59 m | VRM 0 | — | 16 |
 | `osa/Biped/astro-nacho` | Astro Nacho | CC0-1.0 | cast | 4476 | 2048 → 1024 | yes | mapped | 1.77 m | VRM 0 | — | 16 |
-| `osa/Biped/astronaut` | Astronaut | CC0-1.0 | cast | 4350 | 1024 | yes | mapped | 1.36 m | VRM 0 | — | 16 |
+| `osa/Biped/astronaut` | Astronaut in yellow | CC0-1.0 | cast | 4350 | 1024 | yes | mapped | 1.36 m | VRM 0 | — | 16 |
 | `osa/Biped/bad-bot` | Bad Bot | CC0-1.0 | cast | 8166 | 2048 → 1024 | yes | mapped | 2.09 m | VRM 0 | — | 16 |
 | `osa/Biped/bao-samurai` | Bao Samurai | CC0-1.0 | cast | 14288 | 2048 → 1024 | yes | mapped | 1.63 m | VRM 0 | — | 16 |
 | `osa/Biped/bat-pot` | Bat Pot | CC0-1.0 | cast | 14814 | 2048 → 1024 | yes | mapped | 1.13 m | VRM 0 | — | 16 |
@@ -221,7 +221,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `osa/Biped/vladi` | Vladi | CC0-1.0 | cast | 8697 | 2048 → 1024 | yes | mapped | 1.06 m | VRM 0 | — | 16 |
 | `osa/Biped/weird-cat` | Weird Cat | CC0-1.0 | cast | 6640 | 2048 → 1024 | yes | mapped | 1.22 m | VRM 0 | — | 16 |
 | `osa/Biped/yeti-dude` | Yeti Dude | CC0-1.0 | cast | 8240 | 2048 → 1024 | yes | mapped | 1.63 m | VRM 0 | — | 16 |
-| `poly-google/Biped/astronaut` | Astronaut | CC-BY-3.0 | cast | 1604 | 2048 → 1024 | yes | none | 1.8 m | glTF | — | 4 |
+| `poly-google/Biped/astronaut` | Astronaut in white | CC-BY-3.0 | cast | 1604 | 2048 → 1024 | yes | none | 1.8 m | glTF | — | 4 |
 | `poly-google/Biped/chimpanzee` | Chimpanzee | CC-BY-3.0 | cast | 704 | 32 | yes | none | 1.2 m | glTF | — | 4 |
 | `poly-google/Flyer/emu` | Emu | CC-BY-3.0 | cast | 548 | 32 | yes | none | 1.7 m | glTF | — | 4 |
 | `poly-google/Flyer/goose` | Goose | CC-BY-3.0 | cast | 460 | 32 | yes | none | 0.8 m | glTF | — | 4 |
@@ -296,9 +296,9 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `poly-google/Swimmer/octopus` | Octopus | CC-BY-3.0 | cast | 754 | 2048 → 1024 | yes | none | 0.4 m | glTF | — | 4 |
 | `poly-google/Swimmer/sea-lion` | Sea lion | CC-BY-3.0 | cast | 714 | 2048 → 1024 | yes | none | 0.9 m | glTF | — | 4 |
 | `poly-google/Swimmer/sea-turtle` | Sea turtle | CC-BY-3.0 | cast | 1788 | — | yes | none | 0.3 m | glTF | — | 4 |
-| `poly-google/Transport/space-shuttle` | Space shuttle | CC-BY-3.0 | set | 1472 | 2048 → 1024 | yes | none | 56 m | glTF | — | 4 |
+| `poly-google/Transport/space-shuttle` | Space shuttle at launch | CC-BY-3.0 | set | 1472 | 2048 → 1024 | yes | none | 56 m | glTF | — | 4 |
 | `polyhaven/Prop/anthurium` | Anthurium | CC0-1.0 | props | 15808 → 7999 | 1024 | yes | none | 0.5 m | glTF | 5 parts | 4 |
-| `polyhaven/Prop/apple` | Apple | CC0-1.0 | props | 7012 | 1024 | yes | none | 0.09 m | glTF | — | 4 |
+| `polyhaven/Prop/apple` | Round apple | CC0-1.0 | props | 7012 | 1024 | yes | none | 0.09 m | glTF | — | 4 |
 | `polyhaven/Prop/avocado` | Avocado | CC0-1.0 | props | 7743 | 1024 | yes | none | 0.14 m | glTF | — | 4 |
 | `polyhaven/Prop/bananas` | Bunch of bananas | CC0-1.0 | props | 25876 → 8000 | 1024 | yes | none | 0.18 m | glTF | 4 parts | 4 |
 | `polyhaven/Prop/boulder` | Boulder | CC0-1.0 | set | 66122 → 19600 | 1024 | yes | none | 1 m | glTF | — | 4 |
@@ -336,10 +336,10 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polyhaven/Prop/sweet-potato` | Sweet potato | CC0-1.0 | props | 2042 | 1024 | yes | none | 0.1 m | glTF | — | 4 |
 | `polyhaven/Prop/tree-stump` | Tree stump | CC0-1.0 | set | 41046 → 20000 | 1024 | yes | none | 0.57 m | glTF | — | 4 |
 | `polyhaven/Prop/young-quiver-tree` | Young quiver tree | CC0-1.0 | set | 82074 → 19999 | 1024 | yes | none | 1.47 m | glTF | — | 4 |
-| `polyhaven/Quadruped/rat` | Rat | CC0-1.0 | cast | 57216 → 19999 | 1024 | yes | none | 0.08 m | glTF | — | 4 |
+| `polyhaven/Quadruped/rat` | Street rat | CC0-1.0 | cast | 57216 → 19999 | 1024 | yes | none | 0.08 m | glTF | — | 4 |
 | `polypizza/Biped/gingerbread-man` | The Gingerbread Man | CC0-1.0 | cast | 7024 | 512 | yes | mapped | 0.4 m | glTF | — | 16 |
 | `polypizza/Prop/alarm-clock` | Alarm clock | CC0-1.0 | props | 458 | 128 | yes | none | 0.15 m | glTF | — | 4 |
-| `polypizza/Prop/apple` | Apple | CC-BY-3.0 | props | 330 | — | yes | none | 0.08 m | glTF | — | 4 |
+| `polypizza/Prop/apple` | Apple with a leaf | CC-BY-3.0 | props | 330 | — | yes | none | 0.08 m | glTF | — | 4 |
 | `polypizza/Prop/backpack` | Backpack | CC-BY-3.0 | props | 746 | — | yes | none | 0.45 m | glTF | — | 4 |
 | `polypizza/Prop/barn` | Barn | CC-BY-3.0 | set | 766 | — | yes | none | 8 m | glTF | — | 4 |
 | `polypizza/Prop/basketball` | Basketball | CC-BY-3.0 | props | 508 | 32 | yes | none | 0.24 m | glTF | — | 4 |
@@ -405,13 +405,13 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polypizza/Transport/bus` | Bus | CC-BY-3.0 | props | 2142 | — | yes | none | 3.2 m | glTF | — | 4 |
 | `polypizza/Transport/car` | Car | CC-BY-3.0 | props | 2050 | 256 | yes | none | 1.5 m | glTF | — | 4 |
 | `polypizza/Transport/rocket` | Rocket | CC-BY-3.0 | props | 732 | — | yes | none | 12 m | glTF | — | 4 |
-| `polypizza/Transport/rowing-boat` | Rowing boat | CC-BY-3.0 | props | 1030 | 256 | yes | none | 0.6 m | glTF | — | 4 |
+| `polypizza/Transport/rowing-boat` | White rowing boat | CC-BY-3.0 | props | 1030 | 256 | yes | none | 0.6 m | glTF | — | 4 |
 | `polypizza/Transport/steam-train` | Steam train | CC-BY-3.0 | props | 4248 | — | yes | none | 4 m | glTF | — | 4 |
 | `scottishmaritime/Prop/locomotive-headlamp` | Locomotive headlamp | CC0-1.0 | props | 23593 → 7999 | 1024 | yes | none | 0.37 m | glTF | — | 4 |
 | `scottishmaritime/Prop/safety-lamp` | Miner's safety lamp | CC0-1.0 | props | 25514 → 7998 | 1024 | yes | none | 0.28 m | glTF | — | 4 |
 | `scottishmaritime/Prop/snow-goggles` | Captain Scott's snow goggles | CC0-1.0 | props | 19764 → 8000 | 1024 | yes | none | 0.09 m | glTF | — | 4 |
 | `scottishmaritime/Prop/steam-hammer` | Steam hammer | CC0-1.0 | set | 70069 → 20000 | 1024 | yes | none | 3.45 m | glTF | — | 4 |
-| `scottishmaritime/Transport/mary-chalmers` | Rowing boat | CC0-1.0 | props | 79985 → 8000 | 1024 | yes | none | 0.41 m | glTF | — | 4 |
+| `scottishmaritime/Transport/mary-chalmers` | Wooden rowing boat | CC0-1.0 | props | 79985 → 8000 | 1024 | yes | none | 0.41 m | glTF | — | 4 |
 | `scottishmaritime/Transport/mv-spartan` | Wrecked puffer ship | CC0-1.0 | set | 511093 → 19283 | 1024 | yes | none | 9.14 m | glTF | — | 4 |
 | `scottishmaritime/Transport/rnlb-jane-anne` | Lifeboat | CC0-1.0 | set | 185230 → 20000 | 1024 | yes | none | 2.74 m | glTF | — | 4 |
 | `scottishmaritime/Transport/venus` | Shetland rowing boat | CC0-1.0 | props | 19888 → 7839 | 1024 | yes | none | 1.62 m | glTF | — | 4 |
@@ -468,8 +468,8 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab/Biped/grandmother` | Grandmother | CC-BY-4.0 | cast | 617 | 256 | yes | mapped | 1.55 m | glTF | — | 16 |
 | `sketchfab/Biped/red-riding-hood` | Little Red Riding Hood | CC-BY-4.0 | cast | 11596 | — | yes | mapped | 1.2 m | glTF | — | 16 |
 | `sketchfab/Flyer/african-penguin` | African penguin | CC-BY-4.0 | cast | 4124 | 1024 | yes | mapped | 0.6 m | glTF | — | 4 |
-| `sketchfab/Flyer/bee` | Bee | CC-BY-4.0 | cast | 118 | 128 | yes | prop-only (missing head) | 0.08 m | glTF | — | 4 |
-| `sketchfab/Flyer/chick` | Chick | CC-BY-4.0 | cast | 1778 | 256 | yes | mapped | 0.15 m | glTF | — | 4 |
+| `sketchfab/Flyer/bee` | Smiley bee | CC-BY-4.0 | cast | 118 | 128 | yes | prop-only (missing head) | 0.08 m | glTF | — | 4 |
+| `sketchfab/Flyer/chick` | Fluffy chick | CC-BY-4.0 | cast | 1778 | 256 | yes | mapped | 0.15 m | glTF | — | 4 |
 | `sketchfab/Flyer/european-dragon` | Dragon | CC-BY-4.0 | cast | 42338 → 19996 | 4096 → 1024 | yes | mapped | 3 m | glTF | — | 4 |
 | `sketchfab/Flyer/penguin` | Penguin | CC-BY-4.0 | cast | 3408 | 1024 | yes | mapped | 0.7 m | glTF | — | 4 |
 | `sketchfab/Flyer/toy-dragon` | Little dragon | CC-BY-4.0 | cast | 6940 | 2048 → 1024 | yes | mapped | 1 m | glTF | — | 4 |
@@ -478,7 +478,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab/Quadruped/elephant` | Elephant | CC-BY-4.0 | cast | 627 | 4096 → 1024 | yes | mapped | 3 m | glTF | 3 parts | 4 |
 | `sketchfab/Quadruped/frog` | Frog | CC-BY-4.0 | cast | 2134 | 2048 → 1024 | yes | prop-only (missing spineBase, head, frontLeftShoulder, frontLeftKnee, frontRightShoulder, frontRightKnee, backLeftHip, backLeftKnee, backRightHip, backRightKnee) | 0.12 m | glTF | — | 4 |
 | `sketchfab/Quadruped/german-shepherd` | German shepherd | CC-BY-4.0 | cast | 852 | — | yes | mapped | 0.6 m | glTF | 1 parts | 4 |
-| `sketchfab/Quadruped/giraffe` | Giraffe | CC-BY-4.0 | cast | 639 | 4096 → 512 | yes | mapped | 4.5 m | glTF | 3 parts | 4 |
+| `sketchfab/Quadruped/giraffe` | Blocky giraffe | CC-BY-4.0 | cast | 639 | 4096 → 512 | yes | mapped | 4.5 m | glTF | 3 parts | 4 |
 | `sketchfab/Quadruped/horse` | Horse | CC-BY-4.0 | cast | 4052 | 4096 → 1024 | yes | mapped | 1.9 m | glTF | — | 4 |
 | `sketchfab/Quadruped/rabbit` | Rabbit | CC-BY-4.0 | cast | 502 | 64 | yes | mapped | 0.4 m | glTF | — | 4 |
 | `sketchfab/Quadruped/sheep` | Sheep | CC-BY-4.0 | cast | 2290 | 1024 | yes | mapped | 0.9 m | glTF | — | 4 |
@@ -493,9 +493,9 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab/Swimmer/happy-starfish` | Happy starfish | CC-BY-4.0 | cast | 83004 → 19994 | 1024 | yes | none | 0.4 m | glTF | — | 4 |
 | `sketchfab/Swimmer/humpback-whale` | Humpback whale | CC-BY-4.0 | cast | 616 | 256 | yes | mapped | 1.2 m | glTF | 1 parts | 4 |
 | `sketchfab/Swimmer/koi` | Koi carp | CC-BY-4.0 | cast | 4330 | — | yes | mapped | 0.2 m | glTF | — | 4 |
-| `sketchfab/Swimmer/narwhal` | Narwhal | CC-BY-4.0 | cast | 588 | 1024 | yes | mapped | 0.7 m | glTF | — | 4 |
+| `sketchfab/Swimmer/narwhal` | Starry narwhal | CC-BY-4.0 | cast | 588 | 1024 | yes | mapped | 0.7 m | glTF | — | 4 |
 | `sketchfab/Swimmer/red-starfish` | Red starfish | CC-BY-4.0 | cast | 39168 → 19998 | 1024 | yes | none | 0.03 m | glTF | — | 4 |
-| `sketchfab/Swimmer/shark` | Shark | CC-BY-4.0 | cast | 3182 | 2048 → 1024 | yes | mapped | 0.8 m | glTF | — | 4 |
+| `sketchfab/Swimmer/shark` | Grinning shark | CC-BY-4.0 | cast | 3182 | 2048 → 1024 | yes | mapped | 0.8 m | glTF | — | 4 |
 | `smithsonian/Prop/lincoln-patent-model` | Lincoln's patent model | CC0-1.0 | props | 150000 → 7998 | 4096 → 1024 | yes | none | 0.25 m | glTF | — | 4 |
 | `smithsonian/Prop/morse-telegraph-key` | Morse telegraph key | CC0-1.0 | props | 150000 → 8000 | 4096 → 1024 | yes | none | 0.08 m | glTF | — | 4 |
 | `smithsonian/Prop/triceratops` | Triceratops skeleton | CC0-1.0 | set | 149998 → 19998 | 4096 → 1024 | yes | none | 1.65 m | glTF | — | 4 |
@@ -559,13 +559,13 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `styloo/Flyer/butterfly` | Butterfly | CC0-1.0 | cast | 1248 | 512 | yes | mapped | 0.6 m | glTF | — | 4 |
 | `styloo/Flyer/chicken` | Chicken | CC0-1.0 | cast | 5214 | 1024 | yes | mapped | 0.45 m | glTF | — | 4 |
 | `styloo/Flyer/ladybird` | Ladybird | CC0-1.0 | cast | 2048 | 512 | yes | mapped | 0.06 m | glTF | — | 4 |
-| `styloo/Quadruped/cat` | Cat | CC0-1.0 | cast | 3476 | 512 | yes | mapped | 0.3 m | glTF | — | 4 |
+| `styloo/Quadruped/cat` | Cream cat | CC0-1.0 | cast | 3476 | 512 | yes | mapped | 0.3 m | glTF | — | 4 |
 | `styloo/Quadruped/cow` | Cow | CC0-1.0 | cast | 4740 | 1024 | yes | mapped | 1.6 m | glTF | — | 4 |
 | `styloo/Quadruped/dog` | Dog | CC0-1.0 | cast | 5712 | 1024 | yes | mapped | 0.65 m | glTF | — | 4 |
-| `styloo/Quadruped/giraffe` | Giraffe | CC0-1.0 | cast | 3024 | 512 | yes | mapped | 5 m | glTF | — | 4 |
+| `styloo/Quadruped/giraffe` | Slender giraffe | CC0-1.0 | cast | 3024 | 512 | yes | mapped | 5 m | glTF | — | 4 |
 | `vrmc/Biped/seed-san` | Seed-san | VRM-PL-1.0 | cast | 45058 | 1024 | **no** | mapped | 1.58 m | VRM 1 | — | 16 |
-| `vuena/Flyer/owl` | Owl | CC0-1.0 | cast | 7884 | 2048 → 1024 | yes | mapped | 0.4 m | glTF | 1 parts | 4 |
-| `vuena/Quadruped/cat` | Cat | CC0-1.0 | cast | 7188 | 2048 → 1024 | yes | mapped | 0.35 m | glTF | 1 parts | 4 |
+| `vuena/Flyer/owl` | Big-eyed owl | CC0-1.0 | cast | 7884 | 2048 → 1024 | yes | mapped | 0.4 m | glTF | 1 parts | 4 |
+| `vuena/Quadruped/cat` | Ginger cat | CC0-1.0 | cast | 7188 | 2048 → 1024 | yes | mapped | 0.35 m | glTF | 1 parts | 4 |
 | `vuena/Quadruped/fox` | Fox | CC0-1.0 | cast | 7300 | 2048 → 1024 | yes | mapped | 0.45 m | glTF | 1 parts | 4 |
 
 Triangles and textures show fetched → shipped where the build reduced them to the section's budget (`ITEM_BUDGETS`, provisional until the reference devices have run). VRM files are kept byte for byte, so they aren't reduced. VRM 0.x avatars face -Z and must be turned by the stage's loader.
@@ -613,4 +613,4 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 
 **Taken out:** none. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
 
-**Prompter catalogue:** the index in its system prompt is about 9,743 of 12,000 tokens; every full line, which requests carry a few at a time, about 31,966. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 9,802 of 12,000 tokens; every full line, which requests carry a few at a time, about 32,025. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
