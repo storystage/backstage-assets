@@ -940,7 +940,8 @@
       },
       "trim": {
         "start": 33,
-        "end": 41.1
+        "end": 41.1,
+        "fadeIn": 0.05
       },
       "level": "even"
     },
@@ -2002,7 +2003,7 @@
         "path": "originals/freesound/333825__sonicmariobrotha__apple-bite.flac"
       },
       "trim": {
-        "start": 17.1,
+        "start": 17.09,
         "end": 30
       },
       "level": "even"
@@ -2411,7 +2412,7 @@
         "path": "originals/freesound/334458__evsecrets__typing-on-a-typewriter-with-ding-at-end-of-each-line.flac"
       },
       "trim": {
-        "start": 21.3,
+        "start": 21.18,
         "end": 75.6
       },
       "level": "even"
