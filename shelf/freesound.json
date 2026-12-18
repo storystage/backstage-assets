@@ -491,6 +491,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/423346__kinoton__canada-geese-honks.flac"
       },
+      "trim": {
+        "start": 0,
+        "end": 7.1
+      },
       "level": "even"
     },
     {
@@ -500,6 +504,7 @@
       "themes": [
         "horse"
       ],
+      "description": "Horse hooves trotting by a stream",
       "licence": "CC0-1.0",
       "credit": "trotting horse in rural road by Oscar de Ávila (CC0), via Freesound",
       "page": "https://freesound.org/people/Oscar%20de%20%C3%81vila/sounds/139325/",
@@ -507,6 +512,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/139325__oscar-de-avila__trotting-horse-in-rural-road.mp3"
+      },
+      "trim": {
+        "start": 0,
+        "end": 8.4
       },
       "level": "even"
     },
@@ -524,6 +533,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/479792__craigsmith__r23-49-horse-breathing.flac"
+      },
+      "trim": {
+        "start": 4.6,
+        "end": 7.9
       },
       "level": "even"
     },
@@ -619,6 +632,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/260881__trautwein__cat-purr.flac"
       },
+      "trim": {
+        "start": 1.2,
+        "end": 5.2
+      },
       "level": "even"
     },
     {
@@ -655,6 +672,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/557703__adamamazing__mice-sqeak.flac"
       },
+      "trim": {
+        "start": 0.2,
+        "end": 3
+      },
       "level": "even"
     },
     {
@@ -690,6 +711,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/240100__squashy555__budgie-chirping.flac"
       },
+      "trim": {
+        "start": 0,
+        "end": 2
+      },
       "level": "even"
     },
     {
@@ -706,6 +731,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/437949__craigsmith__g12-17-elephant-trumpeting.flac"
+      },
+      "trim": {
+        "start": 4.1,
+        "end": 7
       },
       "level": "even"
     },
@@ -743,6 +772,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/519599__nivatius__grizzly-bear-growl-eating.mp3"
+      },
+      "trim": {
+        "start": 9,
+        "end": 15.9
       },
       "level": "even"
     },
@@ -798,6 +831,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/685761__jlseagull__camel.mp3"
       },
+      "trim": {
+        "start": 3.5,
+        "end": 11.4
+      },
       "level": "even"
     },
     {
@@ -833,6 +870,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/519594__nivatius__bison-bellowing-yellowstone-national-park.mp3"
       },
+      "trim": {
+        "start": 5,
+        "end": 12
+      },
       "level": "even"
     },
     {
@@ -850,6 +891,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/431302__simon-spiers__fox-cry.flac"
+      },
+      "trim": {
+        "start": 1.2,
+        "end": 7.9
       },
       "level": "even"
     },
@@ -870,6 +915,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/622061__ravenwolfprods__barking-squirrel-in-the-city.flac"
       },
+      "trim": {
+        "start": 0,
+        "end": 13.1
+      },
       "level": "even"
     },
     {
@@ -889,6 +938,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/437957__craigsmith__g12-25-rattlesnake-hiss.flac"
       },
+      "trim": {
+        "start": 33,
+        "end": 41.1
+      },
       "level": "even"
     },
     {
@@ -907,6 +960,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/188195__splicesound__green-frog-croaking.flac"
+      },
+      "trim": {
+        "start": 4.5,
+        "end": 8.9
       },
       "level": "even"
     },
@@ -964,6 +1021,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/784947__nomentero__seagull-cry-close.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 4.3
       },
       "level": "even"
     },
@@ -1037,6 +1098,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/150865__albarbosa__penguin-colony-at-danco-island-at-antarctica-peninsula.flac"
       },
+      "trim": {
+        "start": 5.2,
+        "end": 192.153
+      },
       "level": "even"
     },
     {
@@ -1090,6 +1155,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/352057__kinoton__single-house-fly.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 6
       },
       "level": "even"
     },
@@ -1163,6 +1232,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/853612__oldome__vegetation-grass-moss-foliage-handling-rustling-bushes-light_footsteps.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 9
       },
       "level": "even"
     },
@@ -1239,6 +1312,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/395556__kinoton__single-water-bubbles.flac"
       },
+      "trim": {
+        "start": 0,
+        "end": 10
+      },
       "level": "even"
     },
     {
@@ -1259,6 +1336,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/482167__tim_verberne__underwater-ambience.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 90
       },
       "level": "even"
     },
@@ -1316,6 +1397,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/35675__bansemer__nantucket-fog-horn.mp3"
+      },
+      "trim": {
+        "start": 22,
+        "end": 25
       },
       "level": "even"
     },
@@ -1414,6 +1499,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/142335__felixblume__wind-is-blowing-and-howling-in-the-salt-desert-of-atacama-chili.flac"
       },
+      "trim": {
+        "start": 0,
+        "end": 90
+      },
       "level": "even"
     },
     {
@@ -1493,6 +1582,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/162318__mxsmanic__playground-noises-in-luxembourg-gardens.flac"
       },
+      "trim": {
+        "start": 0,
+        "end": 55
+      },
       "level": "even"
     },
     {
@@ -1551,6 +1644,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/557380__tonmeister88__amb_wind_howling_empty-church-close-to-window_48khz.flac"
       },
+      "trim": {
+        "start": 0,
+        "end": 90
+      },
       "level": "even"
     },
     {
@@ -1569,6 +1666,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/569166__gravity_proof__museum-ambience.m4a"
+      },
+      "trim": {
+        "start": 0,
+        "end": 93.4
       },
       "level": "even"
     },
@@ -1607,6 +1708,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/132340__playpauseandrewind__old-alarm-clock-ticking-and-ringing.flac"
       },
+      "trim": {
+        "start": 3,
+        "end": 14.7
+      },
       "level": "even"
     },
     {
@@ -1640,6 +1745,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/217208__soundeffects4you__001-electric-kettle-boiling-water.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 188.9
       },
       "level": "even"
     },
@@ -1693,6 +1802,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/450798__kyles__gas-stove-burner-light-burn-and-switch-off-close.flac"
       },
+      "trim": {
+        "start": 0,
+        "end": 24.5
+      },
       "level": "even"
     },
     {
@@ -1709,6 +1822,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/116395__diarchangeli__tv-static.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 25.6
       },
       "level": "even"
     },
@@ -1727,6 +1844,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/426872__katfolker__keyboard-typing.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 20.7
       },
       "level": "even"
     },
@@ -1763,6 +1884,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/35033__moxobna__chair.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 3.2
       },
       "level": "even"
     },
@@ -1835,6 +1960,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/587851__nolhananas__umbrella-clicks-and-clacks.flac"
       },
+      "trim": {
+        "start": 1.7,
+        "end": 5.3
+      },
       "level": "even"
     },
     {
@@ -1872,6 +2001,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/333825__sonicmariobrotha__apple-bite.flac"
       },
+      "trim": {
+        "start": 17.1,
+        "end": 30
+      },
       "level": "even"
     },
     {
@@ -1888,6 +2021,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/344965__beerre__spanish-party-noisemaker.flac"
+      },
+      "trim": {
+        "start": 3.2,
+        "end": 9.3
       },
       "level": "even"
     },
@@ -1958,6 +2095,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/569537__bmacphail__tent-fabric-flapping-in-wind-ambient.flac"
       },
+      "trim": {
+        "start": 0,
+        "end": 11.1
+      },
       "level": "even"
     },
     {
@@ -2011,6 +2152,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/405572__lechufly__bicycle-ring-bell.flac"
       },
+      "trim": {
+        "start": 17.8,
+        "end": 20.5
+      },
       "level": "even"
     },
     {
@@ -2044,6 +2189,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/396811__jedo__bus-doors-open-close.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 80.5
       },
       "level": "even"
     },
@@ -2151,6 +2300,10 @@
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/220127__klangfabrik__shuttlelaunch.flac"
       },
+      "trim": {
+        "start": 0,
+        "end": 80.6
+      },
       "level": "even"
     },
     {
@@ -2256,6 +2409,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/334458__evsecrets__typing-on-a-typewriter-with-ding-at-end-of-each-line.flac"
+      },
+      "trim": {
+        "start": 21.3,
+        "end": 75.6
       },
       "level": "even"
     },
@@ -2562,6 +2719,10 @@
         "github": "storystage/backstage-assets",
         "commit": "443ecfcb477ae24b98ca69ed709624b540795c59",
         "path": "originals/freesound/448115__indirect__bucket-drop-into-the-well-with-water-spilling-far.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 22.8
       },
       "level": "even"
     }
