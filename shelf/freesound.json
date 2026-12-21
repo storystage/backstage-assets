@@ -1849,6 +1849,7 @@
       "trim": {
         "start": 0,
         "end": 25.6,
+        "fadeIn": 0.02,
         "fadeOut": 0.05
       },
       "level": "even"
@@ -1912,6 +1913,7 @@
       "trim": {
         "start": 0,
         "end": 3.2,
+        "fadeIn": 0.02,
         "fadeOut": 0.05
       },
       "level": "even"
@@ -2125,6 +2127,7 @@
       "trim": {
         "start": 0,
         "end": 11.1,
+        "fadeIn": 0.02,
         "fadeOut": 0.05
       },
       "level": "even"
@@ -2221,6 +2224,7 @@
       "trim": {
         "start": 0,
         "end": 80.5,
+        "fadeIn": 0.02,
         "fadeOut": 1
       },
       "level": "even"
