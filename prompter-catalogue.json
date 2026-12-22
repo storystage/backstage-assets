@@ -2849,6 +2849,54 @@
       ]
     },
     {
+      "id": "makehuman/Biped/p38",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Ivy",
+      "joints": "J2",
+      "line": "makehuman/Biped/p38: Ivy, a girl of 1 with short fair hair, in blue dungarees and a yellow T-shirt [everyday, children] 0.65 m, joints J2",
+      "short": "makehuman/Biped/p38: Ivy (J2)",
+      "words": [
+        "ivy",
+        "girl",
+        "1",
+        "short",
+        "fair",
+        "hair",
+        "blue",
+        "dungarees",
+        "yellow",
+        "shirt",
+        "everyday",
+        "children",
+        "biped"
+      ]
+    },
+    {
+      "id": "makehuman/Biped/p39",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Rose",
+      "joints": "J2",
+      "line": "makehuman/Biped/p39: Rose, a girl of 1 with short fair hair, in blue dungarees and a pink T-shirt [everyday, children] 0.65 m, joints J2",
+      "short": "makehuman/Biped/p39: Rose (J2)",
+      "words": [
+        "rose",
+        "girl",
+        "1",
+        "short",
+        "fair",
+        "hair",
+        "blue",
+        "dungarees",
+        "pink",
+        "shirt",
+        "everyday",
+        "children",
+        "biped"
+      ]
+    },
+    {
       "id": "osa/Biped/agnes",
       "section": "cast",
       "class": "Biped",

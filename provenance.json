@@ -3309,6 +3309,54 @@
       "animations": []
     }
   },
+  "makehuman/Biped/p38": {
+    "source": "makehuman",
+    "fetched": [
+      {
+        "url": "generated:makehuman/p38.glb",
+        "sha256": "ed39bcd7164d53a6828693726ebdd272fc68e607f80fb3cab0becbf8b977648b"
+      }
+    ],
+    "retrieved": "2026-12-22",
+    "vrm": null,
+    "triangles": 19988,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 39052,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "makehuman/Biped/p39": {
+    "source": "makehuman",
+    "fetched": [
+      {
+        "url": "generated:makehuman/p39.glb",
+        "sha256": "bc878a540cc11a9e545944b58e640b3d06088247c16d3d25cf0a0bae70949a13"
+      }
+    ],
+    "retrieved": "2026-12-22",
+    "vrm": null,
+    "triangles": 19988,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 39052,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "nasa/Prop/gemini-spacesuit": {
     "source": "nasa",
     "fetched": [

@@ -110,6 +110,8 @@ Cast
     makehuman/Biped/p35: Eli, a boy of 8 with short dark hair and a navy kippah, in a green shirt and khaki trousers [everyday, children] 1.14 m, joints J2
     makehuman/Biped/p36: Poppy, a girl of 7 with a brown ponytail and purple hearing aids, in a coral jacket and jeans [everyday, children] 1.03 m, joints J2
     makehuman/Biped/p37: George, an older man of 80 with short white hair and hearing aids, in a brown suit and striped tie [everyday, older people] 1.74 m, joints J2
+    makehuman/Biped/p38: Ivy, a girl of 1 with short fair hair, in blue dungarees and a yellow T-shirt [everyday, children] 0.65 m, joints J2
+    makehuman/Biped/p39: Rose, a girl of 1 with short fair hair, in blue dungarees and a pink T-shirt [everyday, children] 0.65 m, joints J2
     osa/Biped/agnes: Agnes, a skeleton in a pink jumper with a yellow sun on it [fantasy, spooky] 1.73 m, joints J2
     osa/Biped/ajo-majo: Ajo Majo, a pink axolotl in a purple hoodie [fantasy, animals] 0.88 m, joints J3
     osa/Biped/alien-teen: Alien Teen, an alien teenager with one big eye, in an orange and black top and shorts [fantasy, space] 1.34 m, joints J2
