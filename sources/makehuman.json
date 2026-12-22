@@ -629,6 +629,40 @@
       "fetch": {
         "generated": "makehuman/p37.glb"
       }
+    },
+    {
+      "id": "makehuman/Biped/p38",
+      "displayName": "Ivy",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a girl of 1 with a little fair braid, in blue dungarees and a yellow T-shirt",
+      "licence": "CC0-1.0",
+      "credit": "Ivy, made with MakeHuman (CC0)",
+      "page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "fetch": {
+        "generated": "makehuman/p38.glb"
+      }
+    },
+    {
+      "id": "makehuman/Biped/p39",
+      "displayName": "Rose",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a girl of 1 with a little fair braid, in blue dungarees and a pink T-shirt",
+      "licence": "CC0-1.0",
+      "credit": "Rose, made with MakeHuman (CC0)",
+      "page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "fetch": {
+        "generated": "makehuman/p39.glb"
+      }
     }
   ]
 }
