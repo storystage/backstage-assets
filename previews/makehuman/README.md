@@ -30,7 +30,7 @@ Rendered from the exported glTF files.
 |---|---|---|---|---|
 | ![Maryam](p31.png) | ![Samira](p32.png) | ![Arjan](p33.png) | ![Gurdeep](p34.png) | ![Eli](p35.png) |
 
-| Poppy | George |
-|---|---|
-| ![Poppy](p36.png) | ![George](p37.png) |
+| Poppy | George | Ivy | Rose |
+|---|---|---|---|
+| ![Poppy](p36.png) | ![George](p37.png) | ![Ivy](p38.png) | ![Rose](p39.png) |
 
