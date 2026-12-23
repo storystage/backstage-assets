@@ -9777,10 +9777,10 @@
     "fetched": [
       {
         "url": "generated:autorig/gingerbread-man.glb",
-        "sha256": "86bbdd36672f6965fabb6ccd6b33594478fc7878d4b898b9c4f008c5640ba845"
+        "sha256": "700f4932e617dc817a8a0eebb4466269551cac9d57f5b2ff152f44a806d87439"
       }
     ],
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-23",
     "vrm": null,
     "triangles": 7024,
     "textureMaxPx": 512,
@@ -13572,10 +13572,10 @@
     "fetched": [
       {
         "url": "generated:autorig/grandmother.glb",
-        "sha256": "7b667ea547f1ac3f6aab302a93cd961849e87023b5cc03157a8138a4905f976a"
+        "sha256": "3760f1f31070341de12c976ff5d8081a6fb95b9868e2f8bcc3d179a7bbf90f7d"
       }
     ],
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-23",
     "vrm": null,
     "triangles": 617,
     "textureMaxPx": 256,
@@ -13599,7 +13599,7 @@
         "sha256": "80ff724fba62512d164a7f0b79432c4af902fe02790ee32b2e42002bdda8d4ac"
       }
     ],
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-23",
     "vrm": null,
     "triangles": 11596,
     "textureMaxPx": 0,
