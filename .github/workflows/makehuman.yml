@@ -142,10 +142,13 @@ jobs:
         env:
           ONLY: ${{ inputs.only }}
         run: node tools/makehuman-export/src/export-cli.ts ../assets ${ONLY:+--only "$ONLY"}
+      # The community's CC BY clothes kept in this repository (originals/makehuman), as one more pack.
       - name: Make the people
         run: |
+          (cd assets/originals/makehuman && zip -qr "$RUNNER_TEMP/mh/originals.zip" clothes packs)
           "$BLENDER" -b --python-exit-code 1 --python storystage2/tools/makehuman-export/blender/make_people.py -- \
             assets/generated/makehuman/people.json "$RUNNER_TEMP/mh/assets.zip" "$RUNNER_TEMP/mh/glasses.zip" \
+            "$RUNNER_TEMP/mh/originals.zip" \
             assets/generated/makehuman assets/previews/makehuman
           cat assets/generated/makehuman/make-report.json
       # The previews, even when someone couldn't be made, so a trial's renders can be looked at.

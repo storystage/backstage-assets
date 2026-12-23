@@ -2761,6 +2761,115 @@
         "fadeOut": 0.05
       },
       "level": "even"
+    },
+    {
+      "name": "magic-zap",
+      "kind": "Effect",
+      "displayName": "Magic zap",
+      "themes": [
+        "magic",
+        "wizard"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Spellcast by russscott1 (CC0), via Freesound",
+      "page": "https://freesound.org/people/russscott1/sounds/455341/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "faa3d3593cb87ee144ebf2617131ef76f7ecc8a8",
+        "path": "originals/freesound/455341__russscott1__spellcast.flac"
+      },
+      "trim": {
+        "start": 0.14,
+        "end": 3.1,
+        "fadeOut": 0.05
+      },
+      "level": "even"
+    },
+    {
+      "name": "magic-sparkles",
+      "kind": "Effect",
+      "displayName": "Magic sparkles",
+      "themes": [
+        "magic",
+        "fairy"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Fairy Dust Sparkles by Qvantor (CC0), via Freesound",
+      "page": "https://freesound.org/people/Qvantor/sounds/880767/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "faa3d3593cb87ee144ebf2617131ef76f7ecc8a8",
+        "path": "originals/freesound/880767__qvantor__fairy-dust-sparkles.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 3.5,
+        "fadeOut": 0.05
+      },
+      "level": "even"
+    },
+    {
+      "name": "baby-giggle",
+      "kind": "Effect",
+      "displayName": "Baby giggle",
+      "themes": [
+        "baby"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "babygiggle by jamesmbock (CC0), via Freesound",
+      "page": "https://freesound.org/people/jamesmbock/sounds/458645/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "faa3d3593cb87ee144ebf2617131ef76f7ecc8a8",
+        "path": "originals/freesound/458645__jamesmbock__babygiggle.mp3"
+      },
+      "level": "even"
+    },
+    {
+      "name": "fireball-whoosh",
+      "kind": "Effect",
+      "displayName": "Fireball whoosh",
+      "themes": [
+        "fireball",
+        "magic"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Short-Fireball-Woosh by wjl (CC0), via Freesound",
+      "page": "https://freesound.org/people/wjl/sounds/267887/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "faa3d3593cb87ee144ebf2617131ef76f7ecc8a8",
+        "path": "originals/freesound/267887__wjl__short-fireball-woosh.flac"
+      },
+      "trim": {
+        "start": 0,
+        "end": 1,
+        "fadeOut": 0.02
+      },
+      "level": "even"
+    },
+    {
+      "name": "puff-of-smoke",
+      "kind": "Effect",
+      "displayName": "Puff of smoke",
+      "themes": [
+        "magic",
+        "wizard"
+      ],
+      "licence": "CC0-1.0",
+      "credit": "Poof of Smoke by Planman (CC0), via Freesound",
+      "page": "https://freesound.org/people/Planman/sounds/208111/",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "faa3d3593cb87ee144ebf2617131ef76f7ecc8a8",
+        "path": "originals/freesound/208111__planman__poof-of-smoke.flac"
+      },
+      "trim": {
+        "start": 0.14,
+        "end": 0.92,
+        "fadeOut": 0.05
+      },
+      "level": "even"
     }
   ]
 }

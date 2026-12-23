@@ -10902,6 +10902,167 @@
       ]
     },
     {
+      "id": "makehuman/Biped/p43",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Sorcerer",
+      "themes": [
+        "everyday",
+        "older people"
+      ],
+      "description": "a sorcerer of 80 with long grey hair, in a long purple robe with a gold hem and a tall purple hat",
+      "files": {
+        "model": "models/makehuman/Biped/p43.glb",
+        "thumbnail": "thumbnails/makehuman/Biped/p43.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 2.13
+      },
+      "budget": {
+        "triangles": 19989,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-4.0",
+      "credit": "Sorcerer, made with MakeHuman; wizard robe and wizard hat by MaciekG (CC BY 4.0), via MakeHuman Community, changed for StoryStage",
+      "source": {
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/makehuman/Biped/p43/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/makehuman/Biped/p43/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/makehuman/Biped/p43/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/makehuman/Biped/p43/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p43/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p43/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p43/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p43/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p43/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p43/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p43/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p43/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p43/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p43/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p43/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p43/back-sit.svg"
+        }
+      ]
+    },
+    {
       "id": "nasa/Prop/gemini-spacesuit",
       "section": "props",
       "class": "Prop",
@@ -47083,6 +47244,24 @@
       "origin": "shipped"
     },
     {
+      "id": "freesound/Effect/baby-giggle",
+      "displayName": "Baby giggle",
+      "themes": [
+        "baby"
+      ],
+      "files": {
+        "sound": "sounds/freesound/Effect/baby-giggle.mp3"
+      },
+      "length": 1.908,
+      "bytes": 31763,
+      "licence": "CC0-1.0",
+      "credit": "babygiggle by jamesmbock (CC0), via Freesound",
+      "source": {
+        "url": "https://freesound.org/people/jamesmbock/sounds/458645/"
+      },
+      "origin": "shipped"
+    },
+    {
       "id": "freesound/Effect/ball-bouncing",
       "displayName": "Ball bouncing",
       "themes": [
@@ -47931,6 +48110,25 @@
       "origin": "shipped"
     },
     {
+      "id": "freesound/Effect/fireball-whoosh",
+      "displayName": "Fireball whoosh",
+      "themes": [
+        "fireball",
+        "magic"
+      ],
+      "files": {
+        "sound": "sounds/freesound/Effect/fireball-whoosh.mp3"
+      },
+      "length": 1,
+      "bytes": 17135,
+      "licence": "CC0-1.0",
+      "credit": "Short-Fireball-Woosh by wjl (CC0), via Freesound",
+      "source": {
+        "url": "https://freesound.org/people/wjl/sounds/267887/"
+      },
+      "origin": "shipped"
+    },
+    {
       "id": "freesound/Effect/flint-knapping",
       "displayName": "Flint knapping",
       "themes": [
@@ -48365,6 +48563,44 @@
       "origin": "shipped"
     },
     {
+      "id": "freesound/Effect/magic-sparkles",
+      "displayName": "Magic sparkles",
+      "themes": [
+        "magic",
+        "fairy"
+      ],
+      "files": {
+        "sound": "sounds/freesound/Effect/magic-sparkles.mp3"
+      },
+      "length": 3.5,
+      "bytes": 56841,
+      "licence": "CC0-1.0",
+      "credit": "Fairy Dust Sparkles by Qvantor (CC0), via Freesound",
+      "source": {
+        "url": "https://freesound.org/people/Qvantor/sounds/880767/"
+      },
+      "origin": "shipped"
+    },
+    {
+      "id": "freesound/Effect/magic-zap",
+      "displayName": "Magic zap",
+      "themes": [
+        "magic",
+        "wizard"
+      ],
+      "files": {
+        "sound": "sounds/freesound/Effect/magic-zap.mp3"
+      },
+      "length": 2.96,
+      "bytes": 48482,
+      "licence": "CC0-1.0",
+      "credit": "Spellcast by russscott1 (CC0), via Freesound",
+      "source": {
+        "url": "https://freesound.org/people/russscott1/sounds/455341/"
+      },
+      "origin": "shipped"
+    },
+    {
       "id": "freesound/Effect/mars-wind",
       "displayName": "Mars wind",
       "themes": [
@@ -48780,6 +49016,25 @@
       "credit": "Propeller Plane by clif_creates (CC0), via Freesound",
       "source": {
         "url": "https://freesound.org/people/clif_creates/sounds/251971/"
+      },
+      "origin": "shipped"
+    },
+    {
+      "id": "freesound/Effect/puff-of-smoke",
+      "displayName": "Puff of smoke",
+      "themes": [
+        "magic",
+        "wizard"
+      ],
+      "files": {
+        "sound": "sounds/freesound/Effect/puff-of-smoke.mp3"
+      },
+      "length": 0.779,
+      "bytes": 13373,
+      "licence": "CC0-1.0",
+      "credit": "Poof of Smoke by Planman (CC0), via Freesound",
+      "source": {
+        "url": "https://freesound.org/people/Planman/sounds/208111/"
       },
       "origin": "shipped"
     },

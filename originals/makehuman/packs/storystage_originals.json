@@ -1,0 +1,28 @@
+{
+    "maciekg_wizard_robe": {
+        "author": "MaciekG",
+        "category": "Gown/Robe",
+        "changed": "2018-05-08",
+        "created": "2018-05-08",
+        "description": "Wizard Robe",
+        "license": "CC-BY",
+        "original_author": "",
+        "original_source": "",
+        "source": "http://www.makehumancommunity.org/node/1482",
+        "thumbnail": "maciekg_wizard_robe.png",
+        "type": "clothes"
+    },
+    "maciekg_wizard_hat": {
+        "author": "MaciekG",
+        "category": "Hat/Helmet",
+        "changed": "2018-05-07",
+        "created": "2018-05-07",
+        "description": "Wizard Hat",
+        "license": "CC-BY",
+        "original_author": "",
+        "original_source": "",
+        "source": "http://www.makehumancommunity.org/node/1481",
+        "thumbnail": "maciekg_wizard_hat.png",
+        "type": "clothes"
+    }
+}

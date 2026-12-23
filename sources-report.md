@@ -115,6 +115,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `makehuman/Biped/p40` | Freya | CC0-1.0 | cast | 36890 → 19989 | 1024 | yes | mapped | 1.71 m | glTF | — | 16 |
 | `makehuman/Biped/p41` | Erin | CC0-1.0 | cast | 35472 → 19987 | 1024 | yes | mapped | 1.65 m | glTF | — | 16 |
 | `makehuman/Biped/p42` | Orla | CC0-1.0 | cast | 36980 → 19991 | 1024 | yes | mapped | 1.42 m | glTF | — | 16 |
+| `makehuman/Biped/p43` | Sorcerer | CC-BY-4.0 | cast | 35258 → 19989 | 1024 | yes | mapped | 2.13 m | glTF | — | 16 |
 | `nasa/Prop/gemini-spacesuit` | Gemini spacesuit | public-domain | props | 114463 → 7986 | — | yes | none | 1.8 m | glTF | — | 4 |
 | `nasa/Prop/mark-iii-spacesuit` | Mark III spacesuit | public-domain | props | 69202 → 7877 | 700 → 0 | yes | none | 1.9 m | glTF | — | 4 |
 | `nasa/Prop/mercury-spacesuit` | Mercury spacesuit | public-domain | props | 110252 → 7988 | — | yes | none | 1.8 m | glTF | — | 4 |
@@ -660,4 +661,4 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 
 **Taken out:** none. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
 
-**Prompter catalogue:** the index in its system prompt is about 10,671 of 12,000 tokens; every full line, which requests carry a few at a time, about 34,459. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 10,684 of 12,000 tokens; every full line, which requests carry a few at a time, about 34,518. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
