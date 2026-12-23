@@ -82,7 +82,13 @@ The animals have no skeleton yet: they join the cast with no joints (they move a
 | `map.glb` | Map | Map | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/bU3B6P0ngfi) | `https://static.poly.pizza/c06cc95b-6a05-469c-aa4a-a44fdac2e9c0.glb` | `aca3349080f1bdff11aa6a7ea3c6c2854008b52ecb4624eefc882724986087d4` |
 | `turnip.glb` | Turnip | Turnip | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/5brWxvZdGsz) | `https://static.poly.pizza/c3283411-3bf3-43de-aa6c-250cf762f76b.glb` | `42ef618bb061da6ec411e38be5091527e960193e30c41f6eb56bf15b5a84f1ba` |
 | `kelp.glb` | Kelp | Kelp | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/4cFllH6Iazk) | `https://static.poly.pizza/8c51572a-1938-4c61-b971-63c3b69f3ea7.glb` | `3d8e3071c69e6f701a7061ab820293f63e96023ced132c559cc0cdb12542c7c6` |
+| `iceberg-pointed.glb` | Pointed iceberg | Iceberg | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/9U2KjmvOJvY) | the page's download, in the owner's browser | `431ca500379045d1c47ceec792bb6d837270a93b6580cd9dd88a79fbffa3feef` |
+| `iceberg.glb` | Tall iceberg | Iceberg | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/8sqTOfIjWml) | the page's download, in the owner's browser | `4095b20e4c29f069dba0c7af629e738fafde38de52dddd54a81bee48f4eb3608` |
+| `island.glb` | Hilly island | Island | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/1jUt3HwyHfn) | the page's download, in the owner's browser | `c6f8f15e927bd62878366a3be032c9fbdd740dfc1a448f4bdb572bdd997ce26f` |
+| `palm-island.glb` | Palm island | Island | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/bzLVwG4AzvA) | the page's download, in the owner's browser | `be58e0854603da189f8bbc4584e073589b5945c37cd243d4f410fb9175324f3b` |
 
 **The turnip** was added on 29 November 2026 (the owner's pick of that day, from S4's sheet of Backstage gaps), for *The Enormous Turnip* in use case 1: a learner scales it up in the set-up.
 
 **The kelp** was added on 3 December 2026 (the owner's picks of 3 December 2026, from S4's sheet of story-starter models (decision 0081)), for the kelp forest in the story starter *Under the Waves*. It is a rooted plant, so it is in the set.
+
+**The icebergs and islands** were added on 23 December 2026 (the owner's picks of that day). The build slices off the part of each iceberg that is under the water, and leaves out the hilly island's own disc of sea (`Cylinder002`).
