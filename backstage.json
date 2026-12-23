@@ -47244,6 +47244,24 @@
       "origin": "shipped"
     },
     {
+      "id": "freesound/Effect/baby-giggle",
+      "displayName": "Baby giggle",
+      "themes": [
+        "baby"
+      ],
+      "files": {
+        "sound": "sounds/freesound/Effect/baby-giggle.mp3"
+      },
+      "length": 1.908,
+      "bytes": 31763,
+      "licence": "CC0-1.0",
+      "credit": "babygiggle by jamesmbock (CC0), via Freesound",
+      "source": {
+        "url": "https://freesound.org/people/jamesmbock/sounds/458645/"
+      },
+      "origin": "shipped"
+    },
+    {
       "id": "freesound/Effect/ball-bouncing",
       "displayName": "Ball bouncing",
       "themes": [
@@ -48092,6 +48110,25 @@
       "origin": "shipped"
     },
     {
+      "id": "freesound/Effect/fireball-whoosh",
+      "displayName": "Fireball whoosh",
+      "themes": [
+        "fireball",
+        "magic"
+      ],
+      "files": {
+        "sound": "sounds/freesound/Effect/fireball-whoosh.mp3"
+      },
+      "length": 1,
+      "bytes": 17135,
+      "licence": "CC0-1.0",
+      "credit": "Short-Fireball-Woosh by wjl (CC0), via Freesound",
+      "source": {
+        "url": "https://freesound.org/people/wjl/sounds/267887/"
+      },
+      "origin": "shipped"
+    },
+    {
       "id": "freesound/Effect/flint-knapping",
       "displayName": "Flint knapping",
       "themes": [
@@ -48526,6 +48563,44 @@
       "origin": "shipped"
     },
     {
+      "id": "freesound/Effect/magic-sparkles",
+      "displayName": "Magic sparkles",
+      "themes": [
+        "magic",
+        "fairy"
+      ],
+      "files": {
+        "sound": "sounds/freesound/Effect/magic-sparkles.mp3"
+      },
+      "length": 3.5,
+      "bytes": 56841,
+      "licence": "CC0-1.0",
+      "credit": "Fairy Dust Sparkles by Qvantor (CC0), via Freesound",
+      "source": {
+        "url": "https://freesound.org/people/Qvantor/sounds/880767/"
+      },
+      "origin": "shipped"
+    },
+    {
+      "id": "freesound/Effect/magic-zap",
+      "displayName": "Magic zap",
+      "themes": [
+        "magic",
+        "wizard"
+      ],
+      "files": {
+        "sound": "sounds/freesound/Effect/magic-zap.mp3"
+      },
+      "length": 2.96,
+      "bytes": 48482,
+      "licence": "CC0-1.0",
+      "credit": "Spellcast by russscott1 (CC0), via Freesound",
+      "source": {
+        "url": "https://freesound.org/people/russscott1/sounds/455341/"
+      },
+      "origin": "shipped"
+    },
+    {
       "id": "freesound/Effect/mars-wind",
       "displayName": "Mars wind",
       "themes": [
@@ -48941,6 +49016,25 @@
       "credit": "Propeller Plane by clif_creates (CC0), via Freesound",
       "source": {
         "url": "https://freesound.org/people/clif_creates/sounds/251971/"
+      },
+      "origin": "shipped"
+    },
+    {
+      "id": "freesound/Effect/puff-of-smoke",
+      "displayName": "Puff of smoke",
+      "themes": [
+        "magic",
+        "wizard"
+      ],
+      "files": {
+        "sound": "sounds/freesound/Effect/puff-of-smoke.mp3"
+      },
+      "length": 0.779,
+      "bytes": 13373,
+      "licence": "CC0-1.0",
+      "credit": "Poof of Smoke by Planman (CC0), via Freesound",
+      "source": {
+        "url": "https://freesound.org/people/Planman/sounds/208111/"
       },
       "origin": "shipped"
     },

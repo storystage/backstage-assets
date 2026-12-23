@@ -210,6 +210,23 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/baby-giggle": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/faa3d3593cb87ee144ebf2617131ef76f7ecc8a8/originals/freesound/458645__jamesmbock__babygiggle.mp3",
+      "sha256": "0ea5757337ebe40d0ff5d44f319dbe8dd728b0b712151eb0c776e2b287ecf13b"
+    },
+    "built": {
+      "sha256": "a9a2eaf26b20ea7079a7518a57d0b775abde8841800a7b2fac0b97b1b0ce98f7",
+      "bytes": 31763,
+      "length": 1.908
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/ball-bouncing": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/396309__cribbler__basketball-bounce.flac",
@@ -990,6 +1007,28 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/fireball-whoosh": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/faa3d3593cb87ee144ebf2617131ef76f7ecc8a8/originals/freesound/267887__wjl__short-fireball-woosh.flac",
+      "sha256": "b7669a01c4c18adf0f5d72c3d9c928dc6952377564645bc83cdf0a2002dfd171"
+    },
+    "built": {
+      "sha256": "ff5e57c378980486a416b298fb5a8b07e68673ea23a5592368275f63d7cffdfb",
+      "bytes": 17135,
+      "length": 1
+    },
+    "trim": {
+      "start": 0,
+      "end": 1,
+      "fadeOut": 0.02
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/flint-knapping": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/539973__za-games__flint-strike.flac",
@@ -1409,6 +1448,50 @@
     "level": "even",
     "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
   },
+  "freesound/Effect/magic-sparkles": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/faa3d3593cb87ee144ebf2617131ef76f7ecc8a8/originals/freesound/880767__qvantor__fairy-dust-sparkles.flac",
+      "sha256": "ec208c3a67cc6e0189c84715f559ee59795b15559577ed632ec101b9d87950c6"
+    },
+    "built": {
+      "sha256": "1b614f19a54b40cd1520d46dd5fa1335a215855bbcffe146b19dee3a114529e1",
+      "bytes": 56841,
+      "length": 3.5
+    },
+    "trim": {
+      "start": 0,
+      "end": 3.5,
+      "fadeOut": 0.05
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/magic-zap": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/faa3d3593cb87ee144ebf2617131ef76f7ecc8a8/originals/freesound/455341__russscott1__spellcast.flac",
+      "sha256": "9a5a8bcbed46439fa281964991eb593b9b3191f3aa487d35a3da790c060a2b17"
+    },
+    "built": {
+      "sha256": "d3c219c40d901dc80d97c2361a070671be42da7dce7dfd23e4abf6e601ff8dce",
+      "bytes": 48482,
+      "length": 2.96
+    },
+    "trim": {
+      "start": 0.14,
+      "end": 3.1,
+      "fadeOut": 0.05
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
   "freesound/Effect/mars-wind": {
     "fetched": {
       "url": "https://raw.githubusercontent.com/storystage/backstage-assets/443ecfcb477ae24b98ca69ed709624b540795c59/originals/freesound/697217__dhallcomposer__looping-gentle-wind-ambience-on-an-open-desert-plain.flac",
@@ -1795,6 +1878,28 @@
       "sha256": "a7668a09fbea097bc45dd8e7a76089a9f3100409251dfdb1cdfb69dbe9f9fd59",
       "bytes": 488175,
       "length": 30.447
+    },
+    "level": "even",
+    "encoding": {
+      "bitrate": "128k",
+      "sampleRate": 44100
+    },
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers"
+  },
+  "freesound/Effect/puff-of-smoke": {
+    "fetched": {
+      "url": "https://raw.githubusercontent.com/storystage/backstage-assets/faa3d3593cb87ee144ebf2617131ef76f7ecc8a8/originals/freesound/208111__planman__poof-of-smoke.flac",
+      "sha256": "714ea6879679fb6cbd78a7697a3f0b0e9494f8c63268c87521983e685f57228f"
+    },
+    "built": {
+      "sha256": "25fb87b96c085e709bf79b3dba075b0c09b9a26d853f65a006811a2ef1a48506",
+      "bytes": 13373,
+      "length": 0.779
+    },
+    "trim": {
+      "start": 0.14,
+      "end": 0.92,
+      "fadeOut": 0.05
     },
     "level": "even",
     "encoding": {
