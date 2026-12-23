@@ -2065,5 +2065,50 @@
    "sha256": "0126f854ff472be9900b92c919ce3f761e381dc5622220add965c4eb36b009cb"
   },
   "sha256": "2f20d9d6607f6052c4c076481341a8bb5c86f9373df9e0f8175535d7e2958a9b"
+ },
+ {
+  "path": "originals/freesound/455341__russscott1__spellcast.flac",
+  "from": "https://freesound.org/people/russscott1/sounds/455341/",
+  "downloaded": {
+   "file": "455341__russscott1__spellcast.wav",
+   "sha256": "94b7b50fb41ef89372f05a368bac0f1aa19cfa6398e473cdb3de0d0cc0824c77"
+  },
+  "sha256": "9a5a8bcbed46439fa281964991eb593b9b3191f3aa487d35a3da790c060a2b17"
+ },
+ {
+  "path": "originals/freesound/880767__qvantor__fairy-dust-sparkles.flac",
+  "from": "https://freesound.org/people/Qvantor/sounds/880767/",
+  "downloaded": {
+   "file": "880767__qvantor__fairy-dust-sparkles.wav",
+   "sha256": "d25e97c71df702744cdd8b29eb1beab1e6fb9e7da00275b24e0057fe8fba643f"
+  },
+  "sha256": "ec208c3a67cc6e0189c84715f559ee59795b15559577ed632ec101b9d87950c6"
+ },
+ {
+  "path": "originals/freesound/458645__jamesmbock__babygiggle.mp3",
+  "from": "https://freesound.org/people/jamesmbock/sounds/458645/",
+  "downloaded": {
+   "file": "458645__jamesmbock__babygiggle.mp3",
+   "sha256": "0ea5757337ebe40d0ff5d44f319dbe8dd728b0b712151eb0c776e2b287ecf13b"
+  },
+  "sha256": "0ea5757337ebe40d0ff5d44f319dbe8dd728b0b712151eb0c776e2b287ecf13b"
+ },
+ {
+  "path": "originals/freesound/267887__wjl__short-fireball-woosh.flac",
+  "from": "https://freesound.org/people/wjl/sounds/267887/",
+  "downloaded": {
+   "file": "267887__wjl__short-fireball-woosh.flac",
+   "sha256": "b7669a01c4c18adf0f5d72c3d9c928dc6952377564645bc83cdf0a2002dfd171"
+  },
+  "sha256": "b7669a01c4c18adf0f5d72c3d9c928dc6952377564645bc83cdf0a2002dfd171"
+ },
+ {
+  "path": "originals/freesound/208111__planman__poof-of-smoke.flac",
+  "from": "https://freesound.org/people/Planman/sounds/208111/",
+  "downloaded": {
+   "file": "208111__planman__poof-of-smoke.wav",
+   "sha256": "39d8e006f4e8c678841a95097425c2452545a19946f40fdf917ce3601baa0d48"
+  },
+  "sha256": "714ea6879679fb6cbd78a7697a3f0b0e9494f8c63268c87521983e685f57228f"
  }
 ]
