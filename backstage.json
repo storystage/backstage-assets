@@ -45492,6 +45492,169 @@
       ]
     },
     {
+      "id": "storystage/Light/firelight",
+      "section": "props",
+      "class": "Light",
+      "displayName": "Firelight",
+      "themes": [
+        "light",
+        "camping"
+      ],
+      "description": "an orange light to place in a scene, as from a fire; the light shows, not the fire",
+      "light": {
+        "kind": "point",
+        "colour": "#ff8a3c",
+        "brightness": 1,
+        "reach": 6
+      },
+      "files": {
+        "model": "models/storystage/Light/firelight.glb",
+        "thumbnail": "thumbnails/storystage/Light/firelight.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.69
+      },
+      "budget": {
+        "triangles": 1134,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Firelight made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Light/firelight/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Light/firelight/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Light/firelight/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Light/firelight/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Light/lamplight",
+      "section": "props",
+      "class": "Light",
+      "displayName": "Lamplight",
+      "themes": [
+        "light",
+        "everyday"
+      ],
+      "description": "a warm light to place in a scene, as from a lamp; the light shows, not the lamp",
+      "light": {
+        "kind": "point",
+        "colour": "#ffd9a0",
+        "brightness": 1,
+        "reach": 6
+      },
+      "files": {
+        "model": "models/storystage/Light/lamplight.glb",
+        "thumbnail": "thumbnails/storystage/Light/lamplight.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.4
+      },
+      "budget": {
+        "triangles": 520,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Lamplight made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Light/lamplight/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Light/lamplight/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Light/lamplight/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Light/lamplight/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Light/spotlight",
+      "section": "props",
+      "class": "Light",
+      "displayName": "Spotlight",
+      "themes": [
+        "light",
+        "theatre"
+      ],
+      "description": "a white light to place in a scene and point at somebody; the light shows, not the lamp",
+      "light": {
+        "kind": "spot",
+        "colour": "#ffffff",
+        "brightness": 1,
+        "reach": 12,
+        "coneDegrees": 40
+      },
+      "files": {
+        "model": "models/storystage/Light/spotlight.glb",
+        "thumbnail": "thumbnails/storystage/Light/spotlight.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.74
+      },
+      "budget": {
+        "triangles": 476,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Spotlight made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Light/spotlight/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Light/spotlight/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Light/spotlight/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Light/spotlight/back.svg"
+        }
+      ]
+    },
+    {
       "id": "storystage/Prop/bandage",
       "section": "props",
       "class": "Prop",

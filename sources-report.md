@@ -591,6 +591,9 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `storystage/Ground/swamp` | Swamp | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
 | `storystage/Ground/swampWater` | Swamp water | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
 | `storystage/Ground/wood` | Wood | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
+| `storystage/Light/firelight` | Firelight | CC0-1.0 | props | 1134 | — | yes | none | 0.69 m | glTF | — | 4 |
+| `storystage/Light/lamplight` | Lamplight | CC0-1.0 | props | 520 | — | yes | none | 0.4 m | glTF | — | 4 |
+| `storystage/Light/spotlight` | Spotlight | CC0-1.0 | props | 476 | — | yes | none | 0.74 m | glTF | — | 4 |
 | `storystage/Prop/bandage` | Bandage | CC0-1.0 | props | 352 | — | yes | none | 0.06 m | glTF | — | 4 |
 | `storystage/Prop/fireball` | Fireball | CC0-1.0 | props | 4320 | — | yes | none | 1.2 m | glTF | — | 4 |
 | `storystage/Prop/hanging-net` | Hanging net | CC0-1.0 | props | 3824 | — | yes | none | 1.43 m | glTF | — | 4 |
@@ -661,4 +664,4 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 
 **Taken out:** none. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
 
-**Prompter catalogue:** the index in its system prompt is about 10,684 of 12,000 tokens; every full line, which requests carry a few at a time, about 34,518. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 10,740 of 12,000 tokens; every full line, which requests carry a few at a time, about 34,682. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
