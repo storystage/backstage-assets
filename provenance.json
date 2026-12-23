@@ -3429,6 +3429,30 @@
       "animations": []
     }
   },
+  "makehuman/Biped/p43": {
+    "source": "makehuman",
+    "fetched": [
+      {
+        "url": "generated:makehuman/p43.glb",
+        "sha256": "e2f07e30cf6f2240bf5a06312125111e2c1b4036696888bf3d71bf2f22721818"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 19989,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 35258,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "nasa/Prop/gemini-spacesuit": {
     "source": "nasa",
     "fetched": [
