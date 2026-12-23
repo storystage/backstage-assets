@@ -4635,13 +4635,13 @@
       "id": "osa/Biped/rose",
       "section": "cast",
       "class": "Biped",
-      "name": "Rose",
+      "name": "Pirate Rose",
       "joints": "J2",
-      "line": "osa/Biped/rose: Rose, a pirate in a black three-cornered hat, a striped top, red shorts and tall boots [everyday] 1.66 m, joints J2",
-      "short": "osa/Biped/rose: Rose (J2)",
+      "line": "osa/Biped/rose: Pirate Rose, a pirate in a black three-cornered hat, a striped top, red shorts and tall boots [everyday] 1.66 m, joints J2",
+      "short": "osa/Biped/rose: Pirate Rose (J2)",
       "words": [
-        "rose",
         "pirate",
+        "rose",
         "black",
         "three",
         "cornered",
@@ -9296,6 +9296,51 @@
       ]
     },
     {
+      "id": "polypizza/Prop/dragonflame",
+      "section": "props",
+      "class": "Prop",
+      "name": "Dragonflame",
+      "joints": "none",
+      "line": "polypizza/Prop/dragonflame: Dragonflame, a flying dragon made of glowing flames, with its wings raised [fairy tale, fantasy, myth] 2.75 m, no joints",
+      "short": "polypizza/Prop/dragonflame: Dragonflame (no joints)",
+      "words": [
+        "dragonflame",
+        "flying",
+        "dragon",
+        "made",
+        "glowing",
+        "flames",
+        "wings",
+        "raised",
+        "fairy",
+        "tale",
+        "fantasy",
+        "myth",
+        "prop"
+      ]
+    },
+    {
+      "id": "polypizza/Prop/flame",
+      "section": "props",
+      "class": "Prop",
+      "name": "Flame",
+      "joints": "none",
+      "line": "polypizza/Prop/flame: Flame, a small flame in yellow, orange and red that glows [camping, fantasy, night] 0.37 m, no joints",
+      "short": "polypizza/Prop/flame: Flame (no joints)",
+      "words": [
+        "flame",
+        "small",
+        "yellow",
+        "orange",
+        "red",
+        "glows",
+        "camping",
+        "fantasy",
+        "night",
+        "prop"
+      ]
+    },
+    {
       "id": "polypizza/Prop/floor-lamp",
       "section": "props",
       "class": "Prop",
@@ -10420,6 +10465,29 @@
         "code",
         "inventions",
         "history",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/fireball",
+      "section": "props",
+      "class": "Prop",
+      "name": "Fireball",
+      "joints": "none",
+      "line": "storystage/Prop/fireball: Fireball, a glowing ball of fire with flames streaming back from it [fairy tale, fantasy, space] 1.2 m, no joints",
+      "short": "storystage/Prop/fireball: Fireball (no joints)",
+      "words": [
+        "fireball",
+        "glowing",
+        "ball",
+        "fire",
+        "flames",
+        "streaming",
+        "back",
+        "fairy",
+        "tale",
+        "fantasy",
+        "space",
         "prop"
       ]
     },

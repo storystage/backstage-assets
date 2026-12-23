@@ -1,0 +1,25 @@
+{
+  "source": "storystage",
+  "items": [
+    {
+      "id": "storystage/Prop/fireball",
+      "displayName": "Fireball",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "fairy tale",
+        "fantasy",
+        "space"
+      ],
+      "description": "a glowing ball of fire with flames streaming back from it",
+      "licence": "CC0-1.0",
+      "credit": "Fireball made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/flames.ts",
+      "height": 1.2,
+      "glows": true,
+      "fetch": {
+        "made": "fireball"
+      }
+    }
+  ]
+}
