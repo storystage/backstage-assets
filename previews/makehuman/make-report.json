@@ -1,20 +1,8 @@
 [
   {
-    "id": "p40",
-    "name": "Freya",
-    "triangles": 36970,
-    "bytes": 8624576
-  },
-  {
-    "id": "p41",
-    "name": "Erin",
-    "triangles": 35552,
-    "bytes": 8555528
-  },
-  {
-    "id": "p42",
-    "name": "Orla",
-    "triangles": 37060,
-    "bytes": 8883808
+    "id": "p43",
+    "name": "Sorcerer",
+    "triangles": 35200,
+    "bytes": 6423176
   }
 ]

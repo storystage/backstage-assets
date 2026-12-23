@@ -10902,6 +10902,167 @@
       ]
     },
     {
+      "id": "makehuman/Biped/p43",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Sorcerer",
+      "themes": [
+        "everyday",
+        "older people"
+      ],
+      "description": "a sorcerer of 80 with short white hair, in a long purple robe with a gold hem and a tall purple hat",
+      "files": {
+        "model": "models/makehuman/Biped/p43.glb",
+        "thumbnail": "thumbnails/makehuman/Biped/p43.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 2.13
+      },
+      "budget": {
+        "triangles": 19989,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-4.0",
+      "credit": "Sorcerer, made with MakeHuman; wizard robe and wizard hat by MaciekG, recoloured (CC BY 4.0), via MakeHuman Community, changed for StoryStage",
+      "source": {
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/makehuman/Biped/p43/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/makehuman/Biped/p43/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/makehuman/Biped/p43/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/makehuman/Biped/p43/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p43/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p43/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p43/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p43/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p43/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p43/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p43/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p43/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p43/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p43/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p43/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p43/back-sit.svg"
+        }
+      ]
+    },
+    {
       "id": "nasa/Prop/gemini-spacesuit",
       "section": "props",
       "class": "Prop",
