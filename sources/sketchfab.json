@@ -6,41 +6,64 @@
       "displayName": "Little Red Riding Hood",
       "class": "Biped",
       "section": "cast",
-      "themes": ["storybook", "fairy tale"],
+      "themes": [
+        "storybook",
+        "fairy tale"
+      ],
       "description": "Little Red Riding Hood, a small girl in a long red hooded cloak",
       "height": 1.2,
       "licence": "CC-BY-4.0",
       "credit": "Capuchinho Vermelho (Little Red Riding Hood) by Rafasilart, CC BY 4.0, via Sketchfab; rigged and reduced",
       "page": "https://sketchfab.com/3d-models/capuchinho-vermelho-little-red-riding-hood-38f5e17dbd8745bc8ac865610fd859aa",
-      "fetch": { "generated": "autorig/red-riding-hood.glb" }
+      "fetch": {
+        "generated": "autorig/red-riding-hood.glb"
+      }
     },
     {
       "id": "sketchfab/Biped/grandmother",
       "displayName": "Grandmother",
       "class": "Biped",
       "section": "cast",
-      "themes": ["storybook", "fairy tale", "people"],
+      "themes": [
+        "storybook",
+        "fairy tale",
+        "people"
+      ],
       "description": "an old village grandmother with grey hair, in a long orange dress",
       "height": 1.55,
       "licence": "CC-BY-4.0",
       "credit": "Old Village Granny by Imagine, CC BY 4.0, via Sketchfab; rigged and reduced",
       "page": "https://sketchfab.com/3d-models/old-village-granny-0f2d99b04b1c4918a41c3834a0285891",
-      "fetch": { "generated": "autorig/grandmother.glb" }
+      "fetch": {
+        "generated": "autorig/grandmother.glb"
+      }
     },
     {
       "id": "sketchfab/Flyer/fairy-wings",
       "displayName": "Fairy wings",
       "class": "Flyer",
       "section": "props",
-      "themes": ["fairy tale", "fantasy"],
+      "themes": [
+        "fairy tale",
+        "fantasy"
+      ],
       "description": "a pair of white fairy wings to wear on the back, with a small lower pair that curls at the ends",
       "licence": "CC-BY-4.0",
       "credit": "Wings by Noelia Sorfo, CC BY 4.0, via Sketchfab; given wing joints",
       "page": "https://sketchfab.com/3d-models/wings-3e067ae08adb41eabb875256ceaa9ff9",
       "height": 0.8,
       "wings": {
-        "join": [-0.811, 0.2, -0.07],
-        "lower": ["Object_6", "Object_8", "Object_10", "Object_12"]
+        "join": [
+          -0.811,
+          0.2,
+          -0.07
+        ],
+        "lower": [
+          "Object_6",
+          "Object_8",
+          "Object_10",
+          "Object_12"
+        ]
       },
       "bones": {
         "wing_base": "spineBase",
@@ -51,6 +74,296 @@
         "github": "storystage/backstage-assets",
         "commit": "38e5ead1f65cc541c2fd50ba5b151ab29b5ea1ec",
         "path": "originals/sketchfab/fairy-wings.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/cave-entrance",
+      "displayName": "Cave entrance",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "adventure",
+        "nature",
+        "fantasy"
+      ],
+      "description": "an arched opening in a wall of dark grey rock, tall enough to walk through",
+      "licence": "CC0-1.0",
+      "credit": "Cave - Low Poly Medieval by Avramania (CC0), via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/cave-low-poly-medieval-cc0-38cce7879f244f22a0ba83b2da53d4b2",
+      "height": 4.5,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/cave-entrance.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/cliff",
+      "displayName": "Cliff",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "sea",
+        "nature",
+        "adventure"
+      ],
+      "description": "a tall, straight piece of dark grey rock cliff with grass at the top; pieces stand side by side",
+      "licence": "CC0-1.0",
+      "credit": "Cliff - Low Poly Medieval by Avramania (CC0), via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/cliff-low-poly-medieval-cc0-3b7756ca514346a4bfce450d155f5637",
+      "height": 9,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/cliff.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/cliff-ledge",
+      "displayName": "Cliff with a ledge",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "sea",
+        "nature",
+        "adventure"
+      ],
+      "description": "a tall piece of dark grey rock cliff with a ledge part-way up",
+      "licence": "CC0-1.0",
+      "credit": "Cliff 02 - Low Poly Medieval by Avramania (CC0), via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/cliff-02-low-poly-medieval-cc0-33349f5fc8774db18de433db1d8ac65e",
+      "height": 9,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/cliff-ledge.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/cliff-low",
+      "displayName": "Low cliff",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "sea",
+        "nature",
+        "adventure"
+      ],
+      "description": "a lower piece of dark grey rock cliff",
+      "licence": "CC0-1.0",
+      "credit": "Cliff 03 - Low Poly Medieval by Avramania (CC0), via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/cliff-03-low-poly-medieval-cc0-79809ce04eb14b948e0f8fc69b959a97",
+      "height": 5.3,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/cliff-low.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/cliff-corner",
+      "displayName": "Cliff corner",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "sea",
+        "nature",
+        "adventure"
+      ],
+      "description": "a corner of dark grey rock cliff, for the end of a headland",
+      "licence": "CC0-1.0",
+      "credit": "Cliff Corner - Low Poly Medieval by Avramania (CC0), via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/cliff-corner-low-poly-medieval-cc0-7d220537fdfb4ed18b6673c7d0dab591",
+      "height": 9,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/cliff-corner.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/iceberg-wide",
+      "displayName": "Wide iceberg",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "sea",
+        "winter",
+        "geography"
+      ],
+      "description": "a long, low white iceberg with a peak at one end, as it looks above the water",
+      "licence": "CC-BY-4.0",
+      "credit": "The Rehorek Iceberg by Maritime Opossum, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/the-rehorek-iceberg-6367c21bd9b741a3b27c1e1aeab10987",
+      "height": 7,
+      "cut": 0.72,
+      "colour": "e3eef2",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/iceberg-wide.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/rock-column",
+      "displayName": "Rock column",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a rough stone column joining a cave floor to its roof, thin in the middle",
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+      "height": 4,
+      "exclude": {
+        "allBut": [
+          "collum_3_*"
+        ]
+      },
+      "texture": 512,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/stalagmites.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/stalactite",
+      "displayName": "Stalactite",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a thin spike of rock that hangs from a cave roof",
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+      "height": 1.4,
+      "exclude": {
+        "allBut": [
+          "stalacite_1_*"
+        ]
+      },
+      "texture": 512,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/stalagmites.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/stalactite-long",
+      "displayName": "Long stalactite",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a long, thick spike of rock that hangs from a cave roof",
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+      "height": 2.5,
+      "exclude": {
+        "allBut": [
+          "stalacite_4_*"
+        ]
+      },
+      "texture": 512,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/stalagmites.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/stalagmite",
+      "displayName": "Stalagmite",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a spike of dark, mossy rock that grows up from a cave floor",
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+      "height": 1.3,
+      "exclude": {
+        "allBut": [
+          "stalagmite_4_*"
+        ]
+      },
+      "texture": 512,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/stalagmites.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/stalagmite-tall",
+      "displayName": "Tall stalagmite",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a tall spike of dark, mossy rock that grows up from a cave floor",
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+      "height": 2.4,
+      "exclude": {
+        "allBut": [
+          "stalagmite_6_*"
+        ]
+      },
+      "texture": 512,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/stalagmites.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/stalagmite-wide",
+      "displayName": "Wide stalagmite",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a broad lump of dark, mossy rock that grows up from a cave floor",
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+      "height": 1.7,
+      "exclude": {
+        "allBut": [
+          "stalagmite_8_*"
+        ]
+      },
+      "texture": 512,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/sketchfab/stalagmites.glb"
       }
     }
   ]

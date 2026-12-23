@@ -1599,6 +1599,98 @@
         "commit": "38e5ead1f65cc541c2fd50ba5b151ab29b5ea1ec",
         "path": "originals/poly-google/bat-wings.glb"
       }
+    },
+    {
+      "id": "poly-google/Prop/iceberg-pointed",
+      "displayName": "Pointed iceberg",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "sea",
+        "winter",
+        "geography"
+      ],
+      "description": "a pale iceberg with two sharp peaks, as it looks above the water",
+      "licence": "CC-BY-3.0",
+      "credit": "Iceberg by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/9U2KjmvOJvY",
+      "height": 10,
+      "cut": 0.2,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/poly-google/iceberg-pointed.glb"
+      }
+    },
+    {
+      "id": "poly-google/Prop/iceberg",
+      "displayName": "Tall iceberg",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "sea",
+        "winter",
+        "geography"
+      ],
+      "description": "a tall white iceberg with a wide foot, as it looks above the water",
+      "licence": "CC-BY-3.0",
+      "credit": "Iceberg by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/8sqTOfIjWml",
+      "height": 10,
+      "cut": 0.38,
+      "colour": "e3eef2",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/poly-google/iceberg.glb"
+      }
+    },
+    {
+      "id": "poly-google/Prop/island",
+      "displayName": "Hilly island",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "sea",
+        "beach",
+        "adventure"
+      ],
+      "description": "a green island with sandy beaches, a rocky hill and round trees, for the distance",
+      "licence": "CC-BY-3.0",
+      "credit": "Island by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/1jUt3HwyHfn",
+      "height": 16,
+      "exclude": {
+        "nodes": [
+          "Cylinder002"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/poly-google/island.glb"
+      }
+    },
+    {
+      "id": "poly-google/Prop/palm-island",
+      "displayName": "Palm island",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "sea",
+        "beach",
+        "adventure"
+      ],
+      "description": "a small sandy island with rocks and palm trees, for the distance",
+      "licence": "CC-BY-3.0",
+      "credit": "Island by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/bzLVwG4AzvA",
+      "height": 14,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/poly-google/palm-island.glb"
+      }
     }
   ]
 }
