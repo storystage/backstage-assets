@@ -1,6 +1,6 @@
 # MakeHuman clothes: originals
 
-Two pieces from the MakeHuman community's packs, kept here so the people build doesn't fetch the packs. The owner downloaded both packs on 23 December 2026. Only these two folders were taken from them, unchanged.
+Two pieces from the MakeHuman community's packs, kept here so the people build doesn't fetch the packs. The owner downloaded both packs on 23 December 2026. Only these two folders were taken from them, unchanged. `packs/storystage_originals.json` holds the packs' own records of the two, with their author and licence; MakeHuman's tools need it to read this folder as a pack.
 
 | Folder | By | Licence | Pack | Pack's SHA-256 |
 |---|---|---|---|---|
