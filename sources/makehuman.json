@@ -714,6 +714,23 @@
       "fetch": {
         "generated": "makehuman/p42.glb"
       }
+    },
+    {
+      "id": "makehuman/Biped/p43",
+      "displayName": "Sorcerer",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "everyday",
+        "older people"
+      ],
+      "description": "a sorcerer of 80 with short white hair, in a long purple robe with a gold hem and a tall purple hat",
+      "licence": "CC-BY-4.0",
+      "credit": "Sorcerer, made with MakeHuman; wizard robe and wizard hat by MaciekG (CC BY 4.0), via MakeHuman Community",
+      "page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "fetch": {
+        "generated": "makehuman/p43.glb"
+      }
     }
   ]
 }

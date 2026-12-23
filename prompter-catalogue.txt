@@ -116,6 +116,7 @@ Cast
     makehuman/Biped/p40: Freya, a young woman of 18 with a blonde braid, in a long lilac flowered dress [everyday, adults] 1.71 m, joints J2
     makehuman/Biped/p41: Erin, a girl of 17 with long blonde hair, in a long pink dress [everyday, teenagers] 1.65 m, joints J2
     makehuman/Biped/p42: Orla, a girl of 11 with blonde hair tied back, in a long orange dress [everyday, children] 1.42 m, joints J2
+    makehuman/Biped/p43: Sorcerer, a sorcerer of 80 with short white hair, in a long purple robe with a gold hem and a tall purple hat [everyday, older people] 2.13 m, joints J2
     osa/Biped/agnes: Agnes, a skeleton in a pink jumper with a yellow sun on it [fantasy, spooky] 1.73 m, joints J2
     osa/Biped/ajo-majo: Ajo Majo, a pink axolotl in a purple hoodie [fantasy, animals] 0.88 m, joints J3
     osa/Biped/alien-teen: Alien Teen, an alien teenager with one big eye, in an orange and black top and shorts [fantasy, space] 1.34 m, joints J2

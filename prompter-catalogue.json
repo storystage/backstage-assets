@@ -2972,6 +2972,33 @@
       ]
     },
     {
+      "id": "makehuman/Biped/p43",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Sorcerer",
+      "joints": "J2",
+      "line": "makehuman/Biped/p43: Sorcerer, a sorcerer of 80 with short white hair, in a long purple robe with a gold hem and a tall purple hat [everyday, older people] 2.13 m, joints J2",
+      "short": "makehuman/Biped/p43: Sorcerer (J2)",
+      "words": [
+        "sorcerer",
+        "80",
+        "short",
+        "white",
+        "hair",
+        "long",
+        "purple",
+        "robe",
+        "gold",
+        "hem",
+        "tall",
+        "hat",
+        "everyday",
+        "older",
+        "people",
+        "biped"
+      ]
+    },
+    {
       "id": "osa/Biped/agnes",
       "section": "cast",
       "class": "Biped",
