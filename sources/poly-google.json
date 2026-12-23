@@ -1565,6 +1565,40 @@
         "commit": "eef551b87e47e89ae6b2cb3b52beeae8306e1652",
         "path": "originals/poly-google/kelp.glb"
       }
+    },
+    {
+      "id": "poly-google/Flyer/bat-wings",
+      "displayName": "Bat wings",
+      "class": "Flyer",
+      "section": "props",
+      "themes": [
+        "fairy tale",
+        "fantasy",
+        "spooky"
+      ],
+      "description": "a pair of pale bat wings to wear on the back",
+      "licence": "CC-BY-3.0",
+      "credit": "Bat wing by Google, CC BY 3.0, via Poly Pizza; given wing joints and made pale for StoryStage",
+      "page": "https://poly.pizza/m/ci_ZOYQ5fRM",
+      "height": 0.3,
+      "wings": {
+        "join": [
+          0,
+          1.81,
+          0
+        ],
+        "white": true
+      },
+      "bones": {
+        "wing_base": "spineBase",
+        "wing_upper.L": "leftWingShoulder",
+        "wing_upper.R": "rightWingShoulder"
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "38e5ead1f65cc541c2fd50ba5b151ab29b5ea1ec",
+        "path": "originals/poly-google/bat-wings.glb"
+      }
     }
   ]
 }
