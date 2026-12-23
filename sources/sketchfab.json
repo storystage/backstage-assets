@@ -10,7 +10,7 @@
       "description": "Little Red Riding Hood, a small girl in a long red hooded cloak",
       "height": 1.2,
       "licence": "CC-BY-4.0",
-      "credit": "Capuchinho Vermelho (Little Red Riding Hood) by Rafasilart, CC BY 4.0, via Sketchfab; rigged and reduced for StoryStage",
+      "credit": "Capuchinho Vermelho (Little Red Riding Hood) by Rafasilart, CC BY 4.0, via Sketchfab; rigged and reduced",
       "page": "https://sketchfab.com/3d-models/capuchinho-vermelho-little-red-riding-hood-38f5e17dbd8745bc8ac865610fd859aa",
       "fetch": { "generated": "autorig/red-riding-hood.glb" }
     },
@@ -23,7 +23,7 @@
       "description": "an old village grandmother with grey hair, in a long orange dress",
       "height": 1.55,
       "licence": "CC-BY-4.0",
-      "credit": "Old Village Granny by Imagine, CC BY 4.0, via Sketchfab; rigged and reduced for StoryStage",
+      "credit": "Old Village Granny by Imagine, CC BY 4.0, via Sketchfab; rigged and reduced",
       "page": "https://sketchfab.com/3d-models/old-village-granny-0f2d99b04b1c4918a41c3834a0285891",
       "fetch": { "generated": "autorig/grandmother.glb" }
     },
@@ -35,7 +35,7 @@
       "themes": ["fairy tale", "fantasy"],
       "description": "a pair of white fairy wings to wear on the back, with a small lower pair that curls at the ends",
       "licence": "CC-BY-4.0",
-      "credit": "Wings by Noelia Sorfo, CC BY 4.0, via Sketchfab; given wing joints for StoryStage",
+      "credit": "Wings by Noelia Sorfo, CC BY 4.0, via Sketchfab; given wing joints",
       "page": "https://sketchfab.com/3d-models/wings-3e067ae08adb41eabb875256ceaa9ff9",
       "height": 0.8,
       "wings": {
