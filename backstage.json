@@ -10419,6 +10419,489 @@
       ]
     },
     {
+      "id": "makehuman/Biped/p40",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Freya",
+      "themes": [
+        "everyday",
+        "adults"
+      ],
+      "description": "a young woman of 18 with a blonde braid, in a long lilac flowered dress",
+      "files": {
+        "model": "models/makehuman/Biped/p40.glb",
+        "thumbnail": "thumbnails/makehuman/Biped/p40.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.71
+      },
+      "budget": {
+        "triangles": 19989,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Freya, made with MakeHuman (CC0)",
+      "source": {
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/makehuman/Biped/p40/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/makehuman/Biped/p40/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/makehuman/Biped/p40/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/makehuman/Biped/p40/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p40/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p40/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p40/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p40/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p40/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p40/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p40/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p40/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p40/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p40/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p40/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p40/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "makehuman/Biped/p41",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Erin",
+      "themes": [
+        "everyday",
+        "teenagers"
+      ],
+      "description": "a girl of 17 with long blonde hair, in a long pink dress",
+      "files": {
+        "model": "models/makehuman/Biped/p41.glb",
+        "thumbnail": "thumbnails/makehuman/Biped/p41.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.65
+      },
+      "budget": {
+        "triangles": 19987,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Erin, made with MakeHuman (CC0)",
+      "source": {
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/makehuman/Biped/p41/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/makehuman/Biped/p41/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/makehuman/Biped/p41/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/makehuman/Biped/p41/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p41/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p41/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p41/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p41/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p41/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p41/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p41/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p41/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p41/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p41/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p41/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p41/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "makehuman/Biped/p42",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Orla",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a girl of 11 with blonde hair tied back, in a long orange dress",
+      "files": {
+        "model": "models/makehuman/Biped/p42.glb",
+        "thumbnail": "thumbnails/makehuman/Biped/p42.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.42
+      },
+      "budget": {
+        "triangles": 19991,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Orla, made with MakeHuman (CC0)",
+      "source": {
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/makehuman/Biped/p42/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/makehuman/Biped/p42/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/makehuman/Biped/p42/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/makehuman/Biped/p42/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p42/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p42/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p42/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p42/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p42/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p42/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p42/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p42/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p42/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p42/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p42/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p42/back-sit.svg"
+        }
+      ]
+    },
+    {
       "id": "nasa/Prop/gemini-spacesuit",
       "section": "props",
       "class": "Prop",
@@ -27221,6 +27704,153 @@
       ]
     },
     {
+      "id": "poly-google/Prop/iceberg",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Tall iceberg",
+      "themes": [
+        "sea",
+        "winter",
+        "geography"
+      ],
+      "description": "a tall white iceberg with a wide foot, as it looks above the water",
+      "files": {
+        "model": "models/poly-google/Prop/iceberg.glb",
+        "thumbnail": "thumbnails/poly-google/Prop/iceberg.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 10
+      },
+      "budget": {
+        "triangles": 157,
+        "textureMaxPx": 0
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Iceberg by Google, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/8sqTOfIjWml",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/poly-google/Prop/iceberg/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/poly-google/Prop/iceberg/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/poly-google/Prop/iceberg/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/poly-google/Prop/iceberg/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "poly-google/Prop/iceberg-pointed",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Pointed iceberg",
+      "themes": [
+        "sea",
+        "winter",
+        "geography"
+      ],
+      "description": "a pale iceberg with two sharp peaks, as it looks above the water",
+      "files": {
+        "model": "models/poly-google/Prop/iceberg-pointed.glb",
+        "thumbnail": "thumbnails/poly-google/Prop/iceberg-pointed.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 10
+      },
+      "budget": {
+        "triangles": 108,
+        "textureMaxPx": 0
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Iceberg by Google, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/9U2KjmvOJvY",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/poly-google/Prop/iceberg-pointed/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/poly-google/Prop/iceberg-pointed/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/poly-google/Prop/iceberg-pointed/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/poly-google/Prop/iceberg-pointed/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "poly-google/Prop/island",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Hilly island",
+      "themes": [
+        "sea",
+        "beach",
+        "adventure"
+      ],
+      "description": "a green island with sandy beaches, a rocky hill and round trees, for the distance",
+      "files": {
+        "model": "models/poly-google/Prop/island.glb",
+        "thumbnail": "thumbnails/poly-google/Prop/island.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 16
+      },
+      "budget": {
+        "triangles": 2442,
+        "textureMaxPx": 0
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Island by Google, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/1jUt3HwyHfn",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/poly-google/Prop/island/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/poly-google/Prop/island/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/poly-google/Prop/island/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/poly-google/Prop/island/back.svg"
+        }
+      ]
+    },
+    {
       "id": "poly-google/Prop/kelp",
       "section": "set",
       "class": "Prop",
@@ -27411,6 +28041,55 @@
         {
           "facing": "back",
           "file": "sketches/poly-google/Prop/orchid/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "poly-google/Prop/palm-island",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Palm island",
+      "themes": [
+        "sea",
+        "beach",
+        "adventure"
+      ],
+      "description": "a small sandy island with rocks and palm trees, for the distance",
+      "files": {
+        "model": "models/poly-google/Prop/palm-island.glb",
+        "thumbnail": "thumbnails/poly-google/Prop/palm-island.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 14
+      },
+      "budget": {
+        "triangles": 3555,
+        "textureMaxPx": 256
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Island by Google, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/bzLVwG4AzvA",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/poly-google/Prop/palm-island/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/poly-google/Prop/palm-island/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/poly-google/Prop/palm-island/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/poly-google/Prop/palm-island/back.svg"
         }
       ]
     },
@@ -32123,6 +32802,104 @@
       ]
     },
     {
+      "id": "polypizza/Prop/blue-crystals",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Blue crystals",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall blue crystals growing from a grey rock",
+      "files": {
+        "model": "models/polypizza/Prop/blue-crystals.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/blue-crystals.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1
+      },
+      "budget": {
+        "triangles": 592,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/blue-crystals/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/blue-crystals/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/blue-crystals/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/blue-crystals/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Prop/blue-geode",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Blue geode",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show blue crystals inside",
+      "files": {
+        "model": "models/polypizza/Prop/blue-geode.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/blue-geode.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.55
+      },
+      "budget": {
+        "triangles": 802,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/blue-geode/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/blue-geode/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/blue-geode/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/blue-geode/back.svg"
+        }
+      ]
+    },
+    {
       "id": "polypizza/Prop/books",
       "section": "props",
       "class": "Prop",
@@ -32264,6 +33041,55 @@
         {
           "facing": "back",
           "file": "sketches/polypizza/Prop/castle/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Prop/cave",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Inside a cave",
+      "themes": [
+        "adventure",
+        "nature",
+        "spooky"
+      ],
+      "description": "a long tunnel of grey rock with no floor of its own, open at both ends; people walk through it",
+      "files": {
+        "model": "models/polypizza/Prop/cave.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/cave.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 3.6
+      },
+      "budget": {
+        "triangles": 6722,
+        "textureMaxPx": 0
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave (Part 1 of 3) by Danni Bittman, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/5RlkbcRZiP1",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/cave/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/cave/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/cave/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/cave/back.svg"
         }
       ]
     },
@@ -33087,6 +33913,104 @@
       ]
     },
     {
+      "id": "polypizza/Prop/gold-crystals",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Gold crystals",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall gold crystals growing from a grey rock",
+      "files": {
+        "model": "models/polypizza/Prop/gold-crystals.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/gold-crystals.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1
+      },
+      "budget": {
+        "triangles": 592,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/gold-crystals/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/gold-crystals/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/gold-crystals/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/gold-crystals/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Prop/gold-geode",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Gold geode",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show gold crystals inside",
+      "files": {
+        "model": "models/polypizza/Prop/gold-geode.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/gold-geode.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.55
+      },
+      "budget": {
+        "triangles": 802,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/gold-geode/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/gold-geode/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/gold-geode/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/gold-geode/back.svg"
+        }
+      ]
+    },
+    {
       "id": "polypizza/Prop/grand-piano",
       "section": "props",
       "class": "Prop",
@@ -33130,6 +34054,104 @@
         {
           "facing": "back",
           "file": "sketches/polypizza/Prop/grand-piano/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Prop/green-crystals",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Green crystals",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall green crystals growing from a grey rock",
+      "files": {
+        "model": "models/polypizza/Prop/green-crystals.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/green-crystals.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1
+      },
+      "budget": {
+        "triangles": 592,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/green-crystals/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/green-crystals/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/green-crystals/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/green-crystals/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Prop/green-geode",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Green geode",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show green crystals inside",
+      "files": {
+        "model": "models/polypizza/Prop/green-geode.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/green-geode.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.55
+      },
+      "budget": {
+        "triangles": 802,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/green-geode/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/green-geode/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/green-geode/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/green-geode/back.svg"
         }
       ]
     },
@@ -33608,6 +34630,104 @@
       ]
     },
     {
+      "id": "polypizza/Prop/pink-crystals",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Pink crystals",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall pink crystals growing from a grey rock",
+      "files": {
+        "model": "models/polypizza/Prop/pink-crystals.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/pink-crystals.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1
+      },
+      "budget": {
+        "triangles": 592,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/pink-crystals/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/pink-crystals/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/pink-crystals/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/pink-crystals/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Prop/pink-geode",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Pink geode",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show pink crystals inside",
+      "files": {
+        "model": "models/polypizza/Prop/pink-geode.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/pink-geode.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.55
+      },
+      "budget": {
+        "triangles": 802,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/pink-geode/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/pink-geode/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/pink-geode/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/pink-geode/back.svg"
+        }
+      ]
+    },
+    {
       "id": "polypizza/Prop/pizza",
       "section": "props",
       "class": "Prop",
@@ -33746,6 +34866,202 @@
         {
           "facing": "back",
           "file": "sketches/polypizza/Prop/pot-plant/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Prop/purple-crystals",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Purple crystals",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall purple crystals growing from a grey rock",
+      "files": {
+        "model": "models/polypizza/Prop/purple-crystals.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/purple-crystals.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1
+      },
+      "budget": {
+        "triangles": 592,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/purple-crystals/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/purple-crystals/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/purple-crystals/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/purple-crystals/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Prop/purple-geode",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Purple geode",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show purple crystals inside",
+      "files": {
+        "model": "models/polypizza/Prop/purple-geode.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/purple-geode.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.55
+      },
+      "budget": {
+        "triangles": 802,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/purple-geode/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/purple-geode/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/purple-geode/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/purple-geode/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Prop/red-crystals",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Red crystals",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall red crystals growing from a grey rock",
+      "files": {
+        "model": "models/polypizza/Prop/red-crystals.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/red-crystals.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1
+      },
+      "budget": {
+        "triangles": 592,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/red-crystals/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/red-crystals/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/red-crystals/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/red-crystals/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Prop/red-geode",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Red geode",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show red crystals inside",
+      "files": {
+        "model": "models/polypizza/Prop/red-geode.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/red-geode.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.55
+      },
+      "budget": {
+        "triangles": 802,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/l51xGk3wbv",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/red-geode/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/red-geode/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/red-geode/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/red-geode/back.svg"
         }
       ]
     },
@@ -38597,6 +39913,594 @@
       ]
     },
     {
+      "id": "sketchfab/Prop/cave-entrance",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Cave entrance",
+      "themes": [
+        "adventure",
+        "nature",
+        "fantasy"
+      ],
+      "description": "an arched opening in a wall of dark grey rock, tall enough to walk through",
+      "files": {
+        "model": "models/sketchfab/Prop/cave-entrance.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/cave-entrance.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 4.5
+      },
+      "budget": {
+        "triangles": 2610,
+        "textureMaxPx": 256
+      },
+      "licence": "CC0-1.0",
+      "credit": "Cave - Low Poly Medieval by Avramania (CC0), via Sketchfab",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/cave-low-poly-medieval-cc0-38cce7879f244f22a0ba83b2da53d4b2",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/cave-entrance/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/cave-entrance/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/cave-entrance/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/cave-entrance/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/cliff",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Cliff",
+      "themes": [
+        "sea",
+        "nature",
+        "adventure"
+      ],
+      "description": "a tall, straight piece of dark grey rock cliff with grass at the top; pieces stand side by side",
+      "files": {
+        "model": "models/sketchfab/Prop/cliff.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/cliff.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 9
+      },
+      "budget": {
+        "triangles": 2710,
+        "textureMaxPx": 256
+      },
+      "licence": "CC0-1.0",
+      "credit": "Cliff - Low Poly Medieval by Avramania (CC0), via Sketchfab",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/cliff-low-poly-medieval-cc0-3b7756ca514346a4bfce450d155f5637",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/cliff/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/cliff/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/cliff/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/cliff/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/cliff-corner",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Cliff corner",
+      "themes": [
+        "sea",
+        "nature",
+        "adventure"
+      ],
+      "description": "a corner of dark grey rock cliff, for the end of a headland",
+      "files": {
+        "model": "models/sketchfab/Prop/cliff-corner.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/cliff-corner.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 9
+      },
+      "budget": {
+        "triangles": 2768,
+        "textureMaxPx": 256
+      },
+      "licence": "CC0-1.0",
+      "credit": "Cliff Corner - Low Poly Medieval by Avramania (CC0), via Sketchfab",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/cliff-corner-low-poly-medieval-cc0-7d220537fdfb4ed18b6673c7d0dab591",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/cliff-corner/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/cliff-corner/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/cliff-corner/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/cliff-corner/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/cliff-ledge",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Cliff with a ledge",
+      "themes": [
+        "sea",
+        "nature",
+        "adventure"
+      ],
+      "description": "a tall piece of dark grey rock cliff with a ledge part-way up",
+      "files": {
+        "model": "models/sketchfab/Prop/cliff-ledge.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/cliff-ledge.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 9
+      },
+      "budget": {
+        "triangles": 2460,
+        "textureMaxPx": 256
+      },
+      "licence": "CC0-1.0",
+      "credit": "Cliff 02 - Low Poly Medieval by Avramania (CC0), via Sketchfab",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/cliff-02-low-poly-medieval-cc0-33349f5fc8774db18de433db1d8ac65e",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/cliff-ledge/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/cliff-ledge/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/cliff-ledge/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/cliff-ledge/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/cliff-low",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Low cliff",
+      "themes": [
+        "sea",
+        "nature",
+        "adventure"
+      ],
+      "description": "a lower piece of dark grey rock cliff",
+      "files": {
+        "model": "models/sketchfab/Prop/cliff-low.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/cliff-low.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 5.3
+      },
+      "budget": {
+        "triangles": 2512,
+        "textureMaxPx": 256
+      },
+      "licence": "CC0-1.0",
+      "credit": "Cliff 03 - Low Poly Medieval by Avramania (CC0), via Sketchfab",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/cliff-03-low-poly-medieval-cc0-79809ce04eb14b948e0f8fc69b959a97",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/cliff-low/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/cliff-low/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/cliff-low/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/cliff-low/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/iceberg-wide",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Wide iceberg",
+      "themes": [
+        "sea",
+        "winter",
+        "geography"
+      ],
+      "description": "a long, low white iceberg with a peak at one end, as it looks above the water",
+      "files": {
+        "model": "models/sketchfab/Prop/iceberg-wide.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/iceberg-wide.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 7
+      },
+      "budget": {
+        "triangles": 16332,
+        "textureMaxPx": 0
+      },
+      "licence": "CC-BY-4.0",
+      "credit": "The Rehorek Iceberg by Maritime Opossum, CC BY 4.0, via Sketchfab, changed for StoryStage",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/the-rehorek-iceberg-6367c21bd9b741a3b27c1e1aeab10987",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/iceberg-wide/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/iceberg-wide/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/iceberg-wide/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/iceberg-wide/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/rock-column",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Rock column",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a rough stone column joining a cave floor to its roof, thin in the middle",
+      "files": {
+        "model": "models/sketchfab/Prop/rock-column.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/rock-column.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 4
+      },
+      "budget": {
+        "triangles": 460,
+        "textureMaxPx": 512
+      },
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab, changed for StoryStage",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/rock-column/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/rock-column/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/rock-column/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/rock-column/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/stalactite",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Stalactite",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a thin spike of rock that hangs from a cave roof",
+      "files": {
+        "model": "models/sketchfab/Prop/stalactite.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/stalactite.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.4
+      },
+      "budget": {
+        "triangles": 168,
+        "textureMaxPx": 512
+      },
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab, changed for StoryStage",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/stalactite/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/stalactite/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/stalactite/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/stalactite/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/stalactite-long",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Long stalactite",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a long, thick spike of rock that hangs from a cave roof",
+      "files": {
+        "model": "models/sketchfab/Prop/stalactite-long.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/stalactite-long.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 2.5
+      },
+      "budget": {
+        "triangles": 288,
+        "textureMaxPx": 512
+      },
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab, changed for StoryStage",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/stalactite-long/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/stalactite-long/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/stalactite-long/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/stalactite-long/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/stalagmite",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Stalagmite",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a spike of dark, mossy rock that grows up from a cave floor",
+      "files": {
+        "model": "models/sketchfab/Prop/stalagmite.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/stalagmite.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.3
+      },
+      "budget": {
+        "triangles": 246,
+        "textureMaxPx": 512
+      },
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab, changed for StoryStage",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/stalagmite/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/stalagmite/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/stalagmite/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/stalagmite/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/stalagmite-tall",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Tall stalagmite",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a tall spike of dark, mossy rock that grows up from a cave floor",
+      "files": {
+        "model": "models/sketchfab/Prop/stalagmite-tall.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/stalagmite-tall.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 2.4
+      },
+      "budget": {
+        "triangles": 168,
+        "textureMaxPx": 512
+      },
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab, changed for StoryStage",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/stalagmite-tall/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/stalagmite-tall/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/stalagmite-tall/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/stalagmite-tall/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/stalagmite-wide",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Wide stalagmite",
+      "themes": [
+        "nature",
+        "adventure",
+        "spooky"
+      ],
+      "description": "a broad lump of dark, mossy rock that grows up from a cave floor",
+      "files": {
+        "model": "models/sketchfab/Prop/stalagmite-wide.glb",
+        "thumbnail": "thumbnails/sketchfab/Prop/stalagmite-wide.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.7
+      },
+      "budget": {
+        "triangles": 268,
+        "textureMaxPx": 512
+      },
+      "licence": "CC-BY-4.0",
+      "credit": "Stalagmites, Collums and Stalacites by RBG_illustrations, CC BY 4.0, via Sketchfab, changed for StoryStage",
+      "source": {
+        "url": "https://sketchfab.com/3d-models/stalagmites-collums-and-stalacites-3e06d8e13be64faf85d6ba6a1049b769",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/sketchfab/Prop/stalagmite-wide/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/sketchfab/Prop/stalagmite-wide/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/sketchfab/Prop/stalagmite-wide/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/sketchfab/Prop/stalagmite-wide/back.svg"
+        }
+      ]
+    },
+    {
       "id": "sketchfab/Quadruped/buffalo",
       "section": "cast",
       "class": "Quadruped",
@@ -43427,6 +45331,54 @@
       ]
     },
     {
+      "id": "storystage/Prop/bandage",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Bandage",
+      "themes": [
+        "health",
+        "school"
+      ],
+      "description": "a roll of white bandage with its end pulled out",
+      "files": {
+        "model": "models/storystage/Prop/bandage.glb",
+        "thumbnail": "thumbnails/storystage/Prop/bandage.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.06
+      },
+      "budget": {
+        "triangles": 352,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Bandage made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/bandage/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/bandage/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/bandage/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/bandage/back.svg"
+        }
+      ]
+    },
+    {
       "id": "storystage/Prop/fireball",
       "section": "props",
       "class": "Prop",
@@ -43473,6 +45425,347 @@
         {
           "facing": "back",
           "file": "sketches/storystage/Prop/fireball/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/hanging-net",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Hanging net",
+      "themes": [
+        "adventure",
+        "jungle",
+        "sea"
+      ],
+      "description": "a rope net hanging by its corners, to drop on somebody or to climb",
+      "files": {
+        "model": "models/storystage/Prop/hanging-net.glb",
+        "thumbnail": "thumbnails/storystage/Prop/hanging-net.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.43
+      },
+      "budget": {
+        "triangles": 3824,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Hanging net made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/hanging-net/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/hanging-net/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/hanging-net/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/hanging-net/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/leafy-pit",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Pit hidden by leaves",
+      "themes": [
+        "adventure",
+        "jungle",
+        "woodland"
+      ],
+      "description": "sticks and fallen leaves covering a hole in the ground",
+      "files": {
+        "model": "models/storystage/Prop/leafy-pit.glb",
+        "thumbnail": "thumbnails/storystage/Prop/leafy-pit.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.18
+      },
+      "budget": {
+        "triangles": 1530,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Pit hidden by leaves made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/leafy-pit/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/leafy-pit/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/leafy-pit/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/leafy-pit/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/river-bank",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "River bank",
+      "themes": [
+        "river",
+        "nature",
+        "countryside"
+      ],
+      "description": "a straight piece of grassy river bank with an earth edge down to the water, a metre high; pieces join end to end",
+      "files": {
+        "model": "models/storystage/Prop/river-bank.glb",
+        "thumbnail": "thumbnails/storystage/Prop/river-bank.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.02
+      },
+      "budget": {
+        "triangles": 1404,
+        "textureMaxPx": 512
+      },
+      "licence": "CC0-1.0",
+      "credit": "River bank made for StoryStage (CC0), with Grass 004 and Ground 103 from ambientCG.com (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/river-bank/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/river-bank/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/river-bank/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/river-bank/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/river-bank-bend-in",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "River bank, curving in",
+      "themes": [
+        "river",
+        "nature",
+        "countryside"
+      ],
+      "description": "a curved piece of grassy river bank round a bay of water; it joins the other river banks",
+      "files": {
+        "model": "models/storystage/Prop/river-bank-bend-in.glb",
+        "thumbnail": "thumbnails/storystage/Prop/river-bank-bend-in.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.02
+      },
+      "budget": {
+        "triangles": 1404,
+        "textureMaxPx": 512
+      },
+      "licence": "CC0-1.0",
+      "credit": "River bank, curving in made for StoryStage (CC0), with Grass 004 and Ground 103 from ambientCG.com (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/river-bank-bend-in/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/river-bank-bend-in/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/river-bank-bend-in/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/river-bank-bend-in/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/river-bank-bend-out",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "River bank, curving out",
+      "themes": [
+        "river",
+        "nature",
+        "countryside"
+      ],
+      "description": "a curved piece of grassy river bank sticking out into the water; it joins the other river banks",
+      "files": {
+        "model": "models/storystage/Prop/river-bank-bend-out.glb",
+        "thumbnail": "thumbnails/storystage/Prop/river-bank-bend-out.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.02
+      },
+      "budget": {
+        "triangles": 1404,
+        "textureMaxPx": 512
+      },
+      "licence": "CC0-1.0",
+      "credit": "River bank, curving out made for StoryStage (CC0), with Grass 004 and Ground 103 from ambientCG.com (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/river-bank-bend-out/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/river-bank-bend-out/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/river-bank-bend-out/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/river-bank-bend-out/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/rope-snare",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Rope snare",
+      "themes": [
+        "adventure",
+        "jungle"
+      ],
+      "description": "a loop of rope laid on the ground and tied to a wooden peg, a trap to step into",
+      "files": {
+        "model": "models/storystage/Prop/rope-snare.glb",
+        "thumbnail": "thumbnails/storystage/Prop/rope-snare.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.37
+      },
+      "budget": {
+        "triangles": 3450,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Rope snare made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/rope-snare/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/rope-snare/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/rope-snare/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/rope-snare/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/schoolwork",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Scribbled schoolwork",
+      "themes": [
+        "school",
+        "everyday"
+      ],
+      "description": "two pages of handwriting on lined paper, scribbled over in red and purple",
+      "files": {
+        "model": "models/storystage/Prop/schoolwork.glb",
+        "thumbnail": "thumbnails/storystage/Prop/schoolwork.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.04
+      },
+      "budget": {
+        "triangles": 192,
+        "textureMaxPx": 724
+      },
+      "licence": "CC0-1.0",
+      "credit": "Scribbled schoolwork made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/schoolwork/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/schoolwork/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/schoolwork/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/schoolwork/back.svg"
         }
       ]
     },

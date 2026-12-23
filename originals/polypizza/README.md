@@ -73,3 +73,7 @@ The models `sources/polypizza.json` lists, exactly as Poly Pizza served them on 
 | `fountain.glb` | Fountain | Isa Lousberg | CC0 1.0 | [page](https://poly.pizza/m/WHc7dwttlk) | `https://static.poly.pizza/45b4ed51-5391-4d9b-8788-726eb883fb9a.glb` | `0a8f2884303228dc19764684dfaba94e7de4c305916466d5f33688647122526c` |
 | `wheelchair.glb` | Wheelchair | Poly by Google | CC-BY 3.0 | [page](https://poly.pizza/m/0gb5yuNcwbg) | `https://static.poly.pizza/3e78bffc-7c54-4a03-91db-57c3968195ea.glb` | `5007d6d4652b8566d83c6b9ce07116358b9c1221fdc98c21c8ed993ee8265a95` |
 | `crutches.glb` | Crutches | Poly by Google | CC-BY 3.0 | [page](https://poly.pizza/m/2V9ccKGCo-r) | `https://static.poly.pizza/1d1f3201-0527-48dd-bec8-9615557a0869.glb` | `23144c3eb028823b751aeb922d9ec1dab4c4d452f7d3f76a18624fd690de8fac` |
+| `cave.glb` | Cave (Part 1 of 3) | Danni Bittman | CC-BY 3.0 | [page](https://poly.pizza/m/5RlkbcRZiP1) | the page's download, in the owner's browser | `a88df846f7f22a32081783005898a79331beb10a63cdee7cd3ef4effb2e119d4` |
+| `cave-minerals.glb` | Cave Minerals | SimplePolygon | CC-BY 3.0 | [page](https://poly.pizza/m/l51xGk3wbv) | the page's download, in the owner's browser | `c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9` |
+
+**The cave and its crystals** were added on 23 December 2026 (the owner's picks of that day). Cave Minerals is 30 pieces in one file, five kinds in six colours; Backstage has the tall crystals and the geodes. The cave's rough floor is sliced off so people can stand in it.

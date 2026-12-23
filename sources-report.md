@@ -112,6 +112,9 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `makehuman/Biped/p37` | George | CC0-1.0 | cast | 46784 → 19985 | 1024 | yes | mapped | 1.74 m | glTF | — | 16 |
 | `makehuman/Biped/p38` | Ivy | CC0-1.0 | cast | 40726 → 19990 | 1024 | yes | mapped | 0.65 m | glTF | — | 16 |
 | `makehuman/Biped/p39` | Rose | CC0-1.0 | cast | 40726 → 19990 | 1024 | yes | mapped | 0.65 m | glTF | — | 16 |
+| `makehuman/Biped/p40` | Freya | CC0-1.0 | cast | 36890 → 19989 | 1024 | yes | mapped | 1.71 m | glTF | — | 16 |
+| `makehuman/Biped/p41` | Erin | CC0-1.0 | cast | 35472 → 19987 | 1024 | yes | mapped | 1.65 m | glTF | — | 16 |
+| `makehuman/Biped/p42` | Orla | CC0-1.0 | cast | 36980 → 19991 | 1024 | yes | mapped | 1.42 m | glTF | — | 16 |
 | `nasa/Prop/gemini-spacesuit` | Gemini spacesuit | public-domain | props | 114463 → 7986 | — | yes | none | 1.8 m | glTF | — | 4 |
 | `nasa/Prop/mark-iii-spacesuit` | Mark III spacesuit | public-domain | props | 69202 → 7877 | 700 → 0 | yes | none | 1.9 m | glTF | — | 4 |
 | `nasa/Prop/mercury-spacesuit` | Mercury spacesuit | public-domain | props | 110252 → 7988 | — | yes | none | 1.8 m | glTF | — | 4 |
@@ -250,10 +253,14 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `poly-google/Prop/grapes` | Grapes | CC-BY-3.0 | props | 2064 | — | yes | none | 0.18 m | glTF | — | 4 |
 | `poly-google/Prop/green-pepper` | Green pepper | CC-BY-3.0 | props | 630 | — | yes | none | 0.12 m | glTF | — | 4 |
 | `poly-google/Prop/hibiscus` | Hibiscus | CC-BY-3.0 | props | 1160 | 512 | yes | none | 0.25 m | glTF | — | 4 |
+| `poly-google/Prop/iceberg` | Tall iceberg | CC-BY-3.0 | set | 157 | 2048 → 0 | yes | none | 10 m | glTF | — | 4 |
+| `poly-google/Prop/iceberg-pointed` | Pointed iceberg | CC-BY-3.0 | set | 108 | 256 → 0 | yes | none | 10 m | glTF | — | 4 |
+| `poly-google/Prop/island` | Hilly island | CC-BY-3.0 | set | 2442 | — | yes | none | 16 m | glTF | 1 parts | 4 |
 | `poly-google/Prop/kelp` | Kelp | CC-BY-3.0 | set | 784 | 512 | yes | none | 2.5 m | glTF | — | 4 |
 | `poly-google/Prop/lettuce` | Lettuce | CC-BY-3.0 | props | 812 | — | yes | none | 0.25 m | glTF | — | 4 |
 | `poly-google/Prop/map` | Map | CC-BY-3.0 | props | 480 | 4096 → 1024 | yes | none | 0.01 m | glTF | — | 4 |
 | `poly-google/Prop/orchid` | Orchid | CC-BY-3.0 | props | 3497 | 2048 → 1024 | yes | none | 0.5 m | glTF | — | 4 |
+| `poly-google/Prop/palm-island` | Palm island | CC-BY-3.0 | set | 3555 | 256 | yes | none | 14 m | glTF | — | 4 |
 | `poly-google/Prop/prickly-pear` | Prickly pear | CC-BY-3.0 | set | 1028 | 512 | yes | none | 1 m | glTF | — | 4 |
 | `poly-google/Prop/pumpkin` | Pumpkin | CC-BY-3.0 | props | 912 | — | yes | none | 0.4 m | glTF | — | 4 |
 | `poly-google/Prop/rose-bush` | Rose bush | CC-BY-3.0 | set | 4336 | — | yes | none | 0.8 m | glTF | — | 4 |
@@ -350,9 +357,12 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polypizza/Prop/bed` | Bed | CC0-1.0 | props | 314 → 214 | — | yes | none | 0.6 m | glTF | — | 4 |
 | `polypizza/Prop/bench` | Bench | CC-BY-3.0 | set | 288 | — | yes | none | 0.85 m | glTF | — | 4 |
 | `polypizza/Prop/birthday-cake` | Birthday cake | CC-BY-3.0 | props | 7468 | — | yes | none | 0.25 m | glTF | — | 4 |
+| `polypizza/Prop/blue-crystals` | Blue crystals | CC-BY-3.0 | props | 592 | 2048 → 1024 | yes | none | 1 m | glTF | 29 parts | 4 |
+| `polypizza/Prop/blue-geode` | Blue geode | CC-BY-3.0 | props | 802 | 2048 → 1024 | yes | none | 0.55 m | glTF | 29 parts | 4 |
 | `polypizza/Prop/books` | Pile of books | CC-BY-3.0 | props | 640 | — | yes | none | 0.15 m | glTF | — | 4 |
 | `polypizza/Prop/bookshelf` | Bookshelf | CC-BY-3.0 | props | 3615 | — | yes | none | 1.8 m | glTF | — | 4 |
 | `polypizza/Prop/castle` | Castle | CC-BY-3.0 | set | 2586 | — | yes | none | 15 m | glTF | — | 4 |
+| `polypizza/Prop/cave` | Inside a cave | CC-BY-3.0 | set | 6722 | — | yes | none | 3.6 m | glTF | — | 4 |
 | `polypizza/Prop/computer` | Computer | CC-BY-3.0 | props | 484 | — | yes | none | 0.45 m | glTF | — | 4 |
 | `polypizza/Prop/cooker` | Cooker | CC0-1.0 | props | 2462 | 256 | yes | none | 0.9 m | glTF | — | 4 |
 | `polypizza/Prop/corner-shop` | Corner shop | CC-BY-3.0 | set | 9829 | — | yes | none | 5 m | glTF | — | 4 |
@@ -370,7 +380,11 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polypizza/Prop/fountain` | Fountain | CC0-1.0 | set | 1646 | 1024 | yes | none | 1.5 m | glTF | — | 4 |
 | `polypizza/Prop/fridge` | Fridge | CC0-1.0 | props | 584 → 436 | — | yes | none | 1.8 m | glTF | — | 4 |
 | `polypizza/Prop/globe` | Globe | CC-BY-3.0 | props | 532 | — | yes | none | 0.4 m | glTF | — | 4 |
+| `polypizza/Prop/gold-crystals` | Gold crystals | CC-BY-3.0 | props | 592 | 2048 → 1024 | yes | none | 1 m | glTF | 29 parts | 4 |
+| `polypizza/Prop/gold-geode` | Gold geode | CC-BY-3.0 | props | 802 | 2048 → 1024 | yes | none | 0.55 m | glTF | 29 parts | 4 |
 | `polypizza/Prop/grand-piano` | Grand piano | CC-BY-3.0 | props | 1576 | — | yes | none | 1 m | glTF | — | 4 |
+| `polypizza/Prop/green-crystals` | Green crystals | CC-BY-3.0 | props | 592 | 2048 → 1024 | yes | none | 1 m | glTF | 29 parts | 4 |
+| `polypizza/Prop/green-geode` | Green geode | CC-BY-3.0 | props | 802 | 2048 → 1024 | yes | none | 0.55 m | glTF | 29 parts | 4 |
 | `polypizza/Prop/guitar` | Guitar | CC-BY-3.0 | props | 520 | — | yes | none | 1 m | glTF | — | 4 |
 | `polypizza/Prop/house` | House | CC-BY-3.0 | set | 439 | 512 | yes | none | 6 m | glTF | — | 4 |
 | `polypizza/Prop/kettle` | Kettle | CC-BY-3.0 | props | 796 | — | yes | none | 0.25 m | glTF | — | 4 |
@@ -381,9 +395,15 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polypizza/Prop/palm-tree` | Palm tree | CC-BY-3.0 | set | 1000 | — | yes | none | 8 m | glTF | — | 4 |
 | `polypizza/Prop/picket-fence` | Picket fence | CC-BY-3.0 | set | 204 | 2048 → 1024 | yes | none | 1 m | glTF | — | 4 |
 | `polypizza/Prop/picnic-table` | Picnic table | CC-BY-3.0 | set | 204 | — | yes | none | 0.75 m | glTF | — | 4 |
+| `polypizza/Prop/pink-crystals` | Pink crystals | CC-BY-3.0 | props | 592 | 2048 → 1024 | yes | none | 1 m | glTF | 29 parts | 4 |
+| `polypizza/Prop/pink-geode` | Pink geode | CC-BY-3.0 | props | 802 | 2048 → 1024 | yes | none | 0.55 m | glTF | 29 parts | 4 |
 | `polypizza/Prop/pizza` | Pizza | CC-BY-3.0 | props | 2192 | 2048 → 1024 | yes | none | 0.03 m | glTF | — | 4 |
 | `polypizza/Prop/plates` | Stack of plates | CC-BY-3.0 | props | 580 | — | yes | none | 0.1 m | glTF | — | 4 |
 | `polypizza/Prop/pot-plant` | Pot plant | CC-BY-3.0 | props | 2143 | — | yes | none | 0.5 m | glTF | — | 4 |
+| `polypizza/Prop/purple-crystals` | Purple crystals | CC-BY-3.0 | props | 592 | 2048 → 1024 | yes | none | 1 m | glTF | 29 parts | 4 |
+| `polypizza/Prop/purple-geode` | Purple geode | CC-BY-3.0 | props | 802 | 2048 → 1024 | yes | none | 0.55 m | glTF | 29 parts | 4 |
+| `polypizza/Prop/red-crystals` | Red crystals | CC-BY-3.0 | props | 592 | 2048 → 1024 | yes | none | 1 m | glTF | 29 parts | 4 |
+| `polypizza/Prop/red-geode` | Red geode | CC-BY-3.0 | props | 802 | 2048 → 1024 | yes | none | 0.55 m | glTF | 29 parts | 4 |
 | `polypizza/Prop/rock` | Rock | CC-BY-3.0 | set | 108 | — | yes | none | 1.5 m | glTF | — | 4 |
 | `polypizza/Prop/rubber-duck` | Rubber duck | CC0-1.0 | props | 710 | 128 | yes | none | 0.1 m | glTF | — | 4 |
 | `polypizza/Prop/school-desk` | School desk | CC-BY-3.0 | props | 1004 | — | yes | none | 0.8 m | glTF | — | 4 |
@@ -479,6 +499,18 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab/Flyer/fairy-wings` | Fairy wings | CC-BY-4.0 | props | 19552 → 7832 | — | yes | mapped | 0.8 m | glTF | — | 4 |
 | `sketchfab/Flyer/penguin` | Penguin | CC-BY-4.0 | cast | 3408 | 1024 | yes | mapped | 0.7 m | glTF | — | 4 |
 | `sketchfab/Flyer/toy-dragon` | Little dragon | CC-BY-4.0 | cast | 6940 | 2048 → 1024 | yes | mapped | 1 m | glTF | — | 4 |
+| `sketchfab/Prop/cave-entrance` | Cave entrance | CC0-1.0 | set | 2610 | 256 | yes | none | 4.5 m | glTF | — | 4 |
+| `sketchfab/Prop/cliff` | Cliff | CC0-1.0 | set | 2710 | 256 | yes | none | 9 m | glTF | — | 4 |
+| `sketchfab/Prop/cliff-corner` | Cliff corner | CC0-1.0 | set | 2768 | 256 | yes | none | 9 m | glTF | — | 4 |
+| `sketchfab/Prop/cliff-ledge` | Cliff with a ledge | CC0-1.0 | set | 2460 | 256 | yes | none | 9 m | glTF | — | 4 |
+| `sketchfab/Prop/cliff-low` | Low cliff | CC0-1.0 | set | 2512 | 256 | yes | none | 5.3 m | glTF | — | 4 |
+| `sketchfab/Prop/iceberg-wide` | Wide iceberg | CC-BY-4.0 | set | 16332 | — | yes | none | 7 m | glTF | — | 4 |
+| `sketchfab/Prop/rock-column` | Rock column | CC-BY-4.0 | props | 460 | 1024 → 512 | yes | none | 4 m | glTF | 13 parts | 4 |
+| `sketchfab/Prop/stalactite` | Stalactite | CC-BY-4.0 | props | 168 | 1024 → 512 | yes | none | 1.4 m | glTF | 13 parts | 4 |
+| `sketchfab/Prop/stalactite-long` | Long stalactite | CC-BY-4.0 | props | 288 | 1024 → 512 | yes | none | 2.5 m | glTF | 13 parts | 4 |
+| `sketchfab/Prop/stalagmite` | Stalagmite | CC-BY-4.0 | props | 246 | 1024 → 512 | yes | none | 1.3 m | glTF | 13 parts | 4 |
+| `sketchfab/Prop/stalagmite-tall` | Tall stalagmite | CC-BY-4.0 | props | 168 | 1024 → 512 | yes | none | 2.4 m | glTF | 13 parts | 4 |
+| `sketchfab/Prop/stalagmite-wide` | Wide stalagmite | CC-BY-4.0 | props | 268 | 1024 → 512 | yes | none | 1.7 m | glTF | 13 parts | 4 |
 | `sketchfab/Quadruped/buffalo` | Buffalo | CC-BY-4.0 | cast | 462 | 4096 → 1024 | yes | mapped | 1.5 m | glTF | 3 parts | 4 |
 | `sketchfab/Quadruped/deer` | Deer | CC-BY-4.0 | cast | 1276 | 64 | yes | mapped | 1.3 m | glTF | — | 4 |
 | `sketchfab/Quadruped/elephant` | Elephant | CC-BY-4.0 | cast | 627 | 4096 → 1024 | yes | mapped | 3 m | glTF | 3 parts | 4 |
@@ -558,7 +590,15 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `storystage/Ground/swamp` | Swamp | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
 | `storystage/Ground/swampWater` | Swamp water | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
 | `storystage/Ground/wood` | Wood | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
+| `storystage/Prop/bandage` | Bandage | CC0-1.0 | props | 352 | — | yes | none | 0.06 m | glTF | — | 4 |
 | `storystage/Prop/fireball` | Fireball | CC0-1.0 | props | 4320 | — | yes | none | 1.2 m | glTF | — | 4 |
+| `storystage/Prop/hanging-net` | Hanging net | CC0-1.0 | props | 3824 | — | yes | none | 1.43 m | glTF | — | 4 |
+| `storystage/Prop/leafy-pit` | Pit hidden by leaves | CC0-1.0 | props | 1530 | — | yes | none | 0.18 m | glTF | — | 4 |
+| `storystage/Prop/river-bank` | River bank | CC0-1.0 | set | 1404 | 512 | yes | none | 1.02 m | glTF | — | 4 |
+| `storystage/Prop/river-bank-bend-in` | River bank, curving in | CC0-1.0 | set | 1404 | 512 | yes | none | 1.02 m | glTF | — | 4 |
+| `storystage/Prop/river-bank-bend-out` | River bank, curving out | CC0-1.0 | set | 1404 | 512 | yes | none | 1.02 m | glTF | — | 4 |
+| `storystage/Prop/rope-snare` | Rope snare | CC0-1.0 | props | 3450 | — | yes | none | 0.37 m | glTF | — | 4 |
+| `storystage/Prop/schoolwork` | Scribbled schoolwork | CC0-1.0 | props | 192 | 724 | yes | none | 0.04 m | glTF | — | 4 |
 | `storystage/Sky/clearDay` | Clear day | CC0-1.0 | backdrops | 960 | 2048 | yes | none | 400 m | glTF | — | 1 |
 | `storystage/Sky/cloudy` | Cloudy | CC0-1.0 | backdrops | 960 | 2048 | yes | none | 400 m | glTF | — | 1 |
 | `storystage/Sky/night` | Night | CC0-1.0 | backdrops | 960 | 2048 | yes | none | 400 m | glTF | — | 1 |
@@ -620,4 +660,4 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 
 **Taken out:** none. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
 
-**Prompter catalogue:** the index in its system prompt is about 9,914 of 12,000 tokens; every full line, which requests carry a few at a time, about 32,396. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 10,671 of 12,000 tokens; every full line, which requests carry a few at a time, about 34,459. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.

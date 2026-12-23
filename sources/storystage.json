@@ -20,6 +20,183 @@
       "fetch": {
         "made": "fireball"
       }
+    },
+    {
+      "id": "storystage/Prop/river-bank",
+      "displayName": "River bank",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "river",
+        "nature",
+        "countryside"
+      ],
+      "description": "a straight piece of grassy river bank with an earth edge down to the water, a metre high; pieces join end to end",
+      "licence": "CC0-1.0",
+      "credit": "River bank made for StoryStage (CC0), with Grass 004 and Ground 103 from ambientCG.com (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "fetch": {
+        "made": "river-bank",
+        "pictures": {
+          "grass": {
+            "github": "storystage/backstage-assets",
+            "commit": "345a7e6e2b10489442b64cded511dec2095f44c0",
+            "path": "originals/backdrops/grass.jpg"
+          },
+          "earth": {
+            "github": "storystage/backstage-assets",
+            "commit": "e40200825192dc1753b74addc4f88f8f49db1ff9",
+            "path": "originals/backdrops/dirt.jpg"
+          }
+        }
+      }
+    },
+    {
+      "id": "storystage/Prop/river-bank-bend-in",
+      "displayName": "River bank, curving in",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "river",
+        "nature",
+        "countryside"
+      ],
+      "description": "a curved piece of grassy river bank round a bay of water; it joins the other river banks",
+      "licence": "CC0-1.0",
+      "credit": "River bank, curving in made for StoryStage (CC0), with Grass 004 and Ground 103 from ambientCG.com (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "fetch": {
+        "made": "river-bank-bend-in",
+        "pictures": {
+          "grass": {
+            "github": "storystage/backstage-assets",
+            "commit": "345a7e6e2b10489442b64cded511dec2095f44c0",
+            "path": "originals/backdrops/grass.jpg"
+          },
+          "earth": {
+            "github": "storystage/backstage-assets",
+            "commit": "e40200825192dc1753b74addc4f88f8f49db1ff9",
+            "path": "originals/backdrops/dirt.jpg"
+          }
+        }
+      }
+    },
+    {
+      "id": "storystage/Prop/river-bank-bend-out",
+      "displayName": "River bank, curving out",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "river",
+        "nature",
+        "countryside"
+      ],
+      "description": "a curved piece of grassy river bank sticking out into the water; it joins the other river banks",
+      "licence": "CC0-1.0",
+      "credit": "River bank, curving out made for StoryStage (CC0), with Grass 004 and Ground 103 from ambientCG.com (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "fetch": {
+        "made": "river-bank-bend-out",
+        "pictures": {
+          "grass": {
+            "github": "storystage/backstage-assets",
+            "commit": "345a7e6e2b10489442b64cded511dec2095f44c0",
+            "path": "originals/backdrops/grass.jpg"
+          },
+          "earth": {
+            "github": "storystage/backstage-assets",
+            "commit": "e40200825192dc1753b74addc4f88f8f49db1ff9",
+            "path": "originals/backdrops/dirt.jpg"
+          }
+        }
+      }
+    },
+    {
+      "id": "storystage/Prop/rope-snare",
+      "displayName": "Rope snare",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "adventure",
+        "jungle"
+      ],
+      "description": "a loop of rope laid on the ground and tied to a wooden peg, a trap to step into",
+      "licence": "CC0-1.0",
+      "credit": "Rope snare made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "fetch": {
+        "made": "rope-snare"
+      }
+    },
+    {
+      "id": "storystage/Prop/hanging-net",
+      "displayName": "Hanging net",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "adventure",
+        "jungle",
+        "sea"
+      ],
+      "description": "a rope net hanging by its corners, to drop on somebody or to climb",
+      "licence": "CC0-1.0",
+      "credit": "Hanging net made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "fetch": {
+        "made": "hanging-net"
+      }
+    },
+    {
+      "id": "storystage/Prop/leafy-pit",
+      "displayName": "Pit hidden by leaves",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "adventure",
+        "jungle",
+        "woodland"
+      ],
+      "description": "sticks and fallen leaves covering a hole in the ground",
+      "licence": "CC0-1.0",
+      "credit": "Pit hidden by leaves made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "fetch": {
+        "made": "leafy-pit"
+      }
+    },
+    {
+      "id": "storystage/Prop/bandage",
+      "displayName": "Bandage",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "health",
+        "school"
+      ],
+      "description": "a roll of white bandage with its end pulled out",
+      "licence": "CC0-1.0",
+      "credit": "Bandage made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "fetch": {
+        "made": "bandage"
+      }
+    },
+    {
+      "id": "storystage/Prop/schoolwork",
+      "displayName": "Scribbled schoolwork",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "school",
+        "everyday"
+      ],
+      "description": "two pages of handwriting on lined paper, scribbled over in red and purple",
+      "licence": "CC0-1.0",
+      "credit": "Scribbled schoolwork made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "fetch": {
+        "made": "schoolwork"
+      }
     }
   ]
 }

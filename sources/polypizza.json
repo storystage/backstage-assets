@@ -1478,6 +1478,340 @@
         "commit": "ecf3efb06cafd39eadd15ac59dedd91ec98aa35c",
         "path": "originals/polypizza/flame.glb"
       }
+    },
+    {
+      "id": "polypizza/Prop/cave",
+      "displayName": "Inside a cave",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "adventure",
+        "nature",
+        "spooky"
+      ],
+      "description": "a long tunnel of grey rock with no floor of its own, open at both ends; people walk through it",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave (Part 1 of 3) by Danni Bittman, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/5RlkbcRZiP1",
+      "height": 3.6,
+      "cut": 0.3,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/purple-crystals",
+      "displayName": "Purple crystals",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall purple crystals growing from a grey rock",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 1,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.042"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/purple-geode",
+      "displayName": "Purple geode",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show purple crystals inside",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 0.55,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.044"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/gold-crystals",
+      "displayName": "Gold crystals",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall gold crystals growing from a grey rock",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 1,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.013"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/gold-geode",
+      "displayName": "Gold geode",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show gold crystals inside",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 0.55,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.014"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/red-crystals",
+      "displayName": "Red crystals",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall red crystals growing from a grey rock",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 1,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.021"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/red-geode",
+      "displayName": "Red geode",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show red crystals inside",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 0.55,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.020"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/blue-crystals",
+      "displayName": "Blue crystals",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall blue crystals growing from a grey rock",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 1,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.029"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/blue-geode",
+      "displayName": "Blue geode",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show blue crystals inside",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 0.55,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.023"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/green-crystals",
+      "displayName": "Green crystals",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall green crystals growing from a grey rock",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 1,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.033"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/green-geode",
+      "displayName": "Green geode",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show green crystals inside",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 0.55,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.037"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/pink-crystals",
+      "displayName": "Pink crystals",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a cluster of tall pink crystals growing from a grey rock",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 1,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.007"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/pink-geode",
+      "displayName": "Pink geode",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "nature",
+        "treasure",
+        "fantasy"
+      ],
+      "description": "a grey rock split open to show pink crystals inside",
+      "licence": "CC-BY-3.0",
+      "credit": "Cave Minerals by SimplePolygon, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/l51xGk3wbv",
+      "height": 0.55,
+      "exclude": {
+        "allBut": [
+          "crystal_basalt_green.038"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
+        "path": "originals/polypizza/cave-minerals.glb"
+      }
     }
   ]
 }
