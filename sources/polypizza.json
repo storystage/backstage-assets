@@ -1432,6 +1432,52 @@
       "fetch": {
         "generated": "autorig/gingerbread-man.glb"
       }
+    },
+    {
+      "id": "polypizza/Prop/flame",
+      "displayName": "Flame",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "camping",
+        "fantasy",
+        "night"
+      ],
+      "description": "a small flame in yellow, orange and red that glows",
+      "licence": "CC-BY-3.0",
+      "credit": "Fire by Jakob Hippe, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/1QpMTUO7P-G",
+      "height": 0.37,
+      "glows": true,
+      "flames": "light",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "ecf3efb06cafd39eadd15ac59dedd91ec98aa35c",
+        "path": "originals/polypizza/flame.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/dragonflame",
+      "displayName": "Dragonflame",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "fairy tale",
+        "fantasy",
+        "myth"
+      ],
+      "description": "a flying dragon made of glowing flames, with its wings raised",
+      "licence": "CC-BY-3.0",
+      "credit": "Dragonflame, from Fire by Jakob Hippe, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/1QpMTUO7P-G",
+      "height": 2.75,
+      "glows": true,
+      "flames": "dragon",
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "ecf3efb06cafd39eadd15ac59dedd91ec98aa35c",
+        "path": "originals/polypizza/flame.glb"
+      }
     }
   ]
 }
