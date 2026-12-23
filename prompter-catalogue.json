@@ -1756,6 +1756,11 @@
       "tail",
       "tail2",
       "tail3"
+    ],
+    "J59": [
+      "spineBase",
+      "leftWingShoulder",
+      "rightWingShoulder"
     ]
   },
   "items": [
@@ -7627,6 +7632,52 @@
         "animals",
         "sea",
         "swimmer"
+      ]
+    },
+    {
+      "id": "poly-google/Flyer/bat-wings",
+      "section": "props",
+      "class": "Flyer",
+      "name": "Bat wings",
+      "joints": "J59",
+      "line": "poly-google/Flyer/bat-wings: Bat wings, a pair of pale bat wings to wear on the back [fairy tale, fantasy, spooky] 0.3 m, joints J59",
+      "short": "poly-google/Flyer/bat-wings: Bat wings (J59)",
+      "words": [
+        "bat",
+        "wings",
+        "pair",
+        "pale",
+        "wear",
+        "back",
+        "fairy",
+        "tale",
+        "fantasy",
+        "spooky",
+        "flyer"
+      ]
+    },
+    {
+      "id": "sketchfab/Flyer/fairy-wings",
+      "section": "props",
+      "class": "Flyer",
+      "name": "Fairy wings",
+      "joints": "J59",
+      "line": "sketchfab/Flyer/fairy-wings: Fairy wings, a pair of white fairy wings to wear on the back, with a small lower pair that curls at the ends [fairy tale, fantasy] 0.8 m, joints J59",
+      "short": "sketchfab/Flyer/fairy-wings: Fairy wings (J59)",
+      "words": [
+        "fairy",
+        "wings",
+        "pair",
+        "white",
+        "wear",
+        "back",
+        "small",
+        "lower",
+        "curls",
+        "ends",
+        "tale",
+        "fantasy",
+        "flyer"
       ]
     },
     {

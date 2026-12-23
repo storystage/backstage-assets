@@ -61,6 +61,7 @@ Joint sets
   J56: head, jaw, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, jawTip, tail2, tail3, tail4, frontLeftFinTip, backLeftFin, frontRightFinTip, backRightFin
   J57: head, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, tail2, tail3, tail4, tail5, tail6, frontLeftFinTip, backLeftFin, frontRightFinTip, backRightFin
   J58: neck, head, jaw, spineBase, spineMiddle, tail, tail2, tail3
+  J59: spineBase, leftWingShoulder, rightWingShoulder
 
 Cast
   Biped
@@ -339,6 +340,9 @@ Cast
     sketchfab/Swimmer/shark: Grinning shark, a grey cartoon shark with a big toothy grin [animals, sea] 0.8 m, joints J58
 
 Props
+  Flyer
+    poly-google/Flyer/bat-wings: Bat wings, a pair of pale bat wings to wear on the back [fairy tale, fantasy, spooky] 0.3 m, joints J59
+    sketchfab/Flyer/fairy-wings: Fairy wings, a pair of white fairy wings to wear on the back, with a small lower pair that curls at the ends [fairy tale, fantasy] 0.8 m, joints J59
   Prop
     kaykit/Prop/mug: Mug, a big wooden mug with metal bands, full to the top with froth [fantasy, food] 0.55 m, no joints
     nasa/Prop/gemini-spacesuit: Gemini spacesuit, an empty dark 1960s Gemini spacesuit with a white helmet [space, history] 1.8 m, no joints
