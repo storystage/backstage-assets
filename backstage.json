@@ -54,7 +54,7 @@
         "textureMaxPx": 1024
       },
       "licence": "CC-BY-4.0",
-      "credit": "Autumn (CC) Blender Foundation | studio.blender.org; reduced for StoryStage, changed for StoryStage",
+      "credit": "Autumn (CC) Blender Foundation | studio.blender.org; reduced, changed for StoryStage",
       "source": {
         "url": "https://studio.blender.org/characters/autumn/",
         "retrieved": "2026-11-15"
@@ -23754,7 +23754,7 @@
       "id": "osa/Biped/rose",
       "section": "cast",
       "class": "Biped",
-      "displayName": "Rose",
+      "displayName": "Pirate Rose",
       "themes": [
         "everyday"
       ],
@@ -26035,7 +26035,7 @@
         "textureMaxPx": 0
       },
       "licence": "CC-BY-3.0",
-      "credit": "Bat wing by Google, CC BY 3.0, via Poly Pizza; given wing joints and made pale for StoryStage, changed for StoryStage",
+      "credit": "Bat wing by Google, CC BY 3.0, via Poly Pizza; given wing joints and made pale, changed for StoryStage",
       "source": {
         "url": "https://poly.pizza/m/ci_ZOYQ5fRM",
         "retrieved": "2026-12-23"
@@ -32653,6 +32653,56 @@
       ]
     },
     {
+      "id": "polypizza/Prop/dragonflame",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Dragonflame",
+      "themes": [
+        "fairy tale",
+        "fantasy",
+        "myth"
+      ],
+      "description": "a flying dragon made of glowing flames, with its wings raised",
+      "glows": true,
+      "files": {
+        "model": "models/polypizza/Prop/dragonflame.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/dragonflame.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 2.75
+      },
+      "budget": {
+        "triangles": 5744,
+        "textureMaxPx": 0
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Dragonflame, from Fire by Jakob Hippe, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/1QpMTUO7P-G",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/dragonflame/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/dragonflame/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/dragonflame/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/dragonflame/back.svg"
+        }
+      ]
+    },
+    {
       "id": "polypizza/Prop/farmhouse",
       "section": "set",
       "class": "Prop",
@@ -32745,6 +32795,56 @@
         {
           "facing": "back",
           "file": "sketches/polypizza/Prop/fir-tree/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polypizza/Prop/flame",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Flame",
+      "themes": [
+        "camping",
+        "fantasy",
+        "night"
+      ],
+      "description": "a small flame in yellow, orange and red that glows",
+      "glows": true,
+      "files": {
+        "model": "models/polypizza/Prop/flame.glb",
+        "thumbnail": "thumbnails/polypizza/Prop/flame.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.37
+      },
+      "budget": {
+        "triangles": 732,
+        "textureMaxPx": 0
+      },
+      "licence": "CC-BY-3.0",
+      "credit": "Fire by Jakob Hippe, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "source": {
+        "url": "https://poly.pizza/m/1QpMTUO7P-G",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polypizza/Prop/flame/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polypizza/Prop/flame/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polypizza/Prop/flame/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polypizza/Prop/flame/back.svg"
         }
       ]
     },
@@ -37819,7 +37919,7 @@
         "textureMaxPx": 256
       },
       "licence": "CC-BY-4.0",
-      "credit": "Old Village Granny by Imagine, CC BY 4.0, via Sketchfab; rigged and reduced for StoryStage, changed for StoryStage",
+      "credit": "Old Village Granny by Imagine, CC BY 4.0, via Sketchfab; rigged and reduced, changed for StoryStage",
       "source": {
         "url": "https://sketchfab.com/3d-models/old-village-granny-0f2d99b04b1c4918a41c3834a0285891",
         "retrieved": "2026-11-29"
@@ -37947,7 +38047,7 @@
         "textureMaxPx": 0
       },
       "licence": "CC-BY-4.0",
-      "credit": "Capuchinho Vermelho (Little Red Riding Hood) by Rafasilart, CC BY 4.0, via Sketchfab; rigged and reduced for StoryStage, changed for StoryStage",
+      "credit": "Capuchinho Vermelho (Little Red Riding Hood) by Rafasilart, CC BY 4.0, via Sketchfab; rigged and reduced, changed for StoryStage",
       "source": {
         "url": "https://sketchfab.com/3d-models/capuchinho-vermelho-little-red-riding-hood-38f5e17dbd8745bc8ac865610fd859aa",
         "retrieved": "2026-11-29"
@@ -38330,7 +38430,7 @@
         "textureMaxPx": 0
       },
       "licence": "CC-BY-4.0",
-      "credit": "Wings by Noelia Sorfo, CC BY 4.0, via Sketchfab; given wing joints for StoryStage, changed for StoryStage",
+      "credit": "Wings by Noelia Sorfo, CC BY 4.0, via Sketchfab; given wing joints, changed for StoryStage",
       "source": {
         "url": "https://sketchfab.com/3d-models/wings-3e067ae08adb41eabb875256ceaa9ff9",
         "retrieved": "2026-12-23"
@@ -40683,6 +40783,7 @@
         "planets"
       ],
       "description": "a glowing orange ball, to hang high in the sky",
+      "glows": true,
       "files": {
         "model": "models/solar-system/Prop/sun.glb",
         "thumbnail": "thumbnails/solar-system/Prop/sun.webp"
@@ -43322,6 +43423,56 @@
         {
           "facing": "front",
           "file": "sketches/storystage/Ground/wood/backdrop.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/fireball",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Fireball",
+      "themes": [
+        "fairy tale",
+        "fantasy",
+        "space"
+      ],
+      "description": "a glowing ball of fire with flames streaming back from it",
+      "glows": true,
+      "files": {
+        "model": "models/storystage/Prop/fireball.glb",
+        "thumbnail": "thumbnails/storystage/Prop/fireball.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.2
+      },
+      "budget": {
+        "triangles": 4320,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Fireball made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/flames.ts",
+        "retrieved": "2026-12-23"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/fireball/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/fireball/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/fireball/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/fireball/back.svg"
         }
       ]
     },
