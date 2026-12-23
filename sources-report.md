@@ -361,8 +361,10 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polypizza/Prop/cupboard` | Cupboard | CC0-1.0 | props | 536 → 296 | — | yes | none | 1.9 m | glTF | — | 4 |
 | `polypizza/Prop/desk` | Desk | CC0-1.0 | props | 352 → 198 | — | yes | none | 0.76 m | glTF | — | 4 |
 | `polypizza/Prop/desk-chair` | Desk chair | CC0-1.0 | props | 656 → 588 | — | yes | none | 1 m | glTF | — | 4 |
+| `polypizza/Prop/dragonflame` | Dragonflame | CC-BY-3.0 | props | 5744 | — | yes | none | 2.75 m | glTF | — | 4 |
 | `polypizza/Prop/farmhouse` | Farmhouse | CC-BY-3.0 | set | 2047 | 2048 → 1024 | yes | none | 9 m | glTF | — | 4 |
 | `polypizza/Prop/fir-tree` | Fir tree | CC0-1.0 | set | 210 | — | yes | none | 8 m | glTF | — | 4 |
+| `polypizza/Prop/flame` | Flame | CC-BY-3.0 | props | 732 | — | yes | none | 0.37 m | glTF | — | 4 |
 | `polypizza/Prop/floor-lamp` | Floor lamp | CC-BY-3.0 | props | 360 | — | yes | none | 1.6 m | glTF | — | 4 |
 | `polypizza/Prop/footbridge` | Footbridge | CC-BY-3.0 | set | 420 | — | yes | none | 1.5 m | glTF | — | 4 |
 | `polypizza/Prop/fountain` | Fountain | CC0-1.0 | set | 1646 | 1024 | yes | none | 1.5 m | glTF | — | 4 |
@@ -556,6 +558,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `storystage/Ground/swamp` | Swamp | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
 | `storystage/Ground/swampWater` | Swamp water | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
 | `storystage/Ground/wood` | Wood | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
+| `storystage/Prop/fireball` | Fireball | CC0-1.0 | props | 4320 | — | yes | none | 1.2 m | glTF | — | 4 |
 | `storystage/Sky/clearDay` | Clear day | CC0-1.0 | backdrops | 960 | 2048 | yes | none | 400 m | glTF | — | 1 |
 | `storystage/Sky/cloudy` | Cloudy | CC0-1.0 | backdrops | 960 | 2048 | yes | none | 400 m | glTF | — | 1 |
 | `storystage/Sky/night` | Night | CC0-1.0 | backdrops | 960 | 2048 | yes | none | 400 m | glTF | — | 1 |
@@ -617,4 +620,4 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 
 **Taken out:** none. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
 
-**Prompter catalogue:** the index in its system prompt is about 9,861 of 12,000 tokens; every full line, which requests carry a few at a time, about 32,252. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 9,912 of 12,000 tokens; every full line, which requests carry a few at a time, about 32,393. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.

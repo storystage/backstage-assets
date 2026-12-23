@@ -10082,6 +10082,30 @@
       "animations": []
     }
   },
+  "polypizza/Prop/dragonflame": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/ecf3efb06cafd39eadd15ac59dedd91ec98aa35c/originals/polypizza/flame.glb",
+        "sha256": "fcb21dbf78133bc56ead1ed9f5946d1ddb1b830a231a9754dd0c8cd5907611a4"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 5744,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 5744,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "polypizza/Prop/farmhouse": {
     "source": "polypizza",
     "fetched": [
@@ -10120,6 +10144,30 @@
     "textureMaxPx": 0,
     "fetchedSize": {
       "triangles": 210,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "polypizza/Prop/flame": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/ecf3efb06cafd39eadd15ac59dedd91ec98aa35c/originals/polypizza/flame.glb",
+        "sha256": "fcb21dbf78133bc56ead1ed9f5946d1ddb1b830a231a9754dd0c8cd5907611a4"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 732,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 732,
       "textureMaxPx": 0
     },
     "fitsBudget": true,
@@ -15458,6 +15506,30 @@
       "look": "8c5a32",
       "before": "503e2e",
       "after": "8c5a32"
+    }
+  },
+  "storystage/Prop/fireball": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:fireball",
+        "sha256": "021d15af886acf674f290ae8680e7677f606bb45294191782a7065f71bc064a1"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 4320,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 4320,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
     }
   },
   "storystage/Sky/clearDay": {
