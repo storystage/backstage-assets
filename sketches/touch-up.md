@@ -1,6 +1,6 @@
 # Sketches to touch up
 
-Written by `tools/make-sketches`: 4075 sketches, 0 replaced by hand, 29 to look at.
+Written by `tools/make-sketches`: 4083 sketches, 0 replaced by hand, 30 to look at.
 
 To replace a sketch, draw it in the same style (black lines 3 units wide on a white shape, the model facing left in side and three-quarter views), save it beside this file, and name it in `touch-up.json` under `overrides`. To draw one simplified (its outer edge and only its long, deep inner lines), name it under `simplified`; to keep one as it is, under `kept`.
 
@@ -37,6 +37,7 @@ To replace a sketch, draw it in the same style (black lines 3 units wide on a wh
 | `sketches/sketchfab-history/Prop/roman-temple/front.svg` | 16 times its outline in lines: too many small lines to read. |
 | `sketches/sketchfab-history/Prop/roman-temple-white/front.svg` | 18 times its outline in lines: too many small lines to read. |
 | `sketches/sketchfab-history/Prop/roman-temple-white/threeQuarter.svg` | 15 times its outline in lines: too many small lines to read. |
+| `sketches/sketchfab/Flyer/fairy-wings/side.svg` | Only 11 units across: hard to see. |
 
 ## Cast drawn without poses
 
