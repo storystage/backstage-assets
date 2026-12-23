@@ -113,6 +113,12 @@ Cast
     makehuman/Biped/p37: George, an older man of 80 with short white hair and hearing aids, in a brown suit and striped tie [everyday, older people] 1.74 m, joints J2
     makehuman/Biped/p38: Ivy, a girl of 1 with a short blonde ponytail, in blue dungarees and a yellow T-shirt [everyday, children] 0.65 m, joints J2
     makehuman/Biped/p39: Rose, a girl of 1 with a short blonde ponytail, in blue dungarees and a pink T-shirt [everyday, children] 0.65 m, joints J2
+    makehuman/Biped/p40: Freya, a young woman of 18 with a blonde braid, in a long lilac flowered dress [everyday, adults] 1.7 m, joints J2
+    makehuman/Biped/p41: Erin, a girl of 17 with long blonde hair, in a long pink dress [everyday, teenagers] 1.66 m, joints J2
+    makehuman/Biped/p42: Orla, a girl of 11 with blonde hair to her shoulders, in a long orange dress [everyday, children] 1.43 m, joints J2
+    makehuman/Biped/p43: Freya (brown), a young woman of 18 with a brown braid, in a long lilac flowered dress [everyday, adults] 1.7 m, joints J2
+    makehuman/Biped/p44: Erin (brown), a girl of 17 with long brown hair, in a long pink dress [everyday, teenagers] 1.66 m, joints J2
+    makehuman/Biped/p45: Orla (brown), a girl of 11 with brown hair to her shoulders, in a long orange dress [everyday, children] 1.43 m, joints J2
     osa/Biped/agnes: Agnes, a skeleton in a pink jumper with a yellow sun on it [fantasy, spooky] 1.73 m, joints J2
     osa/Biped/ajo-majo: Ajo Majo, a pink axolotl in a purple hoodie [fantasy, animals] 0.88 m, joints J3
     osa/Biped/alien-teen: Alien Teen, an alien teenager with one big eye, in an orange and black top and shorts [fantasy, space] 1.34 m, joints J2
