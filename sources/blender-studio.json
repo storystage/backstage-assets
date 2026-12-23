@@ -14,7 +14,7 @@
       "description": "a small black dog with big ears and a red scarf",
       "height": 0.41,
       "licence": "CC-BY-4.0",
-      "credit": "Autumn (CC) Blender Foundation | studio.blender.org; reduced for StoryStage",
+      "credit": "Autumn (CC) Blender Foundation | studio.blender.org; reduced",
       "page": "https://studio.blender.org/characters/autumn/",
       "fetch": {
         "generated": "blender-studio/autumn.glb"
