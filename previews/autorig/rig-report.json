@@ -16,7 +16,8 @@
       "hips": "in proportion: the legs are hidden (a long skirt or cloak)"
     },
     "still": [],
-    "cornersNearestBone": 50,
+    "cornersJoined": 50,
+    "cornersNearestBone": 0,
     "bytes": 228652
   },
   {
@@ -38,6 +39,7 @@
     "still": [
       "arms"
     ],
+    "cornersJoined": 0,
     "cornersNearestBone": 0,
     "bytes": 584144
   },
@@ -47,19 +49,20 @@
     "removed": [],
     "turn": -90,
     "landmarks": {
-      "shoulders": 0.564,
-      "hips": 0.362,
-      "knees": 0.206,
-      "shoulderWidth": 0.6,
+      "shoulders": 0.691,
+      "hips": 0.36,
+      "knees": 0.205,
+      "shoulderWidth": 0.295,
       "legWidth": 0.27
     },
     "how": {
-      "shoulders": "the widest part",
-      "arms": "not outstretched: placed level with the shoulders",
-      "hips": "in proportion: the legs are hidden (a long skirt or cloak)"
+      "shoulders": "where the arms leave the body",
+      "arms": "held out at an angle",
+      "hips": "where the legs meet"
     },
     "still": [],
-    "cornersNearestBone": 5874,
-    "bytes": 365580
+    "cornersJoined": 5874,
+    "cornersNearestBone": 0,
+    "bytes": 366160
   }
 ]
