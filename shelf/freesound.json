@@ -2809,23 +2809,6 @@
       "level": "even"
     },
     {
-      "name": "baby-giggle",
-      "kind": "Effect",
-      "displayName": "Baby giggle",
-      "themes": [
-        "baby"
-      ],
-      "licence": "CC0-1.0",
-      "credit": "babygiggle by jamesmbock (CC0), via Freesound",
-      "page": "https://freesound.org/people/jamesmbock/sounds/458645/",
-      "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "faa3d3593cb87ee144ebf2617131ef76f7ecc8a8",
-        "path": "originals/freesound/458645__jamesmbock__babygiggle.mp3"
-      },
-      "level": "even"
-    },
-    {
       "name": "fireball-whoosh",
       "kind": "Effect",
       "displayName": "Fireball whoosh",
