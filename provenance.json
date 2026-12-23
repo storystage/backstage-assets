@@ -6741,6 +6741,80 @@
       "animations": []
     }
   },
+  "poly-google/Prop/iceberg": {
+    "source": "poly-google",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/poly-google/iceberg.glb",
+        "sha256": "4095b20e4c29f069dba0c7af629e738fafde38de52dddd54a81bee48f4eb3608"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 157,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 157,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "poly-google/Prop/iceberg-pointed": {
+    "source": "poly-google",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/poly-google/iceberg-pointed.glb",
+        "sha256": "431ca500379045d1c47ceec792bb6d837270a93b6580cd9dd88a79fbffa3feef"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 108,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 108,
+      "textureMaxPx": 256
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "poly-google/Prop/island": {
+    "source": "poly-google",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/poly-google/island.glb",
+        "sha256": "c6f8f15e927bd62878366a3be032c9fbdd740dfc1a448f4bdb572bdd997ce26f"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 2442,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 2442,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "Cylinder002"
+      ],
+      "animations": []
+    }
+  },
   "poly-google/Prop/kelp": {
     "source": "poly-google",
     "fetched": [
@@ -6828,6 +6902,30 @@
     "fetchedSize": {
       "triangles": 3497,
       "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "poly-google/Prop/palm-island": {
+    "source": "poly-google",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/poly-google/palm-island.glb",
+        "sha256": "be58e0854603da189f8bbc4584e073589b5945c37cd243d4f410fb9175324f3b"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 3555,
+    "textureMaxPx": 256,
+    "fetchedSize": {
+      "triangles": 3555,
+      "textureMaxPx": 256
     },
     "fitsBudget": true,
     "skeleton": "none",
@@ -9890,6 +9988,114 @@
       "animations": []
     }
   },
+  "polypizza/Prop/blue-crystals": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 592,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 592,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.007",
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.013",
+        "crystal_basalt_green.014",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.020",
+        "crystal_basalt_green.021",
+        "crystal_basalt_green.023",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.033",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.037",
+        "crystal_basalt_green.038",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.042",
+        "crystal_basalt_green.044"
+      ],
+      "animations": []
+    }
+  },
+  "polypizza/Prop/blue-geode": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 802,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 802,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.007",
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.013",
+        "crystal_basalt_green.014",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.020",
+        "crystal_basalt_green.021",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.029",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.033",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.037",
+        "crystal_basalt_green.038",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.042",
+        "crystal_basalt_green.044"
+      ],
+      "animations": []
+    }
+  },
   "polypizza/Prop/books": {
     "source": "polypizza",
     "fetched": [
@@ -9952,6 +10158,30 @@
     "textureMaxPx": 0,
     "fetchedSize": {
       "triangles": 2586,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "polypizza/Prop/cave": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave.glb",
+        "sha256": "a88df846f7f22a32081783005898a79331beb10a63cdee7cd3ef4effb2e119d4"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 6722,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 6722,
       "textureMaxPx": 0
     },
     "fitsBudget": true,
@@ -10370,6 +10600,114 @@
       "animations": []
     }
   },
+  "polypizza/Prop/gold-crystals": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 592,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 592,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.007",
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.014",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.020",
+        "crystal_basalt_green.021",
+        "crystal_basalt_green.023",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.029",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.033",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.037",
+        "crystal_basalt_green.038",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.042",
+        "crystal_basalt_green.044"
+      ],
+      "animations": []
+    }
+  },
+  "polypizza/Prop/gold-geode": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 802,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 802,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.007",
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.013",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.020",
+        "crystal_basalt_green.021",
+        "crystal_basalt_green.023",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.029",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.033",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.037",
+        "crystal_basalt_green.038",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.042",
+        "crystal_basalt_green.044"
+      ],
+      "animations": []
+    }
+  },
   "polypizza/Prop/grand-piano": {
     "source": "polypizza",
     "fetched": [
@@ -10391,6 +10729,114 @@
     "missingJoints": [],
     "excluded": {
       "nodes": [],
+      "animations": []
+    }
+  },
+  "polypizza/Prop/green-crystals": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 592,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 592,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.007",
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.013",
+        "crystal_basalt_green.014",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.020",
+        "crystal_basalt_green.021",
+        "crystal_basalt_green.023",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.029",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.037",
+        "crystal_basalt_green.038",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.042",
+        "crystal_basalt_green.044"
+      ],
+      "animations": []
+    }
+  },
+  "polypizza/Prop/green-geode": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 802,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 802,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.007",
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.013",
+        "crystal_basalt_green.014",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.020",
+        "crystal_basalt_green.021",
+        "crystal_basalt_green.023",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.029",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.033",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.038",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.042",
+        "crystal_basalt_green.044"
+      ],
       "animations": []
     }
   },
@@ -10634,6 +11080,114 @@
       "animations": []
     }
   },
+  "polypizza/Prop/pink-crystals": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 592,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 592,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.013",
+        "crystal_basalt_green.014",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.020",
+        "crystal_basalt_green.021",
+        "crystal_basalt_green.023",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.029",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.033",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.037",
+        "crystal_basalt_green.038",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.042",
+        "crystal_basalt_green.044"
+      ],
+      "animations": []
+    }
+  },
+  "polypizza/Prop/pink-geode": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 802,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 802,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.007",
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.013",
+        "crystal_basalt_green.014",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.020",
+        "crystal_basalt_green.021",
+        "crystal_basalt_green.023",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.029",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.033",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.037",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.042",
+        "crystal_basalt_green.044"
+      ],
+      "animations": []
+    }
+  },
   "polypizza/Prop/pizza": {
     "source": "polypizza",
     "fetched": [
@@ -10703,6 +11257,222 @@
     "missingJoints": [],
     "excluded": {
       "nodes": [],
+      "animations": []
+    }
+  },
+  "polypizza/Prop/purple-crystals": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 592,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 592,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.007",
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.013",
+        "crystal_basalt_green.014",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.020",
+        "crystal_basalt_green.021",
+        "crystal_basalt_green.023",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.029",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.033",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.037",
+        "crystal_basalt_green.038",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.044"
+      ],
+      "animations": []
+    }
+  },
+  "polypizza/Prop/purple-geode": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 802,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 802,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.007",
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.013",
+        "crystal_basalt_green.014",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.020",
+        "crystal_basalt_green.021",
+        "crystal_basalt_green.023",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.029",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.033",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.037",
+        "crystal_basalt_green.038",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.042"
+      ],
+      "animations": []
+    }
+  },
+  "polypizza/Prop/red-crystals": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 592,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 592,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.007",
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.013",
+        "crystal_basalt_green.014",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.020",
+        "crystal_basalt_green.023",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.029",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.033",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.037",
+        "crystal_basalt_green.038",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.042",
+        "crystal_basalt_green.044"
+      ],
+      "animations": []
+    }
+  },
+  "polypizza/Prop/red-geode": {
+    "source": "polypizza",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/polypizza/cave-minerals.glb",
+        "sha256": "c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 802,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 802,
+      "textureMaxPx": 2048
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "crystal_basalt_green.007",
+        "crystal_basalt_green.008",
+        "crystal_basalt_green.010",
+        "crystal_basalt_green.011",
+        "crystal_basalt_green.013",
+        "crystal_basalt_green.014",
+        "crystal_basalt_green.017",
+        "crystal_basalt_green.018",
+        "crystal_basalt_green.019",
+        "crystal_basalt_green.021",
+        "crystal_basalt_green.023",
+        "crystal_basalt_green.024",
+        "crystal_basalt_green.027",
+        "crystal_basalt_green.028",
+        "crystal_basalt_green.029",
+        "crystal_basalt_green.030",
+        "crystal_basalt_green.031",
+        "crystal_basalt_green.032",
+        "crystal_basalt_green.033",
+        "crystal_basalt_green.034",
+        "crystal_basalt_green.035",
+        "crystal_basalt_green.036",
+        "crystal_basalt_green.037",
+        "crystal_basalt_green.038",
+        "crystal_basalt_green.039",
+        "crystal_basalt_green.040",
+        "crystal_basalt_green.041",
+        "crystal_basalt_green.042",
+        "crystal_basalt_green.044"
+      ],
       "animations": []
     }
   },
@@ -12988,6 +13758,378 @@
     "missingJoints": [],
     "excluded": {
       "nodes": [],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/cave-entrance": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/cave-entrance.glb",
+        "sha256": "37a78f59de2652b51b4d0f40102b7f58ee9ff3d20d503b43fb0e79b8a46593c6"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 2610,
+    "textureMaxPx": 256,
+    "fetchedSize": {
+      "triangles": 2610,
+      "textureMaxPx": 256
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/cliff": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/cliff.glb",
+        "sha256": "25158130eb11fc1bcbfc7e2449a2c277ceb61945657f2361b625f23eab94801b"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 2710,
+    "textureMaxPx": 256,
+    "fetchedSize": {
+      "triangles": 2710,
+      "textureMaxPx": 256
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/cliff-corner": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/cliff-corner.glb",
+        "sha256": "9f51c2252ec3ecc7ba0d5c670399067dbbfb8091627816830f62172a86d8c595"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 2768,
+    "textureMaxPx": 256,
+    "fetchedSize": {
+      "triangles": 2768,
+      "textureMaxPx": 256
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/cliff-ledge": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/cliff-ledge.glb",
+        "sha256": "0b1d7436e330315d5e072b65081852cfda7049013fd1c2f100625db705fa866b"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 2460,
+    "textureMaxPx": 256,
+    "fetchedSize": {
+      "triangles": 2460,
+      "textureMaxPx": 256
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/cliff-low": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/cliff-low.glb",
+        "sha256": "d0520bb58fb40530e946739d5d96290064cfba5601c2a42625ef4a48a9dfbd07"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 2512,
+    "textureMaxPx": 256,
+    "fetchedSize": {
+      "triangles": 2512,
+      "textureMaxPx": 256
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/iceberg-wide": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/iceberg-wide.glb",
+        "sha256": "abb2aa61c0174ca0714911093210090f40597882bbf9e28b5ad0fc280ed570de"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 16332,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 16332,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/rock-column": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/stalagmites.glb",
+        "sha256": "dfad6c4990795712a89d0d0b3d783dc8916ca93d2901838e6d27f80edcfceb96"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 460,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 460,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "collum_1_collums_0",
+        "collum_2_collums1_0",
+        "stalacite_1_Stalacite_0",
+        "stalacite_2_Stalacite1_0",
+        "stalacite_3_Stalacite2_0",
+        "stalacite_4_Stalacite3_0",
+        "stalagmite_2_stalagmite_0",
+        "stalagmite_4_stalagmite1_0",
+        "stalagmite_5_stalagmite2_0",
+        "stalagmite_6_stalagmite3_0",
+        "stalagmite_7_stalagmite4_0",
+        "stalagmite_8_stalagmite5_0",
+        "stalagmite_1_stalagmite6_0"
+      ],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/stalactite": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/stalagmites.glb",
+        "sha256": "dfad6c4990795712a89d0d0b3d783dc8916ca93d2901838e6d27f80edcfceb96"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 168,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 168,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "collum_1_collums_0",
+        "collum_2_collums1_0",
+        "collum_3_collums2_0",
+        "stalacite_2_Stalacite1_0",
+        "stalacite_3_Stalacite2_0",
+        "stalacite_4_Stalacite3_0",
+        "stalagmite_2_stalagmite_0",
+        "stalagmite_4_stalagmite1_0",
+        "stalagmite_5_stalagmite2_0",
+        "stalagmite_6_stalagmite3_0",
+        "stalagmite_7_stalagmite4_0",
+        "stalagmite_8_stalagmite5_0",
+        "stalagmite_1_stalagmite6_0"
+      ],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/stalactite-long": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/stalagmites.glb",
+        "sha256": "dfad6c4990795712a89d0d0b3d783dc8916ca93d2901838e6d27f80edcfceb96"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 288,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 288,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "collum_1_collums_0",
+        "collum_2_collums1_0",
+        "collum_3_collums2_0",
+        "stalacite_1_Stalacite_0",
+        "stalacite_2_Stalacite1_0",
+        "stalacite_3_Stalacite2_0",
+        "stalagmite_2_stalagmite_0",
+        "stalagmite_4_stalagmite1_0",
+        "stalagmite_5_stalagmite2_0",
+        "stalagmite_6_stalagmite3_0",
+        "stalagmite_7_stalagmite4_0",
+        "stalagmite_8_stalagmite5_0",
+        "stalagmite_1_stalagmite6_0"
+      ],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/stalagmite": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/stalagmites.glb",
+        "sha256": "dfad6c4990795712a89d0d0b3d783dc8916ca93d2901838e6d27f80edcfceb96"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 246,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 246,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "collum_1_collums_0",
+        "collum_2_collums1_0",
+        "collum_3_collums2_0",
+        "stalacite_1_Stalacite_0",
+        "stalacite_2_Stalacite1_0",
+        "stalacite_3_Stalacite2_0",
+        "stalacite_4_Stalacite3_0",
+        "stalagmite_2_stalagmite_0",
+        "stalagmite_5_stalagmite2_0",
+        "stalagmite_6_stalagmite3_0",
+        "stalagmite_7_stalagmite4_0",
+        "stalagmite_8_stalagmite5_0",
+        "stalagmite_1_stalagmite6_0"
+      ],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/stalagmite-tall": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/stalagmites.glb",
+        "sha256": "dfad6c4990795712a89d0d0b3d783dc8916ca93d2901838e6d27f80edcfceb96"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 168,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 168,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "collum_1_collums_0",
+        "collum_2_collums1_0",
+        "collum_3_collums2_0",
+        "stalacite_1_Stalacite_0",
+        "stalacite_2_Stalacite1_0",
+        "stalacite_3_Stalacite2_0",
+        "stalacite_4_Stalacite3_0",
+        "stalagmite_2_stalagmite_0",
+        "stalagmite_4_stalagmite1_0",
+        "stalagmite_5_stalagmite2_0",
+        "stalagmite_7_stalagmite4_0",
+        "stalagmite_8_stalagmite5_0",
+        "stalagmite_1_stalagmite6_0"
+      ],
+      "animations": []
+    }
+  },
+  "sketchfab/Prop/stalagmite-wide": {
+    "source": "sketchfab",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/6512475b902863280abc49fb52a5ab71b02921c1/originals/sketchfab/stalagmites.glb",
+        "sha256": "dfad6c4990795712a89d0d0b3d783dc8916ca93d2901838e6d27f80edcfceb96"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 268,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 268,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "collum_1_collums_0",
+        "collum_2_collums1_0",
+        "collum_3_collums2_0",
+        "stalacite_1_Stalacite_0",
+        "stalacite_2_Stalacite1_0",
+        "stalacite_3_Stalacite2_0",
+        "stalacite_4_Stalacite3_0",
+        "stalagmite_2_stalagmite_0",
+        "stalagmite_4_stalagmite1_0",
+        "stalagmite_5_stalagmite2_0",
+        "stalagmite_6_stalagmite3_0",
+        "stalagmite_7_stalagmite4_0",
+        "stalagmite_1_stalagmite6_0"
+      ],
       "animations": []
     }
   },
@@ -15580,6 +16722,30 @@
       "after": "8c5a32"
     }
   },
+  "storystage/Prop/bandage": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:bandage",
+        "sha256": "a91eb6b6a04f8caa41b8c40de9ce56db27185a2feee7e0798217a06028812f62"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 352,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 352,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "storystage/Prop/fireball": {
     "source": "storystage",
     "fetched": [
@@ -15595,6 +16761,198 @@
     "fetchedSize": {
       "triangles": 4320,
       "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/hanging-net": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:hanging-net",
+        "sha256": "3f84c53bf025ac64c04c7fb844bd4c9d9b04fa271db24a251b80d4291f41a41b"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 3824,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 3824,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/leafy-pit": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:leafy-pit",
+        "sha256": "2ddffa49b360b57400a3dbacc2d55bd20f1e5d6b9f9664b32d9d4dc6fb1c8b9b"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 1530,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 1530,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/river-bank": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:river-bank",
+        "sha256": "5f4550843b81cfbed3209f2db312d301e84b4145af119b893575f6dcdf996a1e"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/345a7e6e2b10489442b64cded511dec2095f44c0/originals/backdrops/grass.jpg",
+        "sha256": "9e1c60da44b34a9738b1256ba827541f097dc583521b1d281e61b5f4b4217bc5"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/e40200825192dc1753b74addc4f88f8f49db1ff9/originals/backdrops/dirt.jpg",
+        "sha256": "22650b378d43e7f62bf32c23aebf39a735c5e978ac27fac39827e142e6bd9ddf"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 1404,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 1404,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/river-bank-bend-in": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:river-bank-bend-in",
+        "sha256": "bab6a7f2f89e41116f0bbafa6a79083e26b403bb803914f49c478d33839a8db5"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/345a7e6e2b10489442b64cded511dec2095f44c0/originals/backdrops/grass.jpg",
+        "sha256": "9e1c60da44b34a9738b1256ba827541f097dc583521b1d281e61b5f4b4217bc5"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/e40200825192dc1753b74addc4f88f8f49db1ff9/originals/backdrops/dirt.jpg",
+        "sha256": "22650b378d43e7f62bf32c23aebf39a735c5e978ac27fac39827e142e6bd9ddf"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 1404,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 1404,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/river-bank-bend-out": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:river-bank-bend-out",
+        "sha256": "e0d28532284cc63d1014c690602129eade00b4233e580b86cace6a677dedbd97"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/345a7e6e2b10489442b64cded511dec2095f44c0/originals/backdrops/grass.jpg",
+        "sha256": "9e1c60da44b34a9738b1256ba827541f097dc583521b1d281e61b5f4b4217bc5"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/e40200825192dc1753b74addc4f88f8f49db1ff9/originals/backdrops/dirt.jpg",
+        "sha256": "22650b378d43e7f62bf32c23aebf39a735c5e978ac27fac39827e142e6bd9ddf"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 1404,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 1404,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/rope-snare": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:rope-snare",
+        "sha256": "124a8a1c3207001a3fa89f8c1ea4ec75664de40bfbe29f8b963b963b99cdf13e"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 3450,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 3450,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/schoolwork": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:schoolwork",
+        "sha256": "5098a14302cf60ee8efb16ec43cdd1e59602f1435ba9da35b39cb34927804d8e"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 192,
+    "textureMaxPx": 724,
+    "fetchedSize": {
+      "triangles": 192,
+      "textureMaxPx": 724
     },
     "fitsBudget": true,
     "skeleton": "none",
