@@ -26,6 +26,32 @@
       "credit": "Old Village Granny by Imagine, CC BY 4.0, via Sketchfab; rigged and reduced for StoryStage",
       "page": "https://sketchfab.com/3d-models/old-village-granny-0f2d99b04b1c4918a41c3834a0285891",
       "fetch": { "generated": "autorig/grandmother.glb" }
+    },
+    {
+      "id": "sketchfab/Flyer/fairy-wings",
+      "displayName": "Fairy wings",
+      "class": "Flyer",
+      "section": "props",
+      "themes": ["fairy tale", "fantasy"],
+      "description": "a pair of white fairy wings to wear on the back, with a small lower pair that curls at the ends",
+      "licence": "CC-BY-4.0",
+      "credit": "Wings by Noelia Sorfo, CC BY 4.0, via Sketchfab; given wing joints for StoryStage",
+      "page": "https://sketchfab.com/3d-models/wings-3e067ae08adb41eabb875256ceaa9ff9",
+      "height": 0.8,
+      "wings": {
+        "join": [-0.811, 0.2, -0.07],
+        "lower": ["Object_6", "Object_8", "Object_10", "Object_12"]
+      },
+      "bones": {
+        "wing_base": "spineBase",
+        "wing_upper.L": "leftWingShoulder",
+        "wing_upper.R": "rightWingShoulder"
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "38e5ead1f65cc541c2fd50ba5b151ab29b5ea1ec",
+        "path": "originals/sketchfab/fairy-wings.glb"
+      }
     }
   ]
 }
