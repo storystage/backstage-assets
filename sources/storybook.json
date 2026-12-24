@@ -36,7 +36,8 @@
       "themes": [
         "storybook",
         "legend",
-        "history"
+        "history",
+        "people"
       ],
       "description": "Robin Hood, the outlaw of Sherwood Forest, in a green hood and cloak",
       "licence": "CC0-1.0",
@@ -57,7 +58,8 @@
         "storybook",
         "legend",
         "myth",
-        "history"
+        "history",
+        "people"
       ],
       "description": "King Arthur, fair-haired and bareheaded, in armour and a red cape",
       "exclude": {
@@ -83,7 +85,8 @@
         "storybook",
         "legend",
         "myth",
-        "fantasy"
+        "fantasy",
+        "people"
       ],
       "description": "Merlin the wizard, young, with black hair, in a tall purple pointed hat and robe",
       "licence": "CC0-1.0",
@@ -104,7 +107,8 @@
         "storybook",
         "legend",
         "myth",
-        "history"
+        "history",
+        "people"
       ],
       "description": "Beowulf the hero, bearded, in a bear hood and furs",
       "exclude": {
@@ -129,7 +133,8 @@
       "themes": [
         "storybook",
         "legend",
-        "myth"
+        "myth",
+        "people"
       ],
       "description": "Fionn mac Cumhaill, the Irish and Scottish giant, bearded, in furs",
       "height": 5,
@@ -156,7 +161,8 @@
       "themes": [
         "storybook",
         "legend",
-        "folk tale"
+        "folk tale",
+        "people"
       ],
       "description": "Maid Marian, a young woman with long brown hair, in a long crimson dress and cloak, with a gold circlet",
       "licence": "CC0-1.0",
@@ -267,7 +273,8 @@
         "storybook",
         "legend",
         "myth",
-        "Welsh"
+        "Welsh",
+        "people"
       ],
       "description": "Branwen of the Mabinogion, a young woman with long dark hair, in a long blue dress and cloak, with a gold circlet",
       "licence": "CC0-1.0",
@@ -387,7 +394,8 @@
       "themes": [
         "storybook",
         "myth",
-        "Greek"
+        "Greek",
+        "people"
       ],
       "description": "Medusa of the Greek myths, a young woman in a long white dress, with green snakes for hair",
       "licence": "CC0-1.0",
@@ -646,7 +654,8 @@
         "storybook",
         "folk tale",
         "myth",
-        "sea"
+        "sea",
+        "people"
       ],
       "description": "a selkie, a seal-woman of Scottish and Irish tales, in a silver-grey hooded sealskin cloak",
       "licence": "CC0-1.0",
@@ -707,7 +716,8 @@
       "themes": [
         "storybook",
         "mystery",
-        "Victorian"
+        "Victorian",
+        "people"
       ],
       "description": "a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass",
       "licence": "CC0-1.0",
@@ -946,7 +956,8 @@
       "themes": [
         "storybook",
         "mystery",
-        "Victorian"
+        "Victorian",
+        "people"
       ],
       "description": "a doctor with a grey beard and moustache, in a black bowler hat and a green coat",
       "licence": "CC0-1.0",
@@ -1057,7 +1068,8 @@
       "themes": [
         "storybook",
         "folk tale",
-        "West African"
+        "West African",
+        "people"
       ],
       "description": "Anansi the Akan trickster: a man in orange and purple, with a striped headwrap and eight striped spider legs",
       "licence": "CC0-1.0",

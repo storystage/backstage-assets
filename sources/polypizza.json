@@ -488,6 +488,7 @@
       "credit": "Toy block by GreatGavino, CC BY 3.0, via Poly Pizza",
       "page": "https://poly.pizza/m/RtwMoLvuTl",
       "height": 0.08,
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "f00da690898cf0b2532e190eee03b197f7254f30",
@@ -530,6 +531,7 @@
       "credit": "Pile of books by Danni Bittman, CC BY 3.0, via Poly Pizza",
       "page": "https://poly.pizza/m/1WggoIFq8tx",
       "height": 0.15,
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "f00da690898cf0b2532e190eee03b197f7254f30",
@@ -1495,6 +1497,7 @@
       "page": "https://poly.pizza/m/5RlkbcRZiP1",
       "height": 3.6,
       "cut": 0.3,
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
@@ -1870,6 +1873,7 @@
       "credit": "Barbecue by CreativeTrio (CC0), via Poly Pizza",
       "page": "https://poly.pizza/m/ZZyQvAYY5L",
       "height": 1.1,
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
