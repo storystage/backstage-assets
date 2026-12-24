@@ -2389,6 +2389,70 @@
       ]
     }
   },
+  "kaykit/Prop/blue-dining-chair": {
+    "source": "kaykit",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_B.gltf",
+        "sha256": "e9cb04ebee4a60a22a26449b46c22efd3c7a022a3bab937ac813ed30f4392855"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_B.bin",
+        "sha256": "1862f8c8392a67e39219e480ba2aafd19e67bbbfe7c6d3b459f082dea041a1fa"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 384,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 384,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "kaykit/Prop/blue-padded-chair": {
+    "source": "kaykit",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_C.gltf",
+        "sha256": "fc042915c24c52f96f0571db348a2de275b15c0065c3e561fce37d4dbc81568a"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_C.bin",
+        "sha256": "dbcd655953927997f2a4f61676692d053f4eb261b364fe5441276aa4614cfc9d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 288,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 288,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "kaykit/Prop/mug": {
     "source": "kaykit",
     "fetched": [
@@ -2411,6 +2475,38 @@
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 426,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "kaykit/Prop/yellow-armchair": {
+    "source": "kaykit",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/armchair_pillows.gltf",
+        "sha256": "1344db27a72870fb0a1b43ffcfe12f5f3dd3284f5dcecd10ed593d6e0d940f79"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/armchair_pillows.bin",
+        "sha256": "b40556981e1bd4593ccaf7a14593f32e20859c2f2e6022a0ed0d1a278a4194a0"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/furniturebits_texture.png",
+        "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 614,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 614,
       "textureMaxPx": 1024
     },
     "fitsBudget": true,
@@ -3971,6 +4067,78 @@
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 35258,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "makehuman/Biped/p44": {
+    "source": "makehuman",
+    "fetched": [
+      {
+        "url": "generated:makehuman/p44.glb",
+        "sha256": "ba10adf598cf681acdb16c7059c7b13c86be226c04a9647e71db08c35b1d0669"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 19990,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 37566,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "makehuman/Biped/p45": {
+    "source": "makehuman",
+    "fetched": [
+      {
+        "url": "generated:makehuman/p45.glb",
+        "sha256": "1d97f64d4c0a36147352971a43652690f9e9d177554e97e49a2d2f761ded5d85"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 19991,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 34094,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "makehuman/Biped/p46": {
+    "source": "makehuman",
+    "fetched": [
+      {
+        "url": "generated:makehuman/p46.glb",
+        "sha256": "3ee20ebb48f842494d3f9bf33a4d5e35cf87bed0bb3e44e8f9b8b0b294d2c2f2"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 19989,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 38718,
       "textureMaxPx": 1024
     },
     "fitsBudget": true,
@@ -8882,6 +9050,54 @@
       "animations": []
     }
   },
+  "polyhaven/Prop/boombox": {
+    "source": "polyhaven",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/boombox/boombox_1k.gltf",
+        "sha256": "8f5851b81d0d0b16fadf9ca89133b59ee48718ed8d9f8244b87e4d293755d2d3"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/boombox/boombox.bin",
+        "sha256": "2579a18ff22b3c3466cd557ce3e4bbe517091bb7158172bdf9371ca993f9c49f"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/boombox/textures/boombox_nor_gl_1k.jpg",
+        "sha256": "684211254308ea8c8235852dc93b5c22dc80f62f2acfa83f71cf083076ab00cd"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/boombox/textures/boombox_diff_1k.jpg",
+        "sha256": "8ad03125524ecc218810f2b100dc047958184b3e98c6c2d89854fd7ec88be981"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/boombox/textures/boombox_arm_1k.jpg",
+        "sha256": "8fa0c9a71c2606a9acea192763adc733298267243a3abae75c75a2477f42cbf6"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/boombox/textures/boombox_speakers_diff_1k.jpg",
+        "sha256": "4240a5bbbed85dab19e10c753aa6022a9d5e8d3d1c3ff05620b8e62459dcd1b3"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/boombox/textures/boombox_speakers_arm_1k.jpg",
+        "sha256": "00d7de33b77f5c8f7386679dfcc9daad3f5ca124ced0021f641ecb6739364443"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 7998,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 10168,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "polyhaven/Prop/boulder": {
     "source": "polyhaven",
     "fetched": [
@@ -8964,6 +9180,46 @@
         "calathea_orbifolia_01_d",
         "calathea_orbifolia_01_e"
       ],
+      "animations": []
+    }
+  },
+  "polyhaven/Prop/cardboard-box": {
+    "source": "polyhaven",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/cardboard_box_01/cardboard_box_01_1k.gltf",
+        "sha256": "6038bcc5bba5a08a5f6643a265977e37e3d14553e62981e144c33a89f10b78e1"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/cardboard_box_01/cardboard_box_01.bin",
+        "sha256": "7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/cardboard_box_01/textures/cardboard_box_01_nor_gl_1k.jpg",
+        "sha256": "d2d1f529a851966b65411b5094510dd9eba03cd5c0a89921f79325c377a8e8eb"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/cardboard_box_01/textures/cardboard_box_01_diff_1k.jpg",
+        "sha256": "122c7ba8c5935e289804a730b480677a4bffdf74a45c91970cba682df92e171c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/cardboard_box_01/textures/cardboard_box_01_arm_1k.jpg",
+        "sha256": "5db63828d0f904c6a8d9c83afc912260b2a27261c15a28d06360519384574d2b"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 8000,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 16952,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
       "animations": []
     }
   },
@@ -9219,6 +9475,46 @@
       "animations": []
     }
   },
+  "polyhaven/Prop/garden-gnome": {
+    "source": "polyhaven",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/garden_gnome/garden_gnome_1k.gltf",
+        "sha256": "613f28205e58f4a1c2a638e2bbef41873a7c25d11aa30c2fe53e7ed941e4403e"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/garden_gnome/garden_gnome.bin",
+        "sha256": "d3b29486e4c7ad51ce564524e5e2b1c80afeef1b85ea4027a98ec3deca934b1d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/garden_gnome/textures/garden_gnome_nor_gl_1k.jpg",
+        "sha256": "b307397872a096621117e12dc28c4543a7021e6f01d3f341cf3b2346bc68ec89"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/garden_gnome/textures/garden_gnome_diff_1k.jpg",
+        "sha256": "83b80ce2bcdbba447886d87c0b7e386d7bde481b0874ecb6ddae703a2b19409d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/garden_gnome/textures/garden_gnome_arm_1k.jpg",
+        "sha256": "6dab7c92e9beccada880a069c5ebd8024652dff2c298f25ff0d066dac0e931bb"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 8000,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 28858,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "polyhaven/Prop/gazania": {
     "source": "polyhaven",
     "fetched": [
@@ -9267,6 +9563,86 @@
       "animations": []
     }
   },
+  "polyhaven/Prop/grandfather-clock": {
+    "source": "polyhaven",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/vintage_grandfather_clock_01/vintage_grandfather_clock_01_no_glass.gltf",
+        "sha256": "45cdce08afaa3f393515b85189faa8a1ff32ac7983633d0884f8401796c3aa67"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/vintage_grandfather_clock_01/vintage_grandfather_clock_01.bin",
+        "sha256": "a6369fa664dd13d281e87c63f0ba31a0350291c93322fd10ec63f2ba4d252fd3"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/vintage_grandfather_clock_01/textures/vintage_grandfather_clock_01_nor_gl_1k.jpg",
+        "sha256": "a41aff853e19918f81c6b3d2a4b14034ca002b136779f8e5daa10d33cbdbecf7"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/vintage_grandfather_clock_01/textures/vintage_grandfather_clock_01_diff_1k.jpg",
+        "sha256": "2da73ab925dd5c18aa4c428f34519919a115dc45c37cf27976a3a15323ef7d9f"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/vintage_grandfather_clock_01/textures/vintage_grandfather_clock_01_arm_1k.jpg",
+        "sha256": "e0425b70773bc624f296f3b83f3a8001ac05f3d2cbcd1b1e1bd79dd1ca4b94de"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 7999,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 8563,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "polyhaven/Prop/leather-dining-chair": {
+    "source": "polyhaven",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/dining_chair_02/dining_chair_02_1k.gltf",
+        "sha256": "88352a44a17319846f61fe03ce75c79fb1849aa508b6a262366c149c1bbd06b8"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/dining_chair_02/dining_chair_02.bin",
+        "sha256": "c7f1ef858f73815176d2ab304472a69ccf6097e971e5258eb924a75f841d4af5"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/dining_chair_02/textures/dining_chair_02_nor_gl_1k.jpg",
+        "sha256": "348703512ca1215f8389e9108419c2d1a46537663db25f423c3ef900d20cfe61"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/dining_chair_02/textures/dining_chair_02_diff_1k.jpg",
+        "sha256": "343990f764790da1149485a422dee2bc6797945a6af06a37d02d7a7de041acf5"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/dining_chair_02/textures/dining_chair_02_arm_1k.jpg",
+        "sha256": "0a81c0c886baa1e65d94fb6fb90ab4751bee319888ecf1c428ae62042d8a5b15"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 8000,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 22013,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "polyhaven/Prop/lemon": {
     "source": "polyhaven",
     "fetched": [
@@ -9297,6 +9673,195 @@
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 4012,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "polyhaven/Prop/lounge-chair": {
+    "source": "polyhaven",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/mid_century_lounge_chair/mid_century_lounge_chair_1k.gltf",
+        "sha256": "47c5769ee4dfa350e2506a6a76d8ef58a1e1060344acda35c503ddff46645d26"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/mid_century_lounge_chair/mid_century_lounge_chair.bin",
+        "sha256": "26346cdc548ad74b1b6db5734c8c231c3c740656b012de2cc3bbc2b3b975200c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/mid_century_lounge_chair/textures/mid_century_lounge_chair_nor_gl_1k.jpg",
+        "sha256": "4bb4b325e4478f5d9063e4e061cf34bc6ccc3067abda608c1548c4a367f50397"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/mid_century_lounge_chair/textures/mid_century_lounge_chair_diff_1k.jpg",
+        "sha256": "ae1f80e964426b49f70b402403c444a655bdaa363d8d43fee5b57fcb3b492c54"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/mid_century_lounge_chair/textures/mid_century_lounge_chair_arm_1k.jpg",
+        "sha256": "9fa5fa4af5306576a3a27886767feec5431f41d94df9119f2ccced8f0b024f1a"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 6148,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 6148,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "polyhaven/Prop/metal-bin": {
+    "source": "polyhaven",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/metal_trash_can/metal_trash_can_1k.gltf",
+        "sha256": "ccdc55ecfe43db2174c9257891e92551882a874564bb9a7908cafc5268b46c0c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/metal_trash_can/metal_trash_can.bin",
+        "sha256": "a9b9f526b655bef865933335f2cfc8c8f0bd1a35fda05b290a93e3061f2b6c8a"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/metal_trash_can/textures/metal_trash_can_nor_gl_1k.jpg",
+        "sha256": "b977f17aa9d4718ffc91a62868b7171b4479578b8cffd1d32001d92552af81a4"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/metal_trash_can/textures/metal_trash_can_diff_1k.jpg",
+        "sha256": "920c895a31b1cd2c000123c0592c70c33d46562752987da98070e7e0eebb662f"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/metal_trash_can/textures/metal_trash_can_arm_1k.jpg",
+        "sha256": "b23dcdb2ed40c1c6cfbd2d2779c6f075025b7269bfbbed2a70c6bdb7167e47fb"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/metal_trash_can/textures/metal_trash_can_rust_nor_gl_1k.jpg",
+        "sha256": "a5497588e00e5e56db72e701457fc8a46d3a1fa7d9dd7bf9d79e02cada09e84b"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/metal_trash_can/textures/metal_trash_can_rust_diff_1k.jpg",
+        "sha256": "51c44248305b111d978f7e0cbfe4a71ab7f49549968ce37c54b635d74c2cfba1"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/metal_trash_can/textures/metal_trash_can_rust_arm_1k.jpg",
+        "sha256": "31a6269e98a3a8b2a2d6db8f58724e0151d5312b5137e6d59b5a2ba873989159"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 6428,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 6428,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [
+        "metal_trash_can_rust",
+        "metal_trash_can_rust_handle_left",
+        "metal_trash_can_rust_handle_right",
+        "metal_trash_can_rust_lid"
+      ],
+      "animations": []
+    }
+  },
+  "polyhaven/Prop/microwave": {
+    "source": "polyhaven",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/vintage_microwave/vintage_microwave_1k.gltf",
+        "sha256": "d44f101ca3826e4ae4976bc4de96f31f15ea00f95775e41dc1eaf54aa598c8e0"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/vintage_microwave/vintage_microwave.bin",
+        "sha256": "f09ab1eb99ca23e7a3496ead7372de9281018c11ae5b2e9eb50f1d06f2bfe4a3"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/vintage_microwave/textures/vintage_microwave_nor_gl_1k.jpg",
+        "sha256": "9fd35346f2a6afa85d07c0904a3a8337dababb7347ee3c207e9243303e437b8c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/vintage_microwave/textures/vintage_microwave_diff_1k.jpg",
+        "sha256": "09a23468f70a41b16a3ae97b53940ff4178f5466a6e3a4ad4dfea416ed6691de"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/vintage_microwave/textures/vintage_microwave_arm_1k.jpg",
+        "sha256": "740abbcdda87c94e5bc2f40e3c9e8f7798e4ca6ca44ecd70f20c2c5b503f1ee0"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 7998,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 8120,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "polyhaven/Prop/modern-armchair": {
+    "source": "polyhaven",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/modern_arm_chair_01/modern_arm_chair_01_1k.gltf",
+        "sha256": "d31be520add2603447b43acedbdacf9516866f7c89e9ea9230c9edbac9cc6e6a"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/modern_arm_chair_01/modern_arm_chair_01.bin",
+        "sha256": "8755f2f498c0bb165660379d1b045465751c16bbeaf553c8dd76bb14c16d1ff6"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/modern_arm_chair_01/textures/modern_arm_chair_01_legs_nor_gl_1k.jpg",
+        "sha256": "af328e8530884907cf0d38a675338bb4e2b03c56ed2d21eb5abf505bb67c11de"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/modern_arm_chair_01/textures/modern_arm_chair_01_legs_diff_1k.jpg",
+        "sha256": "6291421a8db6cd9bbbc8c141aa087465d698427249f813d24c6e5ccdbf0bf536"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/modern_arm_chair_01/textures/modern_arm_chair_01_legs_arm_1k.jpg",
+        "sha256": "c76b65200a52cf649a865baf7f879dc34277b923edaac7ec8164eaf7c51c935d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg",
+        "sha256": "2717b9d22e1d3533e3c7436a0230b00b1d25bf396246679825c8db08edaba0a8"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_diff_1k.jpg",
+        "sha256": "f1935436b460ad5c03ac7ff9d1e1b4aaedcdc9a503d79c257beb8cdac2e9e1f7"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_arm_1k.jpg",
+        "sha256": "fec333290ddfd70e78428251874d30d5410d6d0a956dd84922b0d3f3596e4b7a"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 7999,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 8916,
       "textureMaxPx": 1024
     },
     "fitsBudget": true,
@@ -9768,6 +10333,46 @@
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 5444,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "polyhaven/Prop/painted-wooden-chair": {
+    "source": "polyhaven",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/painted_wooden_chair_01/painted_wooden_chair_01_1k.gltf",
+        "sha256": "34f55ebe1851b89c045dc62d4461c848de3b93c0668e752a2b5f6cbed2d91a5e"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/painted_wooden_chair_01/painted_wooden_chair_01.bin",
+        "sha256": "eaf952048db1e770c45898049b8abe28deb83d3dbbaad81d5e7e43e22a322295"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/painted_wooden_chair_01/textures/painted_wooden_chair_01_nor_gl_1k.jpg",
+        "sha256": "27301c3ac6a7daf9e0ba418ec85feaa44cc898e61d048211bca57133f22e1807"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/painted_wooden_chair_01/textures/painted_wooden_chair_01_diff_1k.jpg",
+        "sha256": "de67d1f8a0318616a7ee769cbe5c513301c2b25056542d011bb4359498f9e25d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/polyhaven/painted_wooden_chair_01/textures/painted_wooden_chair_01_arm_1k.jpg",
+        "sha256": "9d2de0ea0d630e8e5af05424b1f41b1ae4a80465d27a78eb471cd7f8556db84e"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 724,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 724,
       "textureMaxPx": 1024
     },
     "fitsBudget": true,
@@ -16897,6 +17502,30 @@
         "Unarmed_Melee_Attack_Punch_A",
         "Unarmed_Melee_Attack_Punch_B"
       ]
+    }
+  },
+  "storystage/Biped/pirate": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/made/pirate.glb",
+        "sha256": "cbabe3a27be4820bfbd562a0536bf0e2c1247821eeec867f4b87597fe90c5e9b"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 19989,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 27838,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
     }
   },
   "storystage/Ground/brick": {

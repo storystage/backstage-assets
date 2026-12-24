@@ -72,7 +72,10 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `kaykit/Biped/skeleton-minion` | Skeleton minion | CC0-1.0 | cast | 5288 | 1024 | yes | mapped | 2.17 m | glTF | 39 clips | 16 |
 | `kaykit/Biped/skeleton-rogue` | Skeleton rogue | CC0-1.0 | cast | 5278 | 1024 | yes | mapped | 2.31 m | glTF | 39 clips | 16 |
 | `kaykit/Biped/skeleton-warrior` | Skeleton warrior | CC0-1.0 | cast | 5934 | 1024 | yes | mapped | 2.59 m | glTF | 39 clips | 16 |
+| `kaykit/Prop/blue-dining-chair` | Blue dining chair | CC0-1.0 | props | 384 | 1024 | yes | none | 0.95 m | glTF | — | 4 |
+| `kaykit/Prop/blue-padded-chair` | Blue padded chair | CC0-1.0 | props | 288 | 1024 | yes | none | 0.95 m | glTF | — | 4 |
 | `kaykit/Prop/mug` | Mug | CC0-1.0 | props | 426 | 1024 | yes | none | 0.55 m | glTF | — | 4 |
+| `kaykit/Prop/yellow-armchair` | Yellow armchair | CC0-1.0 | props | 614 | 1024 | yes | none | 0.95 m | glTF | — | 4 |
 | `kenney/Prop/bath` | Bath | CC0-1.0 | props | 602 | — | yes | none | 0.6 m | glTF | — | 4 |
 | `kenney/Prop/coffee-machine` | Coffee machine | CC0-1.0 | props | 166 | — | yes | none | 0.4 m | glTF | — | 4 |
 | `kenney/Prop/corner-worktop` | Corner worktop | CC0-1.0 | props | 54 | — | yes | none | 0.9 m | glTF | — | 4 |
@@ -138,6 +141,9 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `makehuman/Biped/p41` | Erin | CC0-1.0 | cast | 35472 → 19987 | 1024 | yes | mapped | 1.65 m | glTF | — | 16 |
 | `makehuman/Biped/p42` | Orla | CC0-1.0 | cast | 36980 → 19991 | 1024 | yes | mapped | 1.42 m | glTF | — | 16 |
 | `makehuman/Biped/p43` | Sorcerer | CC-BY-4.0 | cast | 35258 → 19989 | 1024 | yes | mapped | 2.13 m | glTF | — | 16 |
+| `makehuman/Biped/p44` | Ada | CC0-1.0 | cast | 37566 → 19990 | 1024 | yes | mapped | 0.73 m | glTF | — | 16 |
+| `makehuman/Biped/p45` | Otis | CC0-1.0 | cast | 34094 → 19991 | 1024 | yes | mapped | 0.81 m | glTF | — | 16 |
+| `makehuman/Biped/p46` | Finn | CC0-1.0 | cast | 38718 → 19989 | 1024 | yes | mapped | 0.73 m | glTF | — | 16 |
 | `nasa/Prop/gemini-spacesuit` | Gemini spacesuit | public-domain | props | 114463 → 7986 | — | yes | none | 1.8 m | glTF | — | 4 |
 | `nasa/Prop/mark-iii-spacesuit` | Mark III spacesuit | public-domain | props | 69202 → 7877 | 700 → 0 | yes | none | 1.9 m | glTF | — | 4 |
 | `nasa/Prop/mercury-spacesuit` | Mercury spacesuit | public-domain | props | 110252 → 7988 | — | yes | none | 1.8 m | glTF | — | 4 |
@@ -339,16 +345,25 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polyhaven/Prop/apple` | Round apple | CC0-1.0 | props | 7012 | 1024 | yes | none | 0.09 m | glTF | — | 4 |
 | `polyhaven/Prop/avocado` | Avocado | CC0-1.0 | props | 7743 | 1024 | yes | none | 0.14 m | glTF | — | 4 |
 | `polyhaven/Prop/bananas` | Bunch of bananas | CC0-1.0 | props | 25876 → 8000 | 1024 | yes | none | 0.18 m | glTF | 4 parts | 4 |
+| `polyhaven/Prop/boombox` | Boombox | CC0-1.0 | props | 10168 → 7998 | 1024 | yes | none | 0.47 m | glTF | — | 4 |
 | `polyhaven/Prop/boulder` | Boulder | CC0-1.0 | set | 66122 → 19600 | 1024 | yes | none | 1 m | glTF | — | 4 |
 | `polyhaven/Prop/calathea` | Calathea | CC0-1.0 | props | 5904 | 1024 | yes | none | 0.42 m | glTF | 4 parts | 4 |
+| `polyhaven/Prop/cardboard-box` | Cardboard box | CC0-1.0 | props | 16952 → 8000 | 1024 | yes | none | 0.34 m | glTF | — | 4 |
 | `polyhaven/Prop/conch-shell` | Spider conch shell | CC0-1.0 | props | 12498 → 8000 | 1024 | yes | none | 0.05 m | glTF | — | 4 |
 | `polyhaven/Prop/dandelion` | Dandelion | CC0-1.0 | props | 23542 → 7666 | 1024 | yes | none | 0.16 m | glTF | 4 parts | 4 |
 | `polyhaven/Prop/fallen-branch` | Fallen branch | CC0-1.0 | props | 5933 | 1024 | yes | none | 0.34 m | glTF | 2 parts | 4 |
 | `polyhaven/Prop/fallen-log` | Fallen log | CC0-1.0 | set | 101802 → 20000 | 1024 | yes | none | 0.29 m | glTF | — | 4 |
 | `polyhaven/Prop/fern` | Fern | CC0-1.0 | props | 2384 | 1024 | yes | none | 0.43 m | glTF | 3 parts | 4 |
 | `polyhaven/Prop/flat-stone` | Flat stone | CC0-1.0 | props | 12416 → 8000 | 1024 | yes | none | 0.03 m | glTF | — | 4 |
+| `polyhaven/Prop/garden-gnome` | Garden gnome | CC0-1.0 | props | 28858 → 8000 | 1024 | yes | none | 0.6 m | glTF | — | 4 |
 | `polyhaven/Prop/gazania` | Gazania flower | CC0-1.0 | props | 3540 | 1024 | yes | none | 0.17 m | glTF | 7 parts | 4 |
+| `polyhaven/Prop/grandfather-clock` | Grandfather clock | CC0-1.0 | props | 8563 → 7999 | 1024 | yes | none | 2.19 m | glTF | — | 4 |
+| `polyhaven/Prop/leather-dining-chair` | Leather dining chair | CC0-1.0 | props | 22013 → 8000 | 1024 | yes | none | 0.97 m | glTF | — | 4 |
 | `polyhaven/Prop/lemon` | Lemon | CC0-1.0 | props | 4012 | 1024 | yes | none | 0.1 m | glTF | — | 4 |
+| `polyhaven/Prop/lounge-chair` | Lounge chair | CC0-1.0 | props | 6148 | 1024 | yes | none | 1.17 m | glTF | — | 4 |
+| `polyhaven/Prop/metal-bin` | Metal bin | CC0-1.0 | props | 6428 | 1024 | yes | none | 0.91 m | glTF | 4 parts | 4 |
+| `polyhaven/Prop/microwave` | Microwave | CC0-1.0 | props | 8120 → 7998 | 1024 | yes | none | 0.53 m | glTF | — | 4 |
+| `polyhaven/Prop/modern-armchair` | Modern armchair | CC0-1.0 | props | 8916 → 7999 | 1024 | yes | none | 1.02 m | glTF | — | 4 |
 | `polyhaven/Prop/money-tree` | Money tree | CC0-1.0 | set | 28105 → 19998 | 1024 | yes | none | 1.9 m | glTF | 6 parts | 4 |
 | `polyhaven/Prop/moon-rock-1` | Moon rock 1 | CC0-1.0 | props | 18668 → 7996 | 1024 | yes | none | 0.08 m | glTF | — | 4 |
 | `polyhaven/Prop/moon-rock-2` | Moon rock 2 | CC0-1.0 | props | 3304 | 1024 | yes | none | 0.2 m | glTF | — | 4 |
@@ -360,6 +375,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polyhaven/Prop/mossy-rock` | Mossy rock | CC0-1.0 | set | 10589 | 1024 | yes | none | 1.77 m | glTF | 5 parts | 4 |
 | `polyhaven/Prop/nettle` | Nettle | CC0-1.0 | props | 6984 | 1024 | yes | none | 0.22 m | glTF | 5 parts | 4 |
 | `polyhaven/Prop/onion` | Onion | CC0-1.0 | props | 5444 | 1024 | yes | none | 0.09 m | glTF | — | 4 |
+| `polyhaven/Prop/painted-wooden-chair` | Painted wooden chair | CC0-1.0 | props | 724 | 1024 | yes | none | 0.96 m | glTF | — | 4 |
 | `polyhaven/Prop/periwinkle` | Periwinkle | CC0-1.0 | props | 11252 → 8000 | 1024 | yes | none | 0.4 m | glTF | 5 parts | 4 |
 | `polyhaven/Prop/planter-box` | Planter box | CC0-1.0 | props | 8094 → 8000 | 1024 | yes | none | 0.42 m | glTF | — | 4 |
 | `polyhaven/Prop/pomegranate` | Pomegranate | CC0-1.0 | props | 8142 → 8000 | 1024 | yes | none | 0.11 m | glTF | — | 4 |
@@ -603,6 +619,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `storybook/Biped/robin-hood` | Robin Hood | CC0-1.0 | cast | 4005 | 1024 | yes | mapped | 2.25 m | glTF | 5 parts, 35 clips | 16 |
 | `storybook/Biped/selkie` | Selkie | CC0-1.0 | cast | 4005 | 1024 | yes | mapped | 2.25 m | glTF | 5 parts, 35 clips | 16 |
 | `storybook/Biped/sherlock-holmes` | The detective | CC0-1.0 | cast | 6993 → 6225 | 1024 | yes | mapped | 2.2 m | glTF | 5 parts, 35 clips | 16 |
+| `storystage/Biped/pirate` | Pirate | CC0-1.0 | cast | 27838 → 19989 | 1024 | yes | mapped | 1.75 m | glTF | — | 16 |
 | `storystage/Ground/brick` | Brick | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
 | `storystage/Ground/brownSavannaGrass` | Brown savanna grass | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
 | `storystage/Ground/darkForestFloor` | Dark forest floor | CC0-1.0 | backdrops | 2 | 1024 | yes | none | 1 m | glTF | — | 1 |
@@ -727,4 +744,4 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 
 **Taken out:** none. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
 
-**Prompter catalogue:** the index in its system prompt is about 11,961 of 12,000 tokens; every full line, which requests carry a few at a time, about 37,273. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 10,493 of 12,000 tokens; every full line, which requests carry a few at a time, about 38,067. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.

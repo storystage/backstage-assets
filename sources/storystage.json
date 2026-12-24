@@ -481,6 +481,26 @@
       "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
       "height": 1.48,
       "texture": 512,
+      "cover": [
+        {
+          "texture": "industrial_microscope_diff_1k",
+          "at": [
+            288,
+            533,
+            33,
+            38
+          ]
+        },
+        {
+          "texture": "industrial_microscope_diff_1k",
+          "at": [
+            82,
+            124,
+            20,
+            34
+          ]
+        }
+      ],
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
@@ -742,6 +762,26 @@
         "github": "storystage/backstage-assets",
         "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
         "path": "originals/made/suitcase.glb"
+      }
+    },
+    {
+      "id": "storystage/Biped/pirate",
+      "displayName": "Pirate",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "sea",
+        "fantasy"
+      ],
+      "description": "an older pirate in a red headscarf and an eye patch, with an orange shirt, a brown waistcoat, jeans and tall black boots",
+      "licence": "CC0-1.0",
+      "credit": "Pirate, made with MakeHuman, dressed for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.75,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "path": "originals/made/pirate.glb"
       }
     }
   ]

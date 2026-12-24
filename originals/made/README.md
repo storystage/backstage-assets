@@ -34,5 +34,8 @@ Simple models S4 made in Blender with `make.py`, for things nobody offers well o
 | `volleyball.glb` | Volleyball | nothing else | CC0 1.0 | `0b1a13b52019655f0081d07fdf949f5fb1fbcaad3f709c8d7ef0d562e5c76052` |
 | `suitcase.glb` | Suitcase | nothing else | CC0 1.0 | `86cefd3e467af508ab545b0100d0858d3692f6cffda304f488a5bf066ba5db34` |
 | `dolls-house.glb` | Doll's house | [Dollhouse](https://sketchfab.com/3d-models/dollhouse-a2c9089a27a9407dad300daa155768e1) by ridevel, thinned from 56,376 triangles | CC BY 4.0 | `9e87f60276e73f2864ec8254c76378ee1f5071bb1da5a2b283c452e31f682340` |
+| `pirate.glb` | Pirate | Ravi, one of Backstage's own people (`makehuman/Biped/p29`), made with [MakeHuman](https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html) (CC0) | CC0 1.0 | `cbabe3a27be4820bfbd562a0536bf0e2c1247821eeec867f4b87597fe90c5e9b` |
 
 The Sketchfab models were downloaded from their pages in the owner's browser, signed in, and each licence read in the `license.txt` that came with it. `make.py` also turned the helicopter in `../poly-google` from the OBJ file its page gives into a `.glb`.
+
+`pirate.py` dressed Ravi as the pirate: the headscarf, waistcoat, sash and boots are cut from the model's own head and clothes, so they move with the skeleton. The pirate carries no weapon.

@@ -2,7 +2,7 @@
 
 Rendered from the exported glTF files.
 
-| Sorcerer |
-|---|
-| ![Sorcerer](p43.png) |
+| Ada | Otis | Finn |
+|---|---|---|
+| ![Ada](p44.png) | ![Otis](p45.png) | ![Finn](p46.png) |
 

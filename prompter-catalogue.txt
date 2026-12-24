@@ -117,6 +117,9 @@ Cast
     makehuman/Biped/p41: Erin, a girl of 17 with long blonde hair, in a long pink dress [everyday, teenagers] 1.65 m, joints J2
     makehuman/Biped/p42: Orla, a girl of 11 with blonde hair tied back, in a long orange dress [everyday, children] 1.42 m, joints J2
     makehuman/Biped/p43: Sorcerer, a sorcerer of 80 with long grey hair, in a long purple robe with a gold hem and a tall purple hat [everyday, older people] 2.13 m, joints J2
+    makehuman/Biped/p44: Ada, a girl of 2 with short curly black hair, in blue dungarees and a purple T-shirt [everyday, children] 0.73 m, joints J2
+    makehuman/Biped/p45: Otis, a boy of 3 with short black hair, in a yellow shirt and grey trousers [everyday, children] 0.81 m, joints J2
+    makehuman/Biped/p46: Finn, a boy of 2 with short brown hair, in blue dungarees and a teal T-shirt [everyday, children] 0.73 m, joints J2
     osa/Biped/agnes: Agnes, a skeleton in a pink jumper with a yellow sun on it [fantasy, spooky] 1.73 m, joints J2
     osa/Biped/ajo-majo: Ajo Majo, a pink axolotl in a purple hoodie [fantasy, animals] 0.88 m, joints J3
     osa/Biped/alien-teen: Alien Teen, an alien teenager with one big eye, in an orange and black top and shorts [fantasy, space] 1.34 m, joints J2
@@ -229,6 +232,7 @@ Cast
     storybook/Biped/robin-hood: Robin Hood, Robin Hood, the outlaw of Sherwood Forest, in a green hood and cloak [storybook, legend, history] 2.25 m, joints J1
     storybook/Biped/selkie: Selkie, a selkie, a seal-woman of Scottish and Irish tales, in a silver-grey hooded sealskin cloak [storybook, folk tale, myth, sea] 2.25 m, joints J1
     storybook/Biped/sherlock-holmes: The detective, a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass [storybook, mystery, Victorian] 2.2 m, joints J1
+    storystage/Biped/pirate: Pirate, an older pirate in a red headscarf and an eye patch, with an orange shirt, a brown waistcoat, jeans and tall black boots [sea, fantasy] 1.75 m, joints J2
     vrmc/Biped/seed-san: Seed-san, a young woman with short dark hair, in a white and blue jumpsuit, with a robot arm on her back [everyday, space] 1.58 m, joints J27
   Flyer
     gobkit/Flyer/bat: Bat, a round yellow bat with big pointed ears and purple wings [animals, night, spooky] 0.15 m, joints J28
@@ -352,7 +356,10 @@ Props
     storystage/Light/lamplight: Lamplight, a warm light to place in a scene, as from a lamp; the light shows, not the lamp [light, everyday] 0.4 m, no joints
     storystage/Light/spotlight: Spotlight, a white light to place in a scene and point at somebody; the light shows, not the lamp [light, theatre] 0.74 m, no joints
   Prop
+    kaykit/Prop/blue-dining-chair: Blue dining chair, a chunky cartoon chair with wooden legs and a blue seat and back [home] 0.95 m, no joints
+    kaykit/Prop/blue-padded-chair: Blue padded chair, a chunky cartoon chair with a curved blue seat and short wooden legs [home] 0.95 m, no joints
     kaykit/Prop/mug: Mug, a big wooden mug with metal bands, full to the top with froth [fantasy, food] 0.55 m, no joints
+    kaykit/Prop/yellow-armchair: Yellow armchair, a chunky yellow cartoon armchair with a blue cushion [home] 0.95 m, no joints
     kenney/Prop/bath: Bath, a white bath with taps [home] 0.6 m, no joints
     kenney/Prop/coffee-machine: Coffee machine, a grey coffee machine with a cup under it [home, kitchen] 0.4 m, no joints
     kenney/Prop/corner-worktop: Corner worktop, a kitchen cupboard and worktop that fits in a corner [home, kitchen] 0.9 m, no joints
@@ -403,14 +410,23 @@ Props
     polyhaven/Prop/apple: Round apple, a red apple [food, kitchen] 0.09 m, no joints
     polyhaven/Prop/avocado: Avocado, a dark green avocado [food, kitchen] 0.14 m, no joints
     polyhaven/Prop/bananas: Bunch of bananas, a bunch of four yellow bananas [food, kitchen] 0.18 m, no joints
+    polyhaven/Prop/boombox: Boombox, an old grey radio and cassette player with two big speakers, a handle and stickers [music, home] 0.47 m, no joints
     polyhaven/Prop/calathea: Calathea, a rainforest plant with big round striped leaves [plants, jungle] 0.42 m, no joints
+    polyhaven/Prop/cardboard-box: Cardboard box, a battered brown cardboard box tied with white tape [home, post] 0.34 m, no joints
     polyhaven/Prop/conch-shell: Spider conch shell, a seashell with long spiky fingers along one side [sea, beach] 0.05 m, no joints
     polyhaven/Prop/dandelion: Dandelion, a yellow dandelion flower on a stalk above toothed leaves [plants, garden] 0.16 m, no joints
     polyhaven/Prop/fallen-branch: Fallen branch, a dry twisted branch lying on the ground [woodland, nature] 0.34 m, no joints
     polyhaven/Prop/fern: Fern, a low green fern with feathery fronds [plants, woodland] 0.43 m, no joints
     polyhaven/Prop/flat-stone: Flat stone, a flat grey stone [beach, river] 0.03 m, no joints
+    polyhaven/Prop/garden-gnome: Garden gnome, a garden gnome with a white beard, a red hat and a lantern [garden] 0.6 m, no joints
     polyhaven/Prop/gazania: Gazania flower, a low plant with orange daisy-like flowers and long leaves [plants, garden] 0.17 m, no joints
+    polyhaven/Prop/grandfather-clock: Grandfather clock, a tall old wooden clock with a white dial [home, history] 2.19 m, no joints
+    polyhaven/Prop/leather-dining-chair: Leather dining chair, a dark brown leather dining chair with a tall buttoned back [home] 0.97 m, no joints
     polyhaven/Prop/lemon: Lemon, a yellow lemon [food, kitchen] 0.1 m, no joints
+    polyhaven/Prop/lounge-chair: Lounge chair, a curved wooden chair with brown leather cushions on a metal foot [home, office] 1.17 m, no joints
+    polyhaven/Prop/metal-bin: Metal bin, a grey metal dustbin with its lid leaning against it [town] 0.91 m, no joints
+    polyhaven/Prop/microwave: Microwave, an old-fashioned wooden microwave oven with a black door [home, kitchen] 0.53 m, no joints
+    polyhaven/Prop/modern-armchair: Modern armchair, a wooden armchair with black cushions [home] 1.02 m, no joints
     polyhaven/Prop/moon-rock-1: Moon rock 1, a small grey rock brought back from the Moon [space, moon] 0.08 m, no joints
     polyhaven/Prop/moon-rock-2: Moon rock 2, a small grey rock brought back from the Moon [space, moon] 0.2 m, no joints
     polyhaven/Prop/moon-rock-3: Moon rock 3, a small grey rock brought back from the Moon [space, moon] 0.06 m, no joints
@@ -420,6 +436,7 @@ Props
     polyhaven/Prop/moon-rock-7: Moon rock 7, a small grey rock brought back from the Moon [space, moon] 0.06 m, no joints
     polyhaven/Prop/nettle: Nettle, a stinging nettle with pairs of jagged leaves up its stem [plants, woodland] 0.22 m, no joints
     polyhaven/Prop/onion: Onion, a round brown onion with dry papery outer layers [food, kitchen] 0.09 m, no joints
+    polyhaven/Prop/painted-wooden-chair: Painted wooden chair, a plain wooden chair painted white [home, school] 0.96 m, no joints
     polyhaven/Prop/periwinkle: Periwinkle, a leafy plant with small pink flowers [plants, garden] 0.4 m, no joints
     polyhaven/Prop/planter-box: Planter box, a long wooden planter box filled with soil [plants, garden] 0.42 m, no joints
     polyhaven/Prop/pomegranate: Pomegranate, a round red pomegranate [food, kitchen] 0.11 m, no joints

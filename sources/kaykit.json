@@ -218,6 +218,63 @@
         "commit": "672074b73ba276876a19e8816ecdc5241817ab47",
         "path": "addons/kaykit_character_pack_adventures/Assets/gltf/mug_full.gltf"
       }
+    },
+    {
+      "id": "kaykit/Prop/blue-dining-chair",
+      "displayName": "Blue dining chair",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a chunky cartoon chair with wooden legs and a blue seat and back",
+      "licence": "CC0-1.0",
+      "credit": "Chair B by Kay Lousberg, KayKit Furniture Bits (CC0)",
+      "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_B.gltf",
+      "height": 0.95,
+      "fetch": {
+        "github": "KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+        "commit": "96d5930a8dbdb363409bbc2d3341718b00e17c9c",
+        "path": "addons/kaykit_furniture_bits/Assets/gltf/chair_B.gltf"
+      }
+    },
+    {
+      "id": "kaykit/Prop/blue-padded-chair",
+      "displayName": "Blue padded chair",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a chunky cartoon chair with a curved blue seat and short wooden legs",
+      "licence": "CC0-1.0",
+      "credit": "Chair C by Kay Lousberg, KayKit Furniture Bits (CC0)",
+      "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_C.gltf",
+      "height": 0.95,
+      "fetch": {
+        "github": "KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+        "commit": "96d5930a8dbdb363409bbc2d3341718b00e17c9c",
+        "path": "addons/kaykit_furniture_bits/Assets/gltf/chair_C.gltf"
+      }
+    },
+    {
+      "id": "kaykit/Prop/yellow-armchair",
+      "displayName": "Yellow armchair",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a chunky yellow cartoon armchair with a blue cushion",
+      "licence": "CC0-1.0",
+      "credit": "Armchair with pillows by Kay Lousberg, KayKit Furniture Bits (CC0)",
+      "page": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/armchair_pillows.gltf",
+      "height": 0.95,
+      "fetch": {
+        "github": "KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+        "commit": "96d5930a8dbdb363409bbc2d3341718b00e17c9c",
+        "path": "addons/kaykit_furniture_bits/Assets/gltf/armchair_pillows.gltf"
+      }
     }
   ]
 }
