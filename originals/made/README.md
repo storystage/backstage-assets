@@ -16,5 +16,10 @@ Simple models S4 made in Blender with `make.py`, for things nobody offers well o
 | `sweet-machine.glb` | Sweet machine | nothing else | CC0 1.0 | `1c431d767c0860ff5f2f511c9dadcafa63a656b9578e0babe605b5b2866cbb89` |
 | `laboratory-bench.glb` | Laboratory bench | [Industrial Microscope](https://polyhaven.com/a/industrial_microscope) by Lukas Walzer, Poly Haven (CC0) | CC0 1.0 | `0dae5996908cbaf3d734e218ca31432c8bbefab4b28646754c7a3c80fa189b13` |
 | `lily-pads.glb` | Lily pads | six of [Low Poly Lily Pad](https://sketchfab.com/3d-models/low-poly-lily-pad-85432122196d41a38f21288fac1f761e) by Logan S., with a flower added | CC BY 4.0 | `3b311d1c4d3670686ad09546a71ff2c7c14c01de021ca642b83294666bc043a3` |
+| `park-bench.glb` | Park bench | nothing else | CC0 1.0 | `c6b912acadc66544183a73e3aa2675da1e1836b583d845ecc1657fe544b4290e` |
+| `cot.glb` | Cot | nothing else | CC0 1.0 | `d09ec4f2c3f17604436c3ae5f695d5bad433d849b0623cb4b11aa4ff81f8a458` |
+| `chest-of-drawers.glb` | Chest of drawers | nothing else | CC0 1.0 | `6faa9bdbaaf399ca91a74f5346bd4020fc61881debd229451b9eff1472021109` |
+| `double-bed.glb` | Double bed | [Kenney's Furniture Kit](https://www.kenney.nl/assets/furniture-kit) (CC0): the double bed, at its real size | CC0 1.0 | `bee432286966a5058dfcc563dbd79dae1def2957c544fc177b4d33467731228d` |
+| `desktop-computer.glb` | Desktop computer | [Kenney's Furniture Kit](https://www.kenney.nl/assets/furniture-kit) (CC0): a screen, a keyboard and a mouse | CC0 1.0 | `550aa8626485f207c80d931d29811ee894c9703be637791090bbaf35958ce62b` |
 
 The lily pad was downloaded from its page in the owner's browser, signed in, and its licence read in the `license.txt` that came with it. `make.py` also turned the helicopter in `../poly-google` from the OBJ file its page gives into a `.glb`.

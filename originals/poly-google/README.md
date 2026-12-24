@@ -89,6 +89,7 @@ The animals have no skeleton yet: they join the cast with no joints (they move a
 | `hot-air-balloon.glb` | Hot-air balloon | Hot air balloon | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/7eSQwXI898e) | the page's download, in the owner's browser | `c7ef893d9bdc53030f92481b2cafae5bc3c3cb15661fc379f648ee3360978004` |
 | `flying-saucer.glb` | Flying saucer | Flying saucer | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/fojR5i3h_nh) | the page's download, in the owner's browser | `86bd5760493e1631a86695cba3b80523297deff740ec9b97855ed9acc2c92090` |
 | `helicopter.glb` | Helicopter | Helicopter | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/cTzINMr0WdS) | the page's download, in the owner's browser (OBJ) | `f30d588109054d9c95e66b9756d82faa10aa3333ad45f7d1d9815896bd793438` |
+| `sailing-boat.glb` | Sailing boat | Sailboat | Poly by Google | CC BY 3.0 | [page](https://poly.pizza/m/1d76pfN4Dne) | the page's download, in the owner's browser | `513a475902b43b39f84ac0f5303b5b149ab5051a3757dd62b36f353bdbb86be5` |
 
 **The turnip** was added on 29 November 2026 (the owner's pick of that day, from S4's sheet of Backstage gaps), for *The Enormous Turnip* in use case 1: a learner scales it up in the set-up.
 
@@ -96,4 +97,4 @@ The animals have no skeleton yet: they join the cast with no joints (they move a
 
 **The icebergs and islands** were added on 23 December 2026 (the owner's picks of that day). The build slices off the part of each iceberg that is under the water, and leaves out the hilly island's own disc of sea (`Cylinder002`).
 
-**The hot-air balloon, flying saucer and helicopter** were added on 24 December 2026 (the owner's picks of that day). The helicopter's page gives only an OBJ file, so it was turned into a `.glb` in Blender, facing forward (`../made/make.py`).
+**The hot-air balloon, flying saucer, helicopter and sailing boat** were added on 24 December 2026 (the owner's picks of that day). The helicopter's page gives only an OBJ file, so it was turned into a `.glb` in Blender, facing forward (`../made/make.py`). The sailing boat was turned to face forward the same way.

@@ -211,7 +211,86 @@ def lily_pads():
 
 def helicopter(): m=bake(load(H+"/helicopter/helicopter.glb")); place(m,h=3.2,turn=pi)
 
-ALL = [fireplace, sweet_machine, hot_tub, remote, clothes_rail, lab_bench, palette, canvas, brush, rubbish, shower_bath, lily_pads, helicopter]
+def cot():
+    for x in(-.62,.62):
+        for y in(-.33,.33): box(x,y,0,.06,.06,1.0,W,.012); ball(x,y,1.02,.04,W)
+    for y in(-.33,.33): box(0,y,.88,1.2,.04,.06,W); box(0,y,.3,1.2,.04,.06,W); [cyl(-.52+i*.104,y,.35,.012,.54,"e9d3ae",10) for i in range(11)]
+    for x in(-.62,.62): box(x,0,.3,.035,.62,.62,"e9d3ae",.02); box(x,0,.9,.045,.62,.06,W)
+    box(0,0,.33,1.2,.62,.05,W); box(0,0,.38,1.16,.6,.12,"fdfdfb",.04); box(.2,0,.45,.74,.61,.07,"8ec5e8",.03); box(-.43,0,.49,.22,.42,.07,"ffffff",.03)
+
+def drawers():
+    box(0,0,.1,1.0,.48,.75,W,.012); box(0,0,.85,1.06,.53,.04,DW,.012); [box(x,y,0,.06,.06,.1,DW) for x in(-.44,.44) for y in(-.18,.18)]
+    for r in range(3):
+        for s in(-1,1): box(s*.245,-.245,.13+r*.24,.46,.02,.21,"d9b284",.008); ball(s*.245,-.268,.235+r*.24,.018,DW)
+
+CK=H+"/kenney-car-kit/unpacked/Models/GLB format/"
+
+def car(n,h): m=bake(load(CK+n+".glb")); return place(m,h=h)
+
+def recolour(m,test,c,**k):  # faces whose picture colour passes the test
+    for o in m:
+        me=o.data; img=next(n.image for n in me.materials[0].node_tree.nodes if n.type=="TEX_IMAGE"); w,h=img.size; px=img.pixels[:] if not hasattr(recolour,"px") else recolour.px; recolour.px=px
+        uv=me.uv_layers.active.data; me.materials.append(mat(c,**k)); seen={}
+        for p in me.polygons:
+            u=sum(uv[i].uv[0] for i in p.loop_indices)/p.loop_total; v=sum(uv[i].uv[1] for i in p.loop_indices)/p.loop_total
+            i=4*(min(h-1,int(v%1*h))*w+min(w-1,int(u%1*w))); c3=tuple(round(q,2) for q in px[i:i+3]); seen[c3]=seen.get(c3,0)+1
+            if test(*c3): p.material_index=len(me.materials)-1
+        print("COL",o.name,sorted(seen.items(),key=lambda t:-t[1])[:9])
+
+def limousine():
+    m=car("sedan",1.45); lo,hi=bounds(m); L=3.2
+    recolour(m,lambda r,g,b:r>.8 and .345<g<.62 and b<.45,"23262d",ro=.35)
+    for o in m:
+        I=o.matrix_world.inverted(); me=o.data=o.data.copy()
+        if "wheel" in o.name:
+            c=sum((o.matrix_world@v.co for v in me.vertices),Vector())/len(me.vertices); sh=L/2 if c.y>0 else -L/2
+            for v in me.vertices: q=o.matrix_world@v.co; q.y+=sh; v.co=I@q
+        else:
+            for v in me.vertices: q=o.matrix_world@v.co; q.y+=L/2 if q.y>0.02 else -L/2; v.co=I@q
+    for i in range(3):
+        for s in(-1,1): box(s*.52,-1.35+i*1.3,.88,.06,.1,.36,"23262d",.01,(0,-s*.22,0))
+
+PX=.735
+
+def sedan(): car("sedan",1.5)
+
+def hatchback(): car("hatchback-sports",1.4)
+
+def flat_truck(): car("truck-flat",1.9)
+
+def off_road_large(): car("suv-luxury",1.85)
+
+def van(): car("van",2.1)
+
+def taxi(): car("taxi",1.6)
+
+def police_car():
+    m=car("police",1.6); lo,hi=bounds(m); body=[o for o in m if "wheel" not in o.name]; w=hi.x-lo.x
+    recolour(body,lambda r,g,b:r>.75 and g<.4 and b<.45,"2f6fe0",ro=.3); recolour(body,lambda r,g,b:r<.5 and .3<g<.5 and .4<b<.56,"f3f5f7",ro=.4)
+    print("POL",lo,hi)
+    for s in(-1,1):
+        for r in range(2):
+            for i in range(6): box(s*PX,-.52+i*.21,.62+r*.13,.03,.208,.128,"f7e01c" if (i+r)%2 else "1f4fb8",0)
+
+def ambulance(): car("ambulance",2.5)
+
+def fire_engine(): car("firetruck",3)
+
+def lorry(): car("delivery",3)
+
+def sailing_boat(): m=bake(load(glob.glob(H+"/sailboat/*.glb")[0])); place(m,h=6,turn=pi/2)
+
+def computer():
+    place(bake(load(K+"computerScreen.glb")),h=.42,at=(0,.12,0)); place(bake(load(K+"computerKeyboard.glb")),w=.42,at=(0,-.16,0)); place(bake(load(K+"computerMouse.glb")),w=.06,at=(.3,-.16,0))
+
+def double_bed(): place(bake(load(K+"bedDouble.glb")),w=1.6)
+
+def park_bench():
+    for x in(-.7,.7): box(x,-.18,0,.06,.06,.42,"3c4a45"); box(x,.2,0,.06,.06,.42,"3c4a45"); box(x,0,.38,.06,.5,.05,"3c4a45"); rod((x,.2,.4),(x,.31,.9),.028,"3c4a45"); box(x,-.02,.6,.06,.46,.04,"3c4a45"); box(x,-.22,.42,.05,.05,.19,"3c4a45")
+    for y in(-.2,-.07,.06): box(0,y,.43,1.6,.11,.035,"a86d40")
+    for i in range(3): box(0,.195+i*.035,.5+i*.145,1.6,.03,.11,"a86d40",rot=(-.21,0,0))
+
+ALL = [fireplace, sweet_machine, hot_tub, remote, clothes_rail, lab_bench, palette, canvas, brush, rubbish, shower_bath, lily_pads, helicopter, limousine, sedan, hatchback, flat_truck, off_road_large, van, taxi, police_car, ambulance, fire_engine, lorry, sailing_boat, computer, double_bed, park_bench, cot, drawers]
 for fn in ALL:
     if ONLY and fn.__name__ not in ONLY.split(","): continue
     bpy.ops.wm.read_factory_settings(use_empty=True); M.clear(); random.seed(7)
