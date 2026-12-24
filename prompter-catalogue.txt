@@ -62,6 +62,94 @@ Joint sets
   J57: head, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, tail2, tail3, tail4, tail5, tail6, frontLeftFinTip, backLeftFin, frontRightFinTip, backRightFin
   J58: neck, head, jaw, spineBase, spineMiddle, tail, tail2, tail3
   J59: spineBase, leftWingShoulder, rightWingShoulder
+  J60: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, skirtBase, skirtFront, skirtBack, skirtLeft, skirtRight
+  J61: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J62: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftRingProximal, leftRingIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, leftEarTip, rightEar, rightEarTip
+  J63: hips, spine, chest, upperChest, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftUpperArm, leftLowerArm, leftHand, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar, tail, tail2, tail3, jawTop, jawTopTip
+  J64: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftIndexProximal, leftIndexIntermediate, leftMiddleIntermediate, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar, tail, tail2, tail3, leftMiddle11, leftPinky11, rightPinky11
+  J65: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, leftEarMiddle, rightEar, rightEarMiddle, tail, tail2
+  J66: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar, tail2, tail3, tail4
+  J67: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, hair, hair2, hair3, hair4, hair5, hair6, hair7
+  J68: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J69: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, tail, tail2, tail3, tail4
+  J70: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, leftEarMiddle, rightEar, rightEarMiddle, tail
+  J71: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J72: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, lowerLip
+  J73: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J74: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar, tail
+  J75: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, leftEarTip, rightEar, rightEarTip
+  J76: hips, spine, chest, upperChest, neck, head, jaw, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, beard, beard2, beard3, cloak, cloak2, cloak3, cloak4
+  J77: hips, spine, chest, upperChest, neck, head, jaw, leftEye, rightEye, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar
+  J78: hips, spine, chest, upperChest, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J79: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, rightBottomWing, rightBottomWingTip, leftBottomWing, leftBottomWingTip, rightTopWing, rightTopWingTip, leftTopWing, leftTopWingTip
+  J80: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, leftBell, rightBell
+  J81: hips, spine, chest, upperChest, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J82: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleIntermediate, leftMiddleDistal, leftRingIntermediate, leftRingDistal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleIntermediate, rightMiddleDistal, rightRingIntermediate, rightRingDistal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, hair, hair2, hair3, hair4, hair5, hair6, hair7, hair8, hair9, leftMiddle11, leftRing11, leftPinky11, rightMiddle11, rightRing11, rightPinky11
+  J83: hips, spine, chest, upperChest, neck, head, jaw, leftEyelid, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J84: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J85: hips, spine, chest, upperChest, neck, head, jaw, leftEye, rightEye, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, rightToes
+  J86: hips, spine, chest, upperChest, neck, head, jaw, leftEye, rightEye, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J87: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip
+  J88: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftUpperArm, leftLowerArm, leftHand, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J89: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftLittleProximal, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip
+  J90: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, tail, tail2, tail3, tail4, tail5, leftClaw, rightClaw
+  J91: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, hair, hair2, hair3, headTop, capeTop, cape, cape2, cape3, hairTop, hairBottom
+  J92: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, lowerLip, leftEar, leftEarMiddle, rightEar, rightEarMiddle, tail
+  J93: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip
+  J94: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftIndexProximal, leftMiddleProximal, leftLittleProximal, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightIndexProximal, rightMiddleProximal, rightLittleProximal, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J95: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, leftWingTip, rightWingShoulder, rightWingElbow, rightWingWrist, rightWingTip, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J96: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J97: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, tail3, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J98: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, leftHindfoot, rightHindfoot
+  J99: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftWingShoulder, leftWingElbow, leftWingWrist, leftWingTip, rightWingShoulder, rightWingElbow, rightWingWrist, rightWingTip, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, leftToe, rightToe
+  J100: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J101: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, rightWingShoulder, rightWingElbow, pelvis, tail, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J102: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, leftWingTip, rightWingShoulder, rightWingElbow, rightWingWrist, rightWingTip, pelvis, tail, tail2, tail3, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J103: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, plumageBase, plumageCenter, leftPlumage, rightPlumage
+  J104: spineBase, spineMiddle, spineUpper, head, jaw, leftEye, rightEye, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J105: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, tail3, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, leftToe, rightToe
+  J106: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, lowerLip, leftEarTip, rightEarTip
+  J107: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, lowerLip
+  J108: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, lowerLip, leftEarTip, rightEarTip
+  J109: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J110: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe
+  J111: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J112: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, lowerLip, leftEarTip, rightEarTip
+  J113: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, lowerLip, tongue, tongue2, tongue3
+  J114: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backRightHip, backRightKnee, backRightHock, backRightAnkle, leftEarMiddle, rightEarMiddle, tail5, leftEarMiddle3, rightEarMiddle3
+  J115: spineBase, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J116: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, tail5, tail6, tail7, tail8, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist
+  J117: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, tail5, tail6, tail7, tail8, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, leftWingBase, leftWingClavicle, rightWingBase, rightWingClavicle
+  J118: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, tail5, tail6, tail7, tail8, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, leftWingBase, leftWingClavicle, rightWingBase, rightWingClavicle
+  J119: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, trunk, trunk2, trunk3, trunk4, trunk5
+  J120: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, trunk, trunk2, trunk3, trunk4, trunk5
+  J121: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, trunk, trunk2, trunk3, trunk4, trunk5
+  J122: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J123: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J124: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, tongue, tongue2, tongue3
+  J125: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J126: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, rightEarTip
+  J127: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J128: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J129: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, lowerLip, leftEarTip, leftHorn, leftHornTip, rightEarTip, rightHorn, rightHornTip, tailTip
+  J130: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontRightClavicle, frontRightShoulder, frontRightKnee, pelvis, tail, backLeftHip, backLeftKnee, backLeftHock, backRightHip, backRightKnee, backRightHock
+  J131: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, jawTip, leftEarTip, rightEarTip
+  J132: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, rightEarTip
+  J133: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarMiddle, leftEarTip, rightEarMiddle, rightEarTip, tail5, tail6, tail7, leftToe2, leftToe3, leftToe4, leftToe5, rightToe2, rightToe3, rightToe4, rightToe5
+  J134: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backRightHip, backRightKnee, backRightHock, backRightAnkle, tail5, tail6
+  J135: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backRightHip, backRightKnee, backRightHock, tail5, tail6
+  J136: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontRightClavicle, frontRightShoulder, frontRightKnee, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightFoot, tail5, tail6
+  J137: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backRightHip, backRightKnee, backRightHock, backRightAnkle, leftEarTip, rightEarTip, tail5
+  J138: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontRightClavicle, frontRightShoulder, frontRightKnee, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backRightHip, backRightKnee, backRightHock, tail5
+  J139: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, jawTip, tail5
+  J140: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftHorn, rightHorn, tongue, tongue2, tongue3
+  J141: spineBase, spineMiddle, spineUpper, neck, head, jaw, tail, lowerLip, leftEar, leftEarTip, rightEar, rightEarTip, tail2, tail3, tail4, tail5, leftEye2, leftEye3, rightEye2, rightEye3, shell
+  J142: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, frontLeftFinTip, frontRightFinTip
+  J143: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail
+  J144: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, tail
+  J145: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, frontLeftFinTip, frontRightFinTip, backRightFinTip
+  J146: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, lowerLip
+  J147: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, frontLeftFinMiddle, backLeftFin, backLeftFinMiddle, frontRightFinMiddle, backRightFin, backRightFinMiddle
 
 Cast
   Biped
@@ -234,6 +322,69 @@ Cast
     storybook/Biped/sherlock-holmes: The detective, a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass [storybook, mystery, Victorian] 2.2 m, joints J1
     storystage/Biped/pirate: Pirate, an older pirate in a red headscarf and an eye patch, with an orange shirt, a brown waistcoat, jeans and tall black boots [sea, fantasy] 1.75 m, joints J2
     vrmc/Biped/seed-san: Seed-san, a young woman with short dark hair, in a white and blue jumpsuit, with a robot arm on her back [everyday, space] 1.58 m, joints J27
+    alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon [alice] 1.42 m, joints J60
+    alice/Biped/alice-wonderland: Alice, Wonderland [alice] 1.42 m, joints J60
+    alice/Biped/alien: Alien [alice] 1.44 m, joints J61
+    alice/Biped/bat: Bat (Alice) [alice] 1.16 m, joints J62
+    alice/Biped/big-bad-wolf: Big bad wolf [alice] 1.66 m, joints J63
+    alice/Biped/black-cat: Black cat [alice] 0.5 m, joints J64
+    alice/Biped/bunny: Bunny [alice] 0.59 m, joints J65
+    alice/Biped/cheshire-cat-cheshire-cat-grin: Cheshire cat, grin [alice] 0.08 m, no joints
+    alice/Biped/cheshire-cat-default: Cheshire cat, plain [alice] 1.34 m, joints J66
+    alice/Biped/freya: Freya (Alice) [alice] 1.48 m, joints J67
+    alice/Biped/ghost-default: Ghost, plain [alice] 1.32 m, joints J68
+    alice/Biped/ghost-mitts: Ghost, mitts [alice] 1.32 m, joints J68
+    alice/Biped/ghost-sheet: Ghost, sheet [alice] 1.28 m, no joints
+    alice/Biped/golden-monkey-black: Golden monkey, black [alice] 1.05 m, joints J69
+    alice/Biped/golden-monkey-brown: Golden monkey, brown [alice] 1.05 m, joints J69
+    alice/Biped/golden-monkey-gold: Golden monkey, gold [alice] 1.05 m, joints J69
+    alice/Biped/golden-monkey-snow: Golden monkey, snow [alice] 1.05 m, joints J69
+    alice/Biped/hare: Hare [alice] 1.82 m, joints J70
+    alice/Biped/ice-skater: Ice skater [alice] 1.56 m, joints J71
+    alice/Biped/loki: Loki [alice] 1.77 m, joints J72
+    alice/Biped/mad-hatter: Mad hatter [alice] 1.93 m, joints J73
+    alice/Biped/mandril: Mandrill [alice] 1.45 m, joints J74
+    alice/Biped/march-hare: March hare [alice] 1.69 m, joints J75
+    alice/Biped/odin: Odin [alice] 1.91 m, joints J76
+    alice/Biped/ogre-brown: Ogre, brown [alice] 2 m, joints J71
+    alice/Biped/ogre-green: Ogre, green [alice] 2 m, joints J71
+    alice/Biped/panda: Panda (Alice) [alice] 1.15 m, joints J77
+    alice/Biped/pig: Pig (Alice) [alice] 1.17 m, joints J78
+    alice/Biped/pixie-blue: Pixie, blue [alice] 1.08 m, joints J79
+    alice/Biped/pixie-green: Pixie, green [alice] 1.08 m, joints J79
+    alice/Biped/pixie-pink: Pixie, pink [alice] 1.08 m, joints J79
+    alice/Biped/playing-card-blank: Playing card, blank [alice] 1.61 m, joints J73
+    alice/Biped/playing-card-eight-8: Playing card, eight [alice] 1.61 m, joints J73
+    alice/Biped/playing-card-five-5: Playing card, five [alice] 1.61 m, joints J73
+    alice/Biped/playing-card-four-4: Playing card, four [alice] 1.61 m, joints J73
+    alice/Biped/playing-card-nine-9: Playing card, nine [alice] 1.61 m, joints J73
+    alice/Biped/playing-card-one-1: Playing card, one [alice] 1.61 m, joints J73
+    alice/Biped/playing-card-seven-7: Playing card, seven [alice] 1.61 m, joints J73
+    alice/Biped/playing-card-six-6: Playing card, six [alice] 1.61 m, joints J73
+    alice/Biped/playing-card-ten-10: Playing card, ten [alice] 1.61 m, joints J73
+    alice/Biped/playing-card-three-3: Playing card, three [alice] 1.61 m, joints J73
+    alice/Biped/playing-card-two-2: Playing card, two [alice] 1.61 m, joints J73
+    alice/Biped/pumpkin-head-default: Pumpkin head, plain [alice] 1.43 m, joints J80
+    alice/Biped/pumpkin-head-headless: Pumpkin head, headless [alice] 1.03 m, no joints
+    alice/Biped/queen-of-hearts: Queen of hearts [alice] 1.97 m, joints J81
+    alice/Biped/skadi: Skadi [alice] 1.95 m, joints J82
+    alice/Biped/skeleton-default: Skeleton, plain [alice] 1.75 m, joints J83
+    alice/Biped/skeleton-with-coat: Skeleton, with coat [alice] 1.88 m, joints J84
+    alice/Biped/skeleton-with-hat: Skeleton, with hat [alice] 1.88 m, joints J84
+    alice/Biped/snow-man: Snowman [alice] 1.99 m, joints J85
+    alice/Biped/snow-woman: Snow woman [alice] 1.98 m, joints J86
+    alice/Biped/thor: Thor [alice] 1.88 m, joints J87
+    alice/Biped/tortoise: Tortoise (Alice) [alice] 0.65 m, joints J88
+    alice/Biped/troll: Troll [alice] 1.59 m, joints J89
+    alice/Biped/utahraptor: Utahraptor [alice] 2.28 m, joints J90
+    alice/Biped/valkyrie: Valkyrie [alice] 1.99 m, joints J91
+    alice/Biped/white-rabbit: White rabbit [alice] 1.69 m, joints J92
+    alice/Biped/witch: Witch [alice] 1.49 m, joints J93
+    alice/Biped/yeti-baby-default: Yeti baby, plain [alice] 0.72 m, joints J94
+    alice/Biped/yeti-baby-tutu: Yeti baby, tutu [alice] 0.72 m, joints J94
+    alice/Biped/yeti-baby-with-scarf: Yeti baby, with scarf [alice] 0.72 m, joints J94
+    alice/Biped/yeti-default: Yeti, plain [alice] 2.49 m, joints J61
+    alice/Biped/yeti-tutu: Yeti, tutu [alice] 2.49 m, joints J61
   Flyer
     gobkit/Flyer/bat: Bat, a round yellow bat with big pointed ears and purple wings [animals, night, spooky] 0.15 m, joints J28
     gobkit/Flyer/bee: Orange bee, a round orange bee with black stripes and see-through wings [animals, minibeasts, garden] 0.08 m, joints J28
@@ -256,6 +407,24 @@ Cast
     styloo/Flyer/chicken: Chicken, a brown hen with a red comb [animals, farm] 0.45 m, joints J36
     styloo/Flyer/ladybird: Ladybird, a red ladybird with a black head and six legs [animals, minibeasts, garden] 0.06 m, joints J37
     vuena/Flyer/owl: Big-eyed owl, a chunky toy-style brown owl with big round eyes [animals, woodland] 0.4 m, joints J38
+    alice/Flyer/bluebird: Bluebird [alice] 0.34 m, joints J95
+    alice/Flyer/chicken-default: Chicken, plain [alice] 0.62 m, joints J96
+    alice/Flyer/chicken-mean-chicken: Chicken, mean chicken [alice] 0.6 m, joints J97
+    alice/Flyer/eagle: Eagle [alice] 0.76 m, joints J98
+    alice/Flyer/falcon: Falcon [alice] 0.46 m, joints J99
+    alice/Flyer/flamingo: Flamingo [alice] 1.65 m, joints J100
+    alice/Flyer/ostrich-baby-default: Ostrich baby, plain [alice] 0.68 m, joints J101
+    alice/Flyer/ostrich-baby-tutu: Ostrich baby, tutu [alice] 0.68 m, joints J101
+    alice/Flyer/ostrich-default: Ostrich, plain [alice] 1.96 m, joints J102
+    alice/Flyer/ostrich-tutu: Ostrich, tutu [alice] 1.96 m, joints J102
+    alice/Flyer/owl: Owl [alice] 0.35 m, joints J96
+    alice/Flyer/peacock: Peacock [alice] 1.03 m, joints J103
+    alice/Flyer/penguin-adult: Penguin, adult [alice] 0.65 m, joints J104
+    alice/Flyer/penguin-baby: Penguin, baby [alice] 0.65 m, joints J104
+    alice/Flyer/phoenix: Phoenix [alice] 0.83 m, joints J100
+    alice/Flyer/raven: Raven [alice] 0.6 m, joints J96
+    alice/Flyer/seagull: Seagull (Alice) [alice] 0.7 m, joints J105
+    alice/Flyer/toucan: Toucan [alice] 0.58 m, joints J96
   Quadruped
     blender-studio/Quadruped/autumn: Autumn, a small black dog with big ears and a red scarf [animals, pets, storybook] 0.41 m, joints J39
     gobkit/Quadruped/boar: Boar, a chunky brown boar with white tusks [animals, woodland] 0.9 m, no joints
@@ -321,9 +490,95 @@ Cast
     styloo/Quadruped/giraffe: Slender giraffe, a tall giraffe with orange-brown patches and a long neck [animals, savanna] 5 m, joints J45
     vuena/Quadruped/cat: Ginger cat, a chunky toy-style ginger cat with a white chest and big green eyes [animals, pets] 0.35 m, joints J53
     vuena/Quadruped/fox: Fox, a chunky toy-style orange fox with a white face and dark paws [animals, woodland] 0.45 m, joints J53
+    alice/Quadruped/abyssinian-cat: Abyssinian cat [alice] 0.83 m, joints J106
+    alice/Quadruped/alien-robot: Alien robot [alice] 0.75 m, no joints
+    alice/Quadruped/bear-brown: Bear, brown [alice] 1.52 m, joints J107
+    alice/Quadruped/bear-cub-black: Bear cub, black [alice] 0.5 m, joints J108
+    alice/Quadruped/bear-cub-brown: Bear cub, brown [alice] 0.5 m, joints J108
+    alice/Quadruped/bear-cub-polar: Bear cub, polar [alice] 0.5 m, joints J108
+    alice/Quadruped/bear-polar: Bear, polar [alice] 1.52 m, joints J107
+    alice/Quadruped/billy-goat-big-horns: Billy goat, big horns [alice] 1.28 m, joints J109
+    alice/Quadruped/billy-goat-little-horns: Billy goat, little horns [alice] 1.02 m, joints J109
+    alice/Quadruped/bison: Bison [alice] 1.99 m, joints J109
+    alice/Quadruped/caiman: Caiman [alice] 0.94 m, joints J110
+    alice/Quadruped/camel: Camel (Alice) [alice] 1.89 m, joints J111
+    alice/Quadruped/cow: Cow (Alice) [alice] 1.65 m, joints J112
+    alice/Quadruped/coyote-brown: Coyote, brown [alice] 0.64 m, joints J113
+    alice/Quadruped/coyote-indigo: Coyote, indigo [alice] 0.64 m, joints J113
+    alice/Quadruped/dalmatian: Dalmatian [alice] 0.88 m, joints J114
+    alice/Quadruped/desert-tortoise: Desert tortoise [alice] 0.42 m, joints J115
+    alice/Quadruped/dragon-baby-default-aqua: Dragon baby, aqua [alice] 0.88 m, joints J116
+    alice/Quadruped/dragon-baby-default-blue: Dragon baby, blue [alice] 0.88 m, joints J116
+    alice/Quadruped/dragon-baby-default-green: Dragon baby, green [alice] 0.88 m, joints J116
+    alice/Quadruped/dragon-baby-default-pink: Dragon baby, pink [alice] 0.88 m, joints J116
+    alice/Quadruped/dragon-baby-default-red: Dragon baby, red [alice] 0.88 m, joints J116
+    alice/Quadruped/dragon-baby-tutu-aqua: Dragon baby, tutu aqua [alice] 1 m, joints J116
+    alice/Quadruped/dragon-baby-tutu-blue: Dragon baby, tutu blue [alice] 1 m, joints J116
+    alice/Quadruped/dragon-baby-tutu-green: Dragon baby, tutu green [alice] 1 m, joints J116
+    alice/Quadruped/dragon-baby-tutu-pink: Dragon baby, tutu pink [alice] 1 m, joints J116
+    alice/Quadruped/dragon-baby-tutu-red: Dragon baby, tutu red [alice] 1 m, joints J116
+    alice/Quadruped/dragon-default-blue: Dragon, blue [alice] 5.4 m, joints J117
+    alice/Quadruped/dragon-default-green: Dragon, green [alice] 5.4 m, joints J117
+    alice/Quadruped/dragon-default-orange: Dragon, orange [alice] 5.4 m, joints J117
+    alice/Quadruped/dragon-default-purple: Dragon, purple [alice] 5.4 m, joints J117
+    alice/Quadruped/dragon-default-red: Dragon, red [alice] 5.4 m, joints J117
+    alice/Quadruped/dragon-tutu-blue: Dragon, tutu blue [alice] 5.4 m, joints J118
+    alice/Quadruped/dragon-tutu-green: Dragon, tutu green [alice] 5.4 m, joints J118
+    alice/Quadruped/dragon-tutu-orange: Dragon, tutu orange [alice] 5.4 m, joints J118
+    alice/Quadruped/dragon-tutu-purple: Dragon, tutu purple [alice] 5.4 m, joints J118
+    alice/Quadruped/dragon-tutu-red: Dragon, tutu red [alice] 5.4 m, joints J118
+    alice/Quadruped/elephant-african: Elephant, African [alice] 3.3 m, joints J119
+    alice/Quadruped/elephant-african-with-howdah: Elephant, African with howdah [alice] 5.57 m, joints J119
+    alice/Quadruped/elephant-asian: Elephant, Asian [alice] 2.9 m, joints J120
+    alice/Quadruped/elephant-asian-with-howdah: Elephant, Asian with howdah [alice] 4.97 m, joints J121
+    alice/Quadruped/elk: Elk [alice] 2.93 m, joints J122
+    alice/Quadruped/fox-default: Fox, plain [alice] 0.38 m, joints J109
+    alice/Quadruped/fox-with-scarf: Fox, with scarf [alice] 0.38 m, joints J109
+    alice/Quadruped/gopher: Gopher [alice] 0.54 m, joints J122
+    alice/Quadruped/hippo-default: Hippo, plain [alice] 2.59 m, joints J123
+    alice/Quadruped/hippo-tutu: Hippo, tutu [alice] 2.59 m, joints J123
+    alice/Quadruped/horned-lizard: Horned lizard [alice] 0.17 m, joints J124
+    alice/Quadruped/horse-long-mane-indigo: Horse, long mane indigo [alice] 1.71 m, joints J125
+    alice/Quadruped/horse-long-mane-red: Horse, long mane red [alice] 1.71 m, joints J125
+    alice/Quadruped/horse-short-mane-indigo: Horse, short mane indigo [alice] 1.71 m, joints J126
+    alice/Quadruped/horse-short-mane-red: Horse, short mane red [alice] 1.71 m, joints J126
+    alice/Quadruped/hyena: Hyena [alice] 0.95 m, joints J127
+    alice/Quadruped/jaguar-black: Jaguar, black [alice] 0.79 m, joints J111
+    alice/Quadruped/jaguar-spotted: Jaguar, spotted [alice] 0.79 m, joints J111
+    alice/Quadruped/lioness: Lioness [alice] 0.89 m, joints J128
+    alice/Quadruped/manx-cat: Manx cat [alice] 0.84 m, joints J127
+    alice/Quadruped/moose: Moose [alice] 1.88 m, joints J129
+    alice/Quadruped/peccary: Peccary [alice] 1.11 m, joints J123
+    alice/Quadruped/poodle: Poodle [alice] 0.63 m, joints J130
+    alice/Quadruped/rhino: Rhino (Alice) [alice] 2.15 m, joints J125
+    alice/Quadruped/river-otter: River otter [alice] 0.67 m, joints J126
+    alice/Quadruped/scotty-dog: Scotty dog [alice] 0.62 m, joints J131
+    alice/Quadruped/short-hair-cat: Short hair cat [alice] 0.81 m, joints J132
+    alice/Quadruped/skunk: Skunk [alice] 0.29 m, joints J125
+    alice/Quadruped/squirrel: Squirrel [alice] 0.37 m, joints J133
+    alice/Quadruped/stuffed-zombie-kitten-default: Stuffed zombie kitten, plain [alice] 0.45 m, joints J134
+    alice/Quadruped/stuffed-zombie-kitten-green: Stuffed zombie kitten, green [alice] 0.45 m, joints J134
+    alice/Quadruped/stuffed-zombie-kitten-orange: Stuffed zombie kitten, orange [alice] 0.45 m, joints J134
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2: Stuffed zombie kitten, 2 [alice] 0.35 m, joints J135
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-green: Stuffed zombie kitten, 2 green [alice] 0.35 m, joints J135
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-orange: Stuffed zombie kitten, 2 orange [alice] 0.35 m, joints J135
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3: Stuffed zombie kitten, 3 [alice] 0.29 m, joints J136
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-green: Stuffed zombie kitten, 3 green [alice] 0.29 m, joints J136
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-orange: Stuffed zombie kitten, 3 orange [alice] 0.29 m, joints J136
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4: Stuffed zombie kitten, 4 [alice] 0.25 m, joints J137
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-green: Stuffed zombie kitten, 4 green [alice] 0.25 m, joints J137
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-orange: Stuffed zombie kitten, 4 orange [alice] 0.25 m, joints J137
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5: Stuffed zombie kitten, 5 [alice] 0.19 m, joints J138
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-green: Stuffed zombie kitten, 5 green [alice] 0.19 m, joints J138
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-orange: Stuffed zombie kitten, 5 orange [alice] 0.19 m, joints J138
+    alice/Quadruped/tiger: Tiger (Alice) [alice] 1.08 m, joints J139
+    alice/Quadruped/wolf: Wolf (Alice) [alice] 0.94 m, joints J111
+    alice/Quadruped/yak: Yak [alice] 1.81 m, joints J140
   Slitherer
     poly-google/Slitherer/earthworm: Earthworm, a pink earthworm [animals, minibeasts, garden] 0.03 m, no joints
     poly-google/Slitherer/snail: Snail, a garden snail with a brown spiral shell [animals, minibeasts, garden] 0.08 m, no joints
+    alice/Slitherer/hermit-snail: Hermit snail [alice] 0.96 m, no joints
+    alice/Slitherer/long-neck-snail: Long neck snail [alice] 1.25 m, joints J141
   Swimmer
     gobkit/Swimmer/anglerfish: Anglerfish, a round pink anglerfish with a glowing lure on its head [animals, sea] 0.3 m, no joints
     gobkit/Swimmer/jellyfish: Jellyfish, a round blue jellyfish with short tentacles [animals, sea] 0.3 m, no joints
@@ -346,6 +601,20 @@ Cast
     sketchfab/Swimmer/narwhal: Starry narwhal, a deep blue narwhal speckled with stars, with a long tusk [animals, sea, fantasy] 0.7 m, joints J54
     sketchfab/Swimmer/red-starfish: Red starfish, a bright red starfish with five long thin arms, lying flat [animals, sea, beach] 0.03 m, no joints
     sketchfab/Swimmer/shark: Grinning shark, a grey cartoon shark with a big toothy grin [animals, sea] 0.8 m, joints J58
+    alice/Swimmer/arapaima: Arapaima [alice] 1.44 m, joints J142
+    alice/Swimmer/blue-tang: Blue tang [alice] 0.52 m, joints J143
+    alice/Swimmer/carp-gold: Carp, gold [alice] 0.18 m, joints J143
+    alice/Swimmer/carp-mottled: Carp, mottled [alice] 0.18 m, joints J143
+    alice/Swimmer/clown-fish: Clownfish [alice] 0.29 m, joints J144
+    alice/Swimmer/dolphin: Dolphin (Alice) [alice] 1.13 m, joints J145
+    alice/Swimmer/manatee-default: Manatee, plain [alice] 1.15 m, joints J146
+    alice/Swimmer/manatee-mossy: Manatee, mossy [alice] 1.15 m, joints J146
+    alice/Swimmer/orca: Orca [alice] 5.44 m, joints J143
+    alice/Swimmer/pajama-fish: Pyjama fish [alice] 0.61 m, joints J144
+    alice/Swimmer/piranha: Piranha [alice] 0.38 m, joints J143
+    alice/Swimmer/shark: Shark [alice] 2.79 m, joints J146
+    alice/Swimmer/walrus: Walrus [alice] 1.88 m, joints J147
+    alice/Swimmer/walrus-baby: Walrus baby [alice] 0.66 m, joints J147
 
 Props
   Flyer
@@ -566,6 +835,203 @@ Props
     storystage/Prop/sweet-machine: Sweet machine, a pink machine that makes sweets and sends them out on a belt [food, inventions] 2.21 m, no joints
     storystage/Prop/tv-remote: TV remote, a black television remote with coloured buttons [home] 0.02 m, no joints
     storystage/Prop/volleyball: Volleyball, a blue, yellow and white volleyball [sport, beach] 0.21 m, no joints
+    alice/Prop/adelaide-bust: Adelaide bust [alice] 0.7 m, no joints
+    alice/Prop/alien-helmet: Alien helmet [alice] 0.62 m, no joints
+    alice/Prop/arm-arm-l: Arm, left [alice] 0.04 m, no joints
+    alice/Prop/arm-arm-r: Arm, right [alice] 0.04 m, no joints
+    alice/Prop/banana: Banana [alice] 0.49 m, no joints
+    alice/Prop/bell: Bell [alice] 0.64 m, no joints
+    alice/Prop/bone-pile: Bone pile [alice] 0.34 m, no joints
+    alice/Prop/bowling-pin: Bowling pin [alice] 0.4 m, no joints
+    alice/Prop/cauldron: Cauldron [alice] 1.29 m, no joints
+    alice/Prop/cauldron-lid: Cauldron lid [alice] 0.28 m, no joints
+    alice/Prop/circus-poster-adelaide: Circus poster, Adelaide [alice] 4.67 m, no joints
+    alice/Prop/circus-poster-esther: Circus poster, Esther [alice] 4.67 m, no joints
+    alice/Prop/circus-poster-gideon: Circus poster, Gideon [alice] 4.67 m, no joints
+    alice/Prop/circus-poster-nicholas: Circus poster, Nicholas [alice] 4.67 m, no joints
+    alice/Prop/circus-trampoline: Circus trampoline [alice] 0.29 m, no joints
+    alice/Prop/circus-wagon-circus-wagon-cover: Circus wagon, cover [alice] 3.97 m, no joints
+    alice/Prop/circus-wagon-circus-wagon-cover-open: Circus wagon, cover open [alice] 3.97 m, no joints
+    alice/Prop/circus-wagon-default: Circus wagon, plain [alice] 3.97 m, no joints
+    alice/Prop/coal-burning: Coal, burning [alice] 0.17 m, no joints
+    alice/Prop/coal-default: Coal, plain [alice] 0.17 m, no joints
+    alice/Prop/coat-rack: Coat rack [alice] 1.21 m, no joints
+    alice/Prop/coconut: Coconut [alice] 0.39 m, no joints
+    alice/Prop/coin-pile-circle: Coin pile, circle [alice] 0.13 m, no joints
+    alice/Prop/coin-pile-square: Coin pile, square [alice] 0.14 m, no joints
+    alice/Prop/coin-pile-trapezoid: Coin pile, trapezoid [alice] 0.14 m, no joints
+    alice/Prop/coin-stack-group: Coin stack, group [alice] 0.14 m, no joints
+    alice/Prop/coin-stack-single: Coin stack, single [alice] 0.26 m, no joints
+    alice/Prop/diamond: Diamond [alice] 0.12 m, no joints
+    alice/Prop/emerald: Emerald [alice] 0.05 m, no joints
+    alice/Prop/esther-bust: Esther bust [alice] 0.89 m, no joints
+    alice/Prop/femur-femur-l: Femur, left [alice] 0.09 m, no joints
+    alice/Prop/femur-femur-r: Femur, right [alice] 0.09 m, no joints
+    alice/Prop/fishing-basket: Fishing basket [alice] 0.46 m, no joints
+    alice/Prop/fishing-basket-lid: Fishing basket lid [alice] 0.08 m, no joints
+    alice/Prop/fishing-boat-canopy: Fishing boat canopy [alice] 0.95 m, no joints
+    alice/Prop/fishing-lantern: Fishing lantern [alice] 0.43 m, no joints
+    alice/Prop/fishing-lantern-pole: Fishing lantern pole [alice] 1.03 m, no joints
+    alice/Prop/fishing-net: Fishing net [alice] 0.91 m, no joints
+    alice/Prop/fishing-pole: Fishing pole [alice] 0.49 m, no joints
+    alice/Prop/flames: Flames [alice] 2.53 m, no joints
+    alice/Prop/foot-foot-l: Foot, left [alice] 0.14 m, no joints
+    alice/Prop/foot-foot-r: Foot, right [alice] 0.14 m, no joints
+    alice/Prop/gideon-bust: Gideon bust [alice] 0.78 m, no joints
+    alice/Prop/gong: Gong [alice] 1.66 m, no joints
+    alice/Prop/gong-mallet: Gong mallet [alice] 0.09 m, no joints
+    alice/Prop/hand-hand-l: Hand, left [alice] 0.11 m, no joints
+    alice/Prop/hand-hand-r: Hand, right [alice] 0.12 m, no joints
+    alice/Prop/hat-of-skeleton: Hat of skeleton [alice] 0.24 m, no joints
+    alice/Prop/head-of-pumpkin: Head of pumpkin [alice] 0.49 m, no joints
+    alice/Prop/hook-and-bobber: Hook and bobber [alice] 0.09 m, no joints
+    alice/Prop/ice-block: Ice block [alice] 2.35 m, no joints
+    alice/Prop/ice-block-half-back: Ice block half, back [alice] 2.11 m, no joints
+    alice/Prop/ice-block-half-front: Ice block half, front [alice] 2.35 m, no joints
+    alice/Prop/ice-skate-left: Ice skate, left [alice] 0.23 m, no joints
+    alice/Prop/ice-skate-right: Ice skate, right [alice] 0.23 m, no joints
+    alice/Prop/kite: Kite (Alice) [alice] 0.12 m, no joints
+    alice/Prop/kite-spool: Kite spool [alice] 0.15 m, no joints
+    alice/Prop/leather-book-algebra: Leather book, algebra [alice] 0.35 m, no joints
+    alice/Prop/leather-book-aqua: Leather book, aqua [alice] 0.35 m, no joints
+    alice/Prop/leather-book-blank: Leather book, blank [alice] 0.35 m, no joints
+    alice/Prop/leather-book-blue: Leather book, blue [alice] 0.35 m, no joints
+    alice/Prop/leather-book-brown: Leather book, brown [alice] 0.35 m, no joints
+    alice/Prop/leather-book-calculus: Leather book, calculus [alice] 0.35 m, no joints
+    alice/Prop/leather-book-calculus-3-d: Leather book, calculus in 3D [alice] 0.35 m, no joints
+    alice/Prop/leather-book-geometry: Leather book, geometry [alice] 0.35 m, no joints
+    alice/Prop/leather-book-green: Leather book, green [alice] 0.35 m, no joints
+    alice/Prop/leather-book-leather-book-tall-algebra: Leather book, tall algebra [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-aqua: Leather book, tall aqua [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-blank: Leather book, tall blank [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-blue: Leather book, tall blue [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-brown: Leather book, tall brown [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-calculus: Leather book, tall calculus [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-calculus-3-d: Leather book, tall calculus in 3D [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-geometry: Leather book, tall geometry [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-green: Leather book, tall green [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-lime: Leather book, tall lime [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-linear-algebra: Leather book, tall linear algebra [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-moss: Leather book, tall moss [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-periwinkle: Leather book, tall periwinkle [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-probability: Leather book, tall probability [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-rust: Leather book, tall rust [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-statistics: Leather book, tall statistics [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-trig: Leather book, tall trig [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-violet: Leather book, tall violet [alice] 0.46 m, no joints
+    alice/Prop/leather-book-leather-book-tall-yellow: Leather book, tall yellow [alice] 0.46 m, no joints
+    alice/Prop/leather-book-lime: Leather book, lime [alice] 0.35 m, no joints
+    alice/Prop/leather-book-linear-algebra: Leather book, linear algebra [alice] 0.35 m, no joints
+    alice/Prop/leather-book-moss: Leather book, moss [alice] 0.35 m, no joints
+    alice/Prop/leather-book-periwinkle: Leather book, periwinkle [alice] 0.35 m, no joints
+    alice/Prop/leather-book-probability: Leather book, probability [alice] 0.35 m, no joints
+    alice/Prop/leather-book-rust: Leather book, rust [alice] 0.35 m, no joints
+    alice/Prop/leather-book-statistics: Leather book, statistics [alice] 0.35 m, no joints
+    alice/Prop/leather-book-trig: Leather book, trig [alice] 0.35 m, no joints
+    alice/Prop/leather-book-violet: Leather book, violet [alice] 0.35 m, no joints
+    alice/Prop/leather-book-yellow: Leather book, yellow [alice] 0.35 m, no joints
+    alice/Prop/leg-leg-l: Leg, left [alice] 0.04 m, no joints
+    alice/Prop/leg-leg-r: Leg, right [alice] 0.04 m, no joints
+    alice/Prop/lightning: Lightning [alice] 2.95 m, no joints
+    alice/Prop/logs-burning: Logs, burning [alice] 0.59 m, no joints
+    alice/Prop/logs-default: Logs, plain [alice] 0.59 m, no joints
+    alice/Prop/magic-spoon: Magic spoon [alice] 0.04 m, no joints
+    alice/Prop/magic-staff: Magic staff [alice] 1.37 m, no joints
+    alice/Prop/magic-stone-large: Magic stone, large [alice] 2.26 m, no joints
+    alice/Prop/magic-stone-medium: Magic stone, medium [alice] 1.32 m, no joints
+    alice/Prop/magic-stone-small: Magic stone, small [alice] 0.53 m, no joints
+    alice/Prop/magic-wand: Magic wand [alice] 0.03 m, no joints
+    alice/Prop/mango: Mango [alice] 0.24 m, no joints
+    alice/Prop/mars-outpost-computer-computer-1: Mars outpost computer, computer 1 [alice] 2.2 m, no joints
+    alice/Prop/mars-outpost-computer-computer-2: Mars outpost computer, computer 2 [alice] 2.2 m, no joints
+    alice/Prop/mushroom-short-red: Mushroom, short red [alice] 1.52 m, no joints
+    alice/Prop/mushroom-short-white: Mushroom, short white [alice] 0.66 m, no joints
+    alice/Prop/mushroom-tall-red: Mushroom, tall red [alice] 3.03 m, no joints
+    alice/Prop/mushroom-tall-white: Mushroom, tall white [alice] 2.82 m, no joints
+    alice/Prop/nicholas-bust: Nicholas bust [alice] 0.78 m, no joints
+    alice/Prop/oar: Oar [alice] 0.15 m, no joints
+    alice/Prop/old-ship-wheel: Old ship wheel [alice] 0.2 m, no joints
+    alice/Prop/oven-mitts-oven-mitt-l: Oven mitts, left [alice] 0.09 m, no joints
+    alice/Prop/oven-mitts-oven-mitt-r: Oven mitts, right [alice] 0.09 m, no joints
+    alice/Prop/paper-lantern-round-hourglass: Paper lantern, round hourglass [alice] 0.21 m, no joints
+    alice/Prop/paper-lantern-short-and-round: Paper lantern, short and round [alice] 0.18 m, no joints
+    alice/Prop/paper-lantern-square-hourglass: Paper lantern, square hourglass [alice] 0.18 m, no joints
+    alice/Prop/paper-lantern-tall-oval: Paper lantern, tall oval [alice] 0.23 m, no joints
+    alice/Prop/pillow-green: Pillow, green [alice] 0.32 m, no joints
+    alice/Prop/pillow-red: Pillow, red [alice] 0.32 m, no joints
+    alice/Prop/pillow-sitting-blue: Pillow sitting, blue [alice] 0.45 m, no joints
+    alice/Prop/pillow-sitting-yellow: Pillow sitting, yellow [alice] 0.45 m, no joints
+    alice/Prop/pocket-watch: Pocket watch [alice] 0.29 m, no joints
+    alice/Prop/potion-blue: Potion, blue [alice] 0.17 m, no joints
+    alice/Prop/potion-crimson: Potion, crimson [alice] 0.21 m, no joints
+    alice/Prop/potion-eyeballs: Potion, eyeballs [alice] 0.17 m, no joints
+    alice/Prop/potion-fuchsia: Potion, fuchsia [alice] 0.25 m, no joints
+    alice/Prop/potion-green: Potion, green [alice] 0.17 m, no joints
+    alice/Prop/potion-jade: Potion, jade [alice] 0.31 m, no joints
+    alice/Prop/potion-orange: Potion, orange [alice] 0.22 m, no joints
+    alice/Prop/potion-pine-green: Potion, pine green [alice] 0.19 m, no joints
+    alice/Prop/potion-pink: Potion, pink [alice] 0.21 m, no joints
+    alice/Prop/potion-puce: Potion, puce [alice] 0.2 m, no joints
+    alice/Prop/potion-red: Potion, red [alice] 0.17 m, no joints
+    alice/Prop/potion-ruby: Potion, ruby [alice] 0.25 m, no joints
+    alice/Prop/potion-sapphire: Potion, sapphire [alice] 0.19 m, no joints
+    alice/Prop/potion-small-puce: Potion, small puce [alice] 0.2 m, no joints
+    alice/Prop/potion-spring-green: Potion, spring green [alice] 0.25 m, no joints
+    alice/Prop/potion-yellow: Potion, yellow [alice] 0.17 m, no joints
+    alice/Prop/pumpkin: Pumpkin (Alice) [alice] 0.49 m, no joints
+    alice/Prop/quilt: Quilt [alice] 0.14 m, no joints
+    alice/Prop/rib-cage: Rib cage [alice] 0.74 m, no joints
+    alice/Prop/ringmaster-coat: Ringmaster coat [alice] 1.1 m, no joints
+    alice/Prop/rose-red: Rose, red [alice] 0.36 m, no joints
+    alice/Prop/rose-white: Rose, white [alice] 0.36 m, no joints
+    alice/Prop/ruby: Ruby [alice] 0.11 m, no joints
+    alice/Prop/sandcastle-base: Sandcastle, base [alice] 1.4 m, no joints
+    alice/Prop/sandcastle-rampart: Sandcastle, rampart [alice] 1.03 m, no joints
+    alice/Prop/saucer-cheshire-cat: Saucer, Cheshire cat [alice] 0.05 m, no joints
+    alice/Prop/saucer-mad-hatter: Saucer, mad hatter [alice] 0.05 m, no joints
+    alice/Prop/saucer-march-hare: Saucer, march hare [alice] 0.05 m, no joints
+    alice/Prop/saucer-playing-card: Saucer, playing card [alice] 0.05 m, no joints
+    alice/Prop/saucer-queen-of-hearts: Saucer, queen of hearts [alice] 0.05 m, no joints
+    alice/Prop/saucer-white-rabbit: Saucer, white rabbit [alice] 0.05 m, no joints
+    alice/Prop/scuba-helmet: Scuba helmet [alice] 0.93 m, no joints
+    alice/Prop/seashell: Seashell [alice] 0.01 m, no joints
+    alice/Prop/shovel: Shovel [alice] 1.25 m, no joints
+    alice/Prop/ski: Ski [alice] 0.09 m, no joints
+    alice/Prop/skull: Skull [alice] 0.38 m, no joints
+    alice/Prop/sled: Sled [alice] 0.26 m, no joints
+    alice/Prop/snail-house: Snail house [alice] 0.16 m, no joints
+    alice/Prop/snowboard-adult-green: Snowboard, adult green [alice] 0.06 m, no joints
+    alice/Prop/snowboard-adult-red: Snowboard, adult red [alice] 0.06 m, no joints
+    alice/Prop/snowboard-baby-orange: Snowboard, baby orange [alice] 0.06 m, no joints
+    alice/Prop/snowboard-baby-pink: Snowboard, baby pink [alice] 0.06 m, no joints
+    alice/Prop/soccer-ball: Football [alice] 0.28 m, no joints
+    alice/Prop/soccer-goal: Football goal [alice] 1.53 m, no joints
+    alice/Prop/spell-book: Spell book [alice] 0.11 m, no joints
+    alice/Prop/spiral-shell: Spiral shell [alice] 0.26 m, no joints
+    alice/Prop/staff: Staff [alice] 1.57 m, no joints
+    alice/Prop/starfish-green: Starfish, green [alice] 0.17 m, no joints
+    alice/Prop/starfish-red: Starfish, red [alice] 0.17 m, no joints
+    alice/Prop/tea-table: Tea table [alice] 0.72 m, no joints
+    alice/Prop/tea-tray: Tea tray [alice] 0.04 m, no joints
+    alice/Prop/teacup-cheshire-cat: Teacup, Cheshire cat [alice] 0.14 m, no joints
+    alice/Prop/teacup-mad-hatter: Teacup, mad hatter [alice] 0.14 m, no joints
+    alice/Prop/teacup-march-hare: Teacup, march hare [alice] 0.14 m, no joints
+    alice/Prop/teacup-playing-card: Teacup, playing card [alice] 0.14 m, no joints
+    alice/Prop/teacup-queen-of-hearts: Teacup, queen of hearts [alice] 0.14 m, no joints
+    alice/Prop/teacup-white-rabbit: Teacup, white rabbit [alice] 0.14 m, no joints
+    alice/Prop/teapot: Teapot (Alice) [alice] 0.41 m, no joints
+    alice/Prop/track-hurdle-large: Track hurdle, large [alice] 0.64 m, no joints
+    alice/Prop/track-hurdle-medium: Track hurdle, medium [alice] 0.46 m, no joints
+    alice/Prop/track-hurdle-small: Track hurdle, small [alice] 0.28 m, no joints
+    alice/Prop/treasure-chest-default: Treasure chest, plain [alice] 1.13 m, no joints
+    alice/Prop/treasure-chest-treasure-chest-open: Treasure chest, open [alice] 1.13 m, no joints
+    alice/Prop/tumbleweed-weed-a: Tumbleweed, weed a [alice] 0.57 m, no joints
+    alice/Prop/tumbleweed-weed-b: Tumbleweed, weed b [alice] 0.47 m, no joints
+    alice/Prop/upper-arm-upper-arm-l: Upper arm, left [alice] 0.05 m, no joints
+    alice/Prop/upper-arm-upper-arm-r: Upper arm, right [alice] 0.05 m, no joints
+    alice/Prop/wack-amole-hammer: Mole game hammer [alice] 0.4 m, no joints
+    alice/Prop/wagon-bed: Wagon bed [alice] 0.4 m, no joints
+    alice/Prop/wagon-desk: Wagon desk [alice] 2 m, no joints
   Transport
     kenney/Transport/ambulance: Ambulance, a red and white ambulance with blue lights [transport, town, health] 2.5 m, no joints
     kenney/Transport/fire-engine: Fire engine, a red fire engine with blue lights [transport, town] 3 m, no joints
@@ -593,6 +1059,25 @@ Props
     scottishmaritime/Transport/venus: Shetland rowing boat, a wooden Shetland rowing boat on a wooden stand [sea, boats, history] 1.62 m, no joints
     sketchfab-history/Transport/log-boat: Log boat, a long narrow boat hollowed out of a single tree trunk [history, boats] 0.5 m, no joints
     sketchfab/Transport/hang-glider: Hang glider, a red and white hang glider with small wheels [transport, adventure] 1.8 m, no joints
+    alice/Transport/biplane-plane-1: Biplane, plane 1 [alice] 5.82 m, no joints
+    alice/Transport/biplane-plane-2: Biplane, plane 2 [alice] 5.82 m, no joints
+    alice/Transport/biplane-plane-4: Biplane, plane 4 [alice] 5.82 m, no joints
+    alice/Transport/biplane-plane-5: Biplane, plane 5 [alice] 5.82 m, no joints
+    alice/Transport/fishing-boat: Fishing boat [alice] 1.16 m, no joints
+    alice/Transport/space-ship: Spaceship [alice] 16.81 m, no joints
+    alice/Transport/submarine: Submarine [alice] 4.44 m, no joints
+    alice/Transport/train-car-circus: Train car, circus [alice] 3.42 m, no joints
+    alice/Transport/train-car-circus-lights: Train car, circus lights [alice] 3.42 m, no joints
+    alice/Transport/train-car-default: Train car, plain [alice] 3.42 m, no joints
+    alice/Transport/train-car-flat-circus: Train car flat, circus [alice] 1.19 m, no joints
+    alice/Transport/train-car-flat-circus-lights: Train car flat, circus lights [alice] 1.19 m, no joints
+    alice/Transport/train-car-flat-default: Train car flat, plain [alice] 1.19 m, no joints
+    alice/Transport/train-car-flat-ice: Train car flat, ice [alice] 1.19 m, no joints
+    alice/Transport/train-car-ice: Train car, ice [alice] 3.42 m, no joints
+    alice/Transport/train-engine-circus: Train engine, circus [alice] 4.84 m, no joints
+    alice/Transport/train-engine-circus-lights: Train engine, circus lights [alice] 4.84 m, no joints
+    alice/Transport/train-engine-default: Train engine, plain [alice] 4.84 m, no joints
+    alice/Transport/train-engine-ice: Train engine, ice [alice] 4.84 m, no joints
 
 Set
   Prop
@@ -725,6 +1210,487 @@ Set
     storystage/Prop/river-bank-bend-in: River bank, curving in, a curved piece of grassy river bank round a bay of water; it joins the other river banks [river, nature, countryside] 1.02 m, no joints
     storystage/Prop/river-bank-bend-out: River bank, curving out, a curved piece of grassy river bank sticking out into the water; it joins the other river banks [river, nature, countryside] 1.02 m, no joints
     storystage/Prop/weeping-willow: Weeping willow, a big willow tree with long branches that hang down [plants, river] 6.89 m, no joints
+    alice/Prop/acacia-tree: Acacia tree [alice] 7.15 m, no joints
+    alice/Prop/ancient-temple-arch-gold: Ancient temple arch, gold [alice] 2.9 m, no joints
+    alice/Prop/ancient-temple-arch-gray: Ancient temple arch, grey [alice] 2.9 m, no joints
+    alice/Prop/ancient-temple-arch-red: Ancient temple arch, red [alice] 2.9 m, no joints
+    alice/Prop/ancient-temple-arch-sand: Ancient temple arch, sand [alice] 2.9 m, no joints
+    alice/Prop/ancient-temple-block-arches-gold: Ancient temple block, arches gold [alice] 2.9 m, no joints
+    alice/Prop/ancient-temple-block-arches-gray: Ancient temple block, arches grey [alice] 2.9 m, no joints
+    alice/Prop/ancient-temple-block-arches-red: Ancient temple block, arches red [alice] 2.9 m, no joints
+    alice/Prop/ancient-temple-block-arches-sand: Ancient temple block, arches sand [alice] 2.9 m, no joints
+    alice/Prop/ancient-temple-block-passage-gold: Ancient temple block, passage gold [alice] 2.91 m, no joints
+    alice/Prop/ancient-temple-block-passage-gray: Ancient temple block, passage grey [alice] 2.91 m, no joints
+    alice/Prop/ancient-temple-block-passage-red: Ancient temple block, passage red [alice] 2.91 m, no joints
+    alice/Prop/ancient-temple-block-passage-sand: Ancient temple block, passage sand [alice] 2.91 m, no joints
+    alice/Prop/ancient-temple-block-shelf-gold: Ancient temple block, shelf gold [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-block-shelf-gray: Ancient temple block, shelf grey [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-block-shelf-red: Ancient temple block, shelf red [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-block-shelf-sand: Ancient temple block, shelf sand [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-block-solid-gold: Ancient temple block, solid gold [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-block-solid-gray: Ancient temple block, solid grey [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-block-solid-red: Ancient temple block, solid red [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-block-solid-sand: Ancient temple block, solid sand [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-ivy: Ancient temple ivy [alice] 0.85 m, no joints
+    alice/Prop/ancient-temple-piece-end-gold: Ancient temple piece, end gold [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-end-gray: Ancient temple piece, end grey [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-end-red: Ancient temple piece, end red [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-end-sand: Ancient temple piece, end sand [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-ledge-and-stairs-gold: Ancient temple piece, ledge and stairs gold [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-ledge-and-stairs-gray: Ancient temple piece, ledge and stairs grey [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-ledge-and-stairs-red: Ancient temple piece, ledge and stairs red [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-ledge-and-stairs-sand: Ancient temple piece, ledge and stairs sand [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-ledge-gold: Ancient temple piece, ledge gold [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-ledge-gray: Ancient temple piece, ledge grey [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-ledge-red: Ancient temple piece, ledge red [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-ledge-sand: Ancient temple piece, ledge sand [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-plaza-gold: Ancient temple piece, plaza gold [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-plaza-gray: Ancient temple piece, plaza grey [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-plaza-red: Ancient temple piece, plaza red [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-plaza-sand: Ancient temple piece, plaza sand [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-room-gold: Ancient temple piece, room gold [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-piece-room-gray: Ancient temple piece, room grey [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-piece-room-red: Ancient temple piece, room red [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-piece-room-sand: Ancient temple piece, room sand [alice] 3.66 m, no joints
+    alice/Prop/ancient-temple-piece-stack-gold: Ancient temple piece, stack gold [alice] 6.32 m, no joints
+    alice/Prop/ancient-temple-piece-stack-gray: Ancient temple piece, stack grey [alice] 6.32 m, no joints
+    alice/Prop/ancient-temple-piece-stack-red: Ancient temple piece, stack red [alice] 6.32 m, no joints
+    alice/Prop/ancient-temple-piece-stack-sand: Ancient temple piece, stack sand [alice] 6.32 m, no joints
+    alice/Prop/ancient-temple-piece-stairs-gold: Ancient temple piece, stairs gold [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-stairs-gray: Ancient temple piece, stairs grey [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-stairs-red: Ancient temple piece, stairs red [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-piece-stairs-sand: Ancient temple piece, stairs sand [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-pillar-gold: Ancient temple pillar, gold [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-pillar-gray: Ancient temple pillar, grey [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-pillar-red: Ancient temple pillar, red [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-pillar-sand: Ancient temple pillar, sand [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-tile-gold: Ancient temple tile, gold [alice] 0.31 m, no joints
+    alice/Prop/ancient-temple-tile-gray: Ancient temple tile, grey [alice] 0.31 m, no joints
+    alice/Prop/ancient-temple-tile-red: Ancient temple tile, red [alice] 0.31 m, no joints
+    alice/Prop/ancient-temple-tile-sand: Ancient temple tile, sand [alice] 0.31 m, no joints
+    alice/Prop/ancient-temple-tree-stump: Ancient temple tree stump [alice] 4 m, no joints
+    alice/Prop/ancient-temple-wall-gold: Ancient temple wall, gold [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-wall-gray: Ancient temple wall, grey [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-wall-red: Ancient temple wall, red [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-wall-sand: Ancient temple wall, sand [alice] 2.88 m, no joints
+    alice/Prop/ancient-temple-well-gold: Ancient temple well, gold [alice] 1.22 m, no joints
+    alice/Prop/ancient-temple-well-gray: Ancient temple well, grey [alice] 1.22 m, no joints
+    alice/Prop/ancient-temple-well-red: Ancient temple well, red [alice] 1.22 m, no joints
+    alice/Prop/ancient-temple-well-sand: Ancient temple well, sand [alice] 1.22 m, no joints
+    alice/Prop/bamboo-cluster-1: Bamboo, cluster 1 [alice] 2.12 m, no joints
+    alice/Prop/bamboo-cluster-2: Bamboo, cluster 2 [alice] 2.12 m, no joints
+    alice/Prop/bamboo-cluster-3: Bamboo, cluster 3 [alice] 2.12 m, no joints
+    alice/Prop/bamboo-cluster-4: Bamboo, cluster 4 [alice] 1.78 m, no joints
+    alice/Prop/bamboo-shoot-1: Bamboo, shoot 1 [alice] 1.49 m, no joints
+    alice/Prop/bamboo-shoot-2: Bamboo, shoot 2 [alice] 1.38 m, no joints
+    alice/Prop/bamboo-shoot-3: Bamboo, shoot 3 [alice] 2.13 m, no joints
+    alice/Prop/bamboo-shoot-4: Bamboo, shoot 4 [alice] 2.31 m, no joints
+    alice/Prop/banana-tree: Banana tree [alice] 2.37 m, no joints
+    alice/Prop/baobab-tree: Baobab tree [alice] 8.1 m, no joints
+    alice/Prop/boulder-boulder-1-brown: Boulder, 1 brown [alice] 0.61 m, no joints
+    alice/Prop/boulder-boulder-1-gray: Boulder, 1 grey [alice] 0.61 m, no joints
+    alice/Prop/boulder-boulder-1-red: Boulder, 1 red [alice] 0.61 m, no joints
+    alice/Prop/boulder-boulder-2-brown: Boulder, 2 brown [alice] 0.54 m, no joints
+    alice/Prop/boulder-boulder-2-gray: Boulder, 2 grey [alice] 0.54 m, no joints
+    alice/Prop/boulder-boulder-2-red: Boulder, 2 red [alice] 0.54 m, no joints
+    alice/Prop/boulder-boulder-3-brown: Boulder, 3 brown [alice] 0.72 m, no joints
+    alice/Prop/boulder-boulder-3-gray: Boulder, 3 grey [alice] 0.72 m, no joints
+    alice/Prop/boulder-boulder-3-red: Boulder, 3 red [alice] 0.72 m, no joints
+    alice/Prop/boulder-boulder-4-brown: Boulder, 4 brown [alice] 0.68 m, no joints
+    alice/Prop/boulder-boulder-4-gray: Boulder, 4 grey [alice] 0.68 m, no joints
+    alice/Prop/boulder-boulder-4-red: Boulder, 4 red [alice] 0.68 m, no joints
+    alice/Prop/boulder-boulder-5-brown: Boulder, 5 brown [alice] 0.47 m, no joints
+    alice/Prop/boulder-boulder-5-gray: Boulder, 5 grey [alice] 0.47 m, no joints
+    alice/Prop/boulder-boulder-5-red: Boulder, 5 red [alice] 0.47 m, no joints
+    alice/Prop/bridge: Bridge [alice] 1.94 m, no joints
+    alice/Prop/bush-squat: Bush, squat [alice] 0.82 m, no joints
+    alice/Prop/bush-tall: Bush, tall [alice] 0.82 m, no joints
+    alice/Prop/canyon-spires-desert: Canyon spires, desert [alice] 2.22 m, no joints
+    alice/Prop/canyon-spires-mars: Canyon spires, Mars [alice] 2.22 m, no joints
+    alice/Prop/castle-gate: Castle gate [alice] 4.22 m, no joints
+    alice/Prop/castle-tower-base: Castle tower base [alice] 1.97 m, no joints
+    alice/Prop/castle-tower-middle: Castle tower middle [alice] 1.48 m, no joints
+    alice/Prop/castle-tower-top: Castle tower top [alice] 5.15 m, no joints
+    alice/Prop/castle-wall-default: Castle wall, plain [alice] 3.66 m, no joints
+    alice/Prop/castle-wall-wall-with-flag: Castle wall, wall with flag [alice] 5.79 m, no joints
+    alice/Prop/cave-default-mossy: Cave, mossy [alice] 2.82 m, no joints
+    alice/Prop/cave-default-rocky: Cave, rocky [alice] 2.82 m, no joints
+    alice/Prop/cave-default-underwater: Cave, underwater [alice] 2.82 m, no joints
+    alice/Prop/cave-flipped-mossy: Cave, flipped mossy [alice] 2.82 m, no joints
+    alice/Prop/cave-flipped-rocky: Cave, flipped rocky [alice] 2.82 m, no joints
+    alice/Prop/cave-flipped-underwater: Cave, flipped underwater [alice] 2.82 m, no joints
+    alice/Prop/cave-wide-mossy: Cave, wide mossy [alice] 9.75 m, no joints
+    alice/Prop/cave-wide-rocky: Cave, wide rocky [alice] 9.75 m, no joints
+    alice/Prop/cave-wide-underwater: Cave, wide underwater [alice] 9.75 m, no joints
+    alice/Prop/cedar-pole-large: Cedar pole, large [alice] 3.24 m, no joints
+    alice/Prop/cedar-pole-medium: Cedar pole, medium [alice] 2.26 m, no joints
+    alice/Prop/cedar-pole-small: Cedar pole, small [alice] 1.33 m, no joints
+    alice/Prop/cedar-tree: Cedar tree [alice] 13.25 m, no joints
+    alice/Prop/cedar-tree-log: Cedar tree log [alice] 10.74 m, no joints
+    alice/Prop/cedar-tree-stump: Cedar tree stump [alice] 3.49 m, no joints
+    alice/Prop/circus-bleachers-default-bleachers: Circus bleachers, bleachers [alice] 1.71 m, no joints
+    alice/Prop/circus-bleachers-default-bleachers-old: Circus bleachers, bleachers old [alice] 1.71 m, no joints
+    alice/Prop/circus-bleachers-small-bleachers: Circus bleachers, small bleachers [alice] 1.69 m, no joints
+    alice/Prop/circus-bleachers-small-bleachers-old: Circus bleachers, small bleachers old [alice] 1.69 m, no joints
+    alice/Prop/circus-ground: Circus ground [alice] 0.27 m, no joints
+    alice/Prop/circus-post: Circus post [alice] 6.82 m, no joints
+    alice/Prop/circus-ring: Circus ring [alice] 6.82 m, no joints
+    alice/Prop/circus-tent-circus-tent-prender-ghast-front-blank: Circus tent, Prenderghast front blank [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prender-ghast-front-prenderghast: Circus tent, Prenderghast front Prenderghast [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prender-ghast-front-purple: Circus tent, Prenderghast front purple [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prender-ghast-left-blank: Circus tent, Prenderghast left blank [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prender-ghast-left-prenderghast: Circus tent, Prenderghast left Prenderghast [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prender-ghast-left-purple: Circus tent, Prenderghast left purple [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prender-ghast-right-blank: Circus tent, Prenderghast right blank [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prender-ghast-right-prenderghast: Circus tent, Prenderghast right Prenderghast [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prender-ghast-right-purple: Circus tent, Prenderghast right purple [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prenderghast-back-blank: Circus tent, Prenderghast back blank [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prenderghast-back-prenderghast: Circus tent, Prenderghast back Prenderghast [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prenderghast-back-purple: Circus tent, Prenderghast back purple [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prenderghast-blank: Circus tent, Prenderghast blank [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prenderghast-prenderghast: Circus tent, Prenderghast Prenderghast [alice] 6.4 m, no joints
+    alice/Prop/circus-tent-circus-tent-prenderghast-purple: Circus tent, Prenderghast purple [alice] 6.4 m, no joints
+    alice/Prop/circus-trapeze: Circus trapeze [alice] 4.96 m, no joints
+    alice/Prop/cliff-wall-default-desert: Cliff wall, desert [alice] 5.42 m, no joints
+    alice/Prop/cliff-wall-default-mars: Cliff wall, Mars [alice] 5.42 m, no joints
+    alice/Prop/cliff-wall-flipped-desert: Cliff wall, flipped desert [alice] 5.42 m, no joints
+    alice/Prop/cliff-wall-flipped-mars: Cliff wall, flipped Mars [alice] 5.42 m, no joints
+    alice/Prop/cloud-cirrus: Cloud, cirrus [alice] 1.62 m, no joints
+    alice/Prop/cloud-cirrus-small: Cloud, cirrus small [alice] 1.01 m, no joints
+    alice/Prop/cloud-cumulus: Cloud, cumulus [alice] 4.37 m, no joints
+    alice/Prop/cloud-nimbus: Cloud, nimbus [alice] 2.91 m, no joints
+    alice/Prop/cloud-stratus: Cloud, stratus [alice] 1.04 m, no joints
+    alice/Prop/coconut-palm-no-coconuts: Coconut palm, no coconuts [alice] 4.81 m, no joints
+    alice/Prop/coconut-palm-with-coconuts: Coconut palm, with coconuts [alice] 4.81 m, no joints
+    alice/Prop/conifer-tree-short: Conifer tree, short [alice] 4.99 m, no joints
+    alice/Prop/conifer-tree-tall: Conifer tree, tall [alice] 4.34 m, no joints
+    alice/Prop/coral-shelf-pink: Coral shelf, pink [alice] 0.34 m, no joints
+    alice/Prop/coral-shelf-tall-pink: Coral shelf, tall pink [alice] 0.5 m, no joints
+    alice/Prop/coral-shelf-tall-yellow: Coral shelf, tall yellow [alice] 0.58 m, no joints
+    alice/Prop/coral-shelf-wide-pink: Coral shelf, wide pink [alice] 0.34 m, no joints
+    alice/Prop/coral-shelf-wide-yellow: Coral shelf, wide yellow [alice] 0.63 m, no joints
+    alice/Prop/coral-shelf-yellow: Coral shelf, yellow [alice] 0.63 m, no joints
+    alice/Prop/docks: Docks [alice] 1.91 m, no joints
+    alice/Prop/elephant-stable: Elephant stable [alice] 14.63 m, no joints
+    alice/Prop/fir-tree-mountain-default-dark: Fir tree mountain, dark [alice] 7.11 m, no joints
+    alice/Prop/fir-tree-mountain-default-daylight: Fir tree mountain, daylight [alice] 7.11 m, no joints
+    alice/Prop/fir-tree-mountain-default-light: Fir tree mountain, light [alice] 7.11 m, no joints
+    alice/Prop/fir-tree-mountain-default-medium: Fir tree mountain, medium [alice] 7.11 m, no joints
+    alice/Prop/fir-tree-mountain-flipped-dark: Fir tree mountain, flipped dark [alice] 7.11 m, no joints
+    alice/Prop/fir-tree-mountain-flipped-daylight: Fir tree mountain, flipped daylight [alice] 7.11 m, no joints
+    alice/Prop/fir-tree-mountain-flipped-light: Fir tree mountain, flipped light [alice] 7.11 m, no joints
+    alice/Prop/fir-tree-mountain-flipped-medium: Fir tree mountain, flipped medium [alice] 7.11 m, no joints
+    alice/Prop/fir-tree-trunk-default: Fir tree trunk, plain [alice] 6.5 m, no joints
+    alice/Prop/fir-tree-trunk-mirror: Fir tree trunk, mirror [alice] 6.5 m, no joints
+    alice/Prop/fir-tree-trunk-snow: Fir tree trunk, snow [alice] 6.5 m, no joints
+    alice/Prop/fir-tree-trunk-snow-mirror: Fir tree trunk, snow mirror [alice] 6.5 m, no joints
+    alice/Prop/fir-tree-trunk-snow-tall: Fir tree trunk, snow tall [alice] 10.87 m, no joints
+    alice/Prop/fir-tree-trunk-snow-tall-mirror: Fir tree trunk, snow tall mirror [alice] 10.87 m, no joints
+    alice/Prop/fir-tree-trunk-tall: Fir tree trunk, tall [alice] 9.73 m, no joints
+    alice/Prop/fir-tree-trunk-tall-mirror: Fir tree trunk, tall mirror [alice] 9.73 m, no joints
+    alice/Prop/flat-rocks-rocks-1: Flat rocks, rocks 1 [alice] 0.89 m, no joints
+    alice/Prop/flat-rocks-rocks-2: Flat rocks, rocks 2 [alice] 0.6 m, no joints
+    alice/Prop/flat-rocks-rocks-3: Flat rocks, rocks 3 [alice] 0.64 m, no joints
+    alice/Prop/gopher-hole: Gopher hole [alice] 0.07 m, no joints
+    alice/Prop/haunted-house: Haunted house [alice] 9.38 m, no joints
+    alice/Prop/hedge: Hedge [alice] 1.49 m, no joints
+    alice/Prop/ice-floe-ice-floe-1: Ice floe, 1 [alice] 1.05 m, no joints
+    alice/Prop/ice-floe-ice-floe-2: Ice floe, 2 [alice] 1.05 m, no joints
+    alice/Prop/ice-mountain-default: Ice mountain, plain [alice] 7.17 m, no joints
+    alice/Prop/ice-mountain-flipped: Ice mountain, flipped [alice] 7.17 m, no joints
+    alice/Prop/ice-ramp: Ice ramp [alice] 1.72 m, no joints
+    alice/Prop/iceberg: Iceberg [alice] 3.08 m, no joints
+    alice/Prop/island-curved: Island, curved [alice] 3.77 m, no joints
+    alice/Prop/island-flat: Island, flat [alice] 1.56 m, no joints
+    alice/Prop/island-tall: Island, tall [alice] 3.77 m, no joints
+    alice/Prop/japanese-cypress: Japanese cypress [alice] 2.68 m, no joints
+    alice/Prop/jungle-hill-hill-1-log-bridge: Jungle hill, hill 1 log bridge [alice] 2.89 m, no joints
+    alice/Prop/jungle-hill-hill-1-log-bridge-1-diffuse-original: Jungle hill, hill 1 log bridge 1 second colour [alice] 2.89 m, no joints
+    alice/Prop/jungle-hill-hill-2-logbridge-2: Jungle hill, hill 2 logbridge 2 [alice] 2.28 m, no joints
+    alice/Prop/jungle-hill-hill-2-logbridge-2-diffuse-original: Jungle hill, hill 2 logbridge 2 second colour [alice] 2.28 m, no joints
+    alice/Prop/jungle-log-log-bridge: Jungle log, log bridge [alice] 1.78 m, no joints
+    alice/Prop/jungle-log-log-bridge-1-diffuse-original: Jungle log, log bridge 1 second colour [alice] 1.78 m, no joints
+    alice/Prop/jungle-plant-shrub-1: Jungle plant, shrub 1 [alice] 0.92 m, no joints
+    alice/Prop/jungle-plant-shrub-2: Jungle plant, shrub 2 [alice] 0.53 m, no joints
+    alice/Prop/jungle-plant-shrub-3: Jungle plant, shrub 3 [alice] 1.29 m, no joints
+    alice/Prop/jungle-plant-shrub-4: Jungle plant, shrub 4 [alice] 1.21 m, no joints
+    alice/Prop/jungle-tree-tree-1: Jungle tree, tree 1 [alice] 4.08 m, no joints
+    alice/Prop/jungle-tree-tree-2: Jungle tree, tree 2 [alice] 3.83 m, no joints
+    alice/Prop/jungle-tree-tree-3: Jungle tree, tree 3 [alice] 3.93 m, no joints
+    alice/Prop/jungle-tree-tree-4: Jungle tree, tree 4 [alice] 4.84 m, no joints
+    alice/Prop/log-wall-long-curve: Log wall, long curve [alice] 1.57 m, no joints
+    alice/Prop/log-wall-straight: Log wall, straight [alice] 1.51 m, no joints
+    alice/Prop/log-wall-tight-curve: Log wall, tight curve [alice] 1.46 m, no joints
+    alice/Prop/mango-tree: Mango tree [alice] 8.64 m, no joints
+    alice/Prop/mars-outpost-bunker: Mars outpost bunker [alice] 5.79 m, no joints
+    alice/Prop/mars-outpost-compound: Mars outpost compound [alice] 5.32 m, no joints
+    alice/Prop/mars-outpost-floor: Mars outpost floor [alice] 0.21 m, no joints
+    alice/Prop/mars-outpost-satellite: Mars outpost satellite [alice] 5.83 m, no joints
+    alice/Prop/mars-outpost-stage-large: Mars outpost stage, large [alice] 0.41 m, no joints
+    alice/Prop/mars-outpost-stage-small: Mars outpost stage, small [alice] 0.41 m, no joints
+    alice/Prop/mars-outpost-stairs: Mars outpost stairs [alice] 2.8 m, no joints
+    alice/Prop/mars-outpost-wall-large: Mars outpost wall, large [alice] 4.66 m, no joints
+    alice/Prop/mars-outpost-wall-small: Mars outpost wall, small [alice] 5.32 m, no joints
+    alice/Prop/mausoleum-base: Mausoleum, base [alice] 1.78 m, no joints
+    alice/Prop/mausoleum-default: Mausoleum, plain [alice] 4.56 m, no joints
+    alice/Prop/mausoleum-pieces-pillar: Mausoleum pieces, pillar [alice] 0.96 m, no joints
+    alice/Prop/mausoleum-pieces-pillar-tall: Mausoleum pieces, pillar tall [alice] 1.32 m, no joints
+    alice/Prop/mausoleum-pieces-rotunda: Mausoleum pieces, rotunda [alice] 3.85 m, no joints
+    alice/Prop/moon-face: Moon face [alice] 1.7 m, no joints
+    alice/Prop/nordic-house-one-story: Nordic house, one storey [alice] 4.3 m, no joints
+    alice/Prop/nordic-house-three-story: Nordic house, three storey [alice] 7.41 m, no joints
+    alice/Prop/nordic-house-two-story: Nordic house, two storey [alice] 6.96 m, no joints
+    alice/Prop/nordic-outpost: Nordic outpost [alice] 3.41 m, no joints
+    alice/Prop/peabody-garage: Peabody garage [alice] 4.49 m, no joints
+    alice/Prop/peridexion-tree-short: Peridexion tree, short [alice] 6.33 m, no joints
+    alice/Prop/peridexion-tree-tall: Peridexion tree, tall [alice] 9.79 m, no joints
+    alice/Prop/plank-house: Plank house [alice] 2.16 m, no joints
+    alice/Prop/plateau-short-brown: Plateau, short brown [alice] 1.92 m, no joints
+    alice/Prop/plateau-short-gray: Plateau, short grey [alice] 1.92 m, no joints
+    alice/Prop/plateau-short-red: Plateau, short red [alice] 1.92 m, no joints
+    alice/Prop/plateau-tall-brown: Plateau, tall brown [alice] 2.54 m, no joints
+    alice/Prop/plateau-tall-gray: Plateau, tall grey [alice] 2.54 m, no joints
+    alice/Prop/plateau-tall-red: Plateau, tall red [alice] 2.54 m, no joints
+    alice/Prop/pond-desert-oasis: Pond, desert oasis [alice] 0.15 m, no joints
+    alice/Prop/pond-light-blue: Pond, light blue [alice] 0.15 m, no joints
+    alice/Prop/prickly-pear-cactus-large: Prickly pear cactus, large [alice] 0.95 m, no joints
+    alice/Prop/prickly-pear-cactus-large-with-fruit: Prickly pear cactus, large with fruit [alice] 0.97 m, no joints
+    alice/Prop/prickly-pear-cactus-medium: Prickly pear cactus, medium [alice] 0.64 m, no joints
+    alice/Prop/prickly-pear-cactus-medium-with-fruit: Prickly pear cactus, medium with fruit [alice] 0.68 m, no joints
+    alice/Prop/prickly-pear-cactus-small: Prickly pear cactus, small [alice] 0.44 m, no joints
+    alice/Prop/railroad-track-right-curve-trestle: Railroad track, right curve trestle [alice] 0.33 m, no joints
+    alice/Prop/railroad-track-right-curve-trestle-mirror: Railroad track, right curve trestle mirror [alice] 0.33 m, no joints
+    alice/Prop/railroad-track-slight-curve-trestle: Railroad track, slight curve trestle [alice] 0.33 m, no joints
+    alice/Prop/railroad-track-slight-curve-trestle-mirror: Railroad track, slight curve trestle mirror [alice] 0.33 m, no joints
+    alice/Prop/railroad-track-straight-trestle: Railroad track, straight trestle [alice] 0.32 m, no joints
+    alice/Prop/rattler-cottage: Rattler cottage [alice] 3.3 m, no joints
+    alice/Prop/river-piece-bow-1-blue: River piece, bow 1 blue [alice] 0.86 m, no joints
+    alice/Prop/river-piece-bow-1-brown: River piece, bow 1 brown [alice] 0.86 m, no joints
+    alice/Prop/river-piece-bow-2-blue: River piece, bow 2 blue [alice] 0.8 m, no joints
+    alice/Prop/river-piece-bow-2-brown: River piece, bow 2 brown [alice] 0.8 m, no joints
+    alice/Prop/river-piece-bow-3-blue: River piece, bow 3 blue [alice] 0.78 m, no joints
+    alice/Prop/river-piece-bow-3-brown: River piece, bow 3 brown [alice] 0.78 m, no joints
+    alice/Prop/river-piece-curve-1-blue: River piece, curve 1 blue [alice] 0.72 m, no joints
+    alice/Prop/river-piece-curve-1-brown: River piece, curve 1 brown [alice] 0.72 m, no joints
+    alice/Prop/river-piece-curve-2-blue: River piece, curve 2 blue [alice] 0.66 m, no joints
+    alice/Prop/river-piece-curve-2-brown: River piece, curve 2 brown [alice] 0.66 m, no joints
+    alice/Prop/river-piece-curve-3-blue: River piece, curve 3 blue [alice] 0.59 m, no joints
+    alice/Prop/river-piece-curve-3-brown: River piece, curve 3 brown [alice] 0.59 m, no joints
+    alice/Prop/river-piece-curve-4-blue: River piece, curve 4 blue [alice] 0.5 m, no joints
+    alice/Prop/river-piece-curve-4-brown: River piece, curve 4 brown [alice] 0.5 m, no joints
+    alice/Prop/river-piece-sharp-bend-blue: River piece, sharp bend blue [alice] 0.61 m, no joints
+    alice/Prop/river-piece-sharp-bend-brown: River piece, sharp bend brown [alice] 0.61 m, no joints
+    alice/Prop/river-piece-straight-1-blue: River piece, straight 1 blue [alice] 0.79 m, no joints
+    alice/Prop/river-piece-straight-1-brown: River piece, straight 1 brown [alice] 0.79 m, no joints
+    alice/Prop/river-piece-straight-2-blue: River piece, straight 2 blue [alice] 0.79 m, no joints
+    alice/Prop/river-piece-straight-2-brown: River piece, straight 2 brown [alice] 0.79 m, no joints
+    alice/Prop/river-piece-straight-3-blue: River piece, straight 3 blue [alice] 0.76 m, no joints
+    alice/Prop/river-piece-straight-3-brown: River piece, straight 3 brown [alice] 0.76 m, no joints
+    alice/Prop/river-piece-straight-4-blue: River piece, straight 4 blue [alice] 0.79 m, no joints
+    alice/Prop/river-piece-straight-4-brown: River piece, straight 4 brown [alice] 0.79 m, no joints
+    alice/Prop/river-rock-big-rock: River rock, big rock [alice] 2.05 m, no joints
+    alice/Prop/river-rock-little-rock: River rock, little rock [alice] 0.63 m, no joints
+    alice/Prop/rocky-outcrop-large: Rocky outcrop, large [alice] 4.49 m, no joints
+    alice/Prop/rocky-outcrop-medium: Rocky outcrop, medium [alice] 3.14 m, no joints
+    alice/Prop/rocky-outcrop-small: Rocky outcrop, small [alice] 2.5 m, no joints
+    alice/Prop/royal-hotel: Royal hotel [alice] 7.66 m, no joints
+    alice/Prop/savana-grass-grass-1: Savannah grass, grass 1 [alice] 0.84 m, no joints
+    alice/Prop/savana-grass-grass-1-bright-green: Savannah grass, grass 1 bright green [alice] 0.84 m, no joints
+    alice/Prop/savana-grass-grass-1-dark-green: Savannah grass, grass 1 dark green [alice] 0.84 m, no joints
+    alice/Prop/savana-grass-grass-1-green: Savannah grass, grass 1 green [alice] 0.84 m, no joints
+    alice/Prop/savana-grass-grass-1-yellow-green: Savannah grass, grass 1 yellow green [alice] 0.84 m, no joints
+    alice/Prop/savana-grass-grass-2: Savannah grass, grass 2 [alice] 0.87 m, no joints
+    alice/Prop/savana-grass-grass-2-bright-green: Savannah grass, grass 2 bright green [alice] 0.87 m, no joints
+    alice/Prop/savana-grass-grass-2-dark-green: Savannah grass, grass 2 dark green [alice] 0.87 m, no joints
+    alice/Prop/savana-grass-grass-2-green: Savannah grass, grass 2 green [alice] 0.87 m, no joints
+    alice/Prop/savana-grass-grass-2-yellow-green: Savannah grass, grass 2 yellow green [alice] 0.87 m, no joints
+    alice/Prop/sea-sponge-double: Sea sponge, double [alice] 0.87 m, no joints
+    alice/Prop/sea-sponge-short: Sea sponge, short [alice] 0.44 m, no joints
+    alice/Prop/sea-sponge-tall: Sea sponge, tall [alice] 0.7 m, no joints
+    alice/Prop/sea-sponge-tubes: Sea sponge, tubes [alice] 0.71 m, no joints
+    alice/Prop/seaweed-seaweed-1: Seaweed, 1 [alice] 1.33 m, no joints
+    alice/Prop/seaweed-seaweed-2: Seaweed, 2 [alice] 1.5 m, no joints
+    alice/Prop/seaweed-seaweed-3: Seaweed, 3 [alice] 0.94 m, no joints
+    alice/Prop/space-station: Space station [alice] 150.11 m, no joints
+    alice/Prop/staircase-down: Staircase down [alice] 2.16 m, no joints
+    alice/Prop/staircase-up: Staircase up [alice] 2.16 m, no joints
+    alice/Prop/stone-bridge: Stone bridge [alice] 0.84 m, no joints
+    alice/Prop/sun-face: Sun face [alice] 3.24 m, no joints
+    alice/Prop/tent: Tent (Alice) [alice] 0.95 m, no joints
+    alice/Prop/termite-mound: Termite mound [alice] 4.97 m, no joints
+    alice/Prop/terrain-blob-beach: Terrain, blob beach [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-desert: Terrain, blob desert [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-dry-grass: Terrain, blob dry grass [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-forest-floor: Terrain, blob forest floor [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-forest-floor-brown: Terrain, blob forest floor brown [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-forest-floor-red: Terrain, blob forest floor red [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-grass: Terrain, blob grass [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-jungle: Terrain, blob jungle [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-magic-grass: Terrain, blob magic grass [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-mars: Terrain, blob Mars [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-mars-light: Terrain, blob Mars light [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-moon: Terrain, blob moon [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-rocky-brown: Terrain, blob rocky brown [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-rocky-sand: Terrain, blob rocky sand [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-savana-grass: Terrain, blob savannah grass [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-savana-grass-dry: Terrain, blob savannah grass dry [alice] 1.63 m, no joints
+    alice/Prop/terrain-blob-snow: Terrain, blob snow [alice] 1.63 m, no joints
+    alice/Prop/terrain-crescent-beach: Terrain, crescent beach [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-desert: Terrain, crescent desert [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-dry-grass: Terrain, crescent dry grass [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-forest-floor: Terrain, crescent forest floor [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-forest-floor-brown: Terrain, crescent forest floor brown [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-forest-floor-red: Terrain, crescent forest floor red [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-grass: Terrain, crescent grass [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-jungle: Terrain, crescent jungle [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-magic-grass: Terrain, crescent magic grass [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-mars: Terrain, crescent Mars [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-mars-light: Terrain, crescent Mars light [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-moon: Terrain, crescent moon [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-rocky-brown: Terrain, crescent rocky brown [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-rocky-sand: Terrain, crescent rocky sand [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-savana-grass: Terrain, crescent savannah grass [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-savana-grass-dry: Terrain, crescent savannah grass dry [alice] 0.84 m, no joints
+    alice/Prop/terrain-crescent-snow: Terrain, crescent snow [alice] 0.84 m, no joints
+    alice/Prop/terrain-flat-beach: Terrain, flat beach [alice] 1 m, no joints
+    alice/Prop/terrain-flat-brick: Terrain, flat brick [alice] 1 m, no joints
+    alice/Prop/terrain-flat-desert: Terrain, flat desert [alice] 1 m, no joints
+    alice/Prop/terrain-flat-dry-grass: Terrain, flat dry grass [alice] 1 m, no joints
+    alice/Prop/terrain-flat-forest-floor: Terrain, flat forest floor [alice] 1 m, no joints
+    alice/Prop/terrain-flat-forest-floor-brown: Terrain, flat forest floor brown [alice] 1 m, no joints
+    alice/Prop/terrain-flat-forest-floor-red: Terrain, flat forest floor red [alice] 1 m, no joints
+    alice/Prop/terrain-flat-grass: Terrain, flat grass [alice] 1 m, no joints
+    alice/Prop/terrain-flat-ice: Terrain, flat ice [alice] 1 m, no joints
+    alice/Prop/terrain-flat-jungle: Terrain, flat jungle [alice] 1 m, no joints
+    alice/Prop/terrain-flat-magic-grass: Terrain, flat magic grass [alice] 1 m, no joints
+    alice/Prop/terrain-flat-mars: Terrain, flat Mars [alice] 1 m, no joints
+    alice/Prop/terrain-flat-mars-light: Terrain, flat Mars light [alice] 1 m, no joints
+    alice/Prop/terrain-flat-moon: Terrain, flat moon [alice] 1 m, no joints
+    alice/Prop/terrain-flat-ocean: Terrain, flat ocean [alice] 1 m, no joints
+    alice/Prop/terrain-flat-ocean-night: Terrain, flat ocean night [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-beach: Terrain, flat oval beach [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-brick: Terrain, flat oval brick [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-desert: Terrain, flat oval desert [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-dry-grass: Terrain, flat oval dry grass [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-forest-floor: Terrain, flat oval forest floor [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-forest-floor-brown: Terrain, flat oval forest floor brown [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-forest-floor-red: Terrain, flat oval forest floor red [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-grass: Terrain, flat oval grass [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-ice: Terrain, flat oval ice [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-jungle: Terrain, flat oval jungle [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-magic-grass: Terrain, flat oval magic grass [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-mars: Terrain, flat oval Mars [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-mars-light: Terrain, flat oval Mars light [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-moon: Terrain, flat oval moon [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-ocean: Terrain, flat oval ocean [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-ocean-night: Terrain, flat oval ocean night [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-rocky-brown: Terrain, flat oval rocky brown [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-rocky-sand: Terrain, flat oval rocky sand [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-savana-grass: Terrain, flat oval savannah grass [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-savana-grass-dry: Terrain, flat oval savannah grass dry [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-snow: Terrain, flat oval snow [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-swamp: Terrain, flat oval swamp [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-swamp-poison: Terrain, flat oval swamp poison [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-swamp-water: Terrain, flat oval swamp water [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-underwater-sand: Terrain, flat oval underwater sand [alice] 1 m, no joints
+    alice/Prop/terrain-flat-oval-wood: Terrain, flat oval wood [alice] 1 m, no joints
+    alice/Prop/terrain-flat-rocky-brown: Terrain, flat rocky brown [alice] 1 m, no joints
+    alice/Prop/terrain-flat-rocky-sand: Terrain, flat rocky sand [alice] 1 m, no joints
+    alice/Prop/terrain-flat-savana-grass: Terrain, flat savannah grass [alice] 1 m, no joints
+    alice/Prop/terrain-flat-savana-grass-dry: Terrain, flat savannah grass dry [alice] 1 m, no joints
+    alice/Prop/terrain-flat-snow: Terrain, flat snow [alice] 1 m, no joints
+    alice/Prop/terrain-flat-swamp: Terrain, flat swamp [alice] 1 m, no joints
+    alice/Prop/terrain-flat-swamp-poison: Terrain, flat swamp poison [alice] 1 m, no joints
+    alice/Prop/terrain-flat-swamp-water: Terrain, flat swamp water [alice] 1 m, no joints
+    alice/Prop/terrain-flat-wood: Terrain, flat wood [alice] 1 m, no joints
+    alice/Prop/terrain-oval-beach: Terrain, oval beach [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-desert: Terrain, oval desert [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-dry-grass: Terrain, oval dry grass [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-forest-floor: Terrain, oval forest floor [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-forest-floor-brown: Terrain, oval forest floor brown [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-forest-floor-red: Terrain, oval forest floor red [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-grass: Terrain, oval grass [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-jungle: Terrain, oval jungle [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-magic-grass: Terrain, oval magic grass [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-mars: Terrain, oval Mars [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-mars-light: Terrain, oval Mars light [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-moon: Terrain, oval moon [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-rocky-brown: Terrain, oval rocky brown [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-rocky-sand: Terrain, oval rocky sand [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-savana-grass: Terrain, oval savannah grass [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-savana-grass-dry: Terrain, oval savannah grass dry [alice] 0.54 m, no joints
+    alice/Prop/terrain-oval-snow: Terrain, oval snow [alice] 0.54 m, no joints
+    alice/Prop/terrain-square-beach: Terrain, square beach [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-desert: Terrain, square desert [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-dry-grass: Terrain, square dry grass [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-forest-floor: Terrain, square forest floor [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-forest-floor-brown: Terrain, square forest floor brown [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-forest-floor-red: Terrain, square forest floor red [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-grass: Terrain, square grass [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-grass-dark: Terrain, square grass dark [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-jungle: Terrain, square jungle [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-magic-grass: Terrain, square magic grass [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-mars: Terrain, square Mars [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-mars-light: Terrain, square Mars light [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-moon: Terrain, square moon [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-rocky-brown: Terrain, square rocky brown [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-rocky-sand: Terrain, square rocky sand [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-savana-grass: Terrain, square savannah grass [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-savana-grass-dry: Terrain, square savannah grass dry [alice] 1.15 m, no joints
+    alice/Prop/terrain-square-snow: Terrain, square snow [alice] 1.15 m, no joints
+    alice/Prop/track: Track [alice] 0.02 m, no joints
+    alice/Prop/track-finish: Track finish [alice] 1.28 m, no joints
+    alice/Prop/train-station: Train station [alice] 3.51 m, no joints
+    alice/Prop/tree-trunk: Tree trunk [alice] 5.64 m, no joints
+    alice/Prop/treehouse-default: Treehouse, plain [alice] 4.9 m, no joints
+    alice/Prop/treehouse-with-water: Treehouse, with water [alice] 4.9 m, no joints
+    alice/Prop/trestle: Trestle [alice] 4.45 m, no joints
+    alice/Prop/trestle-triangle: Trestle triangle [alice] 4.45 m, no joints
+    alice/Prop/tunnel-default: Tunnel, plain [alice] 8.69 m, no joints
+    alice/Prop/tunnel-shallow: Tunnel, shallow [alice] 8.69 m, no joints
+    alice/Prop/water-tank-no-water-gold: Water tank, no water gold [alice] 16.46 m, no joints
+    alice/Prop/water-tank-no-water-gray: Water tank, no water grey [alice] 16.46 m, no joints
+    alice/Prop/water-tank-no-water-red: Water tank, no water red [alice] 16.46 m, no joints
+    alice/Prop/water-tank-no-water-sand: Water tank, no water sand [alice] 16.46 m, no joints
+    alice/Prop/water-tank-pillar-gold: Water tank pillar, gold [alice] 4.37 m, no joints
+    alice/Prop/water-tank-pillar-gray: Water tank pillar, grey [alice] 4.37 m, no joints
+    alice/Prop/water-tank-pillar-red: Water tank pillar, red [alice] 4.37 m, no joints
+    alice/Prop/water-tank-pillar-sand: Water tank pillar, sand [alice] 4.37 m, no joints
+    alice/Prop/water-tank-tower-gold: Water tank tower, gold [alice] 15.39 m, no joints
+    alice/Prop/water-tank-tower-gray: Water tank tower, grey [alice] 15.39 m, no joints
+    alice/Prop/water-tank-tower-red: Water tank tower, red [alice] 15.39 m, no joints
+    alice/Prop/water-tank-tower-sand: Water tank tower, sand [alice] 15.39 m, no joints
+    alice/Prop/water-tank-wall-arch-gold: Water tank wall, arch gold [alice] 4.32 m, no joints
+    alice/Prop/water-tank-wall-arch-gray: Water tank wall, arch grey [alice] 4.32 m, no joints
+    alice/Prop/water-tank-wall-arch-red: Water tank wall, arch red [alice] 4.32 m, no joints
+    alice/Prop/water-tank-wall-arch-sand: Water tank wall, arch sand [alice] 4.32 m, no joints
+    alice/Prop/water-tank-wall-circle-gold: Water tank wall, circle gold [alice] 4.4 m, no joints
+    alice/Prop/water-tank-wall-circle-gray: Water tank wall, circle grey [alice] 4.4 m, no joints
+    alice/Prop/water-tank-wall-circle-red: Water tank wall, circle red [alice] 4.4 m, no joints
+    alice/Prop/water-tank-wall-circle-sand: Water tank wall, circle sand [alice] 4.4 m, no joints
+    alice/Prop/water-tank-water-gold: Water tank, water gold [alice] 16.46 m, no joints
+    alice/Prop/water-tank-water-gray: Water tank, water grey [alice] 16.46 m, no joints
+    alice/Prop/water-tank-water-red: Water tank, water red [alice] 16.46 m, no joints
+    alice/Prop/water-tank-water-sand: Water tank, water sand [alice] 16.46 m, no joints
+    alice/Prop/water-tank-well-no-water-gold: Water tank well, no water gold [alice] 2.84 m, no joints
+    alice/Prop/water-tank-well-no-water-gray: Water tank well, no water grey [alice] 2.84 m, no joints
+    alice/Prop/water-tank-well-no-water-red: Water tank well, no water red [alice] 2.84 m, no joints
+    alice/Prop/water-tank-well-no-water-sand: Water tank well, no water sand [alice] 2.84 m, no joints
+    alice/Prop/water-tank-well-water-gold: Water tank well, water gold [alice] 2.84 m, no joints
+    alice/Prop/water-tank-well-water-gray: Water tank well, water grey [alice] 2.84 m, no joints
+    alice/Prop/water-tank-well-water-red: Water tank well, water red [alice] 2.84 m, no joints
+    alice/Prop/water-tank-well-water-sand: Water tank well, water sand [alice] 2.84 m, no joints
+    alice/Prop/water-tower: Water tower [alice] 7.32 m, no joints
+    alice/Prop/watering-hole: Watering hole [alice] 0.09 m, no joints
+    alice/Prop/wonderland-bush-bush-1: Wonderland bush, bush 1 [alice] 0.84 m, no joints
+    alice/Prop/wonderland-bush-bush-2: Wonderland bush, bush 2 [alice] 0.71 m, no joints
+    alice/Prop/wonderland-bush-bush-3: Wonderland bush, bush 3 [alice] 0.72 m, no joints
+    alice/Prop/wonderland-bush-bush-4: Wonderland bush, bush 4 [alice] 0.61 m, no joints
+    alice/Prop/wonderland-tree-default: Wonderland tree, plain [alice] 2.95 m, no joints
+    alice/Prop/wonderland-tree-red: Wonderland tree, red [alice] 2.95 m, no joints
+    alice/Prop/wonderland-tree-white: Wonderland tree, white [alice] 2.95 m, no joints
+    alice/Prop/wych-elm: Wych elm [alice] 5.87 m, no joints
+    alice/Prop/zuma-rock: Zuma rock [alice] 3.06 m, no joints
   Transport
     nasa/Transport/apollo-lunar-module: Apollo lunar module, the gold and silver Apollo lunar module that landed astronauts on the Moon [space, moon, history] 7 m, no joints
     nasa/Transport/crawler-transporter: Crawler-transporter, the giant tracked crawler that carries rockets to the launch pad [space, transport] 6.1 m, no joints
