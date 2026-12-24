@@ -891,6 +891,227 @@
         "commit": "316ffba5c2f8542399ce69a9f3bec53a2dc88c27",
         "path": "originals/polyhaven/moon_rock_07/moon_rock_07_1k.gltf"
       }
+    },
+    {
+      "id": "polyhaven/Prop/leather-dining-chair",
+      "displayName": "Leather dining chair",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a dark brown leather dining chair with a tall buttoned back",
+      "licence": "CC0-1.0",
+      "credit": "Dining Chair 02 by James Ray Cock, Poly Haven (CC0)",
+      "page": "https://polyhaven.com/a/dining_chair_02",
+      "height": 0.97,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "path": "originals/polyhaven/dining_chair_02/dining_chair_02_1k.gltf"
+      }
+    },
+    {
+      "id": "polyhaven/Prop/painted-wooden-chair",
+      "displayName": "Painted wooden chair",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "school"
+      ],
+      "description": "a plain wooden chair painted white",
+      "licence": "CC0-1.0",
+      "credit": "Painted Wooden Chair 01 by Kuutti Siitonen, Poly Haven (CC0)",
+      "page": "https://polyhaven.com/a/painted_wooden_chair_01",
+      "height": 0.96,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "path": "originals/polyhaven/painted_wooden_chair_01/painted_wooden_chair_01_1k.gltf"
+      }
+    },
+    {
+      "id": "polyhaven/Prop/modern-armchair",
+      "displayName": "Modern armchair",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a wooden armchair with black cushions",
+      "licence": "CC0-1.0",
+      "credit": "Modern Arm Chair 01 by Vibrant Nordic, Poly Haven (CC0)",
+      "page": "https://polyhaven.com/a/modern_arm_chair_01",
+      "height": 1.02,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "path": "originals/polyhaven/modern_arm_chair_01/modern_arm_chair_01_1k.gltf"
+      }
+    },
+    {
+      "id": "polyhaven/Prop/lounge-chair",
+      "displayName": "Lounge chair",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "office"
+      ],
+      "description": "a curved wooden chair with brown leather cushions on a metal foot",
+      "licence": "CC0-1.0",
+      "credit": "Mid Century Lounge Chair by Kuutti Siitonen, Poly Haven (CC0)",
+      "page": "https://polyhaven.com/a/mid_century_lounge_chair",
+      "height": 1.17,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "path": "originals/polyhaven/mid_century_lounge_chair/mid_century_lounge_chair_1k.gltf"
+      }
+    },
+    {
+      "id": "polyhaven/Prop/grandfather-clock",
+      "displayName": "Grandfather clock",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "history"
+      ],
+      "description": "a tall old wooden clock with a white dial",
+      "licence": "CC0-1.0",
+      "credit": "Vintage Grandfather Clock 01 by Yann Kervran and James Ray Cock, Poly Haven (CC0)",
+      "page": "https://polyhaven.com/a/vintage_grandfather_clock_01",
+      "height": 2.19,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "path": "originals/polyhaven/vintage_grandfather_clock_01/vintage_grandfather_clock_01_no_glass.gltf"
+      }
+    },
+    {
+      "id": "polyhaven/Prop/boombox",
+      "displayName": "Boombox",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "music",
+        "home"
+      ],
+      "description": "an old grey radio and cassette player with two big speakers, a handle and stickers",
+      "licence": "CC0-1.0",
+      "credit": "Boombox by Thomas Paul Mouilleron, Poly Haven (CC0)",
+      "page": "https://polyhaven.com/a/boombox",
+      "height": 0.47,
+      "cover": [
+        {
+          "texture": "boombox_diff",
+          "at": [
+            14,
+            119,
+            25,
+            13
+          ]
+        },
+        {
+          "texture": "boombox_diff",
+          "at": [
+            317,
+            877,
+            82,
+            11
+          ]
+        }
+      ],
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "path": "originals/polyhaven/boombox/boombox_1k.gltf"
+      }
+    },
+    {
+      "id": "polyhaven/Prop/microwave",
+      "displayName": "Microwave",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "kitchen"
+      ],
+      "description": "an old-fashioned wooden microwave oven with a black door",
+      "licence": "CC0-1.0",
+      "credit": "Vintage Microwave by Adam Nekola, Poly Haven (CC0)",
+      "page": "https://polyhaven.com/a/vintage_microwave",
+      "height": 0.53,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "path": "originals/polyhaven/vintage_microwave/vintage_microwave_1k.gltf"
+      }
+    },
+    {
+      "id": "polyhaven/Prop/cardboard-box",
+      "displayName": "Cardboard box",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "post"
+      ],
+      "description": "a battered brown cardboard box tied with white tape",
+      "licence": "CC0-1.0",
+      "credit": "Cardboard Box 01 by Rahul Chaudhary, Poly Haven (CC0)",
+      "page": "https://polyhaven.com/a/cardboard_box_01",
+      "height": 0.34,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "path": "originals/polyhaven/cardboard_box_01/cardboard_box_01_1k.gltf"
+      }
+    },
+    {
+      "id": "polyhaven/Prop/garden-gnome",
+      "displayName": "Garden gnome",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "garden"
+      ],
+      "description": "a garden gnome with a white beard, a red hat and a lantern",
+      "licence": "CC0-1.0",
+      "credit": "Garden Gnome by Bhargav Kubal, Poly Haven (CC0)",
+      "page": "https://polyhaven.com/a/garden_gnome",
+      "height": 0.6,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "path": "originals/polyhaven/garden_gnome/garden_gnome_1k.gltf"
+      }
+    },
+    {
+      "id": "polyhaven/Prop/metal-bin",
+      "displayName": "Metal bin",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "town"
+      ],
+      "description": "a grey metal dustbin with its lid leaning against it",
+      "licence": "CC0-1.0",
+      "credit": "Metal Trash Can by GurJas Studios, Poly Haven (CC0)",
+      "page": "https://polyhaven.com/a/metal_trash_can",
+      "height": 0.91,
+      "exclude": {
+        "nodes": [
+          "metal_trash_can_rust*"
+        ]
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "path": "originals/polyhaven/metal_trash_can/metal_trash_can_1k.gltf"
+      }
     }
   ]
 }
