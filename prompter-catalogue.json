@@ -5513,6 +5513,34 @@
       ]
     },
     {
+      "id": "storystage/Biped/pirate",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Pirate",
+      "joints": "J2",
+      "line": "storystage/Biped/pirate: Pirate, an older pirate in a red headscarf and an eye patch, with an orange shirt, a brown waistcoat, jeans and tall black boots [sea, fantasy] 1.75 m, joints J2",
+      "short": "storystage/Biped/pirate: Pirate (J2)",
+      "words": [
+        "pirate",
+        "older",
+        "red",
+        "headscarf",
+        "eye",
+        "patch",
+        "orange",
+        "shirt",
+        "brown",
+        "waistcoat",
+        "jeans",
+        "tall",
+        "black",
+        "boots",
+        "sea",
+        "fantasy",
+        "biped"
+      ]
+    },
+    {
       "id": "vrmc/Biped/seed-san",
       "section": "cast",
       "class": "Biped",
@@ -7912,6 +7940,51 @@
       ]
     },
     {
+      "id": "kaykit/Prop/blue-dining-chair",
+      "section": "props",
+      "class": "Prop",
+      "name": "Blue dining chair",
+      "joints": "none",
+      "line": "kaykit/Prop/blue-dining-chair: Blue dining chair, a chunky cartoon chair with wooden legs and a blue seat and back [home] 0.95 m, no joints",
+      "short": "kaykit/Prop/blue-dining-chair: Blue dining chair",
+      "words": [
+        "blue",
+        "dining",
+        "chair",
+        "chunky",
+        "cartoon",
+        "wooden",
+        "legs",
+        "seat",
+        "back",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit/Prop/blue-padded-chair",
+      "section": "props",
+      "class": "Prop",
+      "name": "Blue padded chair",
+      "joints": "none",
+      "line": "kaykit/Prop/blue-padded-chair: Blue padded chair, a chunky cartoon chair with a curved blue seat and short wooden legs [home] 0.95 m, no joints",
+      "short": "kaykit/Prop/blue-padded-chair: Blue padded chair",
+      "words": [
+        "blue",
+        "padded",
+        "chair",
+        "chunky",
+        "cartoon",
+        "curved",
+        "seat",
+        "short",
+        "wooden",
+        "legs",
+        "home",
+        "prop"
+      ]
+    },
+    {
       "id": "kaykit/Prop/mug",
       "section": "props",
       "class": "Prop",
@@ -7930,6 +8003,25 @@
         "froth",
         "fantasy",
         "food",
+        "prop"
+      ]
+    },
+    {
+      "id": "kaykit/Prop/yellow-armchair",
+      "section": "props",
+      "class": "Prop",
+      "name": "Yellow armchair",
+      "joints": "none",
+      "line": "kaykit/Prop/yellow-armchair: Yellow armchair, a chunky yellow cartoon armchair with a blue cushion [home] 0.95 m, no joints",
+      "short": "kaykit/Prop/yellow-armchair: Yellow armchair",
+      "words": [
+        "yellow",
+        "armchair",
+        "chunky",
+        "cartoon",
+        "blue",
+        "cushion",
+        "home",
         "prop"
       ]
     },
@@ -8873,6 +8965,31 @@
       ]
     },
     {
+      "id": "polyhaven/Prop/boombox",
+      "section": "props",
+      "class": "Prop",
+      "name": "Boombox",
+      "joints": "none",
+      "line": "polyhaven/Prop/boombox: Boombox, an old grey radio and cassette player with two big speakers, a handle and stickers [music, home] 0.47 m, no joints",
+      "short": "polyhaven/Prop/boombox: Boombox",
+      "words": [
+        "boombox",
+        "old",
+        "grey",
+        "radio",
+        "cassette",
+        "player",
+        "two",
+        "big",
+        "speakers",
+        "handle",
+        "stickers",
+        "music",
+        "home",
+        "prop"
+      ]
+    },
+    {
       "id": "polyhaven/Prop/calathea",
       "section": "props",
       "class": "Prop",
@@ -8890,6 +9007,27 @@
         "leaves",
         "plants",
         "jungle",
+        "prop"
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/cardboard-box",
+      "section": "props",
+      "class": "Prop",
+      "name": "Cardboard box",
+      "joints": "none",
+      "line": "polyhaven/Prop/cardboard-box: Cardboard box, a battered brown cardboard box tied with white tape [home, post] 0.34 m, no joints",
+      "short": "polyhaven/Prop/cardboard-box: Cardboard box",
+      "words": [
+        "cardboard",
+        "box",
+        "battered",
+        "brown",
+        "tied",
+        "white",
+        "tape",
+        "home",
+        "post",
         "prop"
       ]
     },
@@ -8995,6 +9133,25 @@
       ]
     },
     {
+      "id": "polyhaven/Prop/garden-gnome",
+      "section": "props",
+      "class": "Prop",
+      "name": "Garden gnome",
+      "joints": "none",
+      "line": "polyhaven/Prop/garden-gnome: Garden gnome, a garden gnome with a white beard, a red hat and a lantern [garden] 0.6 m, no joints",
+      "short": "polyhaven/Prop/garden-gnome: Garden gnome",
+      "words": [
+        "garden",
+        "gnome",
+        "white",
+        "beard",
+        "red",
+        "hat",
+        "lantern",
+        "prop"
+      ]
+    },
+    {
       "id": "polyhaven/Prop/gazania",
       "section": "props",
       "class": "Prop",
@@ -9019,6 +9176,48 @@
       ]
     },
     {
+      "id": "polyhaven/Prop/grandfather-clock",
+      "section": "props",
+      "class": "Prop",
+      "name": "Grandfather clock",
+      "joints": "none",
+      "line": "polyhaven/Prop/grandfather-clock: Grandfather clock, a tall old wooden clock with a white dial [home, history] 2.19 m, no joints",
+      "short": "polyhaven/Prop/grandfather-clock: Grandfather clock",
+      "words": [
+        "grandfather",
+        "clock",
+        "tall",
+        "old",
+        "wooden",
+        "white",
+        "dial",
+        "home",
+        "history",
+        "prop"
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/leather-dining-chair",
+      "section": "props",
+      "class": "Prop",
+      "name": "Leather dining chair",
+      "joints": "none",
+      "line": "polyhaven/Prop/leather-dining-chair: Leather dining chair, a dark brown leather dining chair with a tall buttoned back [home] 0.97 m, no joints",
+      "short": "polyhaven/Prop/leather-dining-chair: Leather dining chair",
+      "words": [
+        "leather",
+        "dining",
+        "chair",
+        "dark",
+        "brown",
+        "tall",
+        "buttoned",
+        "back",
+        "home",
+        "prop"
+      ]
+    },
+    {
       "id": "polyhaven/Prop/lemon",
       "section": "props",
       "class": "Prop",
@@ -9031,6 +9230,88 @@
         "yellow",
         "food",
         "kitchen",
+        "prop"
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/lounge-chair",
+      "section": "props",
+      "class": "Prop",
+      "name": "Lounge chair",
+      "joints": "none",
+      "line": "polyhaven/Prop/lounge-chair: Lounge chair, a curved wooden chair with brown leather cushions on a metal foot [home, office] 1.17 m, no joints",
+      "short": "polyhaven/Prop/lounge-chair: Lounge chair",
+      "words": [
+        "lounge",
+        "chair",
+        "curved",
+        "wooden",
+        "brown",
+        "leather",
+        "cushions",
+        "metal",
+        "foot",
+        "home",
+        "office",
+        "prop"
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/metal-bin",
+      "section": "props",
+      "class": "Prop",
+      "name": "Metal bin",
+      "joints": "none",
+      "line": "polyhaven/Prop/metal-bin: Metal bin, a grey metal dustbin with its lid leaning against it [town] 0.91 m, no joints",
+      "short": "polyhaven/Prop/metal-bin: Metal bin",
+      "words": [
+        "metal",
+        "bin",
+        "grey",
+        "dustbin",
+        "lid",
+        "leaning",
+        "against",
+        "town",
+        "prop"
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/microwave",
+      "section": "props",
+      "class": "Prop",
+      "name": "Microwave",
+      "joints": "none",
+      "line": "polyhaven/Prop/microwave: Microwave, an old-fashioned wooden microwave oven with a black door [home, kitchen] 0.53 m, no joints",
+      "short": "polyhaven/Prop/microwave: Microwave",
+      "words": [
+        "microwave",
+        "old",
+        "fashioned",
+        "wooden",
+        "oven",
+        "black",
+        "door",
+        "home",
+        "kitchen",
+        "prop"
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/modern-armchair",
+      "section": "props",
+      "class": "Prop",
+      "name": "Modern armchair",
+      "joints": "none",
+      "line": "polyhaven/Prop/modern-armchair: Modern armchair, a wooden armchair with black cushions [home] 1.02 m, no joints",
+      "short": "polyhaven/Prop/modern-armchair: Modern armchair",
+      "words": [
+        "modern",
+        "armchair",
+        "wooden",
+        "black",
+        "cushions",
+        "home",
         "prop"
       ]
     },
@@ -9213,6 +9494,25 @@
         "layers",
         "food",
         "kitchen",
+        "prop"
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/painted-wooden-chair",
+      "section": "props",
+      "class": "Prop",
+      "name": "Painted wooden chair",
+      "joints": "none",
+      "line": "polyhaven/Prop/painted-wooden-chair: Painted wooden chair, a plain wooden chair painted white [home, school] 0.96 m, no joints",
+      "short": "polyhaven/Prop/painted-wooden-chair: Painted wooden chair",
+      "words": [
+        "painted",
+        "wooden",
+        "chair",
+        "plain",
+        "white",
+        "home",
+        "school",
         "prop"
       ]
     },

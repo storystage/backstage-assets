@@ -4092,6 +4092,100 @@
       ]
     },
     {
+      "id": "kaykit/Prop/blue-dining-chair",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Blue dining chair",
+      "themes": [
+        "home"
+      ],
+      "description": "a chunky cartoon chair with wooden legs and a blue seat and back",
+      "files": {
+        "model": "models/kaykit/Prop/blue-dining-chair.glb",
+        "thumbnail": "thumbnails/kaykit/Prop/blue-dining-chair.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.95
+      },
+      "budget": {
+        "triangles": 384,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Chair B by Kay Lousberg, KayKit Furniture Bits (CC0)",
+      "source": {
+        "url": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_B.gltf",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/kaykit/Prop/blue-dining-chair/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/kaykit/Prop/blue-dining-chair/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/kaykit/Prop/blue-dining-chair/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/kaykit/Prop/blue-dining-chair/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "kaykit/Prop/blue-padded-chair",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Blue padded chair",
+      "themes": [
+        "home"
+      ],
+      "description": "a chunky cartoon chair with a curved blue seat and short wooden legs",
+      "files": {
+        "model": "models/kaykit/Prop/blue-padded-chair.glb",
+        "thumbnail": "thumbnails/kaykit/Prop/blue-padded-chair.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.95
+      },
+      "budget": {
+        "triangles": 288,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Chair C by Kay Lousberg, KayKit Furniture Bits (CC0)",
+      "source": {
+        "url": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/chair_C.gltf",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/kaykit/Prop/blue-padded-chair/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/kaykit/Prop/blue-padded-chair/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/kaykit/Prop/blue-padded-chair/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/kaykit/Prop/blue-padded-chair/back.svg"
+        }
+      ]
+    },
+    {
       "id": "kaykit/Prop/mug",
       "section": "props",
       "class": "Prop",
@@ -4136,6 +4230,53 @@
         {
           "facing": "back",
           "file": "sketches/kaykit/Prop/mug/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "kaykit/Prop/yellow-armchair",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Yellow armchair",
+      "themes": [
+        "home"
+      ],
+      "description": "a chunky yellow cartoon armchair with a blue cushion",
+      "files": {
+        "model": "models/kaykit/Prop/yellow-armchair.glb",
+        "thumbnail": "thumbnails/kaykit/Prop/yellow-armchair.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.95
+      },
+      "budget": {
+        "triangles": 614,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Armchair with pillows by Kay Lousberg, KayKit Furniture Bits (CC0)",
+      "source": {
+        "url": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/blob/96d5930a8dbdb363409bbc2d3341718b00e17c9c/addons/kaykit_furniture_bits/Assets/gltf/armchair_pillows.gltf",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/kaykit/Prop/yellow-armchair/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/kaykit/Prop/yellow-armchair/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/kaykit/Prop/yellow-armchair/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/kaykit/Prop/yellow-armchair/back.svg"
         }
       ]
     },
@@ -32454,6 +32595,54 @@
       ]
     },
     {
+      "id": "polyhaven/Prop/boombox",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Boombox",
+      "themes": [
+        "music",
+        "home"
+      ],
+      "description": "an old grey radio and cassette player with two big speakers, a handle and stickers",
+      "files": {
+        "model": "models/polyhaven/Prop/boombox.glb",
+        "thumbnail": "thumbnails/polyhaven/Prop/boombox.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.47
+      },
+      "budget": {
+        "triangles": 7998,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Boombox by Thomas Paul Mouilleron, Poly Haven (CC0)",
+      "source": {
+        "url": "https://polyhaven.com/a/boombox",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polyhaven/Prop/boombox/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polyhaven/Prop/boombox/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polyhaven/Prop/boombox/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polyhaven/Prop/boombox/back.svg"
+        }
+      ]
+    },
+    {
       "id": "polyhaven/Prop/boulder",
       "section": "set",
       "class": "Prop",
@@ -32545,6 +32734,54 @@
         {
           "facing": "back",
           "file": "sketches/polyhaven/Prop/calathea/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/cardboard-box",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Cardboard box",
+      "themes": [
+        "home",
+        "post"
+      ],
+      "description": "a battered brown cardboard box tied with white tape",
+      "files": {
+        "model": "models/polyhaven/Prop/cardboard-box.glb",
+        "thumbnail": "thumbnails/polyhaven/Prop/cardboard-box.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.34
+      },
+      "budget": {
+        "triangles": 8000,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Cardboard Box 01 by Rahul Chaudhary, Poly Haven (CC0)",
+      "source": {
+        "url": "https://polyhaven.com/a/cardboard_box_01",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polyhaven/Prop/cardboard-box/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polyhaven/Prop/cardboard-box/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polyhaven/Prop/cardboard-box/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polyhaven/Prop/cardboard-box/back.svg"
         }
       ]
     },
@@ -32837,6 +33074,53 @@
       ]
     },
     {
+      "id": "polyhaven/Prop/garden-gnome",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Garden gnome",
+      "themes": [
+        "garden"
+      ],
+      "description": "a garden gnome with a white beard, a red hat and a lantern",
+      "files": {
+        "model": "models/polyhaven/Prop/garden-gnome.glb",
+        "thumbnail": "thumbnails/polyhaven/Prop/garden-gnome.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.6
+      },
+      "budget": {
+        "triangles": 8000,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Garden Gnome by Bhargav Kubal, Poly Haven (CC0)",
+      "source": {
+        "url": "https://polyhaven.com/a/garden_gnome",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polyhaven/Prop/garden-gnome/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polyhaven/Prop/garden-gnome/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polyhaven/Prop/garden-gnome/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polyhaven/Prop/garden-gnome/back.svg"
+        }
+      ]
+    },
+    {
       "id": "polyhaven/Prop/gazania",
       "section": "props",
       "class": "Prop",
@@ -32885,6 +33169,101 @@
       ]
     },
     {
+      "id": "polyhaven/Prop/grandfather-clock",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Grandfather clock",
+      "themes": [
+        "home",
+        "history"
+      ],
+      "description": "a tall old wooden clock with a white dial",
+      "files": {
+        "model": "models/polyhaven/Prop/grandfather-clock.glb",
+        "thumbnail": "thumbnails/polyhaven/Prop/grandfather-clock.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 2.19
+      },
+      "budget": {
+        "triangles": 7999,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Vintage Grandfather Clock 01 by Yann Kervran and James Ray Cock, Poly Haven (CC0)",
+      "source": {
+        "url": "https://polyhaven.com/a/vintage_grandfather_clock_01",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polyhaven/Prop/grandfather-clock/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polyhaven/Prop/grandfather-clock/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polyhaven/Prop/grandfather-clock/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polyhaven/Prop/grandfather-clock/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/leather-dining-chair",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Leather dining chair",
+      "themes": [
+        "home"
+      ],
+      "description": "a dark brown leather dining chair with a tall buttoned back",
+      "files": {
+        "model": "models/polyhaven/Prop/leather-dining-chair.glb",
+        "thumbnail": "thumbnails/polyhaven/Prop/leather-dining-chair.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.97
+      },
+      "budget": {
+        "triangles": 8000,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Dining Chair 02 by James Ray Cock, Poly Haven (CC0)",
+      "source": {
+        "url": "https://polyhaven.com/a/dining_chair_02",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polyhaven/Prop/leather-dining-chair/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polyhaven/Prop/leather-dining-chair/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polyhaven/Prop/leather-dining-chair/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polyhaven/Prop/leather-dining-chair/back.svg"
+        }
+      ]
+    },
+    {
       "id": "polyhaven/Prop/lemon",
       "section": "props",
       "class": "Prop",
@@ -32929,6 +33308,196 @@
         {
           "facing": "back",
           "file": "sketches/polyhaven/Prop/lemon/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/lounge-chair",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Lounge chair",
+      "themes": [
+        "home",
+        "office"
+      ],
+      "description": "a curved wooden chair with brown leather cushions on a metal foot",
+      "files": {
+        "model": "models/polyhaven/Prop/lounge-chair.glb",
+        "thumbnail": "thumbnails/polyhaven/Prop/lounge-chair.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.17
+      },
+      "budget": {
+        "triangles": 6148,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Mid Century Lounge Chair by Kuutti Siitonen, Poly Haven (CC0)",
+      "source": {
+        "url": "https://polyhaven.com/a/mid_century_lounge_chair",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polyhaven/Prop/lounge-chair/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polyhaven/Prop/lounge-chair/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polyhaven/Prop/lounge-chair/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polyhaven/Prop/lounge-chair/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/metal-bin",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Metal bin",
+      "themes": [
+        "town"
+      ],
+      "description": "a grey metal dustbin with its lid leaning against it",
+      "files": {
+        "model": "models/polyhaven/Prop/metal-bin.glb",
+        "thumbnail": "thumbnails/polyhaven/Prop/metal-bin.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.91
+      },
+      "budget": {
+        "triangles": 6428,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Metal Trash Can by GurJas Studios, Poly Haven (CC0)",
+      "source": {
+        "url": "https://polyhaven.com/a/metal_trash_can",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polyhaven/Prop/metal-bin/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polyhaven/Prop/metal-bin/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polyhaven/Prop/metal-bin/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polyhaven/Prop/metal-bin/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/microwave",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Microwave",
+      "themes": [
+        "home",
+        "kitchen"
+      ],
+      "description": "an old-fashioned wooden microwave oven with a black door",
+      "files": {
+        "model": "models/polyhaven/Prop/microwave.glb",
+        "thumbnail": "thumbnails/polyhaven/Prop/microwave.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.53
+      },
+      "budget": {
+        "triangles": 7998,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Vintage Microwave by Adam Nekola, Poly Haven (CC0)",
+      "source": {
+        "url": "https://polyhaven.com/a/vintage_microwave",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polyhaven/Prop/microwave/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polyhaven/Prop/microwave/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polyhaven/Prop/microwave/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polyhaven/Prop/microwave/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/modern-armchair",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Modern armchair",
+      "themes": [
+        "home"
+      ],
+      "description": "a wooden armchair with black cushions",
+      "files": {
+        "model": "models/polyhaven/Prop/modern-armchair.glb",
+        "thumbnail": "thumbnails/polyhaven/Prop/modern-armchair.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.02
+      },
+      "budget": {
+        "triangles": 7999,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Modern Arm Chair 01 by Vibrant Nordic, Poly Haven (CC0)",
+      "source": {
+        "url": "https://polyhaven.com/a/modern_arm_chair_01",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polyhaven/Prop/modern-armchair/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polyhaven/Prop/modern-armchair/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polyhaven/Prop/modern-armchair/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polyhaven/Prop/modern-armchair/back.svg"
         }
       ]
     },
@@ -33457,6 +34026,54 @@
         {
           "facing": "back",
           "file": "sketches/polyhaven/Prop/onion/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "polyhaven/Prop/painted-wooden-chair",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Painted wooden chair",
+      "themes": [
+        "home",
+        "school"
+      ],
+      "description": "a plain wooden chair painted white",
+      "files": {
+        "model": "models/polyhaven/Prop/painted-wooden-chair.glb",
+        "thumbnail": "thumbnails/polyhaven/Prop/painted-wooden-chair.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.96
+      },
+      "budget": {
+        "triangles": 724,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Painted Wooden Chair 01 by Kuutti Siitonen, Poly Haven (CC0)",
+      "source": {
+        "url": "https://polyhaven.com/a/painted_wooden_chair_01",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/polyhaven/Prop/painted-wooden-chair/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/polyhaven/Prop/painted-wooden-chair/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/polyhaven/Prop/painted-wooden-chair/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/polyhaven/Prop/painted-wooden-chair/back.svg"
         }
       ]
     },
@@ -46870,6 +47487,167 @@
           "facing": "back",
           "pose": "sit",
           "file": "sketches/storybook/Biped/sherlock-holmes/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Biped/pirate",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Pirate",
+      "themes": [
+        "sea",
+        "fantasy"
+      ],
+      "description": "an older pirate in a red headscarf and an eye patch, with an orange shirt, a brown waistcoat, jeans and tall black boots",
+      "files": {
+        "model": "models/storystage/Biped/pirate.glb",
+        "thumbnail": "thumbnails/storystage/Biped/pirate.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.75
+      },
+      "budget": {
+        "triangles": 19989,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Pirate, made with MakeHuman, dressed for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Biped/pirate/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Biped/pirate/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Biped/pirate/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Biped/pirate/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/pirate/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/pirate/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/pirate/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/pirate/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/pirate/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/pirate/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/pirate/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/pirate/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/pirate/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/pirate/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/pirate/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/pirate/back-sit.svg"
         }
       ]
     },

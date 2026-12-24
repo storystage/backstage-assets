@@ -1,6 +1,6 @@
 # Sketches to touch up
 
-Written by `tools/make-sketches`: 4619 sketches, 0 replaced by hand, 38 to look at.
+Written by `tools/make-sketches`: 4687 sketches, 0 replaced by hand, 39 to look at.
 
 To replace a sketch, draw it in the same style (black lines 3 units wide on a white shape, the model facing left in side and three-quarter views), save it beside this file, and name it in `touch-up.json` under `overrides`. To draw one simplified (its outer edge and only its long, deep inner lines), name it under `simplified`; to keep one as it is, under `kept`.
 
@@ -33,6 +33,7 @@ To replace a sketch, draw it in the same style (black lines 3 units wide on a wh
 | `sketches/poly-google/Quadruped/porcupine/threeQuarter.svg` | 16 times its outline in lines: too many small lines to read. |
 | `sketches/poly-google/Quadruped/porcupine/side.svg` | 17 times its outline in lines: too many small lines to read. |
 | `sketches/poly-google/Quadruped/porcupine/back.svg` | 20 times its outline in lines: too many small lines to read. |
+| `sketches/polyhaven/Prop/boombox/front.svg` | 14 times its outline in lines: too many small lines to read. |
 | `sketches/polyhaven/Prop/money-tree/back.svg` | 14 times its outline in lines: too many small lines to read. |
 | `sketches/sketchfab-history/Prop/roman-temple/front.svg` | 16 times its outline in lines: too many small lines to read. |
 | `sketches/sketchfab-history/Prop/roman-temple-white/front.svg` | 18 times its outline in lines: too many small lines to read. |
