@@ -1,8 +1,38 @@
 [
   {
-    "id": "p43",
-    "name": "Sorcerer",
-    "triangles": 35338,
-    "bytes": 6477912
+    "id": "p44",
+    "name": "Ada",
+    "triangles": 37646,
+    "bytes": 10921716
+  },
+  {
+    "id": "p45",
+    "name": "Zuri",
+    "triangles": 34252,
+    "bytes": 10038204
+  },
+  {
+    "id": "p46",
+    "name": "Theo",
+    "triangles": 39132,
+    "bytes": 10279244
+  },
+  {
+    "id": "p47",
+    "name": "Otis",
+    "triangles": 34174,
+    "bytes": 7980148
+  },
+  {
+    "id": "p48",
+    "name": "Finn",
+    "triangles": 38798,
+    "bytes": 10306516
+  },
+  {
+    "id": "p49",
+    "name": "Jude",
+    "triangles": 35046,
+    "bytes": 8048316
   }
 ]

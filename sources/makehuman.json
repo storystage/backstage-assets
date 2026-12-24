@@ -731,6 +731,108 @@
       "fetch": {
         "generated": "makehuman/p43.glb"
       }
+    },
+    {
+      "id": "makehuman/Biped/p44",
+      "displayName": "Ada",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a girl of 2 with short curly black hair, in blue dungarees and a purple T-shirt",
+      "licence": "CC0-1.0",
+      "credit": "Ada, made with MakeHuman (CC0)",
+      "page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "fetch": {
+        "generated": "makehuman/p44.glb"
+      }
+    },
+    {
+      "id": "makehuman/Biped/p45",
+      "displayName": "Zuri",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a girl of 3 with short curly black hair, in a coral shirt and jeans",
+      "licence": "CC0-1.0",
+      "credit": "Zuri, made with MakeHuman (CC0)",
+      "page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "fetch": {
+        "generated": "makehuman/p45.glb"
+      }
+    },
+    {
+      "id": "makehuman/Biped/p46",
+      "displayName": "Theo",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a boy of 2 with short black hair, in blue dungarees and a green T-shirt",
+      "licence": "CC0-1.0",
+      "credit": "Theo, made with MakeHuman (CC0)",
+      "page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "fetch": {
+        "generated": "makehuman/p46.glb"
+      }
+    },
+    {
+      "id": "makehuman/Biped/p47",
+      "displayName": "Otis",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a boy of 3 with short black hair, in a yellow shirt and grey trousers",
+      "licence": "CC0-1.0",
+      "credit": "Otis, made with MakeHuman (CC0)",
+      "page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "fetch": {
+        "generated": "makehuman/p47.glb"
+      }
+    },
+    {
+      "id": "makehuman/Biped/p48",
+      "displayName": "Finn",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a boy of 2 with short brown hair, in blue dungarees and a teal T-shirt",
+      "licence": "CC0-1.0",
+      "credit": "Finn, made with MakeHuman (CC0)",
+      "page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "fetch": {
+        "generated": "makehuman/p48.glb"
+      }
+    },
+    {
+      "id": "makehuman/Biped/p49",
+      "displayName": "Jude",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a boy of 3 with a brown side fringe, in a green shirt and navy trousers",
+      "licence": "CC0-1.0",
+      "credit": "Jude, made with MakeHuman (CC0)",
+      "page": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "fetch": {
+        "generated": "makehuman/p49.glb"
+      }
     }
   ]
 }

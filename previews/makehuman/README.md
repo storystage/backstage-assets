@@ -2,7 +2,11 @@
 
 Rendered from the exported glTF files.
 
-| Sorcerer |
+| Ada | Zuri | Theo | Otis | Finn |
+|---|---|---|---|---|
+| ![Ada](p44.png) | ![Zuri](p45.png) | ![Theo](p46.png) | ![Otis](p47.png) | ![Finn](p48.png) |
+
+| Jude |
 |---|
-| ![Sorcerer](p43.png) |
+| ![Jude](p49.png) |
 
