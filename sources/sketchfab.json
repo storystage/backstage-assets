@@ -449,6 +449,110 @@
         "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
         "path": "originals/made/lily-pads.glb"
       }
+    },
+    {
+      "id": "sketchfab/Prop/dolls-house",
+      "displayName": "Doll's house",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "toys",
+        "home"
+      ],
+      "description": "a pink doll's house with balconies and flower boxes, open at the back to show its rooms",
+      "licence": "CC-BY-4.0",
+      "credit": "Dollhouse by ridevel, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/dollhouse-a2c9089a27a9407dad300daa155768e1",
+      "height": 0.9,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "d4e46510db1509606bcde00212b81ab7d4e98293",
+        "path": "originals/made/dolls-house.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/joshua-tree",
+      "displayName": "Joshua tree",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "desert"
+      ],
+      "description": "a desert tree with thick twisting branches and spiky leaves at the ends",
+      "licence": "CC-BY-4.0",
+      "credit": "Joshua Trees FREE Low Poly by LordSamueliSolo, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/joshua-trees-free-low-poly-4a377183ab884f508c0d3f3eba48a993",
+      "height": 6,
+      "texture": 512,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/joshua-tree.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/potted-sunflower",
+      "displayName": "Sunflower in a pot",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "plants",
+        "home",
+        "garden"
+      ],
+      "description": "a yellow sunflower growing in a clay pot",
+      "licence": "CC-BY-4.0",
+      "credit": "Sunflower low poly by turtlemode, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/sunflower-low-poly-0615fb09b7cd424d99d89f7c6e35eec3",
+      "height": 1.21,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/potted-sunflower.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/japanese-maple",
+      "displayName": "Japanese maple",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "garden",
+        "autumn"
+      ],
+      "description": "a small spreading tree with red leaves",
+      "licence": "CC-BY-4.0",
+      "credit": "Simple Japanese Tree by Leonardo Camilo Ribeiro, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/simple-japanese-tree-07073d2c174343ad86b7c53bc30055e0",
+      "height": 4,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/japanese-maple.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/thistle-patch",
+      "displayName": "Thistle patch",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "countryside"
+      ],
+      "description": "five tall thistles with purple flowers",
+      "licence": "CC-BY-4.0",
+      "credit": "Thistle by Mandrake, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/thistle-1f765eaa620840ea99b237a516799aa9",
+      "height": 1.05,
+      "texture": 512,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/thistle-patch.glb"
+      }
     }
   ]
 }

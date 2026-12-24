@@ -583,6 +583,166 @@
         "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
         "path": "originals/made/desktop-computer.glb"
       }
+    },
+    {
+      "id": "storystage/Prop/fig-tree",
+      "displayName": "Fig tree",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "garden"
+      ],
+      "description": "a wide green tree with purple figs",
+      "licence": "CC0-1.0",
+      "credit": "Fig tree made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 3.71,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/fig-tree.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/bay-tree",
+      "displayName": "Bay tree",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "garden"
+      ],
+      "description": "a rounded dark green bay tree",
+      "licence": "CC0-1.0",
+      "credit": "Bay tree made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 4.59,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/bay-tree.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/birch-tree",
+      "displayName": "Birch tree",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "woodland"
+      ],
+      "description": "a tall birch tree with white bark and light green leaves",
+      "licence": "CC0-1.0",
+      "credit": "Birch tree made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 6.03,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/birch-tree.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/weeping-willow",
+      "displayName": "Weeping willow",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "river"
+      ],
+      "description": "a big willow tree with long branches that hang down",
+      "licence": "CC0-1.0",
+      "credit": "Weeping willow made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 6.89,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/weeping-willow.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/hibiscus-bush",
+      "displayName": "Hibiscus bush",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "garden"
+      ],
+      "description": "a round green bush covered in pink flowers",
+      "licence": "CC0-1.0",
+      "credit": "Hibiscus bush made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.38,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/hibiscus-bush.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/century-plant",
+      "displayName": "Century plant",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "desert"
+      ],
+      "description": "a low desert plant with thick, pointed blue-green leaves",
+      "licence": "CC0-1.0",
+      "credit": "Century plant made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.6,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/century-plant.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/volleyball",
+      "displayName": "Volleyball",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "sport",
+        "beach"
+      ],
+      "description": "a blue, yellow and white volleyball",
+      "licence": "CC0-1.0",
+      "credit": "Volleyball made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.21,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/volleyball.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/suitcase",
+      "displayName": "Suitcase",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "travel",
+        "home"
+      ],
+      "description": "a brown leather suitcase with straps",
+      "licence": "CC0-1.0",
+      "credit": "Suitcase made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.55,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/suitcase.glb"
+      }
     }
   ]
 }

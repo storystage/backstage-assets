@@ -1770,6 +1770,26 @@
         "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
         "path": "originals/poly-google/sailing-boat.glb"
       }
+    },
+    {
+      "id": "poly-google/Prop/cypress",
+      "displayName": "Cypress",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "garden"
+      ],
+      "description": "a tall, narrow, dark green cypress tree",
+      "licence": "CC-BY-3.0",
+      "credit": "Cypress Tree by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/eUQDPAFMQfv",
+      "height": 10,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/poly-google/cypress.glb"
+      }
     }
   ]
 }
