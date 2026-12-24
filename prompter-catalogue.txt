@@ -353,6 +353,17 @@ Props
     storystage/Light/spotlight: Spotlight, a white light to place in a scene and point at somebody; the light shows, not the lamp [light, theatre] 0.74 m, no joints
   Prop
     kaykit/Prop/mug: Mug, a big wooden mug with metal bands, full to the top with froth [fantasy, food] 0.55 m, no joints
+    kenney/Prop/bath: Bath, a white bath with taps [home] 0.6 m, no joints
+    kenney/Prop/coffee-machine: Coffee machine, a grey coffee machine with a cup under it [home, kitchen] 0.4 m, no joints
+    kenney/Prop/corner-worktop: Corner worktop, a kitchen cupboard and worktop that fits in a corner [home, kitchen] 0.9 m, no joints
+    kenney/Prop/curved-shower: Curved shower, a corner shower with a curved glass door [home] 2.1 m, no joints
+    kenney/Prop/flat-screen-television: Flat-screen television, a wide, flat, modern television on a stand [home] 0.75 m, no joints
+    kenney/Prop/glass-coffee-table: Glass coffee table, a low table with a glass top [home] 0.45 m, no joints
+    kenney/Prop/kitchen-worktop: Kitchen worktop with a drawer, a kitchen cupboard with a drawer and a worktop [home, kitchen] 0.9 m, no joints
+    kenney/Prop/side-table: Side table with drawers, a small wooden table with two drawers [home] 0.6 m, no joints
+    kenney/Prop/small-sofa: Small sofa, a pink sofa for two people [home] 0.85 m, no joints
+    kenney/Prop/square-basin: Square basin, a square bathroom basin with a tap [home] 0.9 m, no joints
+    kenney/Prop/square-toilet: Square toilet, a white toilet with a square seat [home] 0.8 m, no joints
     nasa/Prop/gemini-spacesuit: Gemini spacesuit, an empty dark 1960s Gemini spacesuit with a white helmet [space, history] 1.8 m, no joints
     nasa/Prop/mark-iii-spacesuit: Mark III spacesuit, an empty bulky white test spacesuit with a dark visor [space] 1.9 m, no joints
     nasa/Prop/mercury-spacesuit: Mercury spacesuit, an empty white 1960s Mercury spacesuit with blue straps [space, history] 1.8 m, no joints
@@ -422,6 +433,7 @@ Props
     polypizza/Prop/alarm-clock: Alarm clock, a red alarm clock with two bells on top [home] 0.15 m, no joints
     polypizza/Prop/apple: Apple with a leaf, a shiny red apple with a stalk and a leaf [food] 0.08 m, no joints
     polypizza/Prop/backpack: Backpack, a brown backpack with pockets [school] 0.45 m, no joints
+    polypizza/Prop/barbecue: Barbecue, a black barbecue with a lid and side shelves [garden, food] 1.1 m, no joints
     polypizza/Prop/basketball: Basketball, an orange basketball with black lines [sport, toys] 0.24 m, no joints
     polypizza/Prop/beach-ball: Beach ball, a ball with blue, white, red and yellow panels [toys, beach] 0.5 m, no joints
     polypizza/Prop/bed: Bed, a single bed with a wooden frame, a red cover and a white pillow [home] 0.6 m, no joints
@@ -438,8 +450,10 @@ Props
     polypizza/Prop/desk: Desk, a light wooden desk with drawers [home, school, office] 0.76 m, no joints
     polypizza/Prop/desk-chair: Desk chair, a red office chair on wheels with grey armrests [home, school, office] 1 m, no joints
     polypizza/Prop/dragonflame: Dragonflame, a flying dragon made of glowing flames, with its wings raised [fairy tale, fantasy, myth] 2.75 m, no joints
+    polypizza/Prop/easel: Easel with paints, a wooden easel with a canvas, and paints beside it [art, school] 1.6 m, no joints
     polypizza/Prop/flame: Flame, a small flame in yellow, orange and red that glows [camping, fantasy, night] 0.37 m, no joints
     polypizza/Prop/floor-lamp: Floor lamp, a tall lamp with a yellow shade on a thin pole [home] 1.6 m, no joints
+    polypizza/Prop/food-processor: Food processor, a food processor with a clear bowl [kitchen, food] 0.4 m, no joints
     polypizza/Prop/fridge: Fridge, a tall white fridge with two doors [home, kitchen] 1.8 m, no joints
     polypizza/Prop/globe: Globe, a world globe on a wooden stand [school, geography] 0.4 m, no joints
     polypizza/Prop/gold-crystals: Gold crystals, a cluster of tall gold crystals growing from a grey rock [nature, treasure, fantasy] 1 m, no joints
@@ -501,6 +515,9 @@ Props
     sketchfab-history/Prop/statue-of-minnefer: Statue of Minnefer, a pale stone statue of an Egyptian man striding forward [history, egyptians] 0.55 m, no joints
     sketchfab-history/Prop/thoth-baboon: Thoth as a baboon, a pale stone baboon sitting, the Egyptian god Thoth [history, egyptians] 0.35 m, no joints
     sketchfab-history/Prop/tortoise-brooch: Viking tortoise brooch, an oval domed bronze brooch with a worn pattern, worn in pairs at the shoulders by Viking women, about 1,000 years old [history, vikings, museum] 0.03 m, no joints
+    sketchfab/Prop/dishwasher: Dishwasher, a grey dishwasher with its door shut [home, kitchen] 0.85 m, no joints
+    sketchfab/Prop/pinball-machine: Pinball machine, a black pinball machine that says Space Pinball [toys, town] 1.9 m, no joints
+    sketchfab/Prop/potted-sunflower: Sunflower in a pot, a yellow sunflower growing in a clay pot [plants, home, garden] 1.21 m, no joints
     sketchfab/Prop/rock-column: Rock column, a rough stone column joining a cave floor to its roof, thin in the middle [nature, adventure, spooky] 4 m, no joints
     sketchfab/Prop/stalactite: Stalactite, a thin spike of rock that hangs from a cave roof [nature, adventure, spooky] 1.4 m, no joints
     sketchfab/Prop/stalactite-long: Long stalactite, a long, thick spike of rock that hangs from a cave roof [nature, adventure, spooky] 2.5 m, no joints
@@ -510,13 +527,44 @@ Props
     smithsonian/Prop/lincoln-patent-model: Lincoln's patent model, Abraham Lincoln's wooden model of a boat with floats to lift it over shallow water [inventions, history] 0.25 m, no joints
     smithsonian/Prop/morse-telegraph-key: Morse telegraph key, an early telegraph key on a wooden base, for sending Morse code [inventions, history] 0.08 m, no joints
     storystage/Prop/bandage: Bandage, a roll of white bandage with its end pulled out [health, school] 0.06 m, no joints
+    storystage/Prop/canvas: Blank canvas, a blank white canvas on a wooden frame [art, school] 0.8 m, no joints
+    storystage/Prop/chest-of-drawers: Chest of drawers, a wooden chest of six drawers [home] 0.89 m, no joints
+    storystage/Prop/clothes-rail: Clothes rail, a metal rail of clothes in many colours [home, shops] 1.62 m, no joints
+    storystage/Prop/cot: Cot, a wooden baby's cot with bars and a blue blanket [home] 1.06 m, no joints
+    storystage/Prop/desktop-computer: Desktop computer, a computer screen with a keyboard and a mouse [home, office] 0.42 m, no joints
+    storystage/Prop/double-bed: Double bed, a wooden double bed with a pink cover [home] 0.63 m, no joints
     storystage/Prop/fireball: Fireball, a glowing ball of fire with flames streaming back from it [fairy tale, fantasy, space] 1.2 m, no joints
+    storystage/Prop/fireplace: Fireplace, a brick fireplace with a fire burning and a wooden mantelpiece [home, winter] 2.3 m, no joints
     storystage/Prop/hanging-net: Hanging net, a rope net hanging by its corners, to drop on somebody or to climb [adventure, jungle, sea] 1.43 m, no joints
+    storystage/Prop/hot-tub: Hot tub, a round wooden hot tub of bubbling water, with a step [home, garden] 0.96 m, no joints
+    storystage/Prop/laboratory-bench: Laboratory bench, a bench with a microscope, test tubes and flasks of coloured liquid [science, school] 1.48 m, no joints
     storystage/Prop/leafy-pit: Pit hidden by leaves, sticks and fallen leaves covering a hole in the ground [adventure, jungle, woodland] 0.18 m, no joints
+    storystage/Prop/paintbrush: Artist's paintbrush, a thin red paintbrush with blue paint on its tip [art, school] 0.26 m, no joints
+    storystage/Prop/palette: Paint palette, a wooden palette with eight blobs of paint [art, school] 0.03 m, no joints
     storystage/Prop/rope-snare: Rope snare, a loop of rope laid on the ground and tied to a wooden peg, a trap to step into [adventure, jungle] 0.37 m, no joints
+    storystage/Prop/rubbish-pile: Pile of rubbish, a pile of full rubbish bags, a cardboard box and two cans [town] 0.92 m, no joints
     storystage/Prop/schoolwork: Scribbled schoolwork, two pages of handwriting on lined paper, scribbled over in red and purple [school, everyday] 0.04 m, no joints
+    storystage/Prop/shower-bath: Shower bath, a bath with a shower over it and a blue curtain [home] 2.06 m, no joints
+    storystage/Prop/suitcase: Suitcase, a brown leather suitcase with straps [travel, home] 0.55 m, no joints
+    storystage/Prop/sweet-machine: Sweet machine, a pink machine that makes sweets and sends them out on a belt [food, inventions] 2.21 m, no joints
+    storystage/Prop/tv-remote: TV remote, a black television remote with coloured buttons [home] 0.02 m, no joints
+    storystage/Prop/volleyball: Volleyball, a blue, yellow and white volleyball [sport, beach] 0.21 m, no joints
   Transport
+    kenney/Transport/ambulance: Ambulance, a red and white ambulance with blue lights [transport, town, health] 2.5 m, no joints
+    kenney/Transport/fire-engine: Fire engine, a red fire engine with blue lights [transport, town] 3 m, no joints
+    kenney/Transport/large-off-road-car: Large off-road car, a large yellow off-road car [transport, adventure] 1.85 m, no joints
+    kenney/Transport/limousine: Limousine, a long black limousine [transport, town] 1.45 m, no joints
+    kenney/Transport/lorry: Lorry, a delivery lorry with a white cab and a green box [transport, town] 3 m, no joints
+    kenney/Transport/police-car: Police car, a white police car with blue and yellow squares and blue lights [transport, town] 1.6 m, no joints
+    kenney/Transport/saloon-car: Saloon car, a red saloon car [transport, town] 1.5 m, no joints
+    kenney/Transport/sporty-hatchback: Sporty hatchback, a small green car with a sporty shape [transport, town] 1.4 m, no joints
+    kenney/Transport/taxi: Taxi, a yellow taxi with a sign on its roof [transport, town] 1.6 m, no joints
+    kenney/Transport/van: Van, a blue van [transport, town] 2.1 m, no joints
+    kenney/Transport/white-pickup-truck: White pickup truck, a white pickup truck with a flat open back [transport, farm] 1.9 m, no joints
     nasa/Transport/ingenuity-helicopter: Ingenuity Mars helicopter, the small Mars helicopter with two long rotor blades and four thin legs [space, mars] 0.49 m, no joints
+    poly-google/Transport/flying-saucer: Flying saucer, a round grey and blue flying saucer with a dome and three legs [space, fantasy] 3 m, no joints
+    poly-google/Transport/helicopter: Helicopter, a red, white and yellow helicopter [transport] 3.2 m, no joints
+    poly-google/Transport/sailing-boat: Sailing boat, a small wooden sailing boat with white sails and a red flag [sea, boats] 6 m, no joints
     polypizza/Transport/aeroplane: Aeroplane, a white passenger aeroplane [transport] 12 m, no joints
     polypizza/Transport/bicycle: Bicycle, an orange bicycle [transport] 1 m, no joints
     polypizza/Transport/bus: Bus, a white and blue coach [transport, town] 3.2 m, no joints
@@ -527,6 +575,7 @@ Props
     scottishmaritime/Transport/mary-chalmers: Wooden rowing boat, a small red wooden rowing boat [sea, boats, history] 0.41 m, no joints
     scottishmaritime/Transport/venus: Shetland rowing boat, a wooden Shetland rowing boat on a wooden stand [sea, boats, history] 1.62 m, no joints
     sketchfab-history/Transport/log-boat: Log boat, a long narrow boat hollowed out of a single tree trunk [history, boats] 0.5 m, no joints
+    sketchfab/Transport/hang-glider: Hang glider, a red and white hang glider with small wheels [transport, adventure] 1.8 m, no joints
 
 Set
   Prop
@@ -561,6 +610,7 @@ Set
     nasa/Prop/vehicle-assembly-building: Vehicle Assembly Building, the huge box-shaped building where rockets are put together, a US flag on its side [space] 160 m, no joints
     poly-google/Prop/bamboo: Bamboo, pale green bamboo canes [plants, jungle, forest] 3 m, no joints
     poly-google/Prop/bush: Bush, a round leafy green bush [plants, garden, woodland] 1.2 m, no joints
+    poly-google/Prop/cypress: Cypress, a tall, narrow, dark green cypress tree [plants, garden] 10 m, no joints
     poly-google/Prop/field-of-corn: Field of corn, rows of tall maize plants [plants, farm, countryside] 2 m, no joints
     poly-google/Prop/field-of-wheat: Field of wheat, a patch of golden wheat [plants, farm, countryside] 1 m, no joints
     poly-google/Prop/iceberg: Tall iceberg, a tall white iceberg with a wide foot, as it looks above the water [sea, winter, geography] 10 m, no joints
@@ -630,7 +680,12 @@ Set
     sketchfab/Prop/cliff-corner: Cliff corner, a corner of dark grey rock cliff, for the end of a headland [sea, nature, adventure] 9 m, no joints
     sketchfab/Prop/cliff-ledge: Cliff with a ledge, a tall piece of dark grey rock cliff with a ledge part-way up [sea, nature, adventure] 9 m, no joints
     sketchfab/Prop/cliff-low: Low cliff, a lower piece of dark grey rock cliff [sea, nature, adventure] 5.3 m, no joints
+    sketchfab/Prop/dolls-house: Doll's house, a pink doll's house with balconies and flower boxes, open at the back to show its rooms [toys, home] 0.9 m, no joints
     sketchfab/Prop/iceberg-wide: Wide iceberg, a long, low white iceberg with a peak at one end, as it looks above the water [sea, winter, geography] 7 m, no joints
+    sketchfab/Prop/japanese-maple: Japanese maple, a small spreading tree with red leaves [plants, garden, autumn] 4 m, no joints
+    sketchfab/Prop/joshua-tree: Joshua tree, a desert tree with thick twisting branches and spiky leaves at the ends [plants, desert] 6 m, no joints
+    sketchfab/Prop/lily-pads: Lily pads, six green lily pads that lie on water, with a pink flower [pond, plants] 0.11 m, no joints
+    sketchfab/Prop/thistle-patch: Thistle patch, five tall thistles with purple flowers [plants, countryside] 1.05 m, no joints
     smithsonian/Prop/triceratops: Triceratops skeleton, a Triceratops fossil skeleton, lying on its side, with three horns and a bony frill [fossils, dinosaurs, museum] 1.65 m, no joints
     smithsonian/Prop/woolly-mammoth: Woolly mammoth skeleton, a woolly mammoth's skeleton, with long curved tusks [fossils, museum, science] 3.4 m, no joints
     solar-system/Prop/earth: Earth, Earth from space, blue seas and green and brown land, to hang in the sky above the Moon [space, planets] 8 m, no joints
@@ -643,9 +698,16 @@ Set
     solar-system/Prop/sun: Sun, a glowing orange ball, to hang high in the sky [space, planets] 5 m, no joints
     solar-system/Prop/uranus: Uranus, a smooth pale blue-green planet, to hang in the sky [space, planets] 6 m, no joints
     solar-system/Prop/venus: Venus, a pale yellow cloudy planet, to hang in the sky [space, planets] 4 m, no joints
+    storystage/Prop/bay-tree: Bay tree, a rounded dark green bay tree [plants, garden] 4.59 m, no joints
+    storystage/Prop/birch-tree: Birch tree, a tall birch tree with white bark and light green leaves [plants, woodland] 6.03 m, no joints
+    storystage/Prop/century-plant: Century plant, a low desert plant with thick, pointed blue-green leaves [plants, desert] 0.6 m, no joints
+    storystage/Prop/fig-tree: Fig tree, a wide green tree with purple figs [plants, garden] 3.71 m, no joints
+    storystage/Prop/hibiscus-bush: Hibiscus bush, a round green bush covered in pink flowers [plants, garden] 1.38 m, no joints
+    storystage/Prop/park-bench: Park bench, a wooden park bench with metal arms [park, town] 0.91 m, no joints
     storystage/Prop/river-bank: River bank, a straight piece of grassy river bank with an earth edge down to the water, a metre high; pieces join end to end [river, nature, countryside] 1.02 m, no joints
     storystage/Prop/river-bank-bend-in: River bank, curving in, a curved piece of grassy river bank round a bay of water; it joins the other river banks [river, nature, countryside] 1.02 m, no joints
     storystage/Prop/river-bank-bend-out: River bank, curving out, a curved piece of grassy river bank sticking out into the water; it joins the other river banks [river, nature, countryside] 1.02 m, no joints
+    storystage/Prop/weeping-willow: Weeping willow, a big willow tree with long branches that hang down [plants, river] 6.89 m, no joints
   Transport
     nasa/Transport/apollo-lunar-module: Apollo lunar module, the gold and silver Apollo lunar module that landed astronauts on the Moon [space, moon, history] 7 m, no joints
     nasa/Transport/crawler-transporter: Crawler-transporter, the giant tracked crawler that carries rockets to the launch pad [space, transport] 6.1 m, no joints
@@ -654,6 +716,7 @@ Set
     nasa/Transport/saturn-v: Saturn V rocket, the giant white Saturn V rocket that launched the Apollo Moon missions [space, moon, history] 110.6 m, no joints
     nasa/Transport/space-shuttle: Space Shuttle orbiter, the white space shuttle orbiter with black tiles underneath and wings like a plane [space, history] 14 m, no joints
     nasa/Transport/viking-lander: Viking lander, the Viking lander that touched down on Mars, on three legs with a dish antenna [space, mars, history] 2.1 m, no joints
+    poly-google/Transport/hot-air-balloon: Hot-air balloon, a big hot-air balloon in stripes of many colours, with a basket [transport, adventure] 12 m, no joints
     poly-google/Transport/space-shuttle: Space shuttle at launch, a white space shuttle on its orange fuel tank, between two rocket boosters, ready to launch [space, transport] 56 m, no joints
     scottishmaritime/Transport/mv-spartan: Wrecked puffer ship, the wreck of a small old cargo ship, its hull broken and rusted [sea, boats, history] 9.14 m, no joints
     scottishmaritime/Transport/rnlb-jane-anne: Lifeboat, an old wooden lifeboat with a dark hull [sea, boats, history] 2.74 m, no joints

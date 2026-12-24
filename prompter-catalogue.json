@@ -7861,6 +7861,202 @@
       ]
     },
     {
+      "id": "kenney/Prop/bath",
+      "section": "props",
+      "class": "Prop",
+      "name": "Bath",
+      "joints": "none",
+      "line": "kenney/Prop/bath: Bath, a white bath with taps [home] 0.6 m, no joints",
+      "short": "kenney/Prop/bath: Bath (no joints)",
+      "words": [
+        "bath",
+        "white",
+        "taps",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "kenney/Prop/coffee-machine",
+      "section": "props",
+      "class": "Prop",
+      "name": "Coffee machine",
+      "joints": "none",
+      "line": "kenney/Prop/coffee-machine: Coffee machine, a grey coffee machine with a cup under it [home, kitchen] 0.4 m, no joints",
+      "short": "kenney/Prop/coffee-machine: Coffee machine (no joints)",
+      "words": [
+        "coffee",
+        "machine",
+        "grey",
+        "cup",
+        "under",
+        "home",
+        "kitchen",
+        "prop"
+      ]
+    },
+    {
+      "id": "kenney/Prop/corner-worktop",
+      "section": "props",
+      "class": "Prop",
+      "name": "Corner worktop",
+      "joints": "none",
+      "line": "kenney/Prop/corner-worktop: Corner worktop, a kitchen cupboard and worktop that fits in a corner [home, kitchen] 0.9 m, no joints",
+      "short": "kenney/Prop/corner-worktop: Corner worktop (no joints)",
+      "words": [
+        "corner",
+        "worktop",
+        "kitchen",
+        "cupboard",
+        "fits",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "kenney/Prop/curved-shower",
+      "section": "props",
+      "class": "Prop",
+      "name": "Curved shower",
+      "joints": "none",
+      "line": "kenney/Prop/curved-shower: Curved shower, a corner shower with a curved glass door [home] 2.1 m, no joints",
+      "short": "kenney/Prop/curved-shower: Curved shower (no joints)",
+      "words": [
+        "curved",
+        "shower",
+        "corner",
+        "glass",
+        "door",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "kenney/Prop/flat-screen-television",
+      "section": "props",
+      "class": "Prop",
+      "name": "Flat-screen television",
+      "joints": "none",
+      "line": "kenney/Prop/flat-screen-television: Flat-screen television, a wide, flat, modern television on a stand [home] 0.75 m, no joints",
+      "short": "kenney/Prop/flat-screen-television: Flat-screen television (no joints)",
+      "words": [
+        "flat",
+        "screen",
+        "television",
+        "wide",
+        "modern",
+        "stand",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "kenney/Prop/glass-coffee-table",
+      "section": "props",
+      "class": "Prop",
+      "name": "Glass coffee table",
+      "joints": "none",
+      "line": "kenney/Prop/glass-coffee-table: Glass coffee table, a low table with a glass top [home] 0.45 m, no joints",
+      "short": "kenney/Prop/glass-coffee-table: Glass coffee table (no joints)",
+      "words": [
+        "glass",
+        "coffee",
+        "table",
+        "low",
+        "top",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "kenney/Prop/kitchen-worktop",
+      "section": "props",
+      "class": "Prop",
+      "name": "Kitchen worktop with a drawer",
+      "joints": "none",
+      "line": "kenney/Prop/kitchen-worktop: Kitchen worktop with a drawer, a kitchen cupboard with a drawer and a worktop [home, kitchen] 0.9 m, no joints",
+      "short": "kenney/Prop/kitchen-worktop: Kitchen worktop with a drawer (no joints)",
+      "words": [
+        "kitchen",
+        "worktop",
+        "drawer",
+        "cupboard",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "kenney/Prop/side-table",
+      "section": "props",
+      "class": "Prop",
+      "name": "Side table with drawers",
+      "joints": "none",
+      "line": "kenney/Prop/side-table: Side table with drawers, a small wooden table with two drawers [home] 0.6 m, no joints",
+      "short": "kenney/Prop/side-table: Side table with drawers (no joints)",
+      "words": [
+        "side",
+        "table",
+        "drawers",
+        "small",
+        "wooden",
+        "two",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "kenney/Prop/small-sofa",
+      "section": "props",
+      "class": "Prop",
+      "name": "Small sofa",
+      "joints": "none",
+      "line": "kenney/Prop/small-sofa: Small sofa, a pink sofa for two people [home] 0.85 m, no joints",
+      "short": "kenney/Prop/small-sofa: Small sofa (no joints)",
+      "words": [
+        "small",
+        "sofa",
+        "pink",
+        "two",
+        "people",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "kenney/Prop/square-basin",
+      "section": "props",
+      "class": "Prop",
+      "name": "Square basin",
+      "joints": "none",
+      "line": "kenney/Prop/square-basin: Square basin, a square bathroom basin with a tap [home] 0.9 m, no joints",
+      "short": "kenney/Prop/square-basin: Square basin (no joints)",
+      "words": [
+        "square",
+        "basin",
+        "bathroom",
+        "tap",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "kenney/Prop/square-toilet",
+      "section": "props",
+      "class": "Prop",
+      "name": "Square toilet",
+      "joints": "none",
+      "line": "kenney/Prop/square-toilet: Square toilet, a white toilet with a square seat [home] 0.8 m, no joints",
+      "short": "kenney/Prop/square-toilet: Square toilet (no joints)",
+      "words": [
+        "square",
+        "toilet",
+        "white",
+        "seat",
+        "home",
+        "prop"
+      ]
+    },
+    {
       "id": "nasa/Prop/gemini-spacesuit",
       "section": "props",
       "class": "Prop",
@@ -9196,6 +9392,25 @@
       ]
     },
     {
+      "id": "polypizza/Prop/barbecue",
+      "section": "props",
+      "class": "Prop",
+      "name": "Barbecue",
+      "joints": "none",
+      "line": "polypizza/Prop/barbecue: Barbecue, a black barbecue with a lid and side shelves [garden, food] 1.1 m, no joints",
+      "short": "polypizza/Prop/barbecue: Barbecue (no joints)",
+      "words": [
+        "barbecue",
+        "black",
+        "lid",
+        "side",
+        "shelves",
+        "garden",
+        "food",
+        "prop"
+      ]
+    },
+    {
       "id": "polypizza/Prop/basketball",
       "section": "props",
       "class": "Prop",
@@ -9524,6 +9739,25 @@
       ]
     },
     {
+      "id": "polypizza/Prop/easel",
+      "section": "props",
+      "class": "Prop",
+      "name": "Easel with paints",
+      "joints": "none",
+      "line": "polypizza/Prop/easel: Easel with paints, a wooden easel with a canvas, and paints beside it [art, school] 1.6 m, no joints",
+      "short": "polypizza/Prop/easel: Easel with paints (no joints)",
+      "words": [
+        "easel",
+        "paints",
+        "wooden",
+        "canvas",
+        "beside",
+        "art",
+        "school",
+        "prop"
+      ]
+    },
+    {
       "id": "polypizza/Prop/flame",
       "section": "props",
       "class": "Prop",
@@ -9561,6 +9795,23 @@
         "thin",
         "pole",
         "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "polypizza/Prop/food-processor",
+      "section": "props",
+      "class": "Prop",
+      "name": "Food processor",
+      "joints": "none",
+      "line": "polypizza/Prop/food-processor: Food processor, a food processor with a clear bowl [kitchen, food] 0.4 m, no joints",
+      "short": "polypizza/Prop/food-processor: Food processor (no joints)",
+      "words": [
+        "food",
+        "processor",
+        "clear",
+        "bowl",
+        "kitchen",
         "prop"
       ]
     },
@@ -10856,6 +11107,63 @@
       ]
     },
     {
+      "id": "sketchfab/Prop/dishwasher",
+      "section": "props",
+      "class": "Prop",
+      "name": "Dishwasher",
+      "joints": "none",
+      "line": "sketchfab/Prop/dishwasher: Dishwasher, a grey dishwasher with its door shut [home, kitchen] 0.85 m, no joints",
+      "short": "sketchfab/Prop/dishwasher: Dishwasher (no joints)",
+      "words": [
+        "dishwasher",
+        "grey",
+        "door",
+        "shut",
+        "home",
+        "kitchen",
+        "prop"
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/pinball-machine",
+      "section": "props",
+      "class": "Prop",
+      "name": "Pinball machine",
+      "joints": "none",
+      "line": "sketchfab/Prop/pinball-machine: Pinball machine, a black pinball machine that says Space Pinball [toys, town] 1.9 m, no joints",
+      "short": "sketchfab/Prop/pinball-machine: Pinball machine (no joints)",
+      "words": [
+        "pinball",
+        "machine",
+        "black",
+        "says",
+        "space",
+        "toys",
+        "town",
+        "prop"
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/potted-sunflower",
+      "section": "props",
+      "class": "Prop",
+      "name": "Sunflower in a pot",
+      "joints": "none",
+      "line": "sketchfab/Prop/potted-sunflower: Sunflower in a pot, a yellow sunflower growing in a clay pot [plants, home, garden] 1.21 m, no joints",
+      "short": "sketchfab/Prop/potted-sunflower: Sunflower in a pot (no joints)",
+      "words": [
+        "sunflower",
+        "pot",
+        "yellow",
+        "growing",
+        "clay",
+        "plants",
+        "home",
+        "garden",
+        "prop"
+      ]
+    },
+    {
       "id": "sketchfab/Prop/rock-column",
       "section": "props",
       "class": "Prop",
@@ -11068,6 +11376,117 @@
       ]
     },
     {
+      "id": "storystage/Prop/canvas",
+      "section": "props",
+      "class": "Prop",
+      "name": "Blank canvas",
+      "joints": "none",
+      "line": "storystage/Prop/canvas: Blank canvas, a blank white canvas on a wooden frame [art, school] 0.8 m, no joints",
+      "short": "storystage/Prop/canvas: Blank canvas (no joints)",
+      "words": [
+        "blank",
+        "canvas",
+        "white",
+        "wooden",
+        "frame",
+        "art",
+        "school",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/chest-of-drawers",
+      "section": "props",
+      "class": "Prop",
+      "name": "Chest of drawers",
+      "joints": "none",
+      "line": "storystage/Prop/chest-of-drawers: Chest of drawers, a wooden chest of six drawers [home] 0.89 m, no joints",
+      "short": "storystage/Prop/chest-of-drawers: Chest of drawers (no joints)",
+      "words": [
+        "chest",
+        "drawers",
+        "wooden",
+        "six",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/clothes-rail",
+      "section": "props",
+      "class": "Prop",
+      "name": "Clothes rail",
+      "joints": "none",
+      "line": "storystage/Prop/clothes-rail: Clothes rail, a metal rail of clothes in many colours [home, shops] 1.62 m, no joints",
+      "short": "storystage/Prop/clothes-rail: Clothes rail (no joints)",
+      "words": [
+        "clothes",
+        "rail",
+        "metal",
+        "many",
+        "colours",
+        "home",
+        "shops",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/cot",
+      "section": "props",
+      "class": "Prop",
+      "name": "Cot",
+      "joints": "none",
+      "line": "storystage/Prop/cot: Cot, a wooden baby's cot with bars and a blue blanket [home] 1.06 m, no joints",
+      "short": "storystage/Prop/cot: Cot (no joints)",
+      "words": [
+        "cot",
+        "wooden",
+        "baby",
+        "bars",
+        "blue",
+        "blanket",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/desktop-computer",
+      "section": "props",
+      "class": "Prop",
+      "name": "Desktop computer",
+      "joints": "none",
+      "line": "storystage/Prop/desktop-computer: Desktop computer, a computer screen with a keyboard and a mouse [home, office] 0.42 m, no joints",
+      "short": "storystage/Prop/desktop-computer: Desktop computer (no joints)",
+      "words": [
+        "desktop",
+        "computer",
+        "screen",
+        "keyboard",
+        "mouse",
+        "home",
+        "office",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/double-bed",
+      "section": "props",
+      "class": "Prop",
+      "name": "Double bed",
+      "joints": "none",
+      "line": "storystage/Prop/double-bed: Double bed, a wooden double bed with a pink cover [home] 0.63 m, no joints",
+      "short": "storystage/Prop/double-bed: Double bed (no joints)",
+      "words": [
+        "double",
+        "bed",
+        "wooden",
+        "pink",
+        "cover",
+        "home",
+        "prop"
+      ]
+    },
+    {
       "id": "storystage/Prop/fireball",
       "section": "props",
       "class": "Prop",
@@ -11087,6 +11506,26 @@
         "tale",
         "fantasy",
         "space",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/fireplace",
+      "section": "props",
+      "class": "Prop",
+      "name": "Fireplace",
+      "joints": "none",
+      "line": "storystage/Prop/fireplace: Fireplace, a brick fireplace with a fire burning and a wooden mantelpiece [home, winter] 2.3 m, no joints",
+      "short": "storystage/Prop/fireplace: Fireplace (no joints)",
+      "words": [
+        "fireplace",
+        "brick",
+        "fire",
+        "burning",
+        "wooden",
+        "mantelpiece",
+        "home",
+        "winter",
         "prop"
       ]
     },
@@ -11113,6 +11552,49 @@
       ]
     },
     {
+      "id": "storystage/Prop/hot-tub",
+      "section": "props",
+      "class": "Prop",
+      "name": "Hot tub",
+      "joints": "none",
+      "line": "storystage/Prop/hot-tub: Hot tub, a round wooden hot tub of bubbling water, with a step [home, garden] 0.96 m, no joints",
+      "short": "storystage/Prop/hot-tub: Hot tub (no joints)",
+      "words": [
+        "hot",
+        "tub",
+        "round",
+        "wooden",
+        "bubbling",
+        "water",
+        "step",
+        "home",
+        "garden",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/laboratory-bench",
+      "section": "props",
+      "class": "Prop",
+      "name": "Laboratory bench",
+      "joints": "none",
+      "line": "storystage/Prop/laboratory-bench: Laboratory bench, a bench with a microscope, test tubes and flasks of coloured liquid [science, school] 1.48 m, no joints",
+      "short": "storystage/Prop/laboratory-bench: Laboratory bench (no joints)",
+      "words": [
+        "laboratory",
+        "bench",
+        "microscope",
+        "test",
+        "tubes",
+        "flasks",
+        "coloured",
+        "liquid",
+        "science",
+        "school",
+        "prop"
+      ]
+    },
+    {
       "id": "storystage/Prop/leafy-pit",
       "section": "props",
       "class": "Prop",
@@ -11132,6 +11614,46 @@
         "adventure",
         "jungle",
         "woodland",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/paintbrush",
+      "section": "props",
+      "class": "Prop",
+      "name": "Artist's paintbrush",
+      "joints": "none",
+      "line": "storystage/Prop/paintbrush: Artist's paintbrush, a thin red paintbrush with blue paint on its tip [art, school] 0.26 m, no joints",
+      "short": "storystage/Prop/paintbrush: Artist's paintbrush (no joints)",
+      "words": [
+        "artist",
+        "paintbrush",
+        "thin",
+        "red",
+        "blue",
+        "paint",
+        "tip",
+        "art",
+        "school",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/palette",
+      "section": "props",
+      "class": "Prop",
+      "name": "Paint palette",
+      "joints": "none",
+      "line": "storystage/Prop/palette: Paint palette, a wooden palette with eight blobs of paint [art, school] 0.03 m, no joints",
+      "short": "storystage/Prop/palette: Paint palette (no joints)",
+      "words": [
+        "paint",
+        "palette",
+        "wooden",
+        "eight",
+        "blobs",
+        "art",
+        "school",
         "prop"
       ]
     },
@@ -11160,6 +11682,27 @@
       ]
     },
     {
+      "id": "storystage/Prop/rubbish-pile",
+      "section": "props",
+      "class": "Prop",
+      "name": "Pile of rubbish",
+      "joints": "none",
+      "line": "storystage/Prop/rubbish-pile: Pile of rubbish, a pile of full rubbish bags, a cardboard box and two cans [town] 0.92 m, no joints",
+      "short": "storystage/Prop/rubbish-pile: Pile of rubbish (no joints)",
+      "words": [
+        "pile",
+        "rubbish",
+        "full",
+        "bags",
+        "cardboard",
+        "box",
+        "two",
+        "cans",
+        "town",
+        "prop"
+      ]
+    },
+    {
       "id": "storystage/Prop/schoolwork",
       "section": "props",
       "class": "Prop",
@@ -11184,6 +11727,298 @@
       ]
     },
     {
+      "id": "storystage/Prop/shower-bath",
+      "section": "props",
+      "class": "Prop",
+      "name": "Shower bath",
+      "joints": "none",
+      "line": "storystage/Prop/shower-bath: Shower bath, a bath with a shower over it and a blue curtain [home] 2.06 m, no joints",
+      "short": "storystage/Prop/shower-bath: Shower bath (no joints)",
+      "words": [
+        "shower",
+        "bath",
+        "over",
+        "blue",
+        "curtain",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/suitcase",
+      "section": "props",
+      "class": "Prop",
+      "name": "Suitcase",
+      "joints": "none",
+      "line": "storystage/Prop/suitcase: Suitcase, a brown leather suitcase with straps [travel, home] 0.55 m, no joints",
+      "short": "storystage/Prop/suitcase: Suitcase (no joints)",
+      "words": [
+        "suitcase",
+        "brown",
+        "leather",
+        "straps",
+        "travel",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/sweet-machine",
+      "section": "props",
+      "class": "Prop",
+      "name": "Sweet machine",
+      "joints": "none",
+      "line": "storystage/Prop/sweet-machine: Sweet machine, a pink machine that makes sweets and sends them out on a belt [food, inventions] 2.21 m, no joints",
+      "short": "storystage/Prop/sweet-machine: Sweet machine (no joints)",
+      "words": [
+        "sweet",
+        "machine",
+        "pink",
+        "makes",
+        "sweets",
+        "sends",
+        "them",
+        "out",
+        "belt",
+        "food",
+        "inventions",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/tv-remote",
+      "section": "props",
+      "class": "Prop",
+      "name": "TV remote",
+      "joints": "none",
+      "line": "storystage/Prop/tv-remote: TV remote, a black television remote with coloured buttons [home] 0.02 m, no joints",
+      "short": "storystage/Prop/tv-remote: TV remote (no joints)",
+      "words": [
+        "tv",
+        "remote",
+        "black",
+        "television",
+        "coloured",
+        "buttons",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/volleyball",
+      "section": "props",
+      "class": "Prop",
+      "name": "Volleyball",
+      "joints": "none",
+      "line": "storystage/Prop/volleyball: Volleyball, a blue, yellow and white volleyball [sport, beach] 0.21 m, no joints",
+      "short": "storystage/Prop/volleyball: Volleyball (no joints)",
+      "words": [
+        "volleyball",
+        "blue",
+        "yellow",
+        "white",
+        "sport",
+        "beach",
+        "prop"
+      ]
+    },
+    {
+      "id": "kenney/Transport/ambulance",
+      "section": "props",
+      "class": "Transport",
+      "name": "Ambulance",
+      "joints": "none",
+      "line": "kenney/Transport/ambulance: Ambulance, a red and white ambulance with blue lights [transport, town, health] 2.5 m, no joints",
+      "short": "kenney/Transport/ambulance: Ambulance (no joints)",
+      "words": [
+        "ambulance",
+        "red",
+        "white",
+        "blue",
+        "lights",
+        "transport",
+        "town",
+        "health"
+      ]
+    },
+    {
+      "id": "kenney/Transport/fire-engine",
+      "section": "props",
+      "class": "Transport",
+      "name": "Fire engine",
+      "joints": "none",
+      "line": "kenney/Transport/fire-engine: Fire engine, a red fire engine with blue lights [transport, town] 3 m, no joints",
+      "short": "kenney/Transport/fire-engine: Fire engine (no joints)",
+      "words": [
+        "fire",
+        "engine",
+        "red",
+        "blue",
+        "lights",
+        "transport",
+        "town"
+      ]
+    },
+    {
+      "id": "kenney/Transport/large-off-road-car",
+      "section": "props",
+      "class": "Transport",
+      "name": "Large off-road car",
+      "joints": "none",
+      "line": "kenney/Transport/large-off-road-car: Large off-road car, a large yellow off-road car [transport, adventure] 1.85 m, no joints",
+      "short": "kenney/Transport/large-off-road-car: Large off-road car (no joints)",
+      "words": [
+        "large",
+        "off",
+        "road",
+        "car",
+        "yellow",
+        "transport",
+        "adventure"
+      ]
+    },
+    {
+      "id": "kenney/Transport/limousine",
+      "section": "props",
+      "class": "Transport",
+      "name": "Limousine",
+      "joints": "none",
+      "line": "kenney/Transport/limousine: Limousine, a long black limousine [transport, town] 1.45 m, no joints",
+      "short": "kenney/Transport/limousine: Limousine (no joints)",
+      "words": [
+        "limousine",
+        "long",
+        "black",
+        "transport",
+        "town"
+      ]
+    },
+    {
+      "id": "kenney/Transport/lorry",
+      "section": "props",
+      "class": "Transport",
+      "name": "Lorry",
+      "joints": "none",
+      "line": "kenney/Transport/lorry: Lorry, a delivery lorry with a white cab and a green box [transport, town] 3 m, no joints",
+      "short": "kenney/Transport/lorry: Lorry (no joints)",
+      "words": [
+        "lorry",
+        "delivery",
+        "white",
+        "cab",
+        "green",
+        "box",
+        "transport",
+        "town"
+      ]
+    },
+    {
+      "id": "kenney/Transport/police-car",
+      "section": "props",
+      "class": "Transport",
+      "name": "Police car",
+      "joints": "none",
+      "line": "kenney/Transport/police-car: Police car, a white police car with blue and yellow squares and blue lights [transport, town] 1.6 m, no joints",
+      "short": "kenney/Transport/police-car: Police car (no joints)",
+      "words": [
+        "police",
+        "car",
+        "white",
+        "blue",
+        "yellow",
+        "squares",
+        "lights",
+        "transport",
+        "town"
+      ]
+    },
+    {
+      "id": "kenney/Transport/saloon-car",
+      "section": "props",
+      "class": "Transport",
+      "name": "Saloon car",
+      "joints": "none",
+      "line": "kenney/Transport/saloon-car: Saloon car, a red saloon car [transport, town] 1.5 m, no joints",
+      "short": "kenney/Transport/saloon-car: Saloon car (no joints)",
+      "words": [
+        "saloon",
+        "car",
+        "red",
+        "transport",
+        "town"
+      ]
+    },
+    {
+      "id": "kenney/Transport/sporty-hatchback",
+      "section": "props",
+      "class": "Transport",
+      "name": "Sporty hatchback",
+      "joints": "none",
+      "line": "kenney/Transport/sporty-hatchback: Sporty hatchback, a small green car with a sporty shape [transport, town] 1.4 m, no joints",
+      "short": "kenney/Transport/sporty-hatchback: Sporty hatchback (no joints)",
+      "words": [
+        "sporty",
+        "hatchback",
+        "small",
+        "green",
+        "car",
+        "shape",
+        "transport",
+        "town"
+      ]
+    },
+    {
+      "id": "kenney/Transport/taxi",
+      "section": "props",
+      "class": "Transport",
+      "name": "Taxi",
+      "joints": "none",
+      "line": "kenney/Transport/taxi: Taxi, a yellow taxi with a sign on its roof [transport, town] 1.6 m, no joints",
+      "short": "kenney/Transport/taxi: Taxi (no joints)",
+      "words": [
+        "taxi",
+        "yellow",
+        "sign",
+        "roof",
+        "transport",
+        "town"
+      ]
+    },
+    {
+      "id": "kenney/Transport/van",
+      "section": "props",
+      "class": "Transport",
+      "name": "Van",
+      "joints": "none",
+      "line": "kenney/Transport/van: Van, a blue van [transport, town] 2.1 m, no joints",
+      "short": "kenney/Transport/van: Van (no joints)",
+      "words": [
+        "van",
+        "blue",
+        "transport",
+        "town"
+      ]
+    },
+    {
+      "id": "kenney/Transport/white-pickup-truck",
+      "section": "props",
+      "class": "Transport",
+      "name": "White pickup truck",
+      "joints": "none",
+      "line": "kenney/Transport/white-pickup-truck: White pickup truck, a white pickup truck with a flat open back [transport, farm] 1.9 m, no joints",
+      "short": "kenney/Transport/white-pickup-truck: White pickup truck (no joints)",
+      "words": [
+        "white",
+        "pickup",
+        "truck",
+        "flat",
+        "open",
+        "back",
+        "transport",
+        "farm"
+      ]
+    },
+    {
       "id": "nasa/Transport/ingenuity-helicopter",
       "section": "props",
       "class": "Transport",
@@ -11204,6 +12039,66 @@
         "thin",
         "legs",
         "space",
+        "transport"
+      ]
+    },
+    {
+      "id": "poly-google/Transport/flying-saucer",
+      "section": "props",
+      "class": "Transport",
+      "name": "Flying saucer",
+      "joints": "none",
+      "line": "poly-google/Transport/flying-saucer: Flying saucer, a round grey and blue flying saucer with a dome and three legs [space, fantasy] 3 m, no joints",
+      "short": "poly-google/Transport/flying-saucer: Flying saucer (no joints)",
+      "words": [
+        "flying",
+        "saucer",
+        "round",
+        "grey",
+        "blue",
+        "dome",
+        "three",
+        "legs",
+        "space",
+        "fantasy",
+        "transport"
+      ]
+    },
+    {
+      "id": "poly-google/Transport/helicopter",
+      "section": "props",
+      "class": "Transport",
+      "name": "Helicopter",
+      "joints": "none",
+      "line": "poly-google/Transport/helicopter: Helicopter, a red, white and yellow helicopter [transport] 3.2 m, no joints",
+      "short": "poly-google/Transport/helicopter: Helicopter (no joints)",
+      "words": [
+        "helicopter",
+        "red",
+        "white",
+        "yellow",
+        "transport"
+      ]
+    },
+    {
+      "id": "poly-google/Transport/sailing-boat",
+      "section": "props",
+      "class": "Transport",
+      "name": "Sailing boat",
+      "joints": "none",
+      "line": "poly-google/Transport/sailing-boat: Sailing boat, a small wooden sailing boat with white sails and a red flag [sea, boats] 6 m, no joints",
+      "short": "poly-google/Transport/sailing-boat: Sailing boat (no joints)",
+      "words": [
+        "sailing",
+        "boat",
+        "small",
+        "wooden",
+        "white",
+        "sails",
+        "red",
+        "flag",
+        "sea",
+        "boats",
         "transport"
       ]
     },
@@ -11385,6 +12280,25 @@
         "history",
         "boats",
         "transport"
+      ]
+    },
+    {
+      "id": "sketchfab/Transport/hang-glider",
+      "section": "props",
+      "class": "Transport",
+      "name": "Hang glider",
+      "joints": "none",
+      "line": "sketchfab/Transport/hang-glider: Hang glider, a red and white hang glider with small wheels [transport, adventure] 1.8 m, no joints",
+      "short": "sketchfab/Transport/hang-glider: Hang glider (no joints)",
+      "words": [
+        "hang",
+        "glider",
+        "red",
+        "white",
+        "small",
+        "wheels",
+        "transport",
+        "adventure"
       ]
     },
     {
@@ -11997,6 +12911,26 @@
         "plants",
         "garden",
         "woodland",
+        "prop"
+      ]
+    },
+    {
+      "id": "poly-google/Prop/cypress",
+      "section": "set",
+      "class": "Prop",
+      "name": "Cypress",
+      "joints": "none",
+      "line": "poly-google/Prop/cypress: Cypress, a tall, narrow, dark green cypress tree [plants, garden] 10 m, no joints",
+      "short": "poly-google/Prop/cypress: Cypress (no joints)",
+      "words": [
+        "cypress",
+        "tall",
+        "narrow",
+        "dark",
+        "green",
+        "tree",
+        "plants",
+        "garden",
         "prop"
       ]
     },
@@ -13437,6 +14371,30 @@
       ]
     },
     {
+      "id": "sketchfab/Prop/dolls-house",
+      "section": "set",
+      "class": "Prop",
+      "name": "Doll's house",
+      "joints": "none",
+      "line": "sketchfab/Prop/dolls-house: Doll's house, a pink doll's house with balconies and flower boxes, open at the back to show its rooms [toys, home] 0.9 m, no joints",
+      "short": "sketchfab/Prop/dolls-house: Doll's house (no joints)",
+      "words": [
+        "doll",
+        "house",
+        "pink",
+        "balconies",
+        "flower",
+        "boxes",
+        "open",
+        "back",
+        "show",
+        "rooms",
+        "toys",
+        "home",
+        "prop"
+      ]
+    },
+    {
       "id": "sketchfab/Prop/iceberg-wide",
       "section": "set",
       "class": "Prop",
@@ -13459,6 +14417,93 @@
         "sea",
         "winter",
         "geography",
+        "prop"
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/japanese-maple",
+      "section": "set",
+      "class": "Prop",
+      "name": "Japanese maple",
+      "joints": "none",
+      "line": "sketchfab/Prop/japanese-maple: Japanese maple, a small spreading tree with red leaves [plants, garden, autumn] 4 m, no joints",
+      "short": "sketchfab/Prop/japanese-maple: Japanese maple (no joints)",
+      "words": [
+        "japanese",
+        "maple",
+        "small",
+        "spreading",
+        "tree",
+        "red",
+        "leaves",
+        "plants",
+        "garden",
+        "autumn",
+        "prop"
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/joshua-tree",
+      "section": "set",
+      "class": "Prop",
+      "name": "Joshua tree",
+      "joints": "none",
+      "line": "sketchfab/Prop/joshua-tree: Joshua tree, a desert tree with thick twisting branches and spiky leaves at the ends [plants, desert] 6 m, no joints",
+      "short": "sketchfab/Prop/joshua-tree: Joshua tree (no joints)",
+      "words": [
+        "joshua",
+        "tree",
+        "desert",
+        "thick",
+        "twisting",
+        "branches",
+        "spiky",
+        "leaves",
+        "ends",
+        "plants",
+        "prop"
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/lily-pads",
+      "section": "set",
+      "class": "Prop",
+      "name": "Lily pads",
+      "joints": "none",
+      "line": "sketchfab/Prop/lily-pads: Lily pads, six green lily pads that lie on water, with a pink flower [pond, plants] 0.11 m, no joints",
+      "short": "sketchfab/Prop/lily-pads: Lily pads (no joints)",
+      "words": [
+        "lily",
+        "pads",
+        "six",
+        "green",
+        "lie",
+        "water",
+        "pink",
+        "flower",
+        "pond",
+        "plants",
+        "prop"
+      ]
+    },
+    {
+      "id": "sketchfab/Prop/thistle-patch",
+      "section": "set",
+      "class": "Prop",
+      "name": "Thistle patch",
+      "joints": "none",
+      "line": "sketchfab/Prop/thistle-patch: Thistle patch, five tall thistles with purple flowers [plants, countryside] 1.05 m, no joints",
+      "short": "sketchfab/Prop/thistle-patch: Thistle patch (no joints)",
+      "words": [
+        "thistle",
+        "patch",
+        "five",
+        "tall",
+        "thistles",
+        "purple",
+        "flowers",
+        "plants",
+        "countryside",
         "prop"
       ]
     },
@@ -13722,6 +14767,128 @@
       ]
     },
     {
+      "id": "storystage/Prop/bay-tree",
+      "section": "set",
+      "class": "Prop",
+      "name": "Bay tree",
+      "joints": "none",
+      "line": "storystage/Prop/bay-tree: Bay tree, a rounded dark green bay tree [plants, garden] 4.59 m, no joints",
+      "short": "storystage/Prop/bay-tree: Bay tree (no joints)",
+      "words": [
+        "bay",
+        "tree",
+        "rounded",
+        "dark",
+        "green",
+        "plants",
+        "garden",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/birch-tree",
+      "section": "set",
+      "class": "Prop",
+      "name": "Birch tree",
+      "joints": "none",
+      "line": "storystage/Prop/birch-tree: Birch tree, a tall birch tree with white bark and light green leaves [plants, woodland] 6.03 m, no joints",
+      "short": "storystage/Prop/birch-tree: Birch tree (no joints)",
+      "words": [
+        "birch",
+        "tree",
+        "tall",
+        "white",
+        "bark",
+        "light",
+        "green",
+        "leaves",
+        "plants",
+        "woodland",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/century-plant",
+      "section": "set",
+      "class": "Prop",
+      "name": "Century plant",
+      "joints": "none",
+      "line": "storystage/Prop/century-plant: Century plant, a low desert plant with thick, pointed blue-green leaves [plants, desert] 0.6 m, no joints",
+      "short": "storystage/Prop/century-plant: Century plant (no joints)",
+      "words": [
+        "century",
+        "plant",
+        "low",
+        "desert",
+        "thick",
+        "pointed",
+        "blue",
+        "green",
+        "leaves",
+        "plants",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/fig-tree",
+      "section": "set",
+      "class": "Prop",
+      "name": "Fig tree",
+      "joints": "none",
+      "line": "storystage/Prop/fig-tree: Fig tree, a wide green tree with purple figs [plants, garden] 3.71 m, no joints",
+      "short": "storystage/Prop/fig-tree: Fig tree (no joints)",
+      "words": [
+        "fig",
+        "tree",
+        "wide",
+        "green",
+        "purple",
+        "figs",
+        "plants",
+        "garden",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/hibiscus-bush",
+      "section": "set",
+      "class": "Prop",
+      "name": "Hibiscus bush",
+      "joints": "none",
+      "line": "storystage/Prop/hibiscus-bush: Hibiscus bush, a round green bush covered in pink flowers [plants, garden] 1.38 m, no joints",
+      "short": "storystage/Prop/hibiscus-bush: Hibiscus bush (no joints)",
+      "words": [
+        "hibiscus",
+        "bush",
+        "round",
+        "green",
+        "covered",
+        "pink",
+        "flowers",
+        "plants",
+        "garden",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/park-bench",
+      "section": "set",
+      "class": "Prop",
+      "name": "Park bench",
+      "joints": "none",
+      "line": "storystage/Prop/park-bench: Park bench, a wooden park bench with metal arms [park, town] 0.91 m, no joints",
+      "short": "storystage/Prop/park-bench: Park bench (no joints)",
+      "words": [
+        "park",
+        "bench",
+        "wooden",
+        "metal",
+        "arms",
+        "town",
+        "prop"
+      ]
+    },
+    {
       "id": "storystage/Prop/river-bank",
       "section": "set",
       "class": "Prop",
@@ -13798,6 +14965,28 @@
         "banks",
         "nature",
         "countryside",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/weeping-willow",
+      "section": "set",
+      "class": "Prop",
+      "name": "Weeping willow",
+      "joints": "none",
+      "line": "storystage/Prop/weeping-willow: Weeping willow, a big willow tree with long branches that hang down [plants, river] 6.89 m, no joints",
+      "short": "storystage/Prop/weeping-willow: Weeping willow (no joints)",
+      "words": [
+        "weeping",
+        "willow",
+        "big",
+        "tree",
+        "long",
+        "branches",
+        "hang",
+        "down",
+        "plants",
+        "river",
         "prop"
       ]
     },
@@ -13955,6 +15144,27 @@
         "space",
         "history",
         "transport"
+      ]
+    },
+    {
+      "id": "poly-google/Transport/hot-air-balloon",
+      "section": "set",
+      "class": "Transport",
+      "name": "Hot-air balloon",
+      "joints": "none",
+      "line": "poly-google/Transport/hot-air-balloon: Hot-air balloon, a big hot-air balloon in stripes of many colours, with a basket [transport, adventure] 12 m, no joints",
+      "short": "poly-google/Transport/hot-air-balloon: Hot-air balloon (no joints)",
+      "words": [
+        "hot",
+        "air",
+        "balloon",
+        "big",
+        "stripes",
+        "many",
+        "colours",
+        "basket",
+        "transport",
+        "adventure"
       ]
     },
     {

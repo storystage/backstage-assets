@@ -73,6 +73,28 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `kaykit/Biped/skeleton-rogue` | Skeleton rogue | CC0-1.0 | cast | 5278 | 1024 | yes | mapped | 2.31 m | glTF | 39 clips | 16 |
 | `kaykit/Biped/skeleton-warrior` | Skeleton warrior | CC0-1.0 | cast | 5934 | 1024 | yes | mapped | 2.59 m | glTF | 39 clips | 16 |
 | `kaykit/Prop/mug` | Mug | CC0-1.0 | props | 426 | 1024 | yes | none | 0.55 m | glTF | — | 4 |
+| `kenney/Prop/bath` | Bath | CC0-1.0 | props | 602 | — | yes | none | 0.6 m | glTF | — | 4 |
+| `kenney/Prop/coffee-machine` | Coffee machine | CC0-1.0 | props | 166 | — | yes | none | 0.4 m | glTF | — | 4 |
+| `kenney/Prop/corner-worktop` | Corner worktop | CC0-1.0 | props | 54 | — | yes | none | 0.9 m | glTF | — | 4 |
+| `kenney/Prop/curved-shower` | Curved shower | CC0-1.0 | props | 960 | — | yes | none | 2.1 m | glTF | — | 4 |
+| `kenney/Prop/flat-screen-television` | Flat-screen television | CC0-1.0 | props | 72 | — | yes | none | 0.75 m | glTF | — | 4 |
+| `kenney/Prop/glass-coffee-table` | Glass coffee table | CC0-1.0 | props | 140 | — | yes | none | 0.45 m | glTF | — | 4 |
+| `kenney/Prop/kitchen-worktop` | Kitchen worktop with a drawer | CC0-1.0 | props | 174 | — | yes | none | 0.9 m | glTF | — | 4 |
+| `kenney/Prop/side-table` | Side table with drawers | CC0-1.0 | props | 238 → 194 | — | yes | none | 0.6 m | glTF | — | 4 |
+| `kenney/Prop/small-sofa` | Small sofa | CC0-1.0 | props | 128 | — | yes | none | 0.85 m | glTF | — | 4 |
+| `kenney/Prop/square-basin` | Square basin | CC0-1.0 | props | 234 | — | yes | none | 0.9 m | glTF | — | 4 |
+| `kenney/Prop/square-toilet` | Square toilet | CC0-1.0 | props | 228 | — | yes | none | 0.8 m | glTF | — | 4 |
+| `kenney/Transport/ambulance` | Ambulance | CC0-1.0 | props | 2804 | 512 | yes | none | 2.5 m | glTF | — | 4 |
+| `kenney/Transport/fire-engine` | Fire engine | CC0-1.0 | props | 2767 | 512 | yes | none | 3 m | glTF | — | 4 |
+| `kenney/Transport/large-off-road-car` | Large off-road car | CC0-1.0 | props | 2086 | 512 | yes | none | 1.85 m | glTF | — | 4 |
+| `kenney/Transport/limousine` | Limousine | CC0-1.0 | props | 2680 | 512 | yes | none | 1.45 m | glTF | — | 4 |
+| `kenney/Transport/lorry` | Lorry | CC0-1.0 | props | 2476 | 512 | yes | none | 3 m | glTF | — | 4 |
+| `kenney/Transport/police-car` | Police car | CC0-1.0 | props | 2592 | 512 | yes | none | 1.6 m | glTF | — | 4 |
+| `kenney/Transport/saloon-car` | Saloon car | CC0-1.0 | props | 2032 | 512 | yes | none | 1.5 m | glTF | — | 4 |
+| `kenney/Transport/sporty-hatchback` | Sporty hatchback | CC0-1.0 | props | 2088 | 512 | yes | none | 1.4 m | glTF | — | 4 |
+| `kenney/Transport/taxi` | Taxi | CC0-1.0 | props | 2072 | 512 | yes | none | 1.6 m | glTF | — | 4 |
+| `kenney/Transport/van` | Van | CC0-1.0 | props | 2082 | 512 | yes | none | 2.1 m | glTF | — | 4 |
+| `kenney/Transport/white-pickup-truck` | White pickup truck | CC0-1.0 | props | 2488 | 512 | yes | none | 1.9 m | glTF | — | 4 |
 | `makehuman/Biped/p01` | Alfie | CC0-1.0 | cast | 38718 → 19990 | 1024 | yes | mapped | 1 m | glTF | — | 16 |
 | `makehuman/Biped/p02` | Amara | CC0-1.0 | cast | 34966 → 19992 | 1024 | yes | mapped | 1.07 m | glTF | — | 16 |
 | `makehuman/Biped/p03` | Kai | CC0-1.0 | cast | 36418 → 19992 | 1024 | yes | mapped | 1.1 m | glTF | — | 16 |
@@ -245,6 +267,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `poly-google/Prop/cherries` | Cherries | CC-BY-3.0 | props | 568 | — | yes | none | 0.08 m | glTF | — | 4 |
 | `poly-google/Prop/corn-on-the-cob` | Corn on the cob | CC-BY-3.0 | props | 1168 | 2048 → 1024 | yes | none | 0.25 m | glTF | — | 4 |
 | `poly-google/Prop/cucumber` | Cucumber | CC-BY-3.0 | props | 144 | 2048 → 1024 | yes | none | 0.05 m | glTF | — | 4 |
+| `poly-google/Prop/cypress` | Cypress | CC-BY-3.0 | set | 248 | 2048 → 1024 | yes | none | 10 m | glTF | — | 4 |
 | `poly-google/Prop/daffodils` | Daffodils | CC-BY-3.0 | props | 5872 | — | yes | none | 0.35 m | glTF | — | 4 |
 | `poly-google/Prop/daisy` | Daisy | CC-BY-3.0 | props | 496 | 512 | yes | none | 0.3 m | glTF | — | 4 |
 | `poly-google/Prop/field-of-corn` | Field of corn | CC-BY-3.0 | set | 8448 | 2048 → 1024 | yes | none | 2 m | glTF | — | 4 |
@@ -307,6 +330,10 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `poly-google/Swimmer/octopus` | Octopus | CC-BY-3.0 | cast | 754 | 2048 → 1024 | yes | none | 0.4 m | glTF | — | 4 |
 | `poly-google/Swimmer/sea-lion` | Sea lion | CC-BY-3.0 | cast | 714 | 2048 → 1024 | yes | none | 0.9 m | glTF | — | 4 |
 | `poly-google/Swimmer/sea-turtle` | Sea turtle | CC-BY-3.0 | cast | 1788 | — | yes | none | 0.3 m | glTF | — | 4 |
+| `poly-google/Transport/flying-saucer` | Flying saucer | CC-BY-3.0 | props | 918 | — | yes | none | 3 m | glTF | — | 4 |
+| `poly-google/Transport/helicopter` | Helicopter | CC-BY-3.0 | props | 1041 | — | yes | none | 3.2 m | glTF | — | 4 |
+| `poly-google/Transport/hot-air-balloon` | Hot-air balloon | CC-BY-3.0 | set | 2604 | — | yes | none | 12 m | glTF | — | 4 |
+| `poly-google/Transport/sailing-boat` | Sailing boat | CC-BY-3.0 | props | 900 | — | yes | none | 6 m | glTF | — | 4 |
 | `poly-google/Transport/space-shuttle` | Space shuttle at launch | CC-BY-3.0 | set | 1472 | 2048 → 1024 | yes | none | 56 m | glTF | — | 4 |
 | `polyhaven/Prop/anthurium` | Anthurium | CC0-1.0 | props | 15808 → 7999 | 1024 | yes | none | 0.5 m | glTF | 5 parts | 4 |
 | `polyhaven/Prop/apple` | Round apple | CC0-1.0 | props | 7012 | 1024 | yes | none | 0.09 m | glTF | — | 4 |
@@ -352,6 +379,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polypizza/Prop/alarm-clock` | Alarm clock | CC0-1.0 | props | 458 | 128 | yes | none | 0.15 m | glTF | — | 4 |
 | `polypizza/Prop/apple` | Apple with a leaf | CC-BY-3.0 | props | 330 | — | yes | none | 0.08 m | glTF | — | 4 |
 | `polypizza/Prop/backpack` | Backpack | CC-BY-3.0 | props | 746 | — | yes | none | 0.45 m | glTF | — | 4 |
+| `polypizza/Prop/barbecue` | Barbecue | CC0-1.0 | props | 655 | 128 | yes | none | 1.1 m | glTF | — | 4 |
 | `polypizza/Prop/barn` | Barn | CC-BY-3.0 | set | 766 | — | yes | none | 8 m | glTF | — | 4 |
 | `polypizza/Prop/basketball` | Basketball | CC-BY-3.0 | props | 508 | 32 | yes | none | 0.24 m | glTF | — | 4 |
 | `polypizza/Prop/beach-ball` | Beach ball | CC-BY-3.0 | props | 192 | — | yes | none | 0.5 m | glTF | — | 4 |
@@ -373,10 +401,12 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `polypizza/Prop/desk` | Desk | CC0-1.0 | props | 352 → 198 | — | yes | none | 0.76 m | glTF | — | 4 |
 | `polypizza/Prop/desk-chair` | Desk chair | CC0-1.0 | props | 656 → 588 | — | yes | none | 1 m | glTF | — | 4 |
 | `polypizza/Prop/dragonflame` | Dragonflame | CC-BY-3.0 | props | 5744 | — | yes | none | 2.75 m | glTF | — | 4 |
+| `polypizza/Prop/easel` | Easel with paints | CC0-1.0 | props | 3266 | — | yes | none | 1.6 m | glTF | — | 4 |
 | `polypizza/Prop/farmhouse` | Farmhouse | CC-BY-3.0 | set | 2047 | 2048 → 1024 | yes | none | 9 m | glTF | — | 4 |
 | `polypizza/Prop/fir-tree` | Fir tree | CC0-1.0 | set | 210 | — | yes | none | 8 m | glTF | — | 4 |
 | `polypizza/Prop/flame` | Flame | CC-BY-3.0 | props | 732 | — | yes | none | 0.37 m | glTF | — | 4 |
 | `polypizza/Prop/floor-lamp` | Floor lamp | CC-BY-3.0 | props | 360 | — | yes | none | 1.6 m | glTF | — | 4 |
+| `polypizza/Prop/food-processor` | Food processor | CC0-1.0 | props | 840 | 256 | yes | none | 0.4 m | glTF | — | 4 |
 | `polypizza/Prop/footbridge` | Footbridge | CC-BY-3.0 | set | 420 | — | yes | none | 1.5 m | glTF | — | 4 |
 | `polypizza/Prop/fountain` | Fountain | CC0-1.0 | set | 1646 | 1024 | yes | none | 1.5 m | glTF | — | 4 |
 | `polypizza/Prop/fridge` | Fridge | CC0-1.0 | props | 584 → 436 | — | yes | none | 1.8 m | glTF | — | 4 |
@@ -505,13 +535,21 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab/Prop/cliff-corner` | Cliff corner | CC0-1.0 | set | 2768 | 256 | yes | none | 9 m | glTF | — | 4 |
 | `sketchfab/Prop/cliff-ledge` | Cliff with a ledge | CC0-1.0 | set | 2460 | 256 | yes | none | 9 m | glTF | — | 4 |
 | `sketchfab/Prop/cliff-low` | Low cliff | CC0-1.0 | set | 2512 | 256 | yes | none | 5.3 m | glTF | — | 4 |
+| `sketchfab/Prop/dishwasher` | Dishwasher | CC-BY-4.0 | props | 1186 | — | yes | none | 0.85 m | glTF | — | 4 |
+| `sketchfab/Prop/dolls-house` | Doll's house | CC-BY-4.0 | set | 17451 | — | yes | none | 0.9 m | glTF | — | 4 |
 | `sketchfab/Prop/iceberg-wide` | Wide iceberg | CC-BY-4.0 | set | 16332 | — | yes | none | 7 m | glTF | — | 4 |
+| `sketchfab/Prop/japanese-maple` | Japanese maple | CC-BY-4.0 | set | 4844 | — | yes | none | 4 m | glTF | — | 4 |
+| `sketchfab/Prop/joshua-tree` | Joshua tree | CC-BY-4.0 | set | 5779 | 512 | yes | none | 6 m | glTF | — | 4 |
+| `sketchfab/Prop/lily-pads` | Lily pads | CC-BY-4.0 | set | 356 | 1024 → 512 | yes | none | 0.11 m | glTF | — | 4 |
+| `sketchfab/Prop/pinball-machine` | Pinball machine | CC-BY-4.0 | props | 618 | 256 | yes | none | 1.9 m | glTF | — | 4 |
+| `sketchfab/Prop/potted-sunflower` | Sunflower in a pot | CC-BY-4.0 | props | 442 | — | yes | none | 1.21 m | glTF | — | 4 |
 | `sketchfab/Prop/rock-column` | Rock column | CC-BY-4.0 | props | 460 | 1024 → 512 | yes | none | 4 m | glTF | 13 parts | 4 |
 | `sketchfab/Prop/stalactite` | Stalactite | CC-BY-4.0 | props | 168 | 1024 → 512 | yes | none | 1.4 m | glTF | 13 parts | 4 |
 | `sketchfab/Prop/stalactite-long` | Long stalactite | CC-BY-4.0 | props | 288 | 1024 → 512 | yes | none | 2.5 m | glTF | 13 parts | 4 |
 | `sketchfab/Prop/stalagmite` | Stalagmite | CC-BY-4.0 | props | 246 | 1024 → 512 | yes | none | 1.3 m | glTF | 13 parts | 4 |
 | `sketchfab/Prop/stalagmite-tall` | Tall stalagmite | CC-BY-4.0 | props | 168 | 1024 → 512 | yes | none | 2.4 m | glTF | 13 parts | 4 |
 | `sketchfab/Prop/stalagmite-wide` | Wide stalagmite | CC-BY-4.0 | props | 268 | 1024 → 512 | yes | none | 1.7 m | glTF | 13 parts | 4 |
+| `sketchfab/Prop/thistle-patch` | Thistle patch | CC-BY-4.0 | set | 9240 | 2048 → 512 | yes | none | 1.05 m | glTF | — | 4 |
 | `sketchfab/Quadruped/buffalo` | Buffalo | CC-BY-4.0 | cast | 462 | 4096 → 1024 | yes | mapped | 1.5 m | glTF | 3 parts | 4 |
 | `sketchfab/Quadruped/deer` | Deer | CC-BY-4.0 | cast | 1276 | 64 | yes | mapped | 1.3 m | glTF | — | 4 |
 | `sketchfab/Quadruped/elephant` | Elephant | CC-BY-4.0 | cast | 627 | 4096 → 1024 | yes | mapped | 3 m | glTF | 3 parts | 4 |
@@ -535,6 +573,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `sketchfab/Swimmer/narwhal` | Starry narwhal | CC-BY-4.0 | cast | 588 | 1024 | yes | mapped | 0.7 m | glTF | — | 4 |
 | `sketchfab/Swimmer/red-starfish` | Red starfish | CC-BY-4.0 | cast | 39168 → 19998 | 1024 | yes | none | 0.03 m | glTF | — | 4 |
 | `sketchfab/Swimmer/shark` | Grinning shark | CC-BY-4.0 | cast | 3182 | 2048 → 1024 | yes | mapped | 0.8 m | glTF | — | 4 |
+| `sketchfab/Transport/hang-glider` | Hang glider | CC-BY-4.0 | props | 2118 | 256 | yes | none | 1.8 m | glTF | — | 4 |
 | `smithsonian/Prop/lincoln-patent-model` | Lincoln's patent model | CC0-1.0 | props | 150000 → 7998 | 4096 → 1024 | yes | none | 0.25 m | glTF | — | 4 |
 | `smithsonian/Prop/morse-telegraph-key` | Morse telegraph key | CC0-1.0 | props | 150000 → 8000 | 4096 → 1024 | yes | none | 0.08 m | glTF | — | 4 |
 | `smithsonian/Prop/triceratops` | Triceratops skeleton | CC0-1.0 | set | 149998 → 19998 | 4096 → 1024 | yes | none | 1.65 m | glTF | — | 4 |
@@ -595,14 +634,38 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `storystage/Light/lamplight` | Lamplight | CC0-1.0 | props | 520 | — | yes | none | 0.4 m | glTF | — | 4 |
 | `storystage/Light/spotlight` | Spotlight | CC0-1.0 | props | 476 | — | yes | none | 0.74 m | glTF | — | 4 |
 | `storystage/Prop/bandage` | Bandage | CC0-1.0 | props | 352 | — | yes | none | 0.06 m | glTF | — | 4 |
+| `storystage/Prop/bay-tree` | Bay tree | CC0-1.0 | set | 828 | — | yes | none | 4.59 m | glTF | — | 4 |
+| `storystage/Prop/birch-tree` | Birch tree | CC0-1.0 | set | 4624 | — | yes | none | 6.03 m | glTF | — | 4 |
+| `storystage/Prop/canvas` | Blank canvas | CC0-1.0 | props | 432 | — | yes | none | 0.8 m | glTF | — | 4 |
+| `storystage/Prop/century-plant` | Century plant | CC0-1.0 | set | 1258 | — | yes | none | 0.6 m | glTF | — | 4 |
+| `storystage/Prop/chest-of-drawers` | Chest of drawers | CC0-1.0 | props | 1776 | — | yes | none | 0.89 m | glTF | — | 4 |
+| `storystage/Prop/clothes-rail` | Clothes rail | CC0-1.0 | props | 1800 | — | yes | none | 1.62 m | glTF | — | 4 |
+| `storystage/Prop/cot` | Cot | CC0-1.0 | props | 2840 | — | yes | none | 1.06 m | glTF | — | 4 |
+| `storystage/Prop/desktop-computer` | Desktop computer | CC0-1.0 | props | 175 | — | yes | none | 0.42 m | glTF | — | 4 |
+| `storystage/Prop/double-bed` | Double bed | CC0-1.0 | props | 264 | — | yes | none | 0.63 m | glTF | — | 4 |
+| `storystage/Prop/fig-tree` | Fig tree | CC0-1.0 | set | 3032 | — | yes | none | 3.71 m | glTF | — | 4 |
 | `storystage/Prop/fireball` | Fireball | CC0-1.0 | props | 4320 | — | yes | none | 1.2 m | glTF | — | 4 |
+| `storystage/Prop/fireplace` | Fireplace | CC0-1.0 | props | 3764 | — | yes | none | 2.3 m | glTF | — | 4 |
 | `storystage/Prop/hanging-net` | Hanging net | CC0-1.0 | props | 3824 | — | yes | none | 1.43 m | glTF | — | 4 |
+| `storystage/Prop/hibiscus-bush` | Hibiscus bush | CC0-1.0 | set | 2520 | — | yes | none | 1.38 m | glTF | — | 4 |
+| `storystage/Prop/hot-tub` | Hot tub | CC0-1.0 | props | 5420 | — | yes | none | 0.96 m | glTF | — | 4 |
+| `storystage/Prop/laboratory-bench` | Laboratory bench | CC0-1.0 | props | 21082 → 7997 | 1024 → 512 | yes | none | 1.48 m | glTF | — | 4 |
 | `storystage/Prop/leafy-pit` | Pit hidden by leaves | CC0-1.0 | props | 1530 | — | yes | none | 0.18 m | glTF | — | 4 |
+| `storystage/Prop/paintbrush` | Artist's paintbrush | CC0-1.0 | props | 168 | — | yes | none | 0.26 m | glTF | — | 4 |
+| `storystage/Prop/palette` | Paint palette | CC0-1.0 | props | 848 | — | yes | none | 0.03 m | glTF | — | 4 |
+| `storystage/Prop/park-bench` | Park bench | CC0-1.0 | set | 1784 | — | yes | none | 0.91 m | glTF | — | 4 |
 | `storystage/Prop/river-bank` | River bank | CC0-1.0 | set | 1404 | 512 | yes | none | 1.02 m | glTF | — | 4 |
 | `storystage/Prop/river-bank-bend-in` | River bank, curving in | CC0-1.0 | set | 1404 | 512 | yes | none | 1.02 m | glTF | — | 4 |
 | `storystage/Prop/river-bank-bend-out` | River bank, curving out | CC0-1.0 | set | 1404 | 512 | yes | none | 1.02 m | glTF | — | 4 |
 | `storystage/Prop/rope-snare` | Rope snare | CC0-1.0 | props | 3450 | — | yes | none | 0.37 m | glTF | — | 4 |
+| `storystage/Prop/rubbish-pile` | Pile of rubbish | CC0-1.0 | props | 22574 → 8000 | 1024 → 512 | yes | none | 0.92 m | glTF | — | 4 |
 | `storystage/Prop/schoolwork` | Scribbled schoolwork | CC0-1.0 | props | 192 | 724 | yes | none | 0.04 m | glTF | — | 4 |
+| `storystage/Prop/shower-bath` | Shower bath | CC0-1.0 | props | 942 | — | yes | none | 2.06 m | glTF | — | 4 |
+| `storystage/Prop/suitcase` | Suitcase | CC0-1.0 | props | 1812 | — | yes | none | 0.55 m | glTF | — | 4 |
+| `storystage/Prop/sweet-machine` | Sweet machine | CC0-1.0 | props | 4404 | — | yes | none | 2.21 m | glTF | — | 4 |
+| `storystage/Prop/tv-remote` | TV remote | CC0-1.0 | props | 1248 | — | yes | none | 0.02 m | glTF | — | 4 |
+| `storystage/Prop/volleyball` | Volleyball | CC0-1.0 | props | 3072 | — | yes | none | 0.21 m | glTF | — | 4 |
+| `storystage/Prop/weeping-willow` | Weeping willow | CC0-1.0 | set | 6496 | — | yes | none | 6.89 m | glTF | — | 4 |
 | `storystage/Sky/clearDay` | Clear day | CC0-1.0 | backdrops | 960 | 2048 | yes | none | 400 m | glTF | — | 1 |
 | `storystage/Sky/cloudy` | Cloudy | CC0-1.0 | backdrops | 960 | 2048 | yes | none | 400 m | glTF | — | 1 |
 | `storystage/Sky/night` | Night | CC0-1.0 | backdrops | 960 | 2048 | yes | none | 400 m | glTF | — | 1 |
@@ -664,4 +727,4 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 
 **Taken out:** none. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
 
-**Prompter catalogue:** the index in its system prompt is about 10,740 of 12,000 tokens; every full line, which requests carry a few at a time, about 34,682. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 11,961 of 12,000 tokens; every full line, which requests carry a few at a time, about 37,273. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.

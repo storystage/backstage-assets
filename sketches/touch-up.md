@@ -1,6 +1,6 @@
 # Sketches to touch up
 
-Written by `tools/make-sketches`: 4319 sketches, 0 replaced by hand, 30 to look at.
+Written by `tools/make-sketches`: 4571 sketches, 0 replaced by hand, 38 to look at.
 
 To replace a sketch, draw it in the same style (black lines 3 units wide on a white shape, the model facing left in side and three-quarter views), save it beside this file, and name it in `touch-up.json` under `overrides`. To draw one simplified (its outer edge and only its long, deep inner lines), name it under `simplified`; to keep one as it is, under `kept`.
 
@@ -38,6 +38,14 @@ To replace a sketch, draw it in the same style (black lines 3 units wide on a wh
 | `sketches/sketchfab-history/Prop/roman-temple-white/front.svg` | 18 times its outline in lines: too many small lines to read. |
 | `sketches/sketchfab-history/Prop/roman-temple-white/threeQuarter.svg` | 15 times its outline in lines: too many small lines to read. |
 | `sketches/sketchfab/Flyer/fairy-wings/side.svg` | Only 11 units across: hard to see. |
+| `sketches/sketchfab/Prop/thistle-patch/front.svg` | 19 times its outline in lines: too many small lines to read. |
+| `sketches/sketchfab/Prop/thistle-patch/threeQuarter.svg` | 17 times its outline in lines: too many small lines to read. |
+| `sketches/sketchfab/Prop/thistle-patch/side.svg` | 19 times its outline in lines: too many small lines to read. |
+| `sketches/sketchfab/Prop/thistle-patch/back.svg` | 18 times its outline in lines: too many small lines to read. |
+| `sketches/storystage/Prop/weeping-willow/front.svg` | 15 times its outline in lines: too many small lines to read. |
+| `sketches/storystage/Prop/weeping-willow/threeQuarter.svg` | 15 times its outline in lines: too many small lines to read. |
+| `sketches/storystage/Prop/weeping-willow/side.svg` | 15 times its outline in lines: too many small lines to read. |
+| `sketches/storystage/Prop/weeping-willow/back.svg` | 15 times its outline in lines: too many small lines to read. |
 
 ## Cast drawn without poses
 
@@ -204,7 +212,23 @@ None.
 - `sketches/sketchfab-history/Prop/thoth-baboon/threeQuarter.svg`
 - `sketches/sketchfab-history/Prop/thoth-baboon/side.svg`
 - `sketches/sketchfab-history/Prop/thoth-baboon/back.svg`
+- `sketches/sketchfab/Prop/dolls-house/front.svg`
+- `sketches/sketchfab/Prop/dolls-house/threeQuarter.svg`
+- `sketches/sketchfab/Prop/dolls-house/side.svg`
+- `sketches/sketchfab/Prop/dolls-house/back.svg`
+- `sketches/sketchfab/Prop/joshua-tree/front.svg`
+- `sketches/sketchfab/Prop/joshua-tree/threeQuarter.svg`
+- `sketches/sketchfab/Prop/joshua-tree/side.svg`
+- `sketches/sketchfab/Prop/joshua-tree/back.svg`
+- `sketches/sketchfab/Prop/thistle-patch/front.svg`
+- `sketches/sketchfab/Prop/thistle-patch/threeQuarter.svg`
+- `sketches/sketchfab/Prop/thistle-patch/side.svg`
+- `sketches/sketchfab/Prop/thistle-patch/back.svg`
 - `sketches/smithsonian/Prop/triceratops/back.svg`
+- `sketches/storystage/Prop/weeping-willow/front.svg`
+- `sketches/storystage/Prop/weeping-willow/threeQuarter.svg`
+- `sketches/storystage/Prop/weeping-willow/side.svg`
+- `sketches/storystage/Prop/weeping-willow/back.svg`
 
 ## Looked at and kept
 
