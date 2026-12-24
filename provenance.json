@@ -16746,6 +16746,78 @@
       "after": "8c5a32"
     }
   },
+  "storystage/Light/firelight": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:firelight",
+        "sha256": "1063174913b0854c8e379b3e500cfdcb68bfb54f998ed978596f8ea16a3d0e84"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 1134,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 1134,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Light/lamplight": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:lamplight",
+        "sha256": "2fb78c8fed35b58fd49839c34825f3943adb25643fdb409a2a320a0320dc0960"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 520,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 520,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Light/spotlight": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "made:spotlight",
+        "sha256": "3f67414a12c320762e0f5cadf56751e086f110053da3f9b1b3b47922cfea86c2"
+      }
+    ],
+    "retrieved": "2026-12-23",
+    "vrm": null,
+    "triangles": 476,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 476,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "storystage/Prop/bandage": {
     "source": "storystage",
     "fetched": [

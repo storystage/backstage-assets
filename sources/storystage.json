@@ -197,6 +197,76 @@
       "fetch": {
         "made": "schoolwork"
       }
+    },
+    {
+      "id": "storystage/Light/lamplight",
+      "displayName": "Lamplight",
+      "class": "Light",
+      "section": "props",
+      "themes": [
+        "light",
+        "everyday"
+      ],
+      "description": "a warm light to place in a scene, as from a lamp; the light shows, not the lamp",
+      "licence": "CC0-1.0",
+      "credit": "Lamplight made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "light": {
+        "kind": "point",
+        "colour": "#ffd9a0",
+        "brightness": 1,
+        "reach": 6
+      },
+      "fetch": {
+        "made": "lamplight"
+      }
+    },
+    {
+      "id": "storystage/Light/firelight",
+      "displayName": "Firelight",
+      "class": "Light",
+      "section": "props",
+      "themes": [
+        "light",
+        "camping"
+      ],
+      "description": "an orange light to place in a scene, as from a fire; the light shows, not the fire",
+      "licence": "CC0-1.0",
+      "credit": "Firelight made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "light": {
+        "kind": "point",
+        "colour": "#ff8a3c",
+        "brightness": 1,
+        "reach": 6
+      },
+      "fetch": {
+        "made": "firelight"
+      }
+    },
+    {
+      "id": "storystage/Light/spotlight",
+      "displayName": "Spotlight",
+      "class": "Light",
+      "section": "props",
+      "themes": [
+        "light",
+        "theatre"
+      ],
+      "description": "a white light to place in a scene and point at somebody; the light shows, not the lamp",
+      "licence": "CC0-1.0",
+      "credit": "Spotlight made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "light": {
+        "kind": "spot",
+        "colour": "#ffffff",
+        "brightness": 1,
+        "reach": 12,
+        "coneDegrees": 40
+      },
+      "fetch": {
+        "made": "spotlight"
+      }
     }
   ]
 }

@@ -347,6 +347,10 @@ Props
   Flyer
     poly-google/Flyer/bat-wings: Bat wings, a pair of pale bat wings to wear on the back [fairy tale, fantasy, spooky] 0.3 m, joints J59
     sketchfab/Flyer/fairy-wings: Fairy wings, a pair of white fairy wings to wear on the back, with a small lower pair that curls at the ends [fairy tale, fantasy] 0.8 m, joints J59
+  Light
+    storystage/Light/firelight: Firelight, an orange light to place in a scene, as from a fire; the light shows, not the fire [light, camping] 0.69 m, no joints
+    storystage/Light/lamplight: Lamplight, a warm light to place in a scene, as from a lamp; the light shows, not the lamp [light, everyday] 0.4 m, no joints
+    storystage/Light/spotlight: Spotlight, a white light to place in a scene and point at somebody; the light shows, not the lamp [light, theatre] 0.74 m, no joints
   Prop
     kaykit/Prop/mug: Mug, a big wooden mug with metal bands, full to the top with froth [fantasy, food] 0.55 m, no joints
     nasa/Prop/gemini-spacesuit: Gemini spacesuit, an empty dark 1960s Gemini spacesuit with a white helmet [space, history] 1.8 m, no joints

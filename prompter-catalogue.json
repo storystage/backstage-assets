@@ -7777,6 +7777,68 @@
       ]
     },
     {
+      "id": "storystage/Light/firelight",
+      "section": "props",
+      "class": "Light",
+      "name": "Firelight",
+      "joints": "none",
+      "line": "storystage/Light/firelight: Firelight, an orange light to place in a scene, as from a fire; the light shows, not the fire [light, camping] 0.69 m, no joints",
+      "short": "storystage/Light/firelight: Firelight (no joints)",
+      "words": [
+        "firelight",
+        "orange",
+        "light",
+        "place",
+        "scene",
+        "fire",
+        "shows",
+        "not",
+        "camping"
+      ]
+    },
+    {
+      "id": "storystage/Light/lamplight",
+      "section": "props",
+      "class": "Light",
+      "name": "Lamplight",
+      "joints": "none",
+      "line": "storystage/Light/lamplight: Lamplight, a warm light to place in a scene, as from a lamp; the light shows, not the lamp [light, everyday] 0.4 m, no joints",
+      "short": "storystage/Light/lamplight: Lamplight (no joints)",
+      "words": [
+        "lamplight",
+        "warm",
+        "light",
+        "place",
+        "scene",
+        "lamp",
+        "shows",
+        "not",
+        "everyday"
+      ]
+    },
+    {
+      "id": "storystage/Light/spotlight",
+      "section": "props",
+      "class": "Light",
+      "name": "Spotlight",
+      "joints": "none",
+      "line": "storystage/Light/spotlight: Spotlight, a white light to place in a scene and point at somebody; the light shows, not the lamp [light, theatre] 0.74 m, no joints",
+      "short": "storystage/Light/spotlight: Spotlight (no joints)",
+      "words": [
+        "spotlight",
+        "white",
+        "light",
+        "place",
+        "scene",
+        "point",
+        "somebody",
+        "shows",
+        "not",
+        "lamp",
+        "theatre"
+      ]
+    },
+    {
       "id": "kaykit/Prop/mug",
       "section": "props",
       "class": "Prop",
