@@ -27,8 +27,8 @@ Nothing large is downloaded to anyone's computer.
 2. It fetches every item in `sources/`, writes the generated files above, and opens a pull request.
 3. **Before merging,** look at each new item's sketches for respectful, age-appropriate representation. StoryStage is for learners aged 6 to 13. Also check `sketches/touch-up.md` and `sources-report.md`.
 
-Only models the licence audit allows are listed: CC0, CC BY with its credit line, or a written permission recorded in storystage2's `docs/legal/`. Alice's own models are added only for those CMU clears, and models drawn from The Sims 2's art never are.
+Only models the licence audit allows are listed: CC0, CC BY with its credit line, or a written permission recorded in storystage2's `docs/legal/`. Alice 3's own models (`sources/alice.json`) are here with Carnegie Mellon University's permission, recorded in storystage2's `docs/legal/permissions/cmu-alice-models.md`. Models drawn from The Sims 2's art never are.
 
 ## Licences
 
-Every model and sketch keeps its own licence, recorded with its credit line in `backstage.json`. The source lists, the generated manifest and records, and the workflow are under the Apache License 2.0 (`LICENSE`), like StoryStage 2.
+Every model and sketch keeps its own licence, recorded with its credit line in `backstage.json`. **Alice 3's models, under `models/alice/`, with their thumbnails and sketches, aren't under the Apache License or any open licence:** Carnegie Mellon University lets StoryStage use them, with credit. To use them anywhere else, ask Carnegie Mellon University. The source lists, the generated manifest and records, and the workflow are under the Apache License 2.0 (`LICENSE`), like StoryStage 2.
