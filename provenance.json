@@ -3981,6 +3981,78 @@
       "animations": []
     }
   },
+  "makehuman/Biped/p44": {
+    "source": "makehuman",
+    "fetched": [
+      {
+        "url": "generated:makehuman/p44.glb",
+        "sha256": "ba10adf598cf681acdb16c7059c7b13c86be226c04a9647e71db08c35b1d0669"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 19990,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 37566,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "makehuman/Biped/p45": {
+    "source": "makehuman",
+    "fetched": [
+      {
+        "url": "generated:makehuman/p45.glb",
+        "sha256": "1d97f64d4c0a36147352971a43652690f9e9d177554e97e49a2d2f761ded5d85"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 19991,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 34094,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "makehuman/Biped/p46": {
+    "source": "makehuman",
+    "fetched": [
+      {
+        "url": "generated:makehuman/p46.glb",
+        "sha256": "3ee20ebb48f842494d3f9bf33a4d5e35cf87bed0bb3e44e8f9b8b0b294d2c2f2"
+      }
+    ],
+    "retrieved": "2026-12-24",
+    "vrm": null,
+    "triangles": 19989,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 38718,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "nasa/Prop/gemini-spacesuit": {
     "source": "nasa",
     "fetched": [

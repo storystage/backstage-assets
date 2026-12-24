@@ -12112,6 +12112,489 @@
       ]
     },
     {
+      "id": "makehuman/Biped/p44",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Ada",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a girl of 2 with short curly black hair, in blue dungarees and a purple T-shirt",
+      "files": {
+        "model": "models/makehuman/Biped/p44.glb",
+        "thumbnail": "thumbnails/makehuman/Biped/p44.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 0.73
+      },
+      "budget": {
+        "triangles": 19990,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Ada, made with MakeHuman (CC0)",
+      "source": {
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/makehuman/Biped/p44/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/makehuman/Biped/p44/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/makehuman/Biped/p44/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/makehuman/Biped/p44/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p44/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p44/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p44/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p44/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p44/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p44/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p44/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p44/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p44/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p44/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p44/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p44/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "makehuman/Biped/p45",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Otis",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a boy of 3 with short black hair, in a yellow shirt and grey trousers",
+      "files": {
+        "model": "models/makehuman/Biped/p45.glb",
+        "thumbnail": "thumbnails/makehuman/Biped/p45.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 0.81
+      },
+      "budget": {
+        "triangles": 19991,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Otis, made with MakeHuman (CC0)",
+      "source": {
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/makehuman/Biped/p45/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/makehuman/Biped/p45/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/makehuman/Biped/p45/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/makehuman/Biped/p45/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p45/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p45/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p45/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p45/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p45/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p45/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p45/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p45/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p45/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p45/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p45/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p45/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "makehuman/Biped/p46",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Finn",
+      "themes": [
+        "everyday",
+        "children"
+      ],
+      "description": "a boy of 2 with short brown hair, in blue dungarees and a teal T-shirt",
+      "files": {
+        "model": "models/makehuman/Biped/p46.glb",
+        "thumbnail": "thumbnails/makehuman/Biped/p46.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 0.73
+      },
+      "budget": {
+        "triangles": 19989,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Finn, made with MakeHuman (CC0)",
+      "source": {
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "retrieved": "2026-12-24"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/makehuman/Biped/p46/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/makehuman/Biped/p46/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/makehuman/Biped/p46/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/makehuman/Biped/p46/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p46/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p46/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p46/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/makehuman/Biped/p46/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p46/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p46/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p46/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/makehuman/Biped/p46/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p46/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p46/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p46/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/makehuman/Biped/p46/back-sit.svg"
+        }
+      ]
+    },
+    {
       "id": "nasa/Prop/gemini-spacesuit",
       "section": "props",
       "class": "Prop",
