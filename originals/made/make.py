@@ -290,7 +290,122 @@ def park_bench():
     for y in(-.2,-.07,.06): box(0,y,.43,1.6,.11,.035,"a86d40")
     for i in range(3): box(0,.195+i*.035,.5+i*.145,1.6,.03,.11,"a86d40",rot=(-.21,0,0))
 
-ALL = [fireplace, sweet_machine, hot_tub, remote, clothes_rail, lab_bench, palette, canvas, brush, rubbish, shower_bath, lily_pads, helicopter, limousine, sedan, hatchback, flat_truck, off_road_large, van, taxi, police_car, ambulance, fire_engine, lorry, sailing_boat, computer, double_bed, park_bench, cot, drawers]
+def pot(r=.17,h=.26,c="c96f45"): cyl(0,0,0,r*.72,h,c,24,r); cyl(0,0,h-.05,r*1.1,.07,c,24,r*1.12); cyl(0,0,h+.012,r*1.0,.012,"4a3426",24)
+
+def sunflower():
+    pot(); m=bake(load(H+"/sunflower-low-poly/unpacked/scene.gltf")); place(m,h=.95,at=(0,0,.26))
+
+def volleyball():
+    bpy.ops.mesh.primitive_cube_add(size=2); o=bpy.context.object; m=o.modifiers.new("s","SUBSURF"); m.subdivision_type="SIMPLE"; m.levels=m.render_levels=4; bpy.ops.object.modifier_apply(modifier="s"); me=o.data
+    for c in("f6f3e8","f2c230","2f62b5"): me.materials.append(mat(c,.6))
+    for p in me.polygons:
+        n=max(range(3),key=lambda i:abs(p.normal[i])); t=p.center[(n+1)%3]; p.material_index=0 if abs(t)<.36 else (1 if t>0 else 2)
+    for v in me.vertices: v.co=v.co.normalized()*.105
+    for p in me.polygons: p.use_smooth=True
+    o.location=(0,0,.105)
+
+def trunk(h,r,c,lean=.1,seg=5):
+    p=[Vector((lean*math.sin(i*1.3),lean*.6*math.sin(i*.9+1),h*i/seg)) for i in range(seg+1)]; p[0]=Vector((0,0,0))
+    for i in range(seg): rod(p[i],p[i+1],r*(1-.45*i/seg),c,10,r*(1-.45*(i+1)/seg)); ball(*p[i+1],r*(1-.45*(i+1)/seg)*1.01,c,2)
+    cyl(0,0,0,r*1.6,r*1.4,c,10,r*.95); return p[-1]
+
+def willow():
+    B="7b5b3e"; t=trunk(3.6,.38,B,.18); G=["7fa63f","8fb64c","6d9436","9cc05a"]
+    ends=[]
+    for i in range(9): a=2*pi*i/9+.2; e=t+Vector((1.7*math.cos(a),1.7*math.sin(a),1.3+.35*(i%3))); rod(t-Vector((0,0,.15)),e,.15,B,8,.07); ends.append(e)
+    top=t+Vector((0,0,2.2)); rod(t,top,.2,B,8,.08)
+    for e in ends: ball(e.x,e.y,e.z+.25,.95,random.choice(G),2,(1.1,1.1,.6),False,.09)
+    ball(top.x,top.y,top.z+.1,1.5,G[1],2,(1.2,1.2,.6),False,.09)
+    for ring,(R,n) in enumerate(((3.15,46),(2.5,34),(1.75,20))):
+        for i in range(n):
+            a=2*pi*(i+random.uniform(-.3,.3))/n; r=R*random.uniform(.9,1.06); z0=6.0-.36*(R-1.5)*1.1+random.uniform(-.15,.2); L=z0-random.uniform(.55,1.7); sway=random.uniform(.05,.22)
+            pt=[Vector((math.cos(a)*(r-.55),math.sin(a)*(r-.55),z0+.18)),Vector((math.cos(a)*r,math.sin(a)*r,z0-.35)),Vector((math.cos(a)*(r+sway),math.sin(a)*(r+sway),z0-L*.6)),Vector((math.cos(a)*(r+sway*.6),math.sin(a)*(r+sway*.6),z0-L))]
+            g=random.choice(G); rod(pt[0],pt[1],.13,g,5,.17); rod(pt[1],pt[2],.17,g,5,.13); rod(pt[2],pt[3],.13,g,5,.02)
+
+def blobs(L,G,noise=.08,sub=2): [ball(x,y,z,r,random.choice(G),sub,(1,1,sz),False,noise) for x,y,z,r,sz in L]
+
+def fig():
+    B="a59a88"; G=["4f8a3c","5c9a45","437a34"]; t=trunk(1.1,.24,B,.08,3); L=[]
+    for i in range(6): a=2*pi*i/6; e=t+Vector((1.35*math.cos(a),1.35*math.sin(a),.75+.25*(i%2))); rod(t-Vector((0,0,.1)),e,.12,B,8,.06); L.append((e.x,e.y,e.z+.35,.95,.75))
+    L.append((0,0,2.75,1.35,.7)); blobs(L,G,.1); random.seed(5)
+    for x,y,z,r,s in L[:6]:
+        for k in range(4): a=math.atan2(y,x)+random.uniform(-1,1); u=random.uniform(-.5,.2); q=math.sqrt(1-u*u); X,Y,Z=x+r*q*math.cos(a),y+r*q*math.sin(a),z+r*s*u; ball(X,Y,Z,.085,"5b3a6b",2,(1,1,1.25)); 
+
+def bay():
+    B="6e5a48"; G=["2f5d38","376a40","295231"]; trunk(1.0,.13,B,.02,2); blobs([(0,0,1.75,.95,1.05),(.15,.05,2.6,.85,1),(-.08,.05,3.4,.68,1.05),(0,0,4.05,.42,1.3),(-.35,-.2,2.1,.75,1),(.35,.25,2.0,.72,1),(.1,-.35,2.7,.6,1)],G,.07)
+
+def hibiscus():
+    G=["3f7d3b","4a8b45","357034"]; L=[(0,0,.55,.55,.95),(.4,.1,.45,.42,1),(-.4,.05,.46,.44,1),(.05,-.35,.42,.42,.95),(0,.35,.45,.42,1),(.1,0,.95,.4,.85)]; blobs(L,G,.09); random.seed(8); pts=[]
+    while len(pts)<17:
+        x,y,z,r,s=random.choice(L); a=random.uniform(0,2*pi); u=random.uniform(-.1,.95); q=math.sqrt(1-u*u); d=Vector((q*math.cos(a),q*math.sin(a),u)); p=Vector((x,y,z))+Vector((d.x*r,d.y*r,d.z*r*s))
+        if any((p-Vector(l[:3])).length<l[3]*.9 for l in L if l[:3]!=(x,y,z)) or any((p-w).length<.2 for w in pts): continue
+        pts.append(p); R=d.to_track_quat("Z","Y").to_matrix()
+        for k in range(5):
+            b=2*pi*k/5; P=[(0,0,.01),(.07*math.cos(b-.5),.07*math.sin(b-.5),.03),(.125*math.cos(b-.25),.125*math.sin(b-.25),.05),(.125*math.cos(b+.25),.125*math.sin(b+.25),.05),(.07*math.cos(b+.5),.07*math.sin(b+.5),.03)]
+            poly([p+R@Vector(v) for v in P],"e2345a",.008)
+        rod(p,p+d*.13,.009,"ffd45e",6); ball(*(p+d*.13),.016,"ffd45e",1)
+
+def agave():
+    random.seed(2)
+    for ring,(n,L,up) in enumerate(((11,.75,.35),(10,.72,.75),(8,.62,1.1),(5,.5,1.4))):
+        for i in range(n):
+            a=2*pi*(i+ring*.5)/n; d=Vector((math.cos(a),math.sin(a),0)); s=Vector((-math.sin(a),math.cos(a),0)); Z=Vector((0,0,1)); v=[]; f=[]
+            for k,(t,w,b) in enumerate(((0,.05,0),(.3,.085,-.02),(.65,.07,-.02),(.92,.02,.0))):
+                an=up-.35*t; c=d*(L*t*math.cos(an)+.04)+Z*(L*t*math.sin(an)+.03); up2=Z*math.cos(an)-d*math.sin(an); v+=[c-s*w+up2*.03,c-up2*.02,c+s*w+up2*.03]
+            for k in range(3): q=3*k; f+=[(q,q+1,q+4,q+3),(q+1,q+2,q+5,q+4),(q,q+3,q+5,q+2)]
+            an=up-.35; tip=d*(L*math.cos(an)+.04)+Z*(L*math.sin(an)+.03); v.append(tip); f+=[(9,10,12),(10,11,12),(11,9,12)]
+            me=bpy.data.meshes.new("l"); me.from_pydata(v,[],f); o=bpy.data.objects.new("l",me); bpy.context.collection.objects.link(o); me.materials.append(mat(["6f9f93","7bab9d","88b5a6"][i%3])); rod(tip-(tip-d*.04).normalized()*.02,tip+(tip-d*.04).normalized()*.03,.006,"5a3b2a",5,.001)
+
+def maple():
+    m=bake(load(H+"/simple-japanese-tree/unpacked/scene.gltf"))
+    for o in m:
+        for s in o.data.materials:
+            b=s.node_tree.nodes.get("Principled BSDF"); c=b.inputs["Base Color"].default_value
+            if c[0]>c[1]*1.3 and c[2]>c[1]: b.inputs["Base Color"].default_value=(.47,.025,.018,1)
+    place(m,h=4)
+
+def birch():
+    B="ece8df"; h=4.6; p=[Vector((.09*math.sin(i*1.1),.06*math.sin(i*.8+1),h*i/8)) for i in range(9)]; p[0]=Vector((0,0,0)); R=lambda i:.15*(1-.75*i/8)
+    for i in range(8):
+        rod(p[i],p[i+1],R(i),B,12,R(i+1))
+        for k in range(3): a=random.uniform(0,2*pi); f=random.random(); c=p[i].lerp(p[i+1],f); r=R(i)*(1-f)+R(i+1)*f; box(c.x+math.cos(a)*r*.93,c.y+math.sin(a)*r*.93,c.z,.03,random.uniform(.06,.14)*(1-i/12),random.uniform(.03,.06),"3b3733",.004,(0,0,a))
+    G=["9dbb4a","8bab3d","aec95e"]; L=[]
+    for i in range(16):
+        q=i/15; a=i*2.4; z=1.9+3.1*q; r=(1.15-.75*q)*random.uniform(.85,1.1); b=p[min(8,int(z/h*8))]; e=Vector((b.x+r*math.cos(a),b.y+r*math.sin(a),z+.35)); rod(b+Vector((0,0,-.1)),e,.03,B,6,.012); L.append((e.x,e.y,e.z,.62-.18*q,1.15))
+    L.append((p[8].x,p[8].y,5.2,.5,1.5)); blobs(L,G,.13)
+
+def suitcase():
+    C="9b5a34"; D="5e3521"; box(0,0,.02,.7,.2,.46,C,.03); box(0,0,.235,.706,.206,.012,D,.002)
+    for x in(-.2,.2): box(x,0,.015,.05,.212,.47,D,.004); box(x,-.108,.3,.034,.012,.045,"d8b155",.004)
+    for x in(-.34,.34):
+        for y in(-.09,.09):
+            for z in(.0,.44): box(x,y,z+.02,.05,.045,.05,D,.012)
+    for x in(-.075,.075): box(x,0,.475,.025,.03,.035,"d8b155",.004)
+    rod((-.075,0,.505),(-.05,0,.54),.012,D); rod((-.05,0,.54),(.05,0,.54),.012,D); rod((.05,0,.54),(.075,0,.505),.012,D)
+
+def thistle_patch():
+    b=bake(load(H+"/thistle/unpacked/scene.gltf"))
+    for x,y,h,a in((0,0,1.05,0),(.42,.18,.9,1.3),(-.4,.12,.95,2.4),(.18,-.36,.8,3.6),(-.24,-.34,.85,5)): place(dup(b),h=h,at=(x,y,0),turn=a)
+    for o in b: bpy.data.objects.remove(o)
+
+def joshua():
+    m=bake(load(H+"/joshua-trees-free-low-poly/unpacked/scene.gltf"))
+    for o in list(m):
+        if any(k in o.name for k in("Object_8","Object_4","Object_6")): m.remove(o); bpy.data.objects.remove(o)
+    for o in list(m):  # the middle one of the three trees, by its separate pieces
+        if "Object_10" in o.name: m.remove(o); bpy.data.objects.remove(o); continue
+        n=len(o.data.vertices); par=list(range(n))
+        def f(i):
+            while par[i]!=i: par[i]=par[par[i]]; i=par[i]
+            return i
+        for e in o.data.edges: par[f(e.vertices[0])]=f(e.vertices[1])
+        y={}
+        for v in o.data.vertices: y.setdefault(f(v.index),[]).append((o.matrix_world@v.co).y)
+        keep={k for k,L in y.items() if -25<sum(L)/len(L)<18}; import bmesh
+        bm=bmesh.new(); bm.from_mesh(o.data); bm.verts.ensure_lookup_table(); bmesh.ops.delete(bm,geom=[v for v in bm.verts if f(v.index) not in keep],context="VERTS"); bm.to_mesh(o.data); bm.free()
+    place(m,h=6)
+
+ALL = [fireplace, sweet_machine, hot_tub, remote, clothes_rail, lab_bench, palette, canvas, brush, rubbish, shower_bath, lily_pads, helicopter, limousine, sedan, hatchback, flat_truck, off_road_large, van, taxi, police_car, ambulance, fire_engine, lorry, sailing_boat, computer, double_bed, park_bench, cot, drawers, sunflower, volleyball, willow, fig, bay, hibiscus, agave, maple, birch, suitcase, thistle_patch, joshua]
 for fn in ALL:
     if ONLY and fn.__name__ not in ONLY.split(","): continue
     bpy.ops.wm.read_factory_settings(use_empty=True); M.clear(); random.seed(7)

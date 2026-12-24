@@ -1,6 +1,6 @@
 # Models made for StoryStage
 
-Simple models S4 made in Blender with `make.py`, for things nobody offers well on a licence we can ship. The owner chose each from a contact sheet on 24 December 2026. They are **CC0 1.0**, except the lily pads, which keep their maker's licence. Those made with somebody else's model name it here and in their credit.
+Simple models S4 made in Blender with `make.py`, for things nobody offers well on a licence we can ship. The owner chose each from a contact sheet on 24 December 2026. They are **CC0 1.0**, except the plants made from somebody's CC BY model, which keep its licence. Those made with somebody else's model name it here and in their credit.
 
 | File | Shipped as | Made with | Licence | SHA-256 |
 |---|---|---|---|---|
@@ -21,5 +21,17 @@ Simple models S4 made in Blender with `make.py`, for things nobody offers well o
 | `chest-of-drawers.glb` | Chest of drawers | nothing else | CC0 1.0 | `6faa9bdbaaf399ca91a74f5346bd4020fc61881debd229451b9eff1472021109` |
 | `double-bed.glb` | Double bed | [Kenney's Furniture Kit](https://www.kenney.nl/assets/furniture-kit) (CC0): the double bed, at its real size | CC0 1.0 | `bee432286966a5058dfcc563dbd79dae1def2957c544fc177b4d33467731228d` |
 | `desktop-computer.glb` | Desktop computer | [Kenney's Furniture Kit](https://www.kenney.nl/assets/furniture-kit) (CC0): a screen, a keyboard and a mouse | CC0 1.0 | `550aa8626485f207c80d931d29811ee894c9703be637791090bbaf35958ce62b` |
+| `joshua-tree.glb` | Joshua tree | one tree of [Joshua Trees FREE Low Poly](https://sketchfab.com/3d-models/joshua-trees-free-low-poly-4a377183ab884f508c0d3f3eba48a993) by LordSamueliSolo | CC BY 4.0 | `3deb4fd5eff5786f665f1982482899b93f33bdd976024160870728214589c9b3` |
+| `potted-sunflower.glb` | Sunflower in a pot | [Sunflower low poly](https://sketchfab.com/3d-models/sunflower-low-poly-0615fb09b7cd424d99d89f7c6e35eec3) by turtlemode, with a pot added | CC BY 4.0 | `55dca45efc2ec47c40a5a11ed7ae391fac8c8b0fcd006d0047c67b35dda4c9cc` |
+| `japanese-maple.glb` | Japanese maple | [Simple Japanese Tree](https://sketchfab.com/3d-models/simple-japanese-tree-07073d2c174343ad86b7c53bc30055e0) by Leonardo Camilo Ribeiro, with red leaves | CC BY 4.0 | `4d2f9395ba50258f3c1c87c9ff5de4fbe11bb8802bde8b31685ebf36e63ef9a0` |
+| `thistle-patch.glb` | Thistle patch | five of [Thistle](https://sketchfab.com/3d-models/thistle-1f765eaa620840ea99b237a516799aa9) by Mandrake | CC BY 4.0 | `38ed190530c2c5f6ed37a2f43a49b6faf22dbf871ff381268f961e4a6361423c` |
+| `fig-tree.glb` | Fig tree | nothing else | CC0 1.0 | `b57ac41b4d2a898896dde8492d2ae8c558b888792236a4569ed574ca74e12766` |
+| `bay-tree.glb` | Bay tree | nothing else | CC0 1.0 | `1f498683058c159ad4b47fb08226df339a898a583e86a55f6014cf78fe23e788` |
+| `birch-tree.glb` | Birch tree | nothing else | CC0 1.0 | `96aa9ac43b2c2146549d47d1a4f9325aa5855a052ed56dcf0fb72b128bdde2ba` |
+| `weeping-willow.glb` | Weeping willow | nothing else | CC0 1.0 | `102a86fccc31b02fd416f77466ac94eceb94ae4334d37231074d96d1f91a98d0` |
+| `hibiscus-bush.glb` | Hibiscus bush | nothing else | CC0 1.0 | `580372508080d0dfc87e57ecb1edf877b1ba8ee8f152295dd76de5dee073c547` |
+| `century-plant.glb` | Century plant | nothing else | CC0 1.0 | `77f73cd002eb20fff8929434cee6f95781b5f5bbef492850a410ebda16ed3b05` |
+| `volleyball.glb` | Volleyball | nothing else | CC0 1.0 | `0b1a13b52019655f0081d07fdf949f5fb1fbcaad3f709c8d7ef0d562e5c76052` |
+| `suitcase.glb` | Suitcase | nothing else | CC0 1.0 | `86cefd3e467af508ab545b0100d0858d3692f6cffda304f488a5bf066ba5db34` |
 
-The lily pad was downloaded from its page in the owner's browser, signed in, and its licence read in the `license.txt` that came with it. `make.py` also turned the helicopter in `../poly-google` from the OBJ file its page gives into a `.glb`.
+The Sketchfab models were downloaded from their pages in the owner's browser, signed in, and each licence read in the `license.txt` that came with it. `make.py` also turned the helicopter in `../poly-google` from the OBJ file its page gives into a `.glb`.

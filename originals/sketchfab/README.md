@@ -15,7 +15,8 @@ Models from Sketchfab, each chosen by the owner and downloaded from its page in 
 | `hang-glider.glb` | Hang glider | [Hang Glider - Low Poly](https://sketchfab.com/3d-models/hang-glider-low-poly-0452c969d0bc44ff8de463e0b94dfb67) | calebcram | CC BY 4.0 | `091740fcfe3dc89d2de91fece82db6d185b7777330ecc37d7488680944240975` |
 | `dishwasher.glb` | Dishwasher | [Low Poly Dishwasher](https://sketchfab.com/3d-models/low-poly-dishwasher-c6b9a910241845a1bca4830bff9e6d2d) | Lewis_007 | CC BY 4.0 | `17ece0ab61fea1e13de718510b7e04b2536a82e98bef1a19b6cc75f4ab920a2d` |
 | `pinball-machine.glb` | Pinball machine | [Basic Pinball Machine](https://sketchfab.com/3d-models/basic-pinball-machine-498b2aaf247d495f8ee576960b57f458) | Adventure Dude | CC BY 4.0 | `8ed81198f24ee371c5d24d2efdc38f4add3e687c0e087eae9890d1466022c549` |
+| `dolls-house.glb` | Doll's house | [Dollhouse](https://sketchfab.com/3d-models/dollhouse-a2c9089a27a9407dad300daa155768e1) | ridevel | CC BY 4.0 | `bc6781492c47e3f6d957643e618742a957e330d27de08217f913f74d8e4c9105` |
 
 **The cave entrance, cliffs, iceberg and stalagmites** were added on 23 December 2026 (the owner's picks of that day). The cave entrance's page says it began as an AI-generated shape that its maker then worked on; the cliffs are by the same maker, so may have too. The owner was told before downloading them. The iceberg is sliced at its waterline and made white. The stalagmites are 14 pieces in one file, of which Backstage has six.
 
-**The hang glider, dishwasher and pinball machine** were added on 24 December 2026 (the owner's picks of that day).
+**The hang glider, dishwasher, pinball machine and doll's house** were added on 24 December 2026 (the owner's picks of that day).
