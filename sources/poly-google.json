@@ -1691,6 +1691,105 @@
         "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
         "path": "originals/poly-google/palm-island.glb"
       }
+    },
+    {
+      "id": "poly-google/Transport/hot-air-balloon",
+      "displayName": "Hot-air balloon",
+      "class": "Transport",
+      "section": "set",
+      "themes": [
+        "transport",
+        "adventure"
+      ],
+      "description": "a big hot-air balloon in stripes of many colours, with a basket",
+      "licence": "CC-BY-3.0",
+      "credit": "Hot air balloon by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/7eSQwXI898e",
+      "height": 12,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/poly-google/hot-air-balloon.glb"
+      }
+    },
+    {
+      "id": "poly-google/Transport/flying-saucer",
+      "displayName": "Flying saucer",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "space",
+        "fantasy"
+      ],
+      "description": "a round grey and blue flying saucer with a dome and three legs",
+      "licence": "CC-BY-3.0",
+      "credit": "Flying saucer by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/fojR5i3h_nh",
+      "height": 3,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/poly-google/flying-saucer.glb"
+      }
+    },
+    {
+      "id": "poly-google/Transport/helicopter",
+      "displayName": "Helicopter",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport"
+      ],
+      "description": "a red, white and yellow helicopter",
+      "licence": "CC-BY-3.0",
+      "credit": "Helicopter by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/cTzINMr0WdS",
+      "height": 3.2,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/poly-google/helicopter.glb"
+      }
+    },
+    {
+      "id": "poly-google/Transport/sailing-boat",
+      "displayName": "Sailing boat",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "sea",
+        "boats"
+      ],
+      "description": "a small wooden sailing boat with white sails and a red flag",
+      "licence": "CC-BY-3.0",
+      "credit": "Sailboat by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/1d76pfN4Dne",
+      "height": 6,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/poly-google/sailing-boat.glb"
+      }
+    },
+    {
+      "id": "poly-google/Prop/cypress",
+      "displayName": "Cypress",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "garden"
+      ],
+      "description": "a tall, narrow, dark green cypress tree",
+      "licence": "CC-BY-3.0",
+      "credit": "Cypress Tree by Google, CC BY 3.0, via Poly Pizza",
+      "page": "https://poly.pizza/m/eUQDPAFMQfv",
+      "height": 10,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/poly-google/cypress.glb"
+      }
     }
   ]
 }

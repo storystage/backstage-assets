@@ -1812,6 +1812,69 @@
         "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
         "path": "originals/polypizza/cave-minerals.glb"
       }
+    },
+    {
+      "id": "polypizza/Prop/food-processor",
+      "displayName": "Food processor",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "kitchen",
+        "food"
+      ],
+      "description": "a food processor with a clear bowl",
+      "licence": "CC0-1.0",
+      "credit": "Food processor by MilkAndBanana (CC0), via Poly Pizza",
+      "page": "https://poly.pizza/bundle/Cooking-Assets-FKGoA2lmGL",
+      "height": 0.4,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/polypizza/food-processor.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/easel",
+      "displayName": "Easel with paints",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "art",
+        "school"
+      ],
+      "description": "a wooden easel with a canvas, and paints beside it",
+      "licence": "CC0-1.0",
+      "credit": "Art Easel Set Up by reyshapes (CC0), via Poly Pizza",
+      "page": "https://poly.pizza/m/2ZP3o8hyPA",
+      "height": 1.6,
+      "turn": {
+        "y": 90
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/polypizza/easel.glb"
+      }
+    },
+    {
+      "id": "polypizza/Prop/barbecue",
+      "displayName": "Barbecue",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "garden",
+        "food"
+      ],
+      "description": "a black barbecue with a lid and side shelves",
+      "licence": "CC0-1.0",
+      "credit": "Barbecue by CreativeTrio (CC0), via Poly Pizza",
+      "page": "https://poly.pizza/m/ZZyQvAYY5L",
+      "height": 1.1,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/polypizza/barbecue.glb"
+      }
     }
   ]
 }

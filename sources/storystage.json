@@ -267,6 +267,482 @@
       "fetch": {
         "made": "spotlight"
       }
+    },
+    {
+      "id": "storystage/Prop/fireplace",
+      "displayName": "Fireplace",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "winter"
+      ],
+      "description": "a brick fireplace with a fire burning and a wooden mantelpiece",
+      "licence": "CC0-1.0",
+      "credit": "Fireplace made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 2.3,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/fireplace.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/clothes-rail",
+      "displayName": "Clothes rail",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "shops"
+      ],
+      "description": "a metal rail of clothes in many colours",
+      "licence": "CC0-1.0",
+      "credit": "Clothes rail made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.62,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/clothes-rail.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/shower-bath",
+      "displayName": "Shower bath",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a bath with a shower over it and a blue curtain",
+      "licence": "CC0-1.0",
+      "credit": "Shower bath made for StoryStage, from a bath by Kenney (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 2.06,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/shower-bath.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/hot-tub",
+      "displayName": "Hot tub",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "garden"
+      ],
+      "description": "a round wooden hot tub of bubbling water, with a step",
+      "licence": "CC0-1.0",
+      "credit": "Hot tub made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.96,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/hot-tub.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/canvas",
+      "displayName": "Blank canvas",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "art",
+        "school"
+      ],
+      "description": "a blank white canvas on a wooden frame",
+      "licence": "CC0-1.0",
+      "credit": "Blank canvas made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.8,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/canvas.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/palette",
+      "displayName": "Paint palette",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "art",
+        "school"
+      ],
+      "description": "a wooden palette with eight blobs of paint",
+      "licence": "CC0-1.0",
+      "credit": "Paint palette made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.03,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/palette.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/paintbrush",
+      "displayName": "Artist's paintbrush",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "art",
+        "school"
+      ],
+      "description": "a thin red paintbrush with blue paint on its tip",
+      "licence": "CC0-1.0",
+      "credit": "Artist's paintbrush made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.26,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/paintbrush.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/tv-remote",
+      "displayName": "TV remote",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a black television remote with coloured buttons",
+      "licence": "CC0-1.0",
+      "credit": "TV remote made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.02,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/tv-remote.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/rubbish-pile",
+      "displayName": "Pile of rubbish",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "town"
+      ],
+      "description": "a pile of full rubbish bags, a cardboard box and two cans",
+      "licence": "CC0-1.0",
+      "credit": "Pile of rubbish made for StoryStage, from Trashbag by Benny Weimer, Poly Haven, and a box by Kenney (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.92,
+      "texture": 512,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/rubbish.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/sweet-machine",
+      "displayName": "Sweet machine",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "food",
+        "inventions"
+      ],
+      "description": "a pink machine that makes sweets and sends them out on a belt",
+      "licence": "CC0-1.0",
+      "credit": "Sweet machine made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 2.21,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/sweet-machine.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/laboratory-bench",
+      "displayName": "Laboratory bench",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "science",
+        "school"
+      ],
+      "description": "a bench with a microscope, test tubes and flasks of coloured liquid",
+      "licence": "CC0-1.0",
+      "credit": "Laboratory bench made for StoryStage, with Industrial Microscope by Lukas Walzer, Poly Haven (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.48,
+      "texture": 512,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/laboratory-bench.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/park-bench",
+      "displayName": "Park bench",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "park",
+        "town"
+      ],
+      "description": "a wooden park bench with metal arms",
+      "licence": "CC0-1.0",
+      "credit": "Park bench made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.91,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/made/park-bench.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/cot",
+      "displayName": "Cot",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a wooden baby's cot with bars and a blue blanket",
+      "licence": "CC0-1.0",
+      "credit": "Cot made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.06,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/made/cot.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/chest-of-drawers",
+      "displayName": "Chest of drawers",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a wooden chest of six drawers",
+      "licence": "CC0-1.0",
+      "credit": "Chest of drawers made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.89,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/made/chest-of-drawers.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/double-bed",
+      "displayName": "Double bed",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a wooden double bed with a pink cover",
+      "licence": "CC0-1.0",
+      "credit": "Double bed by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.63,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/made/double-bed.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/desktop-computer",
+      "displayName": "Desktop computer",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "office"
+      ],
+      "description": "a computer screen with a keyboard and a mouse",
+      "licence": "CC0-1.0",
+      "credit": "Computer screen, keyboard and mouse by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.42,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/made/desktop-computer.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/fig-tree",
+      "displayName": "Fig tree",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "garden"
+      ],
+      "description": "a wide green tree with purple figs",
+      "licence": "CC0-1.0",
+      "credit": "Fig tree made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 3.71,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/fig-tree.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/bay-tree",
+      "displayName": "Bay tree",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "garden"
+      ],
+      "description": "a rounded dark green bay tree",
+      "licence": "CC0-1.0",
+      "credit": "Bay tree made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 4.59,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/bay-tree.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/birch-tree",
+      "displayName": "Birch tree",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "woodland"
+      ],
+      "description": "a tall birch tree with white bark and light green leaves",
+      "licence": "CC0-1.0",
+      "credit": "Birch tree made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 6.03,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/birch-tree.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/weeping-willow",
+      "displayName": "Weeping willow",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "river"
+      ],
+      "description": "a big willow tree with long branches that hang down",
+      "licence": "CC0-1.0",
+      "credit": "Weeping willow made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 6.89,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/weeping-willow.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/hibiscus-bush",
+      "displayName": "Hibiscus bush",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "garden"
+      ],
+      "description": "a round green bush covered in pink flowers",
+      "licence": "CC0-1.0",
+      "credit": "Hibiscus bush made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.38,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/hibiscus-bush.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/century-plant",
+      "displayName": "Century plant",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "plants",
+        "desert"
+      ],
+      "description": "a low desert plant with thick, pointed blue-green leaves",
+      "licence": "CC0-1.0",
+      "credit": "Century plant made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.6,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/century-plant.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/volleyball",
+      "displayName": "Volleyball",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "sport",
+        "beach"
+      ],
+      "description": "a blue, yellow and white volleyball",
+      "licence": "CC0-1.0",
+      "credit": "Volleyball made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.21,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/volleyball.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/suitcase",
+      "displayName": "Suitcase",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "travel",
+        "home"
+      ],
+      "description": "a brown leather suitcase with straps",
+      "licence": "CC0-1.0",
+      "credit": "Suitcase made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.55,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b0af7d5cdd29d13edce5a991fdb0f71bab9f5586",
+        "path": "originals/made/suitcase.glb"
+      }
     }
   ]
 }

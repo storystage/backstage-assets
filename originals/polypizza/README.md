@@ -75,5 +75,10 @@ The models `sources/polypizza.json` lists, exactly as Poly Pizza served them on 
 | `crutches.glb` | Crutches | Poly by Google | CC-BY 3.0 | [page](https://poly.pizza/m/2V9ccKGCo-r) | `https://static.poly.pizza/1d1f3201-0527-48dd-bec8-9615557a0869.glb` | `23144c3eb028823b751aeb922d9ec1dab4c4d452f7d3f76a18624fd690de8fac` |
 | `cave.glb` | Cave (Part 1 of 3) | Danni Bittman | CC-BY 3.0 | [page](https://poly.pizza/m/5RlkbcRZiP1) | the page's download, in the owner's browser | `a88df846f7f22a32081783005898a79331beb10a63cdee7cd3ef4effb2e119d4` |
 | `cave-minerals.glb` | Cave Minerals | SimplePolygon | CC-BY 3.0 | [page](https://poly.pizza/m/l51xGk3wbv) | the page's download, in the owner's browser | `c0c28030bc60b5cd19261c630b6f0ba841b34cf6f0488922b34844e73a89bca9` |
+| `food-processor.glb` | Food Processor | MilkAndBanana | CC0 1.0 | [bundle](https://poly.pizza/bundle/Cooking-Assets-FKGoA2lmGL) | the page's download, in the owner's browser | `5b819ff7b0b8e3be609ad4b56a7d4b93e1330c87a505d7e53aed3561f7aca990` |
+| `easel.glb` | Art Easel Set Up | reyshapes | CC0 1.0 | [page](https://poly.pizza/m/2ZP3o8hyPA) | the page's download, in the owner's browser | `077681f09cc23e190159d9f48c33bac5032dc6eaf6cf582297b6d1ed4aa32d84` |
+| `barbecue.glb` | Barbecue | CreativeTrio | CC0 1.0 | [page](https://poly.pizza/m/ZZyQvAYY5L) | the page's download, in the owner's browser | `38b5120e4509829bfd338dd2d4054a776b89a5ff44d49fb4c2ef42cdf082927c` |
 
 **The cave and its crystals** were added on 23 December 2026 (the owner's picks of that day). Cave Minerals is 30 pieces in one file, five kinds in six colours; Backstage has the tall crystals and the geodes. The cave's rough floor is sliced off so people can stand in it.
+
+**The food processor, the easel and the barbecue** were added on 24 December 2026 (the owner's picks of that day). The food processor is one of 129 models in MilkAndBanana's Cooking Assets, whose [own page](https://milkandbanana.itch.io/cooking-assets) also says CC0.
