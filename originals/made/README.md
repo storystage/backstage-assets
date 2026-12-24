@@ -1,6 +1,6 @@
 # Models made for StoryStage
 
-Simple models S4 made in Blender with `make.py`, for things nobody offers well on a licence we can ship. The owner chose each from a contact sheet on 24 December 2026. They are **CC0 1.0**, except the plants made from somebody's CC BY model, which keep its licence. Those made with somebody else's model name it here and in their credit.
+Simple models S4 made in Blender with `make.py`, for things nobody offers well on a licence we can ship. The owner chose each from a contact sheet on 24 December 2026. They are **CC0 1.0**, except those made from somebody's CC BY model, which keep its licence. Those made with somebody else's model name it here and in their credit.
 
 | File | Shipped as | Made with | Licence | SHA-256 |
 |---|---|---|---|---|
@@ -33,5 +33,6 @@ Simple models S4 made in Blender with `make.py`, for things nobody offers well o
 | `century-plant.glb` | Century plant | nothing else | CC0 1.0 | `77f73cd002eb20fff8929434cee6f95781b5f5bbef492850a410ebda16ed3b05` |
 | `volleyball.glb` | Volleyball | nothing else | CC0 1.0 | `0b1a13b52019655f0081d07fdf949f5fb1fbcaad3f709c8d7ef0d562e5c76052` |
 | `suitcase.glb` | Suitcase | nothing else | CC0 1.0 | `86cefd3e467af508ab545b0100d0858d3692f6cffda304f488a5bf066ba5db34` |
+| `dolls-house.glb` | Doll's house | [Dollhouse](https://sketchfab.com/3d-models/dollhouse-a2c9089a27a9407dad300daa155768e1) by ridevel, thinned from 56,376 triangles | CC BY 4.0 | `9e87f60276e73f2864ec8254c76378ee1f5071bb1da5a2b283c452e31f682340` |
 
 The Sketchfab models were downloaded from their pages in the owner's browser, signed in, and each licence read in the `license.txt` that came with it. `make.py` also turned the helicopter in `../poly-google` from the OBJ file its page gives into a `.glb`.

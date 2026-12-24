@@ -405,7 +405,18 @@ def joshua():
         bm=bmesh.new(); bm.from_mesh(o.data); bm.verts.ensure_lookup_table(); bmesh.ops.delete(bm,geom=[v for v in bm.verts if f(v.index) not in keep],context="VERTS"); bm.to_mesh(o.data); bm.free()
     place(m,h=6)
 
-ALL = [fireplace, sweet_machine, hot_tub, remote, clothes_rail, lab_bench, palette, canvas, brush, rubbish, shower_bath, lily_pads, helicopter, limousine, sedan, hatchback, flat_truck, off_road_large, van, taxi, police_car, ambulance, fire_engine, lorry, sailing_boat, computer, double_bed, park_bench, cot, drawers, sunflower, volleyball, willow, fig, bay, hibiscus, agave, maple, birch, suitcase, thistle_patch, joshua]
+def dolls_house():  # the walls, floors and roof stay whole; the small parts are thinned to fit the budget
+    import bmesh
+    m=bake(load(H+"/dollhouse/unpacked/scene.gltf")); small=[]; kept=0
+    for o in m:
+        bm=bmesh.new(); bm.from_mesh(o.data); bmesh.ops.remove_doubles(bm,verts=bm.verts,dist=1e-4)
+        if o.data.materials[0].name.split(".")[0] in("Walls","Floor","Roof","None"): kept+=sum(len(f.verts)-2 for f in bm.faces); bm.to_mesh(o.data); bm.free(); continue
+        bmesh.ops.dissolve_limit(bm,angle_limit=math.radians(28),verts=bm.verts,edges=bm.edges,delimit={"MATERIAL"}); bmesh.ops.triangulate(bm,faces=bm.faces); bm.to_mesh(o.data); bm.free(); small.append(o)
+    n=sum(len(o.data.polygons) for o in small); print("kept",kept,"small",n)
+    for o in small: d=o.modifiers.new("d","DECIMATE"); d.ratio=min(1,(17500-kept)/n)
+    place(m,h=.9,turn=-pi/2)
+
+ALL = [fireplace, sweet_machine, hot_tub, remote, clothes_rail, lab_bench, palette, canvas, brush, rubbish, shower_bath, lily_pads, helicopter, limousine, sedan, hatchback, flat_truck, off_road_large, van, taxi, police_car, ambulance, fire_engine, lorry, sailing_boat, computer, double_bed, park_bench, cot, drawers, sunflower, volleyball, willow, fig, bay, hibiscus, agave, maple, birch, suitcase, thistle_patch, joshua, dolls_house]
 for fn in ALL:
     if ONLY and fn.__name__ not in ONLY.split(","): continue
     bpy.ops.wm.read_factory_settings(use_empty=True); M.clear(); random.seed(7)
