@@ -6,6 +6,8 @@ Each folder is the model's 1K glTF with its buffer and textures, byte for byte a
 
 Where a file holds several variants side by side (the plants, the bananas, the branches, the mossy rocks), the source list's `exclude` keeps the one the owner saw.
 
+Ten more were fetched the same way on 24 December 2026, the owner's choice of that day, for things Alice's worlds have and Backstage doesn't: chairs, armchairs, a clock, a boombox, a microwave, a box, a garden gnome and a bin. The clock's folder also has `vintage_grandfather_clock_01_no_glass.gltf`, S4's copy of its glTF without the pane over the dial: the file gives the glass no transparency, so it hid the dial. The source list's `cover` paints out a maker's badge and the brand on the cassette of the boombox, and its `exclude` leaves out the rusty bin that comes with the clean one.
+
 | Folder | Poly Haven asset | By | Page | File | SHA-256 |
 |---|---|---|---|---|---|
 | `anthurium_botany_01` | Anthurium Botany 01 | Rob Tuytel and Rico Cilliers | [page](https://polyhaven.com/a/anthurium_botany_01) | `anthurium_botany_01.bin` | `6a23daf128e297ad99e984bec11bdea3c6eab64e52d07cbdc948ace5a05b2e25` |
@@ -220,5 +222,64 @@ Where a file holds several variants side by side (the plants, the bananas, the b
 |  |  |  |  | `textures/moon_rock_07_arm_1k.jpg` | `b3e39d8b88a181960c6b950c9f7642addbec3793aeda319e577d5154d9ec4be3` |
 |  |  |  |  | `textures/moon_rock_07_diff_1k.jpg` | `ea0228898a9ee7cbca4392aa385d5998f6769adcc70b3d778ccde4b944029617` |
 |  |  |  |  | `textures/moon_rock_07_nor_gl_1k.jpg` | `c5c40bd39c605ac2128bfa17d869868c73dad9af830fcda5be0f84ea83cebea6` |
+| `dining_chair_02` | Dining Chair 02 | James Ray Cock | [page](https://polyhaven.com/a/dining_chair_02) | `dining_chair_02.bin` | `c7f1ef858f73815176d2ab304472a69ccf6097e971e5258eb924a75f841d4af5` |
+|  |  |  |  | `dining_chair_02_1k.gltf` | `88352a44a17319846f61fe03ce75c79fb1849aa508b6a262366c149c1bbd06b8` |
+|  |  |  |  | `textures/dining_chair_02_arm_1k.jpg` | `0a81c0c886baa1e65d94fb6fb90ab4751bee319888ecf1c428ae62042d8a5b15` |
+|  |  |  |  | `textures/dining_chair_02_diff_1k.jpg` | `343990f764790da1149485a422dee2bc6797945a6af06a37d02d7a7de041acf5` |
+|  |  |  |  | `textures/dining_chair_02_nor_gl_1k.jpg` | `348703512ca1215f8389e9108419c2d1a46537663db25f423c3ef900d20cfe61` |
+| `painted_wooden_chair_01` | Painted Wooden Chair 01 | Kuutti Siitonen | [page](https://polyhaven.com/a/painted_wooden_chair_01) | `painted_wooden_chair_01.bin` | `eaf952048db1e770c45898049b8abe28deb83d3dbbaad81d5e7e43e22a322295` |
+|  |  |  |  | `painted_wooden_chair_01_1k.gltf` | `34f55ebe1851b89c045dc62d4461c848de3b93c0668e752a2b5f6cbed2d91a5e` |
+|  |  |  |  | `textures/painted_wooden_chair_01_arm_1k.jpg` | `9d2de0ea0d630e8e5af05424b1f41b1ae4a80465d27a78eb471cd7f8556db84e` |
+|  |  |  |  | `textures/painted_wooden_chair_01_diff_1k.jpg` | `de67d1f8a0318616a7ee769cbe5c513301c2b25056542d011bb4359498f9e25d` |
+|  |  |  |  | `textures/painted_wooden_chair_01_nor_gl_1k.jpg` | `27301c3ac6a7daf9e0ba418ec85feaa44cc898e61d048211bca57133f22e1807` |
+| `modern_arm_chair_01` | Modern Arm Chair 01 | Vibrant Nordic | [page](https://polyhaven.com/a/modern_arm_chair_01) | `modern_arm_chair_01.bin` | `8755f2f498c0bb165660379d1b045465751c16bbeaf553c8dd76bb14c16d1ff6` |
+|  |  |  |  | `modern_arm_chair_01_1k.gltf` | `d31be520add2603447b43acedbdacf9516866f7c89e9ea9230c9edbac9cc6e6a` |
+|  |  |  |  | `textures/modern_arm_chair_01_legs_arm_1k.jpg` | `c76b65200a52cf649a865baf7f879dc34277b923edaac7ec8164eaf7c51c935d` |
+|  |  |  |  | `textures/modern_arm_chair_01_legs_diff_1k.jpg` | `6291421a8db6cd9bbbc8c141aa087465d698427249f813d24c6e5ccdbf0bf536` |
+|  |  |  |  | `textures/modern_arm_chair_01_legs_nor_gl_1k.jpg` | `af328e8530884907cf0d38a675338bb4e2b03c56ed2d21eb5abf505bb67c11de` |
+|  |  |  |  | `textures/modern_arm_chair_01_pillow_arm_1k.jpg` | `fec333290ddfd70e78428251874d30d5410d6d0a956dd84922b0d3f3596e4b7a` |
+|  |  |  |  | `textures/modern_arm_chair_01_pillow_diff_1k.jpg` | `f1935436b460ad5c03ac7ff9d1e1b4aaedcdc9a503d79c257beb8cdac2e9e1f7` |
+|  |  |  |  | `textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg` | `2717b9d22e1d3533e3c7436a0230b00b1d25bf396246679825c8db08edaba0a8` |
+| `mid_century_lounge_chair` | Mid Century Lounge Chair | Kuutti Siitonen | [page](https://polyhaven.com/a/mid_century_lounge_chair) | `mid_century_lounge_chair.bin` | `26346cdc548ad74b1b6db5734c8c231c3c740656b012de2cc3bbc2b3b975200c` |
+|  |  |  |  | `mid_century_lounge_chair_1k.gltf` | `47c5769ee4dfa350e2506a6a76d8ef58a1e1060344acda35c503ddff46645d26` |
+|  |  |  |  | `textures/mid_century_lounge_chair_arm_1k.jpg` | `9fa5fa4af5306576a3a27886767feec5431f41d94df9119f2ccced8f0b024f1a` |
+|  |  |  |  | `textures/mid_century_lounge_chair_diff_1k.jpg` | `ae1f80e964426b49f70b402403c444a655bdaa363d8d43fee5b57fcb3b492c54` |
+|  |  |  |  | `textures/mid_century_lounge_chair_nor_gl_1k.jpg` | `4bb4b325e4478f5d9063e4e061cf34bc6ccc3067abda608c1548c4a367f50397` |
+| `vintage_grandfather_clock_01` | Vintage Grandfather Clock 01 | Yann Kervran and James Ray Cock | [page](https://polyhaven.com/a/vintage_grandfather_clock_01) | `textures/vintage_grandfather_clock_01_arm_1k.jpg` | `e0425b70773bc624f296f3b83f3a8001ac05f3d2cbcd1b1e1bd79dd1ca4b94de` |
+|  |  |  |  | `textures/vintage_grandfather_clock_01_diff_1k.jpg` | `2da73ab925dd5c18aa4c428f34519919a115dc45c37cf27976a3a15323ef7d9f` |
+|  |  |  |  | `textures/vintage_grandfather_clock_01_nor_gl_1k.jpg` | `a41aff853e19918f81c6b3d2a4b14034ca002b136779f8e5daa10d33cbdbecf7` |
+|  |  |  |  | `vintage_grandfather_clock_01.bin` | `a6369fa664dd13d281e87c63f0ba31a0350291c93322fd10ec63f2ba4d252fd3` |
+|  |  |  |  | `vintage_grandfather_clock_01_1k.gltf` | `5d3aa1d5daabe830aed603e448a8f14f3993ec8a1116e083c181420a4fe1573a` |
+|  |  |  |  | `vintage_grandfather_clock_01_no_glass.gltf` | `45cdce08afaa3f393515b85189faa8a1ff32ac7983633d0884f8401796c3aa67` |
+| `boombox` | Boombox | Thomas Paul Mouilleron | [page](https://polyhaven.com/a/boombox) | `boombox.bin` | `2579a18ff22b3c3466cd557ce3e4bbe517091bb7158172bdf9371ca993f9c49f` |
+|  |  |  |  | `boombox_1k.gltf` | `8f5851b81d0d0b16fadf9ca89133b59ee48718ed8d9f8244b87e4d293755d2d3` |
+|  |  |  |  | `textures/boombox_arm_1k.jpg` | `8fa0c9a71c2606a9acea192763adc733298267243a3abae75c75a2477f42cbf6` |
+|  |  |  |  | `textures/boombox_diff_1k.jpg` | `8ad03125524ecc218810f2b100dc047958184b3e98c6c2d89854fd7ec88be981` |
+|  |  |  |  | `textures/boombox_nor_gl_1k.jpg` | `684211254308ea8c8235852dc93b5c22dc80f62f2acfa83f71cf083076ab00cd` |
+|  |  |  |  | `textures/boombox_speakers_arm_1k.jpg` | `00d7de33b77f5c8f7386679dfcc9daad3f5ca124ced0021f641ecb6739364443` |
+|  |  |  |  | `textures/boombox_speakers_diff_1k.jpg` | `4240a5bbbed85dab19e10c753aa6022a9d5e8d3d1c3ff05620b8e62459dcd1b3` |
+| `vintage_microwave` | Vintage Microwave | Adam Nekola | [page](https://polyhaven.com/a/vintage_microwave) | `textures/vintage_microwave_arm_1k.jpg` | `740abbcdda87c94e5bc2f40e3c9e8f7798e4ca6ca44ecd70f20c2c5b503f1ee0` |
+|  |  |  |  | `textures/vintage_microwave_diff_1k.jpg` | `09a23468f70a41b16a3ae97b53940ff4178f5466a6e3a4ad4dfea416ed6691de` |
+|  |  |  |  | `textures/vintage_microwave_nor_gl_1k.jpg` | `9fd35346f2a6afa85d07c0904a3a8337dababb7347ee3c207e9243303e437b8c` |
+|  |  |  |  | `vintage_microwave.bin` | `f09ab1eb99ca23e7a3496ead7372de9281018c11ae5b2e9eb50f1d06f2bfe4a3` |
+|  |  |  |  | `vintage_microwave_1k.gltf` | `d44f101ca3826e4ae4976bc4de96f31f15ea00f95775e41dc1eaf54aa598c8e0` |
+| `cardboard_box_01` | Cardboard Box 01 | Rahul Chaudhary | [page](https://polyhaven.com/a/cardboard_box_01) | `cardboard_box_01.bin` | `7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b` |
+|  |  |  |  | `cardboard_box_01_1k.gltf` | `6038bcc5bba5a08a5f6643a265977e37e3d14553e62981e144c33a89f10b78e1` |
+|  |  |  |  | `textures/cardboard_box_01_arm_1k.jpg` | `5db63828d0f904c6a8d9c83afc912260b2a27261c15a28d06360519384574d2b` |
+|  |  |  |  | `textures/cardboard_box_01_diff_1k.jpg` | `122c7ba8c5935e289804a730b480677a4bffdf74a45c91970cba682df92e171c` |
+|  |  |  |  | `textures/cardboard_box_01_nor_gl_1k.jpg` | `d2d1f529a851966b65411b5094510dd9eba03cd5c0a89921f79325c377a8e8eb` |
+| `garden_gnome` | Garden Gnome | Bhargav Kubal | [page](https://polyhaven.com/a/garden_gnome) | `garden_gnome.bin` | `d3b29486e4c7ad51ce564524e5e2b1c80afeef1b85ea4027a98ec3deca934b1d` |
+|  |  |  |  | `garden_gnome_1k.gltf` | `613f28205e58f4a1c2a638e2bbef41873a7c25d11aa30c2fe53e7ed941e4403e` |
+|  |  |  |  | `textures/garden_gnome_arm_1k.jpg` | `6dab7c92e9beccada880a069c5ebd8024652dff2c298f25ff0d066dac0e931bb` |
+|  |  |  |  | `textures/garden_gnome_diff_1k.jpg` | `83b80ce2bcdbba447886d87c0b7e386d7bde481b0874ecb6ddae703a2b19409d` |
+|  |  |  |  | `textures/garden_gnome_nor_gl_1k.jpg` | `b307397872a096621117e12dc28c4543a7021e6f01d3f341cf3b2346bc68ec89` |
+| `metal_trash_can` | Metal Trash Can | GurJas Studios | [page](https://polyhaven.com/a/metal_trash_can) | `metal_trash_can.bin` | `a9b9f526b655bef865933335f2cfc8c8f0bd1a35fda05b290a93e3061f2b6c8a` |
+|  |  |  |  | `metal_trash_can_1k.gltf` | `ccdc55ecfe43db2174c9257891e92551882a874564bb9a7908cafc5268b46c0c` |
+|  |  |  |  | `textures/metal_trash_can_arm_1k.jpg` | `b23dcdb2ed40c1c6cfbd2d2779c6f075025b7269bfbbed2a70c6bdb7167e47fb` |
+|  |  |  |  | `textures/metal_trash_can_diff_1k.jpg` | `920c895a31b1cd2c000123c0592c70c33d46562752987da98070e7e0eebb662f` |
+|  |  |  |  | `textures/metal_trash_can_nor_gl_1k.jpg` | `b977f17aa9d4718ffc91a62868b7171b4479578b8cffd1d32001d92552af81a4` |
+|  |  |  |  | `textures/metal_trash_can_rust_arm_1k.jpg` | `31a6269e98a3a8b2a2d6db8f58724e0151d5312b5137e6d59b5a2ba873989159` |
+|  |  |  |  | `textures/metal_trash_can_rust_diff_1k.jpg` | `51c44248305b111d978f7e0cbfe4a71ab7f49549968ce37c54b635d74c2cfba1` |
+|  |  |  |  | `textures/metal_trash_can_rust_nor_gl_1k.jpg` | `a5497588e00e5e56db72e701457fc8a46d3a1fa7d9dd7bf9d79e02cada09e84b` |
 
 The seven moon rocks (scans of Apollo samples, CC0) were added on 21 November 2026 for space, the same way.
