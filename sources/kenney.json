@@ -1,0 +1,438 @@
+{
+  "source": "kenney",
+  "items": [
+    {
+      "id": "kenney/Prop/bath",
+      "displayName": "Bath",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a white bath with taps",
+      "licence": "CC0-1.0",
+      "credit": "Bathtub by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.6,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/kenney/furniture-kit/bathtub.glb"
+      }
+    },
+    {
+      "id": "kenney/Prop/square-basin",
+      "displayName": "Square basin",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a square bathroom basin with a tap",
+      "licence": "CC0-1.0",
+      "credit": "Bathroom sink by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.9,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/kenney/furniture-kit/bathroomSinkSquare.glb"
+      }
+    },
+    {
+      "id": "kenney/Prop/curved-shower",
+      "displayName": "Curved shower",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a corner shower with a curved glass door",
+      "licence": "CC0-1.0",
+      "credit": "Round shower by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 2.1,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/kenney/furniture-kit/showerRound.glb"
+      }
+    },
+    {
+      "id": "kenney/Prop/square-toilet",
+      "displayName": "Square toilet",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a white toilet with a square seat",
+      "licence": "CC0-1.0",
+      "credit": "Square toilet by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.8,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/kenney/furniture-kit/toiletSquare.glb"
+      }
+    },
+    {
+      "id": "kenney/Transport/saloon-car",
+      "displayName": "Saloon car",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "town"
+      ],
+      "description": "a red saloon car",
+      "licence": "CC0-1.0",
+      "credit": "Sedan by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/car-kit",
+      "height": 1.5,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/car-kit/saloon-car.glb"
+      }
+    },
+    {
+      "id": "kenney/Transport/sporty-hatchback",
+      "displayName": "Sporty hatchback",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "town"
+      ],
+      "description": "a small green car with a sporty shape",
+      "licence": "CC0-1.0",
+      "credit": "Sports hatchback by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/car-kit",
+      "height": 1.4,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/car-kit/sporty-hatchback.glb"
+      }
+    },
+    {
+      "id": "kenney/Transport/white-pickup-truck",
+      "displayName": "White pickup truck",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "farm"
+      ],
+      "description": "a white pickup truck with a flat open back",
+      "licence": "CC0-1.0",
+      "credit": "Flatbed truck by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/car-kit",
+      "height": 1.9,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/car-kit/white-pickup-truck.glb"
+      }
+    },
+    {
+      "id": "kenney/Transport/large-off-road-car",
+      "displayName": "Large off-road car",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "adventure"
+      ],
+      "description": "a large yellow off-road car",
+      "licence": "CC0-1.0",
+      "credit": "Luxury SUV by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/car-kit",
+      "height": 1.85,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/car-kit/large-off-road-car.glb"
+      }
+    },
+    {
+      "id": "kenney/Transport/limousine",
+      "displayName": "Limousine",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "town"
+      ],
+      "description": "a long black limousine",
+      "licence": "CC0-1.0",
+      "credit": "Sedan by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/car-kit",
+      "height": 1.45,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/car-kit/limousine.glb"
+      }
+    },
+    {
+      "id": "kenney/Transport/van",
+      "displayName": "Van",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "town"
+      ],
+      "description": "a blue van",
+      "licence": "CC0-1.0",
+      "credit": "Van by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/car-kit",
+      "height": 2.1,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/car-kit/van.glb"
+      }
+    },
+    {
+      "id": "kenney/Transport/taxi",
+      "displayName": "Taxi",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "town"
+      ],
+      "description": "a yellow taxi with a sign on its roof",
+      "licence": "CC0-1.0",
+      "credit": "Taxi by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/car-kit",
+      "height": 1.6,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/car-kit/taxi.glb"
+      }
+    },
+    {
+      "id": "kenney/Transport/police-car",
+      "displayName": "Police car",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "town"
+      ],
+      "description": "a white police car with blue and yellow squares and blue lights",
+      "licence": "CC0-1.0",
+      "credit": "Police car by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/car-kit",
+      "height": 1.6,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/car-kit/police-car.glb"
+      }
+    },
+    {
+      "id": "kenney/Transport/ambulance",
+      "displayName": "Ambulance",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "town",
+        "health"
+      ],
+      "description": "a red and white ambulance with blue lights",
+      "licence": "CC0-1.0",
+      "credit": "Ambulance by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/car-kit",
+      "height": 2.5,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/car-kit/ambulance.glb"
+      }
+    },
+    {
+      "id": "kenney/Transport/fire-engine",
+      "displayName": "Fire engine",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "town"
+      ],
+      "description": "a red fire engine with blue lights",
+      "licence": "CC0-1.0",
+      "credit": "Fire truck by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/car-kit",
+      "height": 3,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/car-kit/fire-engine.glb"
+      }
+    },
+    {
+      "id": "kenney/Transport/lorry",
+      "displayName": "Lorry",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "town"
+      ],
+      "description": "a delivery lorry with a white cab and a green box",
+      "licence": "CC0-1.0",
+      "credit": "Delivery truck by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/car-kit",
+      "height": 3,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/car-kit/lorry.glb"
+      }
+    },
+    {
+      "id": "kenney/Prop/small-sofa",
+      "displayName": "Small sofa",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a pink sofa for two people",
+      "licence": "CC0-1.0",
+      "credit": "Lounge sofa by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.85,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/furniture-kit/loungeSofa.glb"
+      }
+    },
+    {
+      "id": "kenney/Prop/glass-coffee-table",
+      "displayName": "Glass coffee table",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a low table with a glass top",
+      "licence": "CC0-1.0",
+      "credit": "Glass coffee table by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.45,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/furniture-kit/tableCoffeeGlass.glb"
+      }
+    },
+    {
+      "id": "kenney/Prop/side-table",
+      "displayName": "Side table with drawers",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a small wooden table with two drawers",
+      "licence": "CC0-1.0",
+      "credit": "Side table with drawers by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.6,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/furniture-kit/sideTableDrawers.glb"
+      }
+    },
+    {
+      "id": "kenney/Prop/flat-screen-television",
+      "displayName": "Flat-screen television",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home"
+      ],
+      "description": "a wide, flat, modern television on a stand",
+      "licence": "CC0-1.0",
+      "credit": "Modern television by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.75,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/furniture-kit/televisionModern.glb"
+      }
+    },
+    {
+      "id": "kenney/Prop/kitchen-worktop",
+      "displayName": "Kitchen worktop with a drawer",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "kitchen"
+      ],
+      "description": "a kitchen cupboard with a drawer and a worktop",
+      "licence": "CC0-1.0",
+      "credit": "Kitchen cabinet with a drawer by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.9,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/furniture-kit/kitchenCabinetDrawer.glb"
+      }
+    },
+    {
+      "id": "kenney/Prop/corner-worktop",
+      "displayName": "Corner worktop",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "kitchen"
+      ],
+      "description": "a kitchen cupboard and worktop that fits in a corner",
+      "licence": "CC0-1.0",
+      "credit": "Kitchen corner cabinet by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.9,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/furniture-kit/kitchenCabinetCornerInner.glb"
+      }
+    },
+    {
+      "id": "kenney/Prop/coffee-machine",
+      "displayName": "Coffee machine",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "kitchen"
+      ],
+      "description": "a grey coffee machine with a cup under it",
+      "licence": "CC0-1.0",
+      "credit": "Coffee machine by Kenney (CC0)",
+      "page": "https://www.kenney.nl/assets/furniture-kit",
+      "height": 0.4,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "cc8114afb93037ce8c8444777ca952f0265235af",
+        "path": "originals/kenney/furniture-kit/kitchenCoffeeMachine.glb"
+      }
+    }
+  ]
+}

@@ -365,6 +365,90 @@
         "commit": "6512475b902863280abc49fb52a5ab71b02921c1",
         "path": "originals/sketchfab/stalagmites.glb"
       }
+    },
+    {
+      "id": "sketchfab/Transport/hang-glider",
+      "displayName": "Hang glider",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "adventure"
+      ],
+      "description": "a red and white hang glider with small wheels",
+      "licence": "CC-BY-4.0",
+      "credit": "Hang Glider - Low Poly by calebcram, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/hang-glider-low-poly-0452c969d0bc44ff8de463e0b94dfb67",
+      "height": 1.8,
+      "turn": {
+        "y": 90
+      },
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/sketchfab/hang-glider.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/dishwasher",
+      "displayName": "Dishwasher",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "home",
+        "kitchen"
+      ],
+      "description": "a grey dishwasher with its door shut",
+      "licence": "CC-BY-4.0",
+      "credit": "Low Poly Dishwasher by Lewis_007, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/low-poly-dishwasher-c6b9a910241845a1bca4830bff9e6d2d",
+      "height": 0.85,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/sketchfab/dishwasher.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/pinball-machine",
+      "displayName": "Pinball machine",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "toys",
+        "town"
+      ],
+      "description": "a black pinball machine that says Space Pinball",
+      "licence": "CC-BY-4.0",
+      "credit": "Basic Pinball Machine by Adventure Dude, CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/basic-pinball-machine-498b2aaf247d495f8ee576960b57f458",
+      "height": 1.9,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/sketchfab/pinball-machine.glb"
+      }
+    },
+    {
+      "id": "sketchfab/Prop/lily-pads",
+      "displayName": "Lily pads",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "pond",
+        "plants"
+      ],
+      "description": "six green lily pads that lie on water, with a pink flower",
+      "licence": "CC-BY-4.0",
+      "credit": "Low Poly Lily Pad by Logan S., CC BY 4.0, via Sketchfab",
+      "page": "https://sketchfab.com/3d-models/low-poly-lily-pad-85432122196d41a38f21288fac1f761e",
+      "height": 0.11,
+      "texture": 512,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "07bc1f368db9d7a4f2287c8398da11fd3eaeb1a8",
+        "path": "originals/made/lily-pads.glb"
+      }
     }
   ]
 }
