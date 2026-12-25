@@ -8999,7 +8999,7 @@
       "class": "Biped",
       "name": "The detective",
       "joints": "J1",
-      "line": "storybook/Biped/sherlock-holmes: The detective, a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass [storybook, mystery, Victorian, people] 2.2 m, joints J1",
+      "line": "storybook/Biped/sherlock-holmes: The detective, a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass [storybook, mystery, Victorian, people] 2.25 m, joints J1",
       "short": "storybook/Biped/sherlock-holmes: The detective (J1)",
       "words": [
         "detective",
