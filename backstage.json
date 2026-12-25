@@ -672,15 +672,18 @@
         "spine",
         "chest",
         "upperChest",
+        "neck",
         "head",
         "jaw",
         "leftEye",
         "leftEyelid",
         "rightEye",
         "rightEyelid",
+        "leftShoulder",
         "leftUpperArm",
         "leftLowerArm",
         "leftHand",
+        "rightShoulder",
         "rightUpperArm",
         "rightLowerArm",
         "rightHand",
@@ -1120,7 +1123,27 @@
         "model": "models/alice/Biped/cheshire-cat-cheshire-cat-grin.glb",
         "thumbnail": "thumbnails/alice/Biped/cheshire-cat-cheshire-cat-grin.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "jaw",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot"
+      ],
       "defaultSize": {
         "height": 0.084302
       },
@@ -1204,6 +1227,7 @@
         "rightFoot",
         "leftEar",
         "rightEar",
+        "tail",
         "tail2",
         "tail3",
         "tail4"
@@ -1308,6 +1332,164 @@
           "facing": "back",
           "pose": "sit",
           "file": "sketches/alice/Biped/cheshire-cat-default/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Biped/curupira",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Curupira",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Biped/curupira.glb",
+        "thumbnail": "thumbnails/alice/Biped/curupira.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "jaw",
+        "leftEye",
+        "leftEyelid",
+        "rightEye",
+        "rightEyelid",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftIndexProximal",
+        "leftMiddleProximal",
+        "leftRingProximal",
+        "leftLittleProximal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightIndexProximal",
+        "rightMiddleProximal",
+        "rightRingProximal",
+        "rightLittleProximal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes",
+        "leftEar",
+        "rightEar"
+      ],
+      "defaultSize": {
+        "height": 0.885737
+      },
+      "budget": {
+        "triangles": 3758,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Biped/Curupira",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0284,
+          0
+        ]
+      },
+      "credit": "Curupira by Laura Paoletti, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Biped/curupira/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Biped/curupira/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Biped/curupira/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Biped/curupira/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/curupira/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/curupira/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/curupira/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/curupira/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/alice/Biped/curupira/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/alice/Biped/curupira/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/alice/Biped/curupira/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/alice/Biped/curupira/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/curupira/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/curupira/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/curupira/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/curupira/back-sit.svg"
         }
       ]
     },
@@ -1805,7 +1987,39 @@
         "model": "models/alice/Biped/ghost-sheet.glb",
         "thumbnail": "thumbnails/alice/Biped/ghost-sheet.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "jaw",
+        "leftEyelid",
+        "rightEyelid",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot"
+      ],
       "defaultSize": {
         "height": 1.284855
       },
@@ -1895,6 +2109,7 @@
         "rightThumbMetacarpal",
         "rightThumbProximal",
         "rightThumbDistal",
+        "rightIndexProximal",
         "rightIndexIntermediate",
         "rightIndexDistal",
         "rightMiddleProximal",
@@ -2066,6 +2281,7 @@
         "rightThumbMetacarpal",
         "rightThumbProximal",
         "rightThumbDistal",
+        "rightIndexProximal",
         "rightIndexIntermediate",
         "rightIndexDistal",
         "rightMiddleProximal",
@@ -2237,6 +2453,7 @@
         "rightThumbMetacarpal",
         "rightThumbProximal",
         "rightThumbDistal",
+        "rightIndexProximal",
         "rightIndexIntermediate",
         "rightIndexDistal",
         "rightMiddleProximal",
@@ -2408,6 +2625,7 @@
         "rightThumbMetacarpal",
         "rightThumbProximal",
         "rightThumbDistal",
+        "rightIndexProximal",
         "rightIndexIntermediate",
         "rightIndexDistal",
         "rightMiddleProximal",
@@ -3349,6 +3567,173 @@
       ]
     },
     {
+      "id": "alice/Biped/mapinguari",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Mapinguari",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Biped/mapinguari.glb",
+        "thumbnail": "thumbnails/alice/Biped/mapinguari.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "jaw",
+        "leftEye",
+        "leftEyelid",
+        "rightEye",
+        "rightEyelid",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.837031
+      },
+      "budget": {
+        "triangles": 3980,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Biped/Mapinguari",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0057,
+          0
+        ]
+      },
+      "credit": "Mapinguari by Matt Gillmeister, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Biped/mapinguari/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Biped/mapinguari/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Biped/mapinguari/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Biped/mapinguari/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/mapinguari/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/mapinguari/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/mapinguari/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/mapinguari/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/alice/Biped/mapinguari/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/alice/Biped/mapinguari/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/alice/Biped/mapinguari/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/alice/Biped/mapinguari/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/mapinguari/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/mapinguari/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/mapinguari/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/mapinguari/back-sit.svg"
+        }
+      ]
+    },
+    {
       "id": "alice/Biped/march-hare",
       "section": "cast",
       "class": "Biped",
@@ -3509,6 +3894,177 @@
           "facing": "back",
           "pose": "sit",
           "file": "sketches/alice/Biped/march-hare/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Biped/monkey-king",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Monkey King",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Biped/monkey-king.glb",
+        "thumbnail": "thumbnails/alice/Biped/monkey-king.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "jaw",
+        "leftEye",
+        "leftEyelid",
+        "rightEye",
+        "rightEyelid",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes",
+        "tail",
+        "tail2",
+        "tail3",
+        "tail4"
+      ],
+      "defaultSize": {
+        "height": 1.295784
+      },
+      "budget": {
+        "triangles": 4456,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Biped/MonkeyKing",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0122,
+          0
+        ]
+      },
+      "credit": "Monkey King by Matt Gillmeister, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Biped/monkey-king/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Biped/monkey-king/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Biped/monkey-king/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Biped/monkey-king/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/monkey-king/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/monkey-king/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/monkey-king/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/monkey-king/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/alice/Biped/monkey-king/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/alice/Biped/monkey-king/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/alice/Biped/monkey-king/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/alice/Biped/monkey-king/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/monkey-king/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/monkey-king/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/monkey-king/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/monkey-king/back-sit.svg"
         }
       ]
     },
@@ -4153,12 +4709,14 @@
         "spine",
         "chest",
         "upperChest",
+        "neck",
         "head",
         "jaw",
         "leftEye",
         "leftEyelid",
         "rightEye",
         "rightEyelid",
+        "leftShoulder",
         "leftUpperArm",
         "leftLowerArm",
         "leftHand",
@@ -4310,6 +4868,8 @@
         "leftMiddleProximal",
         "leftMiddleIntermediate",
         "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
         "leftRingDistal",
         "leftLittleProximal",
         "leftLittleIntermediate",
@@ -4324,6 +4884,7 @@
         "rightMiddleIntermediate",
         "rightMiddleDistal",
         "rightRingProximal",
+        "rightRingIntermediate",
         "rightRingDistal",
         "rightLittleProximal",
         "rightLittleIntermediate",
@@ -4483,6 +5044,8 @@
         "leftMiddleProximal",
         "leftMiddleIntermediate",
         "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
         "leftRingDistal",
         "leftLittleProximal",
         "leftLittleIntermediate",
@@ -4497,6 +5060,7 @@
         "rightMiddleIntermediate",
         "rightMiddleDistal",
         "rightRingProximal",
+        "rightRingIntermediate",
         "rightRingDistal",
         "rightLittleProximal",
         "rightLittleIntermediate",
@@ -4656,6 +5220,8 @@
         "leftMiddleProximal",
         "leftMiddleIntermediate",
         "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
         "leftRingDistal",
         "leftLittleProximal",
         "leftLittleIntermediate",
@@ -4670,6 +5236,7 @@
         "rightMiddleIntermediate",
         "rightMiddleDistal",
         "rightRingProximal",
+        "rightRingIntermediate",
         "rightRingDistal",
         "rightLittleProximal",
         "rightLittleIntermediate",
@@ -6831,7 +7398,40 @@
         "model": "models/alice/Biped/pumpkin-head-headless.glb",
         "thumbnail": "thumbnails/alice/Biped/pumpkin-head-headless.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes",
+        "leftBell",
+        "rightBell"
+      ],
       "defaultSize": {
         "height": 1.033952
       },
@@ -6893,6 +7493,7 @@
         "spine",
         "chest",
         "upperChest",
+        "neck",
         "head",
         "jaw",
         "leftEye",
@@ -7040,6 +7641,166 @@
           "facing": "back",
           "pose": "sit",
           "file": "sketches/alice/Biped/queen-of-hearts/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Biped/rakshasa",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Rakshasa",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Biped/rakshasa.glb",
+        "thumbnail": "thumbnails/alice/Biped/rakshasa.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "jaw",
+        "leftEye",
+        "leftEyelid",
+        "rightEye",
+        "rightEyelid",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot"
+      ],
+      "defaultSize": {
+        "height": 1.598687
+      },
+      "budget": {
+        "triangles": 5714,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Biped/Rakshasa",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          -0.0039,
+          0
+        ]
+      },
+      "credit": "Rakshasa by Pei Hong Tan, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Biped/rakshasa/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Biped/rakshasa/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Biped/rakshasa/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Biped/rakshasa/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/rakshasa/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/rakshasa/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/rakshasa/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/rakshasa/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/alice/Biped/rakshasa/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/alice/Biped/rakshasa/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/alice/Biped/rakshasa/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/alice/Biped/rakshasa/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/rakshasa/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/rakshasa/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/rakshasa/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/rakshasa/back-sit.svg"
         }
       ]
     },
@@ -7261,6 +8022,7 @@
         "leftMiddleProximal",
         "leftMiddleIntermediate",
         "leftMiddleDistal",
+        "leftRingProximal",
         "leftRingIntermediate",
         "leftRingDistal",
         "leftLittleProximal",
@@ -7431,6 +8193,7 @@
         "leftMiddleProximal",
         "leftMiddleIntermediate",
         "leftMiddleDistal",
+        "leftRingProximal",
         "leftRingIntermediate",
         "leftRingDistal",
         "leftLittleProximal",
@@ -7601,6 +8364,7 @@
         "leftMiddleProximal",
         "leftMiddleIntermediate",
         "leftMiddleDistal",
+        "leftRingProximal",
         "leftRingIntermediate",
         "leftRingDistal",
         "leftLittleProximal",
@@ -7913,6 +8677,7 @@
         "jaw",
         "leftEye",
         "rightEye",
+        "leftShoulder",
         "leftUpperArm",
         "leftLowerArm",
         "leftHand",
@@ -7920,6 +8685,7 @@
         "leftThumbProximal",
         "leftIndexProximal",
         "leftIndexIntermediate",
+        "rightShoulder",
         "rightUpperArm",
         "rightLowerArm",
         "rightHand",
@@ -8034,6 +8800,153 @@
           "facing": "back",
           "pose": "sit",
           "file": "sketches/alice/Biped/snow-woman/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Biped/stuffed-tiger",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Stuffed tiger",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Biped/stuffed-tiger.glb",
+        "thumbnail": "thumbnails/alice/Biped/stuffed-tiger.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "jaw",
+        "leftEye",
+        "leftEyelid",
+        "rightEye",
+        "rightEyelid",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "tail",
+        "tail2",
+        "tail3",
+        "tail4",
+        "tail5"
+      ],
+      "defaultSize": {
+        "height": 1.008523
+      },
+      "budget": {
+        "triangles": 2124,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Biped/StuffedTiger",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          -0.0003,
+          0
+        ]
+      },
+      "credit": "Stuffed tiger by Laura Paoletti, 2011, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Biped/stuffed-tiger/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Biped/stuffed-tiger/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Biped/stuffed-tiger/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Biped/stuffed-tiger/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/stuffed-tiger/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/stuffed-tiger/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/stuffed-tiger/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/alice/Biped/stuffed-tiger/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/alice/Biped/stuffed-tiger/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/alice/Biped/stuffed-tiger/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/alice/Biped/stuffed-tiger/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/alice/Biped/stuffed-tiger/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/stuffed-tiger/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/stuffed-tiger/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/stuffed-tiger/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/alice/Biped/stuffed-tiger/back-sit.svg"
         }
       ]
     },
@@ -8236,9 +9149,11 @@
         "leftEyelid",
         "rightEye",
         "rightEyelid",
+        "leftShoulder",
         "leftUpperArm",
         "leftLowerArm",
         "leftHand",
+        "rightShoulder",
         "rightUpperArm",
         "rightLowerArm",
         "rightHand",
@@ -10055,6 +10970,7 @@
         "spineMiddle",
         "spineUpper",
         "neck",
+        "upperNeck",
         "head",
         "jaw",
         "leftEye",
@@ -10134,6 +11050,7 @@
         "spineMiddle",
         "spineUpper",
         "neck",
+        "upperNeck",
         "head",
         "jaw",
         "leftEye",
@@ -10214,6 +11131,7 @@
         "spineMiddle",
         "spineUpper",
         "neck",
+        "upperNeck",
         "head",
         "jaw",
         "leftEye",
@@ -10299,6 +11217,7 @@
         "spineMiddle",
         "spineUpper",
         "neck",
+        "upperNeck",
         "head",
         "jaw",
         "leftEye",
@@ -10810,6 +11729,7 @@
         "spineMiddle",
         "spineUpper",
         "neck",
+        "upperNeck",
         "head",
         "jaw",
         "leftEye",
@@ -10981,6 +11901,8 @@
         "spineBase",
         "spineMiddle",
         "spineUpper",
+        "neck",
+        "upperNeck",
         "head",
         "jaw",
         "leftEye",
@@ -11060,6 +11982,8 @@
         "spineBase",
         "spineMiddle",
         "spineUpper",
+        "neck",
+        "upperNeck",
         "head",
         "jaw",
         "leftEye",
@@ -11225,6 +12149,7 @@
         "spineMiddle",
         "spineUpper",
         "neck",
+        "upperNeck",
         "head",
         "jaw",
         "leftEye",
@@ -11309,6 +12234,7 @@
         "spineMiddle",
         "spineUpper",
         "neck",
+        "upperNeck",
         "head",
         "jaw",
         "leftEye",
@@ -11396,6 +12322,7 @@
         "spineMiddle",
         "spineUpper",
         "neck",
+        "upperNeck",
         "head",
         "jaw",
         "leftEye",
@@ -15360,6 +16287,118 @@
       ]
     },
     {
+      "id": "alice/Prop/arrow",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Arrow",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/arrow.glb",
+        "thumbnail": "thumbnails/alice/Prop/arrow.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.057085
+      },
+      "budget": {
+        "triangles": 304,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Arrow",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0244,
+          -0.4967
+        ]
+      },
+      "credit": "Arrow by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/arrow/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/arrow/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/arrow/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/arrow/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/arrows",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Arrows",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/arrows.glb",
+        "thumbnail": "thumbnails/alice/Prop/arrows.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.384972
+      },
+      "budget": {
+        "triangles": 763,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Arrows",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0255,
+          0
+        ]
+      },
+      "credit": "Arrows by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/arrows/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/arrows/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/arrows/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/arrows/back.svg"
+        }
+      ]
+    },
+    {
       "id": "alice/Prop/bamboo-cluster-1",
       "section": "set",
       "class": "Prop",
@@ -16909,6 +17948,62 @@
         {
           "facing": "back",
           "file": "sketches/alice/Prop/boulder-boulder-5-red/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/bow",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Bow",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/bow.glb",
+        "thumbnail": "thumbnails/alice/Prop/bow.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.219961
+      },
+      "budget": {
+        "triangles": 656,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Bow",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.6094,
+          0.14
+        ]
+      },
+      "credit": "Bow by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/bow/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/bow/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/bow/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/bow/back.svg"
         }
       ]
     },
@@ -24201,6 +25296,62 @@
       ]
     },
     {
+      "id": "alice/Prop/hogan",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Hogan",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/hogan.glb",
+        "thumbnail": "thumbnails/alice/Prop/hogan.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 3.815543
+      },
+      "budget": {
+        "triangles": 4561,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Hogan",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0056,
+          0
+        ]
+      },
+      "credit": "Hogan by Ethan Gagorik, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/hogan/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/hogan/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/hogan/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/hogan/back.svg"
+        }
+      ]
+    },
+    {
       "id": "alice/Prop/hook-and-bobber",
       "section": "props",
       "class": "Prop",
@@ -29863,6 +31014,62 @@
       ]
     },
     {
+      "id": "alice/Prop/mjolnir",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Mjolnir",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/mjolnir.glb",
+        "thumbnail": "thumbnails/alice/Prop/mjolnir.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.749573
+      },
+      "budget": {
+        "triangles": 648,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Mjolnir",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0044,
+          0
+        ]
+      },
+      "credit": "Mjolnir by Pei Hong Tan, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/mjolnir/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/mjolnir/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/mjolnir/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/mjolnir/back.svg"
+        }
+      ]
+    },
+    {
       "id": "alice/Prop/moon-face",
       "section": "set",
       "class": "Prop",
@@ -30139,6 +31346,230 @@
         {
           "facing": "back",
           "file": "sketches/alice/Prop/mushroom-tall-white/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/navajo-blanket-flat-bordered",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Navajo blanket, flat bordered",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/navajo-blanket-flat-bordered.glb",
+        "thumbnail": "thumbnails/alice/Prop/navajo-blanket-flat-bordered.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1
+      },
+      "budget": {
+        "triangles": 14,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/NavajoBlanket",
+        "variant": "FLAT_BORDERED",
+        "shift": [
+          0,
+          -0.01,
+          0
+        ]
+      },
+      "credit": "Navajo blanket by Pei Hong Tan, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/navajo-blanket-flat-bordered/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/navajo-blanket-flat-bordered/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/navajo-blanket-flat-bordered/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/navajo-blanket-flat-bordered/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/navajo-blanket-flat-zig-zags",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Navajo blanket, flat zig zags",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/navajo-blanket-flat-zig-zags.glb",
+        "thumbnail": "thumbnails/alice/Prop/navajo-blanket-flat-zig-zags.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1
+      },
+      "budget": {
+        "triangles": 14,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/NavajoBlanket",
+        "variant": "FLAT_ZIG_ZAGS",
+        "shift": [
+          0,
+          -0.01,
+          0
+        ]
+      },
+      "credit": "Navajo blanket by Pei Hong Tan, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/navajo-blanket-flat-zig-zags/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/navajo-blanket-flat-zig-zags/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/navajo-blanket-flat-zig-zags/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/navajo-blanket-flat-zig-zags/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/navajo-blanket-rolled-bordered",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Navajo blanket, rolled bordered",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/navajo-blanket-rolled-bordered.glb",
+        "thumbnail": "thumbnails/alice/Prop/navajo-blanket-rolled-bordered.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.175031
+      },
+      "budget": {
+        "triangles": 406,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/NavajoBlanket",
+        "variant": "ROLLED_BORDERED",
+        "shift": [
+          0,
+          0.0479,
+          0
+        ]
+      },
+      "credit": "Navajo blanket by Pei Hong Tan, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/navajo-blanket-rolled-bordered/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/navajo-blanket-rolled-bordered/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/navajo-blanket-rolled-bordered/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/navajo-blanket-rolled-bordered/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/navajo-blanket-rolled-zig-zags",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Navajo blanket, rolled zig zags",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/navajo-blanket-rolled-zig-zags.glb",
+        "thumbnail": "thumbnails/alice/Prop/navajo-blanket-rolled-zig-zags.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.175031
+      },
+      "budget": {
+        "triangles": 406,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/NavajoBlanket",
+        "variant": "ROLLED_ZIG_ZAGS",
+        "shift": [
+          0,
+          0.0479,
+          0
+        ]
+      },
+      "credit": "Navajo blanket by Pei Hong Tan, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/navajo-blanket-rolled-zig-zags/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/navajo-blanket-rolled-zig-zags/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/navajo-blanket-rolled-zig-zags/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/navajo-blanket-rolled-zig-zags/back.svg"
         }
       ]
     },
@@ -32609,6 +34040,62 @@
       ]
     },
     {
+      "id": "alice/Prop/prayer-flags",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Prayer flags",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/prayer-flags.glb",
+        "thumbnail": "thumbnails/alice/Prop/prayer-flags.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 2.658899
+      },
+      "budget": {
+        "triangles": 274,
+        "textureMaxPx": 256
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/PrayerFlags",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0475,
+          0
+        ]
+      },
+      "credit": "Prayer flags by Laura Paoletti, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/prayer-flags/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/prayer-flags/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/prayer-flags/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/prayer-flags/back.svg"
+        }
+      ]
+    },
+    {
       "id": "alice/Prop/prickly-pear-cactus-large",
       "section": "set",
       "class": "Prop",
@@ -33001,6 +34488,118 @@
       ]
     },
     {
+      "id": "alice/Prop/quiver-default",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Quiver, plain",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/quiver-default.glb",
+        "thumbnail": "thumbnails/alice/Prop/quiver-default.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.432612
+      },
+      "budget": {
+        "triangles": 310,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Quiver",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.4175,
+          0.1122
+        ]
+      },
+      "credit": "Quiver by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/quiver-default/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/quiver-default/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/quiver-default/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/quiver-default/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/quiver-quiver-arrows",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Quiver, arrows",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/quiver-quiver-arrows.glb",
+        "thumbnail": "thumbnails/alice/Prop/quiver-quiver-arrows.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.579153
+      },
+      "budget": {
+        "triangles": 1073,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Quiver",
+        "variant": "QUIVER_ARROWS",
+        "shift": [
+          0,
+          0.4175,
+          0
+        ]
+      },
+      "credit": "Quiver by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/quiver-quiver-arrows/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/quiver-quiver-arrows/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/quiver-quiver-arrows/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/quiver-quiver-arrows/back.svg"
+        }
+      ]
+    },
+    {
       "id": "alice/Prop/railroad-track-right-curve-trestle",
       "section": "set",
       "class": "Prop",
@@ -33328,6 +34927,62 @@
         {
           "facing": "back",
           "file": "sketches/alice/Prop/rattler-cottage/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/red-rover",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Red Rover",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/red-rover.glb",
+        "thumbnail": "thumbnails/alice/Prop/red-rover.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.861551
+      },
+      "budget": {
+        "triangles": 6881,
+        "textureMaxPx": 1024
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/RedRover",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0095,
+          0
+        ]
+      },
+      "credit": "Red Rover by John DeRiggi, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/red-rover/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/red-rover/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/red-rover/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/red-rover/back.svg"
         }
       ]
     },
@@ -36770,6 +38425,113 @@
       ]
     },
     {
+      "id": "alice/Prop/shrine",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Shrine",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/shrine.glb",
+        "thumbnail": "thumbnails/alice/Prop/shrine.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.937303
+      },
+      "budget": {
+        "triangles": 5892,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Shrine",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0014,
+          0
+        ]
+      },
+      "credit": "Shrine by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/shrine/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/shrine/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/shrine/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/shrine/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/shrine-lantern",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Shrine lantern",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/shrine-lantern.glb",
+        "thumbnail": "thumbnails/alice/Prop/shrine-lantern.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.366813
+      },
+      "budget": {
+        "triangles": 766,
+        "textureMaxPx": 256
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/ShrineLantern",
+        "variant": "DEFAULT"
+      },
+      "credit": "Shrine lantern by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/shrine-lantern/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/shrine-lantern/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/shrine-lantern/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/shrine-lantern/back.svg"
+        }
+      ]
+    },
+    {
       "id": "alice/Prop/ski",
       "section": "props",
       "class": "Prop",
@@ -37382,6 +39144,62 @@
         {
           "facing": "back",
           "file": "sketches/alice/Prop/space-station/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/spear",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Spear",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/spear.glb",
+        "thumbnail": "thumbnails/alice/Prop/spear.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 2.556454
+      },
+      "budget": {
+        "triangles": 440,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Spear",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0025,
+          0
+        ]
+      },
+      "credit": "Spear by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/spear/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/spear/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/spear/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/spear/back.svg"
         }
       ]
     },
@@ -46085,6 +47903,62 @@
       ]
     },
     {
+      "id": "alice/Prop/wack-amole",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Mole game",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/wack-amole.glb",
+        "thumbnail": "thumbnails/alice/Prop/wack-amole.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.727992
+      },
+      "budget": {
+        "triangles": 1114,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/WackAMole",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0027,
+          0
+        ]
+      },
+      "credit": "Mole game by Matt Kline, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/wack-amole/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/wack-amole/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/wack-amole/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/wack-amole/back.svg"
+        }
+      ]
+    },
+    {
       "id": "alice/Prop/wack-amole-hammer",
       "section": "props",
       "class": "Prop",
@@ -46677,6 +48551,210 @@
         {
           "facing": "back",
           "file": "sketches/alice/Prop/water-tank-pillar-sand/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/water-tank-shrine-gold",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Water tank shrine, gold",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/water-tank-shrine-gold.glb",
+        "thumbnail": "thumbnails/alice/Prop/water-tank-shrine-gold.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 4.733125
+      },
+      "budget": {
+        "triangles": 398,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/WaterTankShrine",
+        "variant": "GOLD"
+      },
+      "credit": "Water tank shrine by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/water-tank-shrine-gold/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/water-tank-shrine-gold/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/water-tank-shrine-gold/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/water-tank-shrine-gold/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/water-tank-shrine-gray",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Water tank shrine, grey",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/water-tank-shrine-gray.glb",
+        "thumbnail": "thumbnails/alice/Prop/water-tank-shrine-gray.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 4.733125
+      },
+      "budget": {
+        "triangles": 398,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/WaterTankShrine",
+        "variant": "GRAY"
+      },
+      "credit": "Water tank shrine by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/water-tank-shrine-gray/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/water-tank-shrine-gray/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/water-tank-shrine-gray/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/water-tank-shrine-gray/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/water-tank-shrine-red",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Water tank shrine, red",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/water-tank-shrine-red.glb",
+        "thumbnail": "thumbnails/alice/Prop/water-tank-shrine-red.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 4.733125
+      },
+      "budget": {
+        "triangles": 398,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/WaterTankShrine",
+        "variant": "RED"
+      },
+      "credit": "Water tank shrine by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/water-tank-shrine-red/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/water-tank-shrine-red/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/water-tank-shrine-red/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/water-tank-shrine-red/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Prop/water-tank-shrine-sand",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Water tank shrine, sand",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Prop/water-tank-shrine-sand.glb",
+        "thumbnail": "thumbnails/alice/Prop/water-tank-shrine-sand.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 4.733125
+      },
+      "budget": {
+        "triangles": 398,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/WaterTankShrine",
+        "variant": "SAND"
+      },
+      "credit": "Water tank shrine by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Prop/water-tank-shrine-sand/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Prop/water-tank-shrine-sand/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Prop/water-tank-shrine-sand/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Prop/water-tank-shrine-sand/back.svg"
         }
       ]
     },
@@ -48724,7 +50802,55 @@
         "model": "models/alice/Quadruped/alien-robot.glb",
         "thumbnail": "thumbnails/alice/Quadruped/alien-robot.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "jaw",
+        "leftEye",
+        "leftEyelid",
+        "rightEye",
+        "rightEyelid",
+        "leftEar",
+        "rightEar",
+        "frontLeftClavicle",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontLeftFoot",
+        "frontLeftToe",
+        "frontRightClavicle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "frontRightFoot",
+        "frontRightToe",
+        "pelvis",
+        "tail",
+        "tail2",
+        "tail3",
+        "tail4",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backLeftAnkle",
+        "backLeftFoot",
+        "backLeftToe",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock",
+        "backRightAnkle",
+        "backRightFoot",
+        "backRightToe",
+        "leftEarTip",
+        "rightEarTip",
+        "leftWingTip",
+        "rightWingTip",
+        "leftWing",
+        "rightWing"
+      ],
       "defaultSize": {
         "height": 0.748016
       },
@@ -50121,6 +52247,7 @@
       },
       "joints": [
         "spineBase",
+        "spineMiddle",
         "spineUpper",
         "neck",
         "head",
@@ -51269,6 +53396,7 @@
         "frontRightKnee",
         "frontRightAnkle",
         "frontRightFoot",
+        "pelvis",
         "tail",
         "tail2",
         "tail3",
@@ -51375,6 +53503,7 @@
         "frontRightKnee",
         "frontRightAnkle",
         "frontRightFoot",
+        "pelvis",
         "tail",
         "tail2",
         "tail3",
@@ -51481,6 +53610,7 @@
         "frontRightKnee",
         "frontRightAnkle",
         "frontRightFoot",
+        "pelvis",
         "tail",
         "tail2",
         "tail3",
@@ -51587,6 +53717,7 @@
         "frontRightKnee",
         "frontRightAnkle",
         "frontRightFoot",
+        "pelvis",
         "tail",
         "tail2",
         "tail3",
@@ -51693,6 +53824,7 @@
         "frontRightKnee",
         "frontRightAnkle",
         "frontRightFoot",
+        "pelvis",
         "tail",
         "tail2",
         "tail3",
@@ -55334,11 +57466,13 @@
         "frontLeftShoulder",
         "frontLeftKnee",
         "frontLeftAnkle",
+        "frontLeftFoot",
         "frontLeftToe",
         "frontRightClavicle",
         "frontRightShoulder",
         "frontRightKnee",
         "frontRightAnkle",
+        "frontRightFoot",
         "frontRightToe",
         "pelvis",
         "tail",
@@ -55424,11 +57558,13 @@
         "frontLeftShoulder",
         "frontLeftKnee",
         "frontLeftAnkle",
+        "frontLeftFoot",
         "frontLeftToe",
         "frontRightClavicle",
         "frontRightShoulder",
         "frontRightKnee",
         "frontRightAnkle",
+        "frontRightFoot",
         "frontRightToe",
         "pelvis",
         "tail",
@@ -55514,11 +57650,13 @@
         "frontLeftShoulder",
         "frontLeftKnee",
         "frontLeftAnkle",
+        "frontLeftFoot",
         "frontLeftToe",
         "frontRightClavicle",
         "frontRightShoulder",
         "frontRightKnee",
         "frontRightAnkle",
+        "frontRightFoot",
         "frontRightToe",
         "pelvis",
         "tail",
@@ -55614,10 +57752,12 @@
         "backLeftHip",
         "backLeftKnee",
         "backLeftHock",
+        "backLeftAnkle",
         "backLeftFoot",
         "backRightHip",
         "backRightKnee",
         "backRightHock",
+        "backRightAnkle",
         "backRightFoot",
         "tail5",
         "tail6"
@@ -55702,10 +57842,12 @@
         "backLeftHip",
         "backLeftKnee",
         "backLeftHock",
+        "backLeftAnkle",
         "backLeftFoot",
         "backRightHip",
         "backRightKnee",
         "backRightHock",
+        "backRightAnkle",
         "backRightFoot",
         "tail5",
         "tail6"
@@ -55790,10 +57932,12 @@
         "backLeftHip",
         "backLeftKnee",
         "backLeftHock",
+        "backLeftAnkle",
         "backLeftFoot",
         "backRightHip",
         "backRightKnee",
         "backRightHock",
+        "backRightAnkle",
         "backRightFoot",
         "tail5",
         "tail6"
@@ -56662,6 +58806,210 @@
       ]
     },
     {
+      "id": "alice/Quadruped/yali-default",
+      "section": "cast",
+      "class": "Quadruped",
+      "displayName": "Yali, plain",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Quadruped/yali-default.glb",
+        "thumbnail": "thumbnails/alice/Quadruped/yali-default.webp"
+      },
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "jaw",
+        "leftEye",
+        "leftEyelid",
+        "rightEye",
+        "rightEyelid",
+        "leftEar",
+        "rightEar",
+        "frontLeftClavicle",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontLeftFoot",
+        "frontRightClavicle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "frontRightFoot",
+        "pelvis",
+        "tail",
+        "tail2",
+        "tail3",
+        "tail4",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backLeftAnkle",
+        "backLeftFoot",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock",
+        "backRightAnkle",
+        "backRightFoot",
+        "leftEarTip",
+        "rightEarTip",
+        "tail5",
+        "trunk",
+        "trunk2",
+        "trunk3",
+        "trunk4",
+        "trunk5"
+      ],
+      "defaultSize": {
+        "height": 2.022909
+      },
+      "budget": {
+        "triangles": 4172,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Quadruped/Yali",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0281,
+          0
+        ]
+      },
+      "credit": "Yali by Laura Paoletti, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Quadruped/yali-default/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Quadruped/yali-default/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Quadruped/yali-default/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Quadruped/yali-default/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Quadruped/yali-stone",
+      "section": "cast",
+      "class": "Quadruped",
+      "displayName": "Yali, stone",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Quadruped/yali-stone.glb",
+        "thumbnail": "thumbnails/alice/Quadruped/yali-stone.webp"
+      },
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "jaw",
+        "leftEye",
+        "leftEyelid",
+        "rightEye",
+        "rightEyelid",
+        "leftEar",
+        "rightEar",
+        "frontLeftClavicle",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontLeftFoot",
+        "frontRightClavicle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "frontRightFoot",
+        "pelvis",
+        "tail",
+        "tail2",
+        "tail3",
+        "tail4",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backLeftAnkle",
+        "backLeftFoot",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock",
+        "backRightAnkle",
+        "backRightFoot",
+        "leftEarTip",
+        "rightEarTip",
+        "tail5",
+        "trunk",
+        "trunk2",
+        "trunk3",
+        "trunk4",
+        "trunk5"
+      ],
+      "defaultSize": {
+        "height": 2.022909
+      },
+      "budget": {
+        "triangles": 4172,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Quadruped/Yali",
+        "variant": "STONE",
+        "shift": [
+          0,
+          0.0281,
+          0
+        ]
+      },
+      "credit": "Yali by Laura Paoletti, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Quadruped/yali-stone/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Quadruped/yali-stone/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Quadruped/yali-stone/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Quadruped/yali-stone/back.svg"
+        }
+      ]
+    },
+    {
       "id": "alice/Slitherer/hermit-snail",
       "section": "cast",
       "class": "Slitherer",
@@ -56673,7 +59021,27 @@
         "model": "models/alice/Slitherer/hermit-snail.glb",
         "thumbnail": "thumbnails/alice/Slitherer/hermit-snail.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "head",
+        "jaw",
+        "leftEye",
+        "leftEyelid",
+        "rightEye",
+        "rightEyelid",
+        "tail",
+        "tail2",
+        "tail3",
+        "tail4",
+        "tail5",
+        "shell",
+        "leftTentacle",
+        "leftTentacle2",
+        "leftTentacle3",
+        "rightTentacle",
+        "rightTentacle2",
+        "rightTentacle3"
+      ],
       "defaultSize": {
         "height": 0.955766
       },
@@ -56792,6 +59160,112 @@
         {
           "facing": "back",
           "file": "sketches/alice/Slitherer/long-neck-snail/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Slitherer/nagi",
+      "section": "cast",
+      "class": "Slitherer",
+      "displayName": "Nagi",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Slitherer/nagi.glb",
+        "thumbnail": "thumbnails/alice/Slitherer/nagi.webp"
+      },
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "jaw",
+        "leftEye",
+        "leftEyelid",
+        "rightEye",
+        "tail",
+        "leftEar",
+        "leftEarTip",
+        "rightEar",
+        "rightEarTip",
+        "tail2",
+        "tail3",
+        "tail4",
+        "leftClavicle",
+        "leftShoulder",
+        "leftElbow",
+        "leftWrist",
+        "leftHand",
+        "leftPinkyFinger",
+        "leftPinkyFingerKnuckle",
+        "leftMiddleFinger",
+        "leftMiddleFingerKnuckle",
+        "leftRingFinger",
+        "leftRingFingerKnuckle",
+        "leftIndexFinger",
+        "leftIndexFingerKnuckle",
+        "leftThumb",
+        "leftThumbKnuckle",
+        "leftThumbTip",
+        "rightClavicle",
+        "rightShoulder",
+        "rightElbow",
+        "rightWrist",
+        "rightHand",
+        "rightPinkyFinger",
+        "rightPinkyFingerKnuckle",
+        "rightMiddleFinger",
+        "rightMiddleFingerKnuckle",
+        "rightRingFinger",
+        "rightRingFingerKnuckle",
+        "rightIndexFinger",
+        "rightIndexFingerKnuckle",
+        "rightThumb",
+        "rightThumbKnuckle",
+        "rightThumbTip"
+      ],
+      "defaultSize": {
+        "height": 1.204291
+      },
+      "budget": {
+        "triangles": 2748,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Slitherer/Nagi",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          0.0061,
+          0
+        ]
+      },
+      "credit": "Nagi by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Slitherer/nagi/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Slitherer/nagi/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Slitherer/nagi/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Slitherer/nagi/back.svg"
         }
       ]
     },
@@ -57096,6 +59570,7 @@
         "frontLeftFin",
         "frontRightFin",
         "spineBase",
+        "spineMiddle",
         "tail"
       ],
       "defaultSize": {
@@ -57445,6 +59920,7 @@
         "frontLeftFin",
         "frontRightFin",
         "spineBase",
+        "spineMiddle",
         "tail"
       ],
       "defaultSize": {
@@ -57892,6 +60368,62 @@
       ]
     },
     {
+      "id": "alice/Transport/biplane-plane-3",
+      "section": "props",
+      "class": "Transport",
+      "displayName": "Biplane, plane 3",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Transport/biplane-plane-3.glb",
+        "thumbnail": "thumbnails/alice/Transport/biplane-plane-3.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 5.816356
+      },
+      "budget": {
+        "triangles": 4134,
+        "textureMaxPx": 512
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Aircraft/Biplane",
+        "variant": "PLANE3",
+        "shift": [
+          0,
+          2.5653,
+          0
+        ]
+      },
+      "credit": "Biplane by Gregory Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Transport/biplane-plane-3/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Transport/biplane-plane-3/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Transport/biplane-plane-3/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Transport/biplane-plane-3/back.svg"
+        }
+      ]
+    },
+    {
       "id": "alice/Transport/biplane-plane-4",
       "section": "props",
       "class": "Transport",
@@ -58056,6 +60588,62 @@
         {
           "facing": "back",
           "file": "sketches/alice/Transport/fishing-boat/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "alice/Transport/pirate-ship",
+      "section": "props",
+      "class": "Transport",
+      "displayName": "Pirate ship",
+      "themes": [
+        "alice"
+      ],
+      "files": {
+        "model": "models/alice/Transport/pirate-ship.glb",
+        "thumbnail": "thumbnails/alice/Transport/pirate-ship.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 16.044174
+      },
+      "budget": {
+        "triangles": 2862,
+        "textureMaxPx": 1024
+      },
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Watercraft/PirateShip",
+        "variant": "DEFAULT",
+        "shift": [
+          0,
+          -0.0056,
+          0
+        ]
+      },
+      "credit": "Pirate ship by Laura Paoletti, 2011, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "source": {
+        "url": "https://www.alice.org/",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/alice/Transport/pirate-ship/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/alice/Transport/pirate-ship/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/alice/Transport/pirate-ship/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/alice/Transport/pirate-ship/back.svg"
         }
       ]
     },
@@ -109173,6 +111761,54 @@
         {
           "facing": "back",
           "file": "sketches/storystage/Prop/volleyball/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/water-bottle",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Bottle of water",
+      "themes": [
+        "everyday",
+        "food"
+      ],
+      "description": "a clear plastic bottle with a blue cap",
+      "files": {
+        "model": "models/storystage/Prop/water-bottle.glb",
+        "thumbnail": "thumbnails/storystage/Prop/water-bottle.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.24
+      },
+      "budget": {
+        "triangles": 2528,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Bottle of water made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/water-bottle/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/water-bottle/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/water-bottle/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/water-bottle/back.svg"
         }
       ]
     },

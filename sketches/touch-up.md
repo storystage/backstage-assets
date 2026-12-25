@@ -1,6 +1,6 @@
 # Sketches to touch up
 
-Written by `tools/make-sketches`: 8919 sketches, 0 replaced by hand, 302 to look at.
+Written by `tools/make-sketches`: 9107 sketches, 0 replaced by hand, 314 to look at.
 
 To replace a sketch, draw it in the same style (black lines 3 units wide on a white shape, the model facing left in side and three-quarter views), save it beside this file, and name it in `touch-up.json` under `overrides`. To draw one simplified (its outer edge and only its long, deep inner lines), name it under `simplified`; to keep one as it is, under `kept`.
 
@@ -8,6 +8,8 @@ To replace a sketch, draw it in the same style (black lines 3 units wide on a wh
 
 | Sketch | Why |
 |---|---|
+| `sketches/alice/Prop/bow/front.svg` | Only 11 units across: hard to see. |
+| `sketches/alice/Prop/bow/back.svg` | Only 11 units across: hard to see. |
 | `sketches/alice/Prop/circus-ground/front.svg` | Only 7 units across: hard to see. |
 | `sketches/alice/Prop/circus-ground/threeQuarter.svg` | Only 7 units across: hard to see. |
 | `sketches/alice/Prop/circus-ground/side.svg` | Only 9 units across: hard to see. |
@@ -25,6 +27,14 @@ To replace a sketch, draw it in the same style (black lines 3 units wide on a wh
 | `sketches/alice/Prop/mars-outpost-stage-small/threeQuarter.svg` | Only 7 units across: hard to see. |
 | `sketches/alice/Prop/mars-outpost-stage-small/side.svg` | Only 9 units across: hard to see. |
 | `sketches/alice/Prop/mars-outpost-stage-small/back.svg` | Only 9 units across: hard to see. |
+| `sketches/alice/Prop/navajo-blanket-flat-bordered/front.svg` | Nothing shows from this side. |
+| `sketches/alice/Prop/navajo-blanket-flat-bordered/threeQuarter.svg` | Nothing shows from this side. |
+| `sketches/alice/Prop/navajo-blanket-flat-bordered/side.svg` | Nothing shows from this side. |
+| `sketches/alice/Prop/navajo-blanket-flat-bordered/back.svg` | Nothing shows from this side. |
+| `sketches/alice/Prop/navajo-blanket-flat-zig-zags/front.svg` | Nothing shows from this side. |
+| `sketches/alice/Prop/navajo-blanket-flat-zig-zags/threeQuarter.svg` | Nothing shows from this side. |
+| `sketches/alice/Prop/navajo-blanket-flat-zig-zags/side.svg` | Nothing shows from this side. |
+| `sketches/alice/Prop/navajo-blanket-flat-zig-zags/back.svg` | Nothing shows from this side. |
 | `sketches/alice/Prop/pond-desert-oasis/front.svg` | Only 6 units across: hard to see. |
 | `sketches/alice/Prop/pond-desert-oasis/threeQuarter.svg` | Only 5 units across: hard to see. |
 | `sketches/alice/Prop/pond-desert-oasis/side.svg` | Only 6 units across: hard to see. |
@@ -49,6 +59,8 @@ To replace a sketch, draw it in the same style (black lines 3 units wide on a wh
 | `sketches/alice/Prop/snowboard-adult-red/side.svg` | Only 11 units across: hard to see. |
 | `sketches/alice/Prop/snowboard-baby-orange/side.svg` | Only 11 units across: hard to see. |
 | `sketches/alice/Prop/snowboard-baby-pink/side.svg` | Only 11 units across: hard to see. |
+| `sketches/alice/Prop/spear/threeQuarter.svg` | Only 9 units across: hard to see. |
+| `sketches/alice/Prop/spear/side.svg` | Only 8 units across: hard to see. |
 | `sketches/alice/Prop/staff/front.svg` | Only 10 units across: hard to see. |
 | `sketches/alice/Prop/staff/threeQuarter.svg` | Only 10 units across: hard to see. |
 | `sketches/alice/Prop/staff/side.svg` | Only 10 units across: hard to see. |
@@ -420,8 +432,11 @@ Their skeletons don't map onto the joint map (spec 17, section 2a), so they have
 - `alice/Quadruped/tiger`
 - `alice/Quadruped/wolf`
 - `alice/Quadruped/yak`
+- `alice/Quadruped/yali-default`
+- `alice/Quadruped/yali-stone`
 - `alice/Slitherer/hermit-snail`
 - `alice/Slitherer/long-neck-snail`
+- `alice/Slitherer/nagi`
 - `alice/Swimmer/arapaima`
 - `alice/Swimmer/blue-tang`
 - `alice/Swimmer/carp-gold`

@@ -42,6 +42,26 @@
       }
     },
     {
+      "id": "alice/Transport/biplane-plane-3",
+      "displayName": "Biplane, plane 3",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Aircraft/Biplane",
+        "variant": "PLANE3"
+      },
+      "credit": "Biplane by Gregory Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Transport/biplane-plane-3.glb"
+      }
+    },
+    {
       "id": "alice/Transport/biplane-plane-4",
       "displayName": "Biplane, plane 4",
       "class": "Transport",
@@ -282,6 +302,26 @@
       "page": "https://www.alice.org/",
       "fetch": {
         "generated": "alice/Biped/cheshire-cat-default.glb"
+      }
+    },
+    {
+      "id": "alice/Biped/curupira",
+      "displayName": "Curupira",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Biped/Curupira",
+        "variant": "DEFAULT"
+      },
+      "credit": "Curupira by Laura Paoletti, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Biped/curupira.glb"
       }
     },
     {
@@ -550,6 +590,26 @@
       }
     },
     {
+      "id": "alice/Biped/mapinguari",
+      "displayName": "Mapinguari",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Biped/Mapinguari",
+        "variant": "DEFAULT"
+      },
+      "credit": "Mapinguari by Matt Gillmeister, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Biped/mapinguari.glb"
+      }
+    },
+    {
       "id": "alice/Biped/march-hare",
       "displayName": "March hare",
       "class": "Biped",
@@ -567,6 +627,26 @@
       "page": "https://www.alice.org/",
       "fetch": {
         "generated": "alice/Biped/march-hare.glb"
+      }
+    },
+    {
+      "id": "alice/Biped/monkey-king",
+      "displayName": "Monkey King",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Biped/MonkeyKing",
+        "variant": "DEFAULT"
+      },
+      "credit": "Monkey King by Matt Gillmeister, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Biped/monkey-king.glb"
       }
     },
     {
@@ -1012,6 +1092,26 @@
       }
     },
     {
+      "id": "alice/Biped/rakshasa",
+      "displayName": "Rakshasa",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Biped/Rakshasa",
+        "variant": "DEFAULT"
+      },
+      "credit": "Rakshasa by Pei Hong Tan, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Biped/rakshasa.glb"
+      }
+    },
+    {
       "id": "alice/Biped/skadi",
       "displayName": "Skadi",
       "class": "Biped",
@@ -1131,6 +1231,26 @@
       "page": "https://www.alice.org/",
       "fetch": {
         "generated": "alice/Biped/snow-woman.glb"
+      }
+    },
+    {
+      "id": "alice/Biped/stuffed-tiger",
+      "displayName": "Stuffed tiger",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Biped/StuffedTiger",
+        "variant": "DEFAULT"
+      },
+      "credit": "Stuffed tiger by Laura Paoletti, 2011, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Biped/stuffed-tiger.glb"
       }
     },
     {
@@ -3443,6 +3563,46 @@
       }
     },
     {
+      "id": "alice/Prop/arrow",
+      "displayName": "Arrow",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Arrow",
+        "variant": "DEFAULT"
+      },
+      "credit": "Arrow by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/arrow.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/arrows",
+      "displayName": "Arrows",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Arrows",
+        "variant": "DEFAULT"
+      },
+      "credit": "Arrows by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/arrows.glb"
+      }
+    },
+    {
       "id": "alice/Prop/bamboo-cluster-1",
       "displayName": "Bamboo, cluster 1",
       "class": "Prop",
@@ -4010,6 +4170,26 @@
       "page": "https://www.alice.org/",
       "fetch": {
         "generated": "alice/Prop/boulder-boulder-5-red.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/bow",
+      "displayName": "Bow",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Bow",
+        "variant": "DEFAULT"
+      },
+      "credit": "Bow by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/bow.glb"
       }
     },
     {
@@ -6720,6 +6900,26 @@
       }
     },
     {
+      "id": "alice/Prop/hogan",
+      "displayName": "Hogan",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Hogan",
+        "variant": "DEFAULT"
+      },
+      "credit": "Hogan by Ethan Gagorik, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/hogan.glb"
+      }
+    },
+    {
       "id": "alice/Prop/hook-and-bobber",
       "displayName": "Hook and bobber",
       "class": "Prop",
@@ -8770,6 +8970,26 @@
       }
     },
     {
+      "id": "alice/Prop/mjolnir",
+      "displayName": "Mjolnir",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Mjolnir",
+        "variant": "DEFAULT"
+      },
+      "credit": "Mjolnir by Pei Hong Tan, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/mjolnir.glb"
+      }
+    },
+    {
       "id": "alice/Prop/moon-face",
       "displayName": "Moon face",
       "class": "Prop",
@@ -8867,6 +9087,88 @@
       "page": "https://www.alice.org/",
       "fetch": {
         "generated": "alice/Prop/mushroom-tall-white.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/navajo-blanket-flat-bordered",
+      "displayName": "Navajo blanket, flat bordered",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/NavajoBlanket",
+        "variant": "FLAT_BORDERED"
+      },
+      "bothSides": true,
+      "credit": "Navajo blanket by Pei Hong Tan, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/navajo-blanket-flat-bordered.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/navajo-blanket-flat-zig-zags",
+      "displayName": "Navajo blanket, flat zig zags",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/NavajoBlanket",
+        "variant": "FLAT_ZIG_ZAGS"
+      },
+      "bothSides": true,
+      "credit": "Navajo blanket by Pei Hong Tan, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/navajo-blanket-flat-zig-zags.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/navajo-blanket-rolled-bordered",
+      "displayName": "Navajo blanket, rolled bordered",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/NavajoBlanket",
+        "variant": "ROLLED_BORDERED"
+      },
+      "credit": "Navajo blanket by Pei Hong Tan, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/navajo-blanket-rolled-bordered.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/navajo-blanket-rolled-zig-zags",
+      "displayName": "Navajo blanket, rolled zig zags",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/NavajoBlanket",
+        "variant": "ROLLED_ZIG_ZAGS"
+      },
+      "credit": "Navajo blanket by Pei Hong Tan, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/navajo-blanket-rolled-zig-zags.glb"
       }
     },
     {
@@ -9792,6 +10094,26 @@
       }
     },
     {
+      "id": "alice/Prop/prayer-flags",
+      "displayName": "Prayer flags",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/PrayerFlags",
+        "variant": "DEFAULT"
+      },
+      "credit": "Prayer flags by Laura Paoletti, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/prayer-flags.glb"
+      }
+    },
+    {
       "id": "alice/Prop/prickly-pear-cactus-large",
       "displayName": "Prickly pear cactus, large",
       "class": "Prop",
@@ -9932,6 +10254,46 @@
       }
     },
     {
+      "id": "alice/Prop/quiver-default",
+      "displayName": "Quiver, plain",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Quiver",
+        "variant": "DEFAULT"
+      },
+      "credit": "Quiver by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/quiver-default.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/quiver-quiver-arrows",
+      "displayName": "Quiver, arrows",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Quiver",
+        "variant": "QUIVER_ARROWS"
+      },
+      "credit": "Quiver by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/quiver-quiver-arrows.glb"
+      }
+    },
+    {
       "id": "alice/Prop/railroad-track-right-curve-trestle",
       "displayName": "Railroad track, right curve trestle",
       "class": "Prop",
@@ -10049,6 +10411,26 @@
       "page": "https://www.alice.org/",
       "fetch": {
         "generated": "alice/Prop/rattler-cottage.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/red-rover",
+      "displayName": "Red Rover",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/RedRover",
+        "variant": "DEFAULT"
+      },
+      "credit": "Red Rover by John DeRiggi, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/red-rover.glb"
       }
     },
     {
@@ -11324,6 +11706,46 @@
       }
     },
     {
+      "id": "alice/Prop/shrine",
+      "displayName": "Shrine",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Shrine",
+        "variant": "DEFAULT"
+      },
+      "credit": "Shrine by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/shrine.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/shrine-lantern",
+      "displayName": "Shrine lantern",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/ShrineLantern",
+        "variant": "DEFAULT"
+      },
+      "credit": "Shrine lantern by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/shrine-lantern.glb"
+      }
+    },
+    {
       "id": "alice/Prop/ski",
       "displayName": "Ski",
       "class": "Prop",
@@ -11542,6 +11964,26 @@
       "page": "https://www.alice.org/",
       "fetch": {
         "generated": "alice/Prop/space-station.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/spear",
+      "displayName": "Spear",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/Spear",
+        "variant": "DEFAULT"
+      },
+      "credit": "Spear by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/spear.glb"
       }
     },
     {
@@ -14848,6 +15290,27 @@
       }
     },
     {
+      "id": "alice/Prop/wack-amole",
+      "displayName": "Mole game",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/WackAMole",
+        "variant": "DEFAULT"
+      },
+      "bothSides": true,
+      "credit": "Mole game by Matt Kline, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/wack-amole.glb"
+      }
+    },
+    {
       "id": "alice/Prop/wack-amole-hammer",
       "displayName": "Mole game hammer",
       "class": "Prop",
@@ -15145,6 +15608,86 @@
       "page": "https://www.alice.org/",
       "fetch": {
         "generated": "alice/Prop/water-tank-pillar-sand.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/water-tank-shrine-gold",
+      "displayName": "Water tank shrine, gold",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/WaterTankShrine",
+        "variant": "GOLD"
+      },
+      "credit": "Water tank shrine by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/water-tank-shrine-gold.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/water-tank-shrine-gray",
+      "displayName": "Water tank shrine, grey",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/WaterTankShrine",
+        "variant": "GRAY"
+      },
+      "credit": "Water tank shrine by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/water-tank-shrine-gray.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/water-tank-shrine-red",
+      "displayName": "Water tank shrine, red",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/WaterTankShrine",
+        "variant": "RED"
+      },
+      "credit": "Water tank shrine by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/water-tank-shrine-red.glb"
+      }
+    },
+    {
+      "id": "alice/Prop/water-tank-shrine-sand",
+      "displayName": "Water tank shrine, sand",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Prop/WaterTankShrine",
+        "variant": "SAND"
+      },
+      "credit": "Water tank shrine by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Prop/water-tank-shrine-sand.glb"
       }
     },
     {
@@ -17449,6 +17992,46 @@
       }
     },
     {
+      "id": "alice/Quadruped/yali-default",
+      "displayName": "Yali, plain",
+      "class": "Quadruped",
+      "section": "cast",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Quadruped/Yali",
+        "variant": "DEFAULT"
+      },
+      "credit": "Yali by Laura Paoletti, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Quadruped/yali-default.glb"
+      }
+    },
+    {
+      "id": "alice/Quadruped/yali-stone",
+      "displayName": "Yali, stone",
+      "class": "Quadruped",
+      "section": "cast",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Quadruped/Yali",
+        "variant": "STONE"
+      },
+      "credit": "Yali by Laura Paoletti, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Quadruped/yali-stone.glb"
+      }
+    },
+    {
       "id": "alice/Slitherer/hermit-snail",
       "displayName": "Hermit snail",
       "class": "Slitherer",
@@ -17486,6 +18069,26 @@
       "page": "https://www.alice.org/",
       "fetch": {
         "generated": "alice/Slitherer/long-neck-snail.glb"
+      }
+    },
+    {
+      "id": "alice/Slitherer/nagi",
+      "displayName": "Nagi",
+      "class": "Slitherer",
+      "section": "cast",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Slitherer/Nagi",
+        "variant": "DEFAULT"
+      },
+      "credit": "Nagi by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Slitherer/nagi.glb"
       }
     },
     {
@@ -17746,6 +18349,27 @@
       "page": "https://www.alice.org/",
       "fetch": {
         "generated": "alice/Transport/fishing-boat.glb"
+      }
+    },
+    {
+      "id": "alice/Transport/pirate-ship",
+      "displayName": "Pirate ship",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "alice"
+      ],
+      "licence": "permission",
+      "permission": "docs/legal/permissions/cmu-alice-models.md",
+      "alice": {
+        "key": "Watercraft/PirateShip",
+        "variant": "DEFAULT"
+      },
+      "bothSides": true,
+      "credit": "Pirate ship by Laura Paoletti, 2011, from Alice 3, Carnegie Mellon University, changed for StoryStage",
+      "page": "https://www.alice.org/",
+      "fetch": {
+        "generated": "alice/Transport/pirate-ship.glb"
       }
     },
     {

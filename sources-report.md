@@ -11,12 +11,13 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Biped/big-bad-wolf` | Big bad wolf | permission | cast | 4316 | 512 | yes | mapped | 1.66 m | glTF | — | 16 |
 | `alice/Biped/black-cat` | Black cat | permission | cast | 3904 | 512 | yes | mapped | 0.5 m | glTF | — | 16 |
 | `alice/Biped/bunny` | Bunny | permission | cast | 2886 | 512 | yes | mapped | 0.59 m | glTF | — | 16 |
-| `alice/Biped/cheshire-cat-cheshire-cat-grin` | Cheshire cat, grin | permission | cast | 148 | 512 | yes | prop-only (missing hips, spine, head, leftUpperArm, leftLowerArm, leftHand, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot) | 0.08 m | glTF | — | 4 |
+| `alice/Biped/cheshire-cat-cheshire-cat-grin` | Cheshire cat, grin | permission | cast | 148 | 512 | yes | mapped | 0.08 m | glTF | — | 4 |
 | `alice/Biped/cheshire-cat-default` | Cheshire cat, plain | permission | cast | 3382 | 512 | yes | mapped | 1.34 m | glTF | — | 16 |
+| `alice/Biped/curupira` | Curupira | permission | cast | 3758 | 512 | yes | mapped | 0.89 m | glTF | — | 16 |
 | `alice/Biped/freya` | Freya (Alice) | permission | cast | 7258 | 512 | yes | mapped | 1.48 m | glTF | — | 16 |
 | `alice/Biped/ghost-default` | Ghost, plain | permission | cast | 2066 | 512 | yes | mapped | 1.32 m | glTF | — | 16 |
 | `alice/Biped/ghost-mitts` | Ghost, mitts | permission | cast | 2438 | 512 | yes | mapped | 1.32 m | glTF | — | 16 |
-| `alice/Biped/ghost-sheet` | Ghost, sheet | permission | cast | 1772 | 512 | yes | prop-only (missing leftFoot, rightFoot) | 1.28 m | glTF | — | 4 |
+| `alice/Biped/ghost-sheet` | Ghost, sheet | permission | cast | 1772 | 512 | yes | mapped | 1.28 m | glTF | — | 4 |
 | `alice/Biped/golden-monkey-black` | Golden monkey, black | permission | cast | 2258 | 512 | yes | mapped | 1.05 m | glTF | — | 16 |
 | `alice/Biped/golden-monkey-brown` | Golden monkey, brown | permission | cast | 2258 | 512 | yes | mapped | 1.05 m | glTF | — | 16 |
 | `alice/Biped/golden-monkey-gold` | Golden monkey, gold | permission | cast | 2258 | 512 | yes | mapped | 1.05 m | glTF | — | 16 |
@@ -26,7 +27,9 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Biped/loki` | Loki | permission | cast | 7383 | 512 | yes | mapped | 1.77 m | glTF | — | 16 |
 | `alice/Biped/mad-hatter` | Mad hatter | permission | cast | 6752 | 1024 | yes | mapped | 1.93 m | glTF | — | 16 |
 | `alice/Biped/mandril` | Mandrill | permission | cast | 4394 | 512 | yes | mapped | 1.45 m | glTF | — | 16 |
+| `alice/Biped/mapinguari` | Mapinguari | permission | cast | 3980 | 512 | yes | mapped | 1.84 m | glTF | — | 16 |
 | `alice/Biped/march-hare` | March hare | permission | cast | 3872 | 512 | yes | mapped | 1.69 m | glTF | — | 16 |
+| `alice/Biped/monkey-king` | Monkey King | permission | cast | 4456 | 512 | yes | mapped | 1.3 m | glTF | — | 16 |
 | `alice/Biped/odin` | Odin | permission | cast | 5908 | 512 | yes | mapped | 1.91 m | glTF | — | 16 |
 | `alice/Biped/ogre-brown` | Ogre, brown | permission | cast | 5090 | 512 | yes | mapped | 2 m | glTF | — | 16 |
 | `alice/Biped/ogre-green` | Ogre, green | permission | cast | 5090 | 512 | yes | mapped | 2 m | glTF | — | 16 |
@@ -47,14 +50,16 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Biped/playing-card-three-3` | Playing card, three | permission | cast | 3922 | 512 | yes | mapped | 1.61 m | glTF | — | 16 |
 | `alice/Biped/playing-card-two-2` | Playing card, two | permission | cast | 3922 | 512 | yes | mapped | 1.61 m | glTF | — | 16 |
 | `alice/Biped/pumpkin-head-default` | Pumpkin head, plain | permission | cast | 5892 | 512 | yes | mapped | 1.43 m | glTF | — | 16 |
-| `alice/Biped/pumpkin-head-headless` | Pumpkin head, headless | permission | cast | 3846 | 512 | yes | prop-only (missing head) | 1.03 m | glTF | — | 4 |
+| `alice/Biped/pumpkin-head-headless` | Pumpkin head, headless | permission | cast | 3846 | 512 | yes | mapped | 1.03 m | glTF | — | 4 |
 | `alice/Biped/queen-of-hearts` | Queen of hearts | permission | cast | 4118 | 512 | yes | mapped | 1.97 m | glTF | — | 16 |
+| `alice/Biped/rakshasa` | Rakshasa | permission | cast | 5714 | 512 | yes | mapped | 1.6 m | glTF | — | 16 |
 | `alice/Biped/skadi` | Skadi | permission | cast | 6508 | 1024 | yes | mapped | 1.95 m | glTF | — | 16 |
 | `alice/Biped/skeleton-default` | Skeleton, plain | permission | cast | 6440 | 512 | yes | mapped | 1.75 m | glTF | — | 16 |
 | `alice/Biped/skeleton-with-coat` | Skeleton, with coat | permission | cast | 7900 | 512 | yes | mapped | 1.88 m | glTF | — | 16 |
 | `alice/Biped/skeleton-with-hat` | Skeleton, with hat | permission | cast | 6852 | 512 | yes | mapped | 1.88 m | glTF | — | 16 |
 | `alice/Biped/snow-man` | Snowman | permission | cast | 5372 | 512 | yes | mapped | 1.99 m | glTF | — | 16 |
 | `alice/Biped/snow-woman` | Snow woman | permission | cast | 3376 | 512 | yes | mapped | 1.98 m | glTF | — | 16 |
+| `alice/Biped/stuffed-tiger` | Stuffed tiger | permission | cast | 2124 | 512 | yes | mapped | 1.01 m | glTF | — | 16 |
 | `alice/Biped/thor` | Thor | permission | cast | 8514 | 512 | yes | mapped | 1.88 m | glTF | — | 16 |
 | `alice/Biped/tortoise` | Tortoise (Alice) | permission | cast | 1908 | 512 | yes | mapped | 0.65 m | glTF | — | 16 |
 | `alice/Biped/troll` | Troll | permission | cast | 3664 | 512 | yes | mapped | 1.59 m | glTF | — | 16 |
@@ -156,6 +161,8 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Prop/ancient-temple-well-sand` | Ancient temple well, sand | permission | set | 5612 | 512 | yes | none | 1.22 m | glTF | — | 4 |
 | `alice/Prop/arm-arm-l` | Arm, left | permission | props | 208 | 512 | yes | none | 0.04 m | glTF | — | 4 |
 | `alice/Prop/arm-arm-r` | Arm, right | permission | props | 208 | 512 | yes | none | 0.04 m | glTF | — | 4 |
+| `alice/Prop/arrow` | Arrow | permission | props | 304 | 512 | yes | none | 0.06 m | glTF | — | 4 |
+| `alice/Prop/arrows` | Arrows | permission | props | 763 | 512 | yes | none | 0.38 m | glTF | — | 4 |
 | `alice/Prop/bamboo-cluster-1` | Bamboo, cluster 1 | permission | set | 5256 | 256 | yes | none | 2.12 m | glTF | — | 4 |
 | `alice/Prop/bamboo-cluster-2` | Bamboo, cluster 2 | permission | set | 4332 | 256 | yes | none | 2.12 m | glTF | — | 4 |
 | `alice/Prop/bamboo-cluster-3` | Bamboo, cluster 3 | permission | set | 4332 | 256 | yes | none | 2.12 m | glTF | — | 4 |
@@ -184,6 +191,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Prop/boulder-boulder-5-brown` | Boulder, 5 brown | permission | set | 470 | 512 | yes | none | 0.47 m | glTF | — | 4 |
 | `alice/Prop/boulder-boulder-5-gray` | Boulder, 5 grey | permission | set | 470 | 512 | yes | none | 0.47 m | glTF | — | 4 |
 | `alice/Prop/boulder-boulder-5-red` | Boulder, 5 red | permission | set | 470 | 512 | yes | none | 0.47 m | glTF | — | 4 |
+| `alice/Prop/bow` | Bow | permission | props | 656 | 512 | yes | none | 1.22 m | glTF | — | 4 |
 | `alice/Prop/bowling-pin` | Bowling pin | permission | props | 176 | 512 | yes | none | 0.4 m | glTF | — | 4 |
 | `alice/Prop/bridge` | Bridge | permission | set | 2808 | 512 | yes | none | 1.94 m | glTF | — | 4 |
 | `alice/Prop/bush-squat` | Bush, squat | permission | set | 192 | 256 | yes | none | 0.82 m | glTF | — | 4 |
@@ -318,6 +326,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Prop/haunted-house` | Haunted house | permission | set | 7632 | 1024 | yes | none | 9.38 m | glTF | — | 4 |
 | `alice/Prop/head-of-pumpkin` | Head of pumpkin | permission | props | 1766 | 512 | yes | none | 0.49 m | glTF | — | 4 |
 | `alice/Prop/hedge` | Hedge | permission | set | 256 | 512 | yes | none | 1.49 m | glTF | — | 4 |
+| `alice/Prop/hogan` | Hogan | permission | set | 4561 | 512 | yes | none | 3.82 m | glTF | — | 4 |
 | `alice/Prop/hook-and-bobber` | Hook and bobber | permission | props | 195 | 256 | yes | none | 0.09 m | glTF | — | 4 |
 | `alice/Prop/ice-block` | Ice block | permission | props | 1090 | 512 | yes | none | 2.35 m | glTF | — | 4 |
 | `alice/Prop/ice-block-half-back` | Ice block half, back | permission | props | 682 | 512 | yes | none | 2.11 m | glTF | — | 4 |
@@ -420,11 +429,16 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Prop/mausoleum-pieces-pillar` | Mausoleum pieces, pillar | permission | set | 204 | 1024 | yes | none | 0.96 m | glTF | — | 4 |
 | `alice/Prop/mausoleum-pieces-pillar-tall` | Mausoleum pieces, pillar tall | permission | set | 228 | 1024 | yes | none | 1.32 m | glTF | — | 4 |
 | `alice/Prop/mausoleum-pieces-rotunda` | Mausoleum pieces, rotunda | permission | set | 2588 | 1024 | yes | none | 3.85 m | glTF | — | 4 |
+| `alice/Prop/mjolnir` | Mjolnir | permission | props | 648 | 512 | yes | none | 0.75 m | glTF | — | 4 |
 | `alice/Prop/moon-face` | Moon face | permission | set | 2682 | 512 | yes | none | 1.7 m | glTF | — | 4 |
 | `alice/Prop/mushroom-short-red` | Mushroom, short red | permission | props | 526 | 512 | yes | none | 1.52 m | glTF | — | 4 |
 | `alice/Prop/mushroom-short-white` | Mushroom, short white | permission | props | 310 | 512 | yes | none | 0.66 m | glTF | — | 4 |
 | `alice/Prop/mushroom-tall-red` | Mushroom, tall red | permission | props | 526 | 512 | yes | none | 3.03 m | glTF | — | 4 |
 | `alice/Prop/mushroom-tall-white` | Mushroom, tall white | permission | props | 322 | 512 | yes | none | 2.82 m | glTF | — | 4 |
+| `alice/Prop/navajo-blanket-flat-bordered` | Navajo blanket, flat bordered | permission | props | 14 | 512 | yes | none | 1 m | glTF | — | 4 |
+| `alice/Prop/navajo-blanket-flat-zig-zags` | Navajo blanket, flat zig zags | permission | props | 14 | 512 | yes | none | 1 m | glTF | — | 4 |
+| `alice/Prop/navajo-blanket-rolled-bordered` | Navajo blanket, rolled bordered | permission | props | 406 | 512 | yes | none | 0.18 m | glTF | — | 4 |
+| `alice/Prop/navajo-blanket-rolled-zig-zags` | Navajo blanket, rolled zig zags | permission | props | 406 | 512 | yes | none | 0.18 m | glTF | — | 4 |
 | `alice/Prop/nicholas-bust` | Nicholas bust | permission | props | 1964 | 512 | yes | none | 0.78 m | glTF | — | 4 |
 | `alice/Prop/nordic-house-one-story` | Nordic house, one storey | permission | set | 2564 | 512 | yes | none | 4.3 m | glTF | — | 4 |
 | `alice/Prop/nordic-house-three-story` | Nordic house, three storey | permission | set | 6250 | 512 | yes | none | 7.41 m | glTF | — | 4 |
@@ -471,6 +485,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Prop/potion-small-puce` | Potion, small puce | permission | props | 156 | 256 | yes | none | 0.2 m | glTF | — | 4 |
 | `alice/Prop/potion-spring-green` | Potion, spring green | permission | props | 228 | 256 | yes | none | 0.25 m | glTF | — | 4 |
 | `alice/Prop/potion-yellow` | Potion, yellow | permission | props | 92 | 256 | yes | none | 0.17 m | glTF | — | 4 |
+| `alice/Prop/prayer-flags` | Prayer flags | permission | props | 274 | 256 | yes | none | 2.66 m | glTF | — | 4 |
 | `alice/Prop/prickly-pear-cactus-large` | Prickly pear cactus, large | permission | set | 7810 | 1024 | yes | none | 0.95 m | glTF | — | 4 |
 | `alice/Prop/prickly-pear-cactus-large-with-fruit` | Prickly pear cactus, large with fruit | permission | set | 11506 | 1024 | yes | none | 0.97 m | glTF | — | 4 |
 | `alice/Prop/prickly-pear-cactus-medium` | Prickly pear cactus, medium | permission | set | 9310 | 1024 | yes | none | 0.64 m | glTF | — | 4 |
@@ -478,12 +493,15 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Prop/prickly-pear-cactus-small` | Prickly pear cactus, small | permission | set | 4288 | 1024 | yes | none | 0.44 m | glTF | — | 4 |
 | `alice/Prop/pumpkin` | Pumpkin (Alice) | permission | props | 1490 | 512 | yes | none | 0.49 m | glTF | — | 4 |
 | `alice/Prop/quilt` | Quilt | permission | props | 616 | 512 | yes | none | 0.14 m | glTF | — | 4 |
+| `alice/Prop/quiver-default` | Quiver, plain | permission | props | 310 | 512 | yes | none | 0.43 m | glTF | — | 4 |
+| `alice/Prop/quiver-quiver-arrows` | Quiver, arrows | permission | props | 1073 | 512 | yes | none | 0.58 m | glTF | — | 4 |
 | `alice/Prop/railroad-track-right-curve-trestle` | Railroad track, right curve trestle | permission | set | 1316 | 512 | yes | none | 0.33 m | glTF | — | 4 |
 | `alice/Prop/railroad-track-right-curve-trestle-mirror` | Railroad track, right curve trestle mirror | permission | set | 1316 | 512 | yes | none | 0.33 m | glTF | — | 4 |
 | `alice/Prop/railroad-track-slight-curve-trestle` | Railroad track, slight curve trestle | permission | set | 692 | 512 | yes | none | 0.33 m | glTF | — | 4 |
 | `alice/Prop/railroad-track-slight-curve-trestle-mirror` | Railroad track, slight curve trestle mirror | permission | set | 692 | 512 | yes | none | 0.33 m | glTF | — | 4 |
 | `alice/Prop/railroad-track-straight-trestle` | Railroad track, straight trestle | permission | set | 284 | 512 | yes | none | 0.32 m | glTF | — | 4 |
 | `alice/Prop/rattler-cottage` | Rattler cottage | permission | set | 2028 | 1024 | yes | none | 3.3 m | glTF | — | 4 |
+| `alice/Prop/red-rover` | Red Rover | permission | props | 6881 | 1024 | yes | none | 1.86 m | glTF | — | 4 |
 | `alice/Prop/rib-cage` | Rib cage | permission | props | 2022 | 512 | yes | none | 0.74 m | glTF | — | 4 |
 | `alice/Prop/ringmaster-coat` | Ringmaster coat | permission | props | 1048 | 512 | yes | none | 1.1 m | glTF | — | 4 |
 | `alice/Prop/river-piece-bow-1-blue` | River piece, bow 1 blue | permission | set | 1899 | 512 | yes | none | 0.86 m | glTF | — | 4 |
@@ -547,6 +565,8 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Prop/seaweed-seaweed-2` | Seaweed, 2 | permission | set | 644 | 512 | yes | none | 1.5 m | glTF | — | 4 |
 | `alice/Prop/seaweed-seaweed-3` | Seaweed, 3 | permission | set | 644 | 512 | yes | none | 0.94 m | glTF | — | 4 |
 | `alice/Prop/shovel` | Shovel | permission | props | 210 | 512 | yes | none | 1.25 m | glTF | — | 4 |
+| `alice/Prop/shrine` | Shrine | permission | set | 5892 | 512 | yes | none | 1.94 m | glTF | — | 4 |
+| `alice/Prop/shrine-lantern` | Shrine lantern | permission | props | 766 | 256 | yes | none | 0.37 m | glTF | — | 4 |
 | `alice/Prop/ski` | Ski | permission | props | 120 | 512 | yes | none | 0.09 m | glTF | — | 4 |
 | `alice/Prop/skull` | Skull | permission | props | 746 | 512 | yes | none | 0.38 m | glTF | — | 4 |
 | `alice/Prop/sled` | Sled | permission | props | 1022 | 512 | yes | none | 0.26 m | glTF | — | 4 |
@@ -558,6 +578,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Prop/soccer-ball` | Football | permission | props | 216 | 512 | yes | none | 0.28 m | glTF | — | 4 |
 | `alice/Prop/soccer-goal` | Football goal | permission | props | 722 | 512 | yes | none | 1.53 m | glTF | — | 4 |
 | `alice/Prop/space-station` | Space station | permission | set | 6830 | 1024 | yes | none | 150.11 m | glTF | — | 4 |
+| `alice/Prop/spear` | Spear | permission | props | 440 | 512 | yes | none | 2.56 m | glTF | — | 4 |
 | `alice/Prop/spell-book` | Spell book | permission | props | 92 | 256 | yes | none | 0.11 m | glTF | — | 4 |
 | `alice/Prop/spiral-shell` | Spiral shell | permission | props | 394 | 1024 | yes | none | 0.26 m | glTF | — | 4 |
 | `alice/Prop/staff` | Staff | permission | props | 28 | 256 | yes | none | 1.57 m | glTF | — | 4 |
@@ -717,6 +738,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Prop/tunnel-shallow` | Tunnel, shallow | permission | set | 2432 | 512 | yes | none | 8.69 m | glTF | — | 4 |
 | `alice/Prop/upper-arm-upper-arm-l` | Upper arm, left | permission | props | 194 | 512 | yes | none | 0.05 m | glTF | — | 4 |
 | `alice/Prop/upper-arm-upper-arm-r` | Upper arm, right | permission | props | 194 | 512 | yes | none | 0.05 m | glTF | — | 4 |
+| `alice/Prop/wack-amole` | Mole game | permission | props | 1114 | 512 | yes | none | 1.73 m | glTF | — | 4 |
 | `alice/Prop/wack-amole-hammer` | Mole game hammer | permission | props | 382 | 512 | yes | none | 0.4 m | glTF | — | 4 |
 | `alice/Prop/wagon-bed` | Wagon bed | permission | props | 418 | 512 | yes | none | 0.4 m | glTF | — | 4 |
 | `alice/Prop/wagon-desk` | Wagon desk | permission | props | 2200 | 512 | yes | none | 2 m | glTF | — | 4 |
@@ -728,6 +750,10 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Prop/water-tank-pillar-gray` | Water tank pillar, grey | permission | set | 672 | 512 | yes | none | 4.37 m | glTF | — | 4 |
 | `alice/Prop/water-tank-pillar-red` | Water tank pillar, red | permission | set | 672 | 512 | yes | none | 4.37 m | glTF | — | 4 |
 | `alice/Prop/water-tank-pillar-sand` | Water tank pillar, sand | permission | set | 672 | 512 | yes | none | 4.37 m | glTF | — | 4 |
+| `alice/Prop/water-tank-shrine-gold` | Water tank shrine, gold | permission | set | 398 | 512 | yes | none | 4.73 m | glTF | — | 4 |
+| `alice/Prop/water-tank-shrine-gray` | Water tank shrine, grey | permission | set | 398 | 512 | yes | none | 4.73 m | glTF | — | 4 |
+| `alice/Prop/water-tank-shrine-red` | Water tank shrine, red | permission | set | 398 | 512 | yes | none | 4.73 m | glTF | — | 4 |
+| `alice/Prop/water-tank-shrine-sand` | Water tank shrine, sand | permission | set | 398 | 512 | yes | none | 4.73 m | glTF | — | 4 |
 | `alice/Prop/water-tank-tower-gold` | Water tank tower, gold | permission | set | 10308 | 512 | yes | none | 15.39 m | glTF | — | 4 |
 | `alice/Prop/water-tank-tower-gray` | Water tank tower, grey | permission | set | 10308 | 512 | yes | none | 15.39 m | glTF | — | 4 |
 | `alice/Prop/water-tank-tower-red` | Water tank tower, red | permission | set | 10308 | 512 | yes | none | 15.39 m | glTF | — | 4 |
@@ -764,7 +790,7 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Prop/wych-elm` | Wych elm | permission | set | 1676 | 512 | yes | none | 5.87 m | glTF | — | 4 |
 | `alice/Prop/zuma-rock` | Zuma rock | permission | set | 594 | 512 | yes | none | 3.06 m | glTF | — | 4 |
 | `alice/Quadruped/abyssinian-cat` | Abyssinian cat | permission | cast | 4386 | 512 | yes | mapped | 0.83 m | glTF | — | 4 |
-| `alice/Quadruped/alien-robot` | Alien robot | permission | cast | 6654 | 512 | yes | prop-only (missing head) | 0.75 m | glTF | — | 4 |
+| `alice/Quadruped/alien-robot` | Alien robot | permission | cast | 6654 | 512 | yes | mapped | 0.75 m | glTF | — | 4 |
 | `alice/Quadruped/bear-brown` | Bear, brown | permission | cast | 3984 | 512 | yes | mapped | 1.52 m | glTF | — | 4 |
 | `alice/Quadruped/bear-cub-black` | Bear cub, black | permission | cast | 2094 | 512 | yes | mapped | 0.5 m | glTF | — | 4 |
 | `alice/Quadruped/bear-cub-brown` | Bear cub, brown | permission | cast | 2094 | 512 | yes | mapped | 0.5 m | glTF | — | 4 |
@@ -847,8 +873,11 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Quadruped/tiger` | Tiger (Alice) | permission | cast | 7656 | 512 | yes | mapped | 1.08 m | glTF | — | 4 |
 | `alice/Quadruped/wolf` | Wolf (Alice) | permission | cast | 3592 | 2048 → 1024 | yes | mapped | 0.94 m | glTF | — | 4 |
 | `alice/Quadruped/yak` | Yak | permission | cast | 6060 | 512 | yes | mapped | 1.81 m | glTF | — | 4 |
-| `alice/Slitherer/hermit-snail` | Hermit snail | permission | cast | 2198 | 512 | yes | prop-only (missing spineBase) | 0.96 m | glTF | — | 4 |
+| `alice/Quadruped/yali-default` | Yali, plain | permission | cast | 4172 | 512 | yes | mapped | 2.02 m | glTF | — | 4 |
+| `alice/Quadruped/yali-stone` | Yali, stone | permission | cast | 4172 | 512 | yes | mapped | 2.02 m | glTF | — | 4 |
+| `alice/Slitherer/hermit-snail` | Hermit snail | permission | cast | 2198 | 512 | yes | mapped | 0.96 m | glTF | — | 4 |
 | `alice/Slitherer/long-neck-snail` | Long neck snail | permission | cast | 1958 | 512 | yes | mapped | 1.25 m | glTF | — | 4 |
+| `alice/Slitherer/nagi` | Nagi | permission | cast | 2748 | 512 | yes | mapped | 1.2 m | glTF | — | 4 |
 | `alice/Swimmer/arapaima` | Arapaima | permission | cast | 2072 | 512 | yes | mapped | 1.44 m | glTF | — | 4 |
 | `alice/Swimmer/blue-tang` | Blue tang | permission | cast | 1988 | 512 | yes | mapped | 0.52 m | glTF | — | 4 |
 | `alice/Swimmer/carp-gold` | Carp, gold | permission | cast | 2336 | 512 | yes | mapped | 0.18 m | glTF | — | 4 |
@@ -865,9 +894,11 @@ Written by `tools/backstage-sources` (WP3.7). Before merging, look at each item'
 | `alice/Swimmer/walrus-baby` | Walrus baby | permission | cast | 1962 | 512 | yes | mapped | 0.66 m | glTF | — | 4 |
 | `alice/Transport/biplane-plane-1` | Biplane, plane 1 | permission | props | 4134 | 512 | yes | none | 5.82 m | glTF | — | 4 |
 | `alice/Transport/biplane-plane-2` | Biplane, plane 2 | permission | props | 4134 | 512 | yes | none | 5.82 m | glTF | — | 4 |
+| `alice/Transport/biplane-plane-3` | Biplane, plane 3 | permission | props | 4134 | 512 | yes | none | 5.82 m | glTF | — | 4 |
 | `alice/Transport/biplane-plane-4` | Biplane, plane 4 | permission | props | 4134 | 512 | yes | none | 5.82 m | glTF | — | 4 |
 | `alice/Transport/biplane-plane-5` | Biplane, plane 5 | permission | props | 4134 | 512 | yes | none | 5.82 m | glTF | — | 4 |
 | `alice/Transport/fishing-boat` | Fishing boat | permission | props | 742 | 512 | yes | none | 1.16 m | glTF | — | 4 |
+| `alice/Transport/pirate-ship` | Pirate ship | permission | props | 2862 | 1024 | yes | none | 16.04 m | glTF | — | 4 |
 | `alice/Transport/space-ship` | Spaceship | permission | props | 3492 | 1024 | yes | none | 16.81 m | glTF | — | 4 |
 | `alice/Transport/submarine` | Submarine | permission | props | 5625 | 1024 | yes | none | 4.44 m | glTF | — | 4 |
 | `alice/Transport/train-car-circus` | Train car, circus | permission | props | 4516 | 512 | yes | none | 3.42 m | glTF | — | 4 |
@@ -887,4 +918,4 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 
 **Taken out:** none. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
 
-**Prompter catalogue:** the index in its system prompt is about 10,559 of 12,000 tokens; every full line, which requests carry a few at a time, about 77,917. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 10,576 of 12,000 tokens; every full line, which requests carry a few at a time, about 80,492. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
