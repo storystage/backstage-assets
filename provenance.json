@@ -27857,8 +27857,8 @@
     "source": "open-source-avatars",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/844d60d9ea5832e01e03cace5c75839cd1cf5916/originals/cleaned/lil-teddy.vrm",
-        "sha256": "a5922a4700b163188fe3470821a81b8617c688bc0f8da17e128ac829d00e6eb0"
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/ef12473753a6924dae9784e367545d2b463c570d/originals/cleaned/lil-teddy.vrm",
+        "sha256": "5994cc5d7d9ad6eec84a819bff4b2813c31199fb586b375be71248fe07098459"
       }
     ],
     "retrieved": "2026-12-25",
@@ -27905,8 +27905,8 @@
     "source": "open-source-avatars",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/844d60d9ea5832e01e03cace5c75839cd1cf5916/originals/cleaned/math-book.vrm",
-        "sha256": "fbd967874b11a6ec90df8a472e09fd80ddfa5ab4d8a6ab0c5e0e70a14c9a251e"
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/ef12473753a6924dae9784e367545d2b463c570d/originals/cleaned/math-book.vrm",
+        "sha256": "34d0e4f1d12bdd02cc2d802d807840248414dfb1cb2f1b8d02cc1dac0020f5d1"
       }
     ],
     "retrieved": "2026-12-25",
@@ -39324,16 +39324,16 @@
     "source": "storystage",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/b6c8ee21d902edfe1533b6c93ea76fc6adfaa751/originals/made/amara-pirate.glb",
-        "sha256": "9462097bb75978c18e2a88a192df81c2f8704b30fe9c446cff83b22355161af0"
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/ef12473753a6924dae9784e367545d2b463c570d/originals/made/amara-pirate.glb",
+        "sha256": "1154b78405c8552bf93fb7e3077ccca9f52b176e7ba2ecd018636d31b3eb18bd"
       }
     ],
     "retrieved": "2026-12-25",
     "vrm": null,
-    "triangles": 19947,
+    "triangles": 19944,
     "textureMaxPx": 1024,
     "fetchedSize": {
-      "triangles": 28912,
+      "triangles": 28988,
       "textureMaxPx": 1024
     },
     "fitsBudget": true,

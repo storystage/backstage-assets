@@ -823,7 +823,7 @@
       "height": 1.07,
       "fetch": {
         "github": "storystage/backstage-assets",
-        "commit": "b6c8ee21d902edfe1533b6c93ea76fc6adfaa751",
+        "commit": "ef12473753a6924dae9784e367545d2b463c570d",
         "path": "originals/made/amara-pirate.glb"
       }
     },

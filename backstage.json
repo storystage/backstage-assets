@@ -84716,7 +84716,7 @@
         "fantasy",
         "toys"
       ],
-      "description": "a teddy bear in a flowery bucket hat, with a coin necklace",
+      "description": "a teddy bear in a pineapple bucket hat, with a dollar-sign necklace",
       "files": {
         "model": "models/osa/Biped/lil-teddy.vrm",
         "thumbnail": "thumbnails/osa/Biped/lil-teddy.webp"
@@ -109712,7 +109712,7 @@
         "height": 1.07
       },
       "budget": {
-        "triangles": 19947,
+        "triangles": 19944,
         "textureMaxPx": 1024
       },
       "licence": "CC0-1.0",

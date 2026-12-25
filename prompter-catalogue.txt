@@ -280,7 +280,7 @@ Cast
     osa/Biped/leaf-boy: Leaf Boy, a boy with green hair and headphones, in a teal shirt and shorts [fantasy, children] 1.12 m, joints J20
     osa/Biped/lil-ram: Lil Ram, a little ram with curly horns, in red dungarees [fantasy, animals] 1.14 m, joints J5
     osa/Biped/lil-shark: Lil Shark, a grinning shark in a yellow rubber ring [fantasy, sea] 0.78 m, joints J21
-    osa/Biped/lil-teddy: Lil Teddy, a teddy bear in a flowery bucket hat, with a coin necklace [fantasy, toys] 1.08 m, joints J8
+    osa/Biped/lil-teddy: Lil Teddy, a teddy bear in a pineapple bucket hat, with a dollar-sign necklace [fantasy, toys] 1.08 m, joints J8
     osa/Biped/lord-piggington: Lord Piggington, a pig in a green coat and a white cravat [fantasy, animals] 1.88 m, joints J5
     osa/Biped/math-book: Math Book, a blue maths book with big eyes, arms and legs [fantasy, school] 0.96 m, joints J4
     osa/Biped/mega-angel: Mega Angel, a white angel with big blue wings [fantasy, myth] 1.34 m, joints J4
