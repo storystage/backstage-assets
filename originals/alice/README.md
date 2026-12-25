@@ -16,3 +16,7 @@ The owner chose on 25 December 2026 to ship these two with other people's marks 
 - **`RedRover_DEFAULT.png`:** Red Rover. The logos of the Google Lunar X Prize and Carnegie Mellon University are gone, from its front.
 
 They're used with Carnegie Mellon University's permission, like the posters.
+
+# A model with a part taken off
+
+The owner chose on 25 December 2026 to take the pipe off the snowman (`Biped/SnowMan`), as app stores count any sign of tobacco in an age rating. It was a part of its own, so nothing under it is missing. `tools/convert-alice-models` in storystage2 takes it off (`src/take-off.ts`).
