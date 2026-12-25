@@ -27,6 +27,7 @@
           "end": 4.9583
         }
       },
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "8d82f5c443810934abd5baf23883cdf387bd4027",
@@ -137,6 +138,7 @@
           "end": 4.9583
         }
       },
+      "turnInsideOut": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "8d82f5c443810934abd5baf23883cdf387bd4027",
@@ -266,6 +268,7 @@
           "end": 4.9583
         }
       },
+      "turnInsideOut": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "8d82f5c443810934abd5baf23883cdf387bd4027",
@@ -330,6 +333,7 @@
           "end": 4.9583
         }
       },
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "8d82f5c443810934abd5baf23883cdf387bd4027",
@@ -729,6 +733,7 @@
         "idle": "idle",
         "walk": "walk"
       },
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "8d82f5c443810934abd5baf23883cdf387bd4027",
@@ -833,6 +838,7 @@
         "idle": "idle",
         "walk": "walk"
       },
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "8d82f5c443810934abd5baf23883cdf387bd4027",

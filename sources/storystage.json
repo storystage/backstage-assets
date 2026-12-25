@@ -124,6 +124,7 @@
       "licence": "CC0-1.0",
       "credit": "Rope snare made for StoryStage (CC0)",
       "page": "https://github.com/storystage/storystage2/blob/main/tools/backstage-sources/src/scenery.ts",
+      "bothSides": true,
       "fetch": {
         "made": "rope-snare"
       }

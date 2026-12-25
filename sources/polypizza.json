@@ -571,6 +571,7 @@
       "credit": "Alarm clock by CreativeTrio (CC0), via Poly Pizza",
       "page": "https://poly.pizza/m/y5f363OS9C",
       "height": 0.15,
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "f00da690898cf0b2532e190eee03b197f7254f30",
@@ -962,6 +963,7 @@
       "credit": "House by Google, CC BY 3.0, via Poly Pizza",
       "page": "https://poly.pizza/m/75V_MLvKMqM",
       "height": 6,
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "f00da690898cf0b2532e190eee03b197f7254f30",
