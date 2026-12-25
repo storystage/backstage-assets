@@ -1,4 +1,4 @@
-"""Makes four of Backstage's models fit for children (the owner, 25 December 2026).
+"""Makes five of Backstage's models fit for children (the owner, 25 December 2026).
 
     python clean.py <folder of the originals> <folder for the clean ones>
 
@@ -7,6 +7,7 @@
 - mr.vrm: the till receipt lists ordinary shopping, and has no square codes.
 - lil-teddy.vrm: the knives and words on its chest are painted out.
 - mug.glb: the froth becomes hot chocolate with marshmallows.
+- rune-stone.glb: the red smears and handprints come off, and the runes spell "run".
 
 The lettering is Aileron (CC0), which comes with Pillow. Needs numpy and Pillow.
 """
@@ -357,9 +358,77 @@ def mug(model):
     print('height', np.ptp(model.data[ids['POSITION']][:, 1]), 'was', top - at[:, 1].min())
 
 
+def rune_stone(model):
+    """Red smears and handprints come off, and the carving spells "run", Old Norse for a rune or a secret."""
+    parts = [split(model.picture(i)) for i in range(3)]
+    stone, shine, bumps = (p[0].copy() for p in parts)
+    r, g, b = (stone[..., k] for k in range(3))
+    paint = grow((r - np.maximum(g, b) > 9) | (np.minimum(r, g) - b > 34), 3)
+    yy, xx = np.mgrid[:1024, :1024]
+    old = (abs((yy - 303) * 0.82 + (xx - 304) * 0.57) < 50) & (abs((xx - 304) * 0.82 - (yy - 303) * 0.57) < 165)
+    # Patches of clean stone cover the paint, each with a soft edge, all three pictures from the same place.
+    rng, size = np.random.default_rng(7), 40
+    clean = np.pad((~paint & ~old).astype(float).cumsum(0).cumsum(1), ((1, 0), (1, 0)))
+    full = clean[size:, size:] - clean[:-size, size:] - clean[size:, :-size] + clean[:-size, :-size]
+    inside = np.zeros_like(full, bool)
+    inside[20:480, 60:560] = inside[480:900, 520:920] = True
+    ys, xs = np.nonzero((full > size * size * 0.985) & inside)
+    print('clean places', len(ys))
+    ramp = np.minimum(np.arange(size) + 0.5, size - np.arange(size) - 0.5) / (size / 2)
+    soft = np.outer(ramp, ramp)[..., None]
+    source = [np.where(paint[..., None], heal(p, paint), p) for p in (stone, shine)] + [bumps]
+    total, weight = [np.zeros_like(p) for p in source], np.zeros((1024, 1024, 1))
+    for y in range(-size // 2, 1024, size // 2):
+        for x in range(-size // 2, 1024, size // 2):
+            y0, x0, y1, x1 = max(y, 0), max(x, 0), min(y + size, 1024), min(x + size, 1024)
+            if y1 <= y0 or x1 <= x0 or not (paint | old)[y0:y1, x0:x1].any():
+                continue
+            k = rng.integers(len(ys))
+            to, at = (slice(y0, y1), slice(x0, x1)), (slice(ys[k], ys[k] + y1 - y0), slice(xs[k], xs[k] + x1 - x0))
+            part = soft[y0 - y:y1 - y, x0 - x:x1 - x]
+            for out, p in zip(total, source):
+                out[to] += p[at] * part
+            weight[to] += part
+    made = [t / np.maximum(weight, 1e-6) for t in total]
+    edge = np.asarray(Image.fromarray((paint * 255).astype('u1')).filter(ImageFilter.GaussianBlur(2))) / 255
+    keep = np.maximum(edge, paint)[..., None]
+    stone, shine = stone * (1 - keep) + made[0] * keep, shine * (1 - keep) + made[1] * keep
+    bumps = np.where(old[..., None], made[2], bumps)
+    # The carving. The stone's picture lies on its side and back to front.
+    up, right = np.array((-0.82, 0.57)), np.array((0.57, 0.82))
+    runes = ([((0, 0), (0, 1)), ((0, 1), (0.46, 0.78), (0, 0.52), (0.46, 0))],
+             [((0, 0), (0, 1)), ((0, 1), (0.46, 0.68), (0.46, 0))],
+             [((0.23, 0), (0.23, 1)), ((0, 0.64), (0.46, 0.38))])
+    cut = Image.new('L', (4096, 4096))
+    pen = ImageDraw.Draw(cut)
+
+    def groove(points, wide):
+        points = [tuple(float(v) * 4 for v in p) for p in points]
+        pen.line(points, fill=255, width=round(wide * 4), joint='curve')
+        for x, y in points:
+            pen.ellipse((x - wide * 2, y - wide * 2, x + wide * 2, y + wide * 2), fill=255)
+
+    middle, tall, gap = np.array((304.0, 303.0)), 92, 122
+    for n, rune in enumerate(runes):
+        foot = middle + up * (gap * (1 - n) - tall / 2) - right * tall * 0.23
+        for stroke in rune:
+            groove([foot + right * a * tall + up * b * tall for a, b in stroke], 10)
+    for side in (-1, 1):
+        groove([middle + right * side * 52 + up * end * 185 for end in (-1, 1)], 5)
+    cut = np.asarray(cut.resize((1024, 1024), Image.LANCZOS)).astype(float) / 255
+    ochre = np.array((140, 52, 36)) * (0.65 + 0.5 * stone.mean(-1, keepdims=True) / 150)
+    stone += (ochre - stone) * (cut * 0.85)[..., None]
+    deep = np.asarray(Image.fromarray((cut * 255).astype('u1')).filter(ImageFilter.GaussianBlur(1.5))) / 255
+    dy, dx = np.gradient(deep)
+    normal = bumps / 127.5 - 1 + np.dstack((dx * 3.2, -dy * 3.2, np.zeros_like(dx)))
+    bumps = (normal / np.linalg.norm(normal, axis=-1, keepdims=True) + 1) * 127.5
+    for i, rgb in enumerate((stone, shine, bumps)):
+        model.paint(i, join(rgb, parts[i][1], model.picture(i)))
+
+
 if __name__ == '__main__':
     before, after = sys.argv[1:3]
-    for name, change in (('math-book.vrm', math_book), ('mr.vrm', receipt), ('lil-teddy.vrm', teddy), ('mug.glb', mug)):
+    for name, change in (('math-book.vrm', math_book), ('mr.vrm', receipt), ('lil-teddy.vrm', teddy), ('mug.glb', mug), ('rune-stone.glb', rune_stone)):
         m = Model(f'{before}/{name}')
         change(m)
         m.save(f'{after}/{name}')
