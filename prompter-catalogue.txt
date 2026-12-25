@@ -322,8 +322,8 @@ Cast
     storybook/Biped/sherlock-holmes: The detective, a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass [storybook, mystery, Victorian] 2.2 m, joints J1
     storystage/Biped/pirate: Pirate, an older pirate in a red headscarf and an eye patch, with an orange shirt, a brown waistcoat, jeans and tall black boots [sea, fantasy] 1.75 m, joints J2
     vrmc/Biped/seed-san: Seed-san, a young woman with short dark hair, in a white and blue jumpsuit, with a robot arm on her back [everyday, space] 1.58 m, joints J27
-    alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon [alice] 1.42 m, joints J60
-    alice/Biped/alice-wonderland: Alice, Wonderland [alice] 1.42 m, joints J60
+    alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon [alice, people] 1.42 m, joints J60
+    alice/Biped/alice-wonderland: Alice, Wonderland [alice, people] 1.42 m, joints J60
     alice/Biped/alien: Alien [alice] 1.44 m, joints J61
     alice/Biped/bat: Bat (Alice) [alice] 1.16 m, joints J62
     alice/Biped/big-bad-wolf: Big bad wolf [alice] 1.66 m, joints J63
@@ -331,7 +331,7 @@ Cast
     alice/Biped/bunny: Bunny [alice] 0.59 m, joints J65
     alice/Biped/cheshire-cat-cheshire-cat-grin: Cheshire cat, grin [alice] 0.08 m, no joints
     alice/Biped/cheshire-cat-default: Cheshire cat, plain [alice] 1.34 m, joints J66
-    alice/Biped/freya: Freya (Alice) [alice] 1.48 m, joints J67
+    alice/Biped/freya: Freya (Alice) [alice, people] 1.48 m, joints J67
     alice/Biped/ghost-default: Ghost, plain [alice] 1.32 m, joints J68
     alice/Biped/ghost-mitts: Ghost, mitts [alice] 1.32 m, joints J68
     alice/Biped/ghost-sheet: Ghost, sheet [alice] 1.28 m, no joints
@@ -340,12 +340,12 @@ Cast
     alice/Biped/golden-monkey-gold: Golden monkey, gold [alice] 1.05 m, joints J69
     alice/Biped/golden-monkey-snow: Golden monkey, snow [alice] 1.05 m, joints J69
     alice/Biped/hare: Hare [alice] 1.82 m, joints J70
-    alice/Biped/ice-skater: Ice skater [alice] 1.56 m, joints J71
-    alice/Biped/loki: Loki [alice] 1.77 m, joints J72
-    alice/Biped/mad-hatter: Mad hatter [alice] 1.93 m, joints J73
+    alice/Biped/ice-skater: Ice skater [alice, people] 1.56 m, joints J71
+    alice/Biped/loki: Loki [alice, people] 1.77 m, joints J72
+    alice/Biped/mad-hatter: Mad hatter [alice, people] 1.93 m, joints J73
     alice/Biped/mandril: Mandrill [alice] 1.45 m, joints J74
     alice/Biped/march-hare: March hare [alice] 1.69 m, joints J75
-    alice/Biped/odin: Odin [alice] 1.91 m, joints J76
+    alice/Biped/odin: Odin [alice, people] 1.91 m, joints J76
     alice/Biped/ogre-brown: Ogre, brown [alice] 2 m, joints J71
     alice/Biped/ogre-green: Ogre, green [alice] 2 m, joints J71
     alice/Biped/panda: Panda (Alice) [alice] 1.15 m, joints J77
@@ -366,20 +366,20 @@ Cast
     alice/Biped/playing-card-two-2: Playing card, two [alice] 1.61 m, joints J73
     alice/Biped/pumpkin-head-default: Pumpkin head, plain [alice] 1.43 m, joints J80
     alice/Biped/pumpkin-head-headless: Pumpkin head, headless [alice] 1.03 m, no joints
-    alice/Biped/queen-of-hearts: Queen of hearts [alice] 1.97 m, joints J81
-    alice/Biped/skadi: Skadi [alice] 1.95 m, joints J82
+    alice/Biped/queen-of-hearts: Queen of hearts [alice, people] 1.97 m, joints J81
+    alice/Biped/skadi: Skadi [alice, people] 1.95 m, joints J82
     alice/Biped/skeleton-default: Skeleton, plain [alice] 1.75 m, joints J83
     alice/Biped/skeleton-with-coat: Skeleton, with coat [alice] 1.88 m, joints J84
     alice/Biped/skeleton-with-hat: Skeleton, with hat [alice] 1.88 m, joints J84
     alice/Biped/snow-man: Snowman [alice] 1.99 m, joints J85
     alice/Biped/snow-woman: Snow woman [alice] 1.98 m, joints J86
-    alice/Biped/thor: Thor [alice] 1.88 m, joints J87
+    alice/Biped/thor: Thor [alice, people] 1.88 m, joints J87
     alice/Biped/tortoise: Tortoise (Alice) [alice] 0.65 m, joints J88
     alice/Biped/troll: Troll [alice] 1.59 m, joints J89
     alice/Biped/utahraptor: Utahraptor [alice] 2.28 m, joints J90
-    alice/Biped/valkyrie: Valkyrie [alice] 1.99 m, joints J91
+    alice/Biped/valkyrie: Valkyrie [alice, people] 1.99 m, joints J91
     alice/Biped/white-rabbit: White rabbit [alice] 1.69 m, joints J92
-    alice/Biped/witch: Witch [alice] 1.49 m, joints J93
+    alice/Biped/witch: Witch [alice, people] 1.49 m, joints J93
     alice/Biped/yeti-baby-default: Yeti baby, plain [alice] 0.72 m, joints J94
     alice/Biped/yeti-baby-tutu: Yeti baby, tutu [alice] 0.72 m, joints J94
     alice/Biped/yeti-baby-with-scarf: Yeti baby, with scarf [alice] 0.72 m, joints J94

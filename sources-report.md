@@ -887,4 +887,4 @@ Triangles and textures show fetched → shipped where the build reduced them to 
 
 **Taken out:** none. An item its source list no longer names (renamed, or taken off the list) is taken out with its files.
 
-**Prompter catalogue:** the index in its system prompt is about 10,559 of 12,000 tokens; every full line, which requests carry a few at a time, about 77,786. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.
+**Prompter catalogue:** the index in its system prompt is about 10,559 of 12,000 tokens; every full line, which requests carry a few at a time, about 77,818. `prompter-catalogue.txt` holds every full line exactly as Claude reads it; check its descriptions with the sketches.

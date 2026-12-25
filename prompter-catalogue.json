@@ -9046,13 +9046,14 @@
       "class": "Biped",
       "name": "Alice, Carnegie Mellon",
       "joints": "J60",
-      "line": "alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon [alice] 1.42 m, joints J60",
+      "line": "alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon [alice, people] 1.42 m, joints J60",
       "short": "alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon (J60)",
       "alice": "Biped/Alice",
       "words": [
         "alice",
         "carnegie",
         "mellon",
+        "people",
         "biped"
       ]
     },
@@ -9062,12 +9063,13 @@
       "class": "Biped",
       "name": "Alice, Wonderland",
       "joints": "J60",
-      "line": "alice/Biped/alice-wonderland: Alice, Wonderland [alice] 1.42 m, joints J60",
+      "line": "alice/Biped/alice-wonderland: Alice, Wonderland [alice, people] 1.42 m, joints J60",
       "short": "alice/Biped/alice-wonderland: Alice, Wonderland (J60)",
       "alice": "Biped/Alice",
       "words": [
         "alice",
         "wonderland",
+        "people",
         "biped"
       ]
     },
@@ -9189,12 +9191,13 @@
       "class": "Biped",
       "name": "Freya (Alice)",
       "joints": "J67",
-      "line": "alice/Biped/freya: Freya (Alice) [alice] 1.48 m, joints J67",
+      "line": "alice/Biped/freya: Freya (Alice) [alice, people] 1.48 m, joints J67",
       "short": "alice/Biped/freya: Freya (Alice) (J67)",
       "alice": "Biped/Freya",
       "words": [
         "freya",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9335,13 +9338,14 @@
       "class": "Biped",
       "name": "Ice skater",
       "joints": "J71",
-      "line": "alice/Biped/ice-skater: Ice skater [alice] 1.56 m, joints J71",
+      "line": "alice/Biped/ice-skater: Ice skater [alice, people] 1.56 m, joints J71",
       "short": "alice/Biped/ice-skater: Ice skater (J71)",
       "alice": "Biped/IceSkater",
       "words": [
         "ice",
         "skater",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9351,12 +9355,13 @@
       "class": "Biped",
       "name": "Loki",
       "joints": "J72",
-      "line": "alice/Biped/loki: Loki [alice] 1.77 m, joints J72",
+      "line": "alice/Biped/loki: Loki [alice, people] 1.77 m, joints J72",
       "short": "alice/Biped/loki: Loki (J72)",
       "alice": "Biped/Loki",
       "words": [
         "loki",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9366,13 +9371,14 @@
       "class": "Biped",
       "name": "Mad hatter",
       "joints": "J73",
-      "line": "alice/Biped/mad-hatter: Mad hatter [alice] 1.93 m, joints J73",
+      "line": "alice/Biped/mad-hatter: Mad hatter [alice, people] 1.93 m, joints J73",
       "short": "alice/Biped/mad-hatter: Mad hatter (J73)",
       "alice": "Biped/MadHatter",
       "words": [
         "mad",
         "hatter",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9413,12 +9419,13 @@
       "class": "Biped",
       "name": "Odin",
       "joints": "J76",
-      "line": "alice/Biped/odin: Odin [alice] 1.91 m, joints J76",
+      "line": "alice/Biped/odin: Odin [alice, people] 1.91 m, joints J76",
       "short": "alice/Biped/odin: Odin (J76)",
       "alice": "Biped/Odin",
       "words": [
         "odin",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9759,13 +9766,14 @@
       "class": "Biped",
       "name": "Queen of hearts",
       "joints": "J81",
-      "line": "alice/Biped/queen-of-hearts: Queen of hearts [alice] 1.97 m, joints J81",
+      "line": "alice/Biped/queen-of-hearts: Queen of hearts [alice, people] 1.97 m, joints J81",
       "short": "alice/Biped/queen-of-hearts: Queen of hearts (J81)",
       "alice": "Biped/QueenOfHearts",
       "words": [
         "queen",
         "hearts",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9775,12 +9783,13 @@
       "class": "Biped",
       "name": "Skadi",
       "joints": "J82",
-      "line": "alice/Biped/skadi: Skadi [alice] 1.95 m, joints J82",
+      "line": "alice/Biped/skadi: Skadi [alice, people] 1.95 m, joints J82",
       "short": "alice/Biped/skadi: Skadi (J82)",
       "alice": "Biped/Skadi",
       "words": [
         "skadi",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9869,12 +9878,13 @@
       "class": "Biped",
       "name": "Thor",
       "joints": "J87",
-      "line": "alice/Biped/thor: Thor [alice] 1.88 m, joints J87",
+      "line": "alice/Biped/thor: Thor [alice, people] 1.88 m, joints J87",
       "short": "alice/Biped/thor: Thor (J87)",
       "alice": "Biped/Thor",
       "words": [
         "thor",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9929,12 +9939,13 @@
       "class": "Biped",
       "name": "Valkyrie",
       "joints": "J91",
-      "line": "alice/Biped/valkyrie: Valkyrie [alice] 1.99 m, joints J91",
+      "line": "alice/Biped/valkyrie: Valkyrie [alice, people] 1.99 m, joints J91",
       "short": "alice/Biped/valkyrie: Valkyrie (J91)",
       "alice": "Biped/Valkyrie",
       "words": [
         "valkyrie",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9960,12 +9971,13 @@
       "class": "Biped",
       "name": "Witch",
       "joints": "J93",
-      "line": "alice/Biped/witch: Witch [alice] 1.49 m, joints J93",
+      "line": "alice/Biped/witch: Witch [alice, people] 1.49 m, joints J93",
       "short": "alice/Biped/witch: Witch (J93)",
       "alice": "Biped/Witch",
       "words": [
         "witch",
         "alice",
+        "people",
         "biped"
       ]
     },
