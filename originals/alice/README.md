@@ -7,3 +7,12 @@ Alice 3's circus posters advertise a sideshow, and three of them show Black perf
 - **How they were made:** a program written for StoryStage paints them, stroke by stroke, over pictures of the models. The lettering is drawn for these posters, so no font is used.
 - **Files:** each `.png` is the whole texture of `Prop/CircusPoster` for that look, laid out as the model reads it. `tools/convert-alice-models` in storystage2 puts it in place of Alice's.
 - **Licence:** they're made from Alice 3's models, so they're used with Carnegie Mellon University's permission, like the models. They aren't under the Apache License or any open licence.
+
+# Two models with marks painted out
+
+The owner chose on 25 December 2026 to ship these two with other people's marks painted out. Each `.png` is the model's whole texture, with only the marks covered, in the colour and grain of the panel round them.
+
+- **`Biplane_PLANE3.png`:** the red biplane. Two First World War German crosses are gone, from the side and the wing.
+- **`RedRover_DEFAULT.png`:** Red Rover. The logos of the Google Lunar X Prize and Carnegie Mellon University are gone, from its front.
+
+They're used with Carnegie Mellon University's permission, like the posters.
