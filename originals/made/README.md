@@ -33,6 +33,7 @@ Simple models S4 made in Blender with `make.py`, for things nobody offers well o
 | `century-plant.glb` | Century plant | nothing else | CC0 1.0 | `77f73cd002eb20fff8929434cee6f95781b5f5bbef492850a410ebda16ed3b05` |
 | `volleyball.glb` | Volleyball | nothing else | CC0 1.0 | `0b1a13b52019655f0081d07fdf949f5fb1fbcaad3f709c8d7ef0d562e5c76052` |
 | `suitcase.glb` | Suitcase | nothing else | CC0 1.0 | `86cefd3e467af508ab545b0100d0858d3692f6cffda304f488a5bf066ba5db34` |
+| `water-bottle.glb` | Bottle of water | nothing else (25 December 2026: the owner asked for a plain, unbranded one in place of Alice's cola bottle, and it's the same height) | CC0 1.0 | `c0739cac807592806af9e6ff75bef8c175a337299a95a9985796a733dc7d1039` |
 | `dolls-house.glb` | Doll's house | [Dollhouse](https://sketchfab.com/3d-models/dollhouse-a2c9089a27a9407dad300daa155768e1) by ridevel, thinned from 56,376 triangles | CC BY 4.0 | `9e87f60276e73f2864ec8254c76378ee1f5071bb1da5a2b283c452e31f682340` |
 | `pirate.glb` | Pirate | Ravi, one of Backstage's own people (`makehuman/Biped/p29`), made with [MakeHuman](https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html) (CC0) | CC0 1.0 | `cbabe3a27be4820bfbd562a0536bf0e2c1247821eeec867f4b87597fe90c5e9b` |
 

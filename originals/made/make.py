@@ -405,6 +405,19 @@ def joshua():
         bm=bmesh.new(); bm.from_mesh(o.data); bm.verts.ensure_lookup_table(); bmesh.ops.delete(bm,geom=[v for v in bm.verts if f(v.index) not in keep],context="VERTS"); bm.to_mesh(o.data); bm.free()
     place(m,h=6)
 
+def lathe(prof,c,n=24,**k):  # a profile of (radius, height), turned about the middle
+    v=[(r*math.cos(2*pi*i/n),r*math.sin(2*pi*i/n),z) for r,z in prof for i in range(n)]; f=[(j*n+i,j*n+(i+1)%n,(j+1)*n+(i+1)%n,(j+1)*n+i) for j in range(len(prof)-1) for i in range(n)]
+    f+=[tuple(range(n))[::-1],tuple(range((len(prof)-1)*n,len(prof)*n))]
+    me=bpy.data.meshes.new("l"); me.from_pydata(v,[],f); o=bpy.data.objects.new("l",me); bpy.context.collection.objects.link(o); bpy.context.view_layer.objects.active=o; bpy.ops.object.select_all(action="DESELECT"); o.select_set(True)
+    fin(c,**k); bpy.ops.object.shade_smooth_by_angle(angle=.7); return o
+
+def water_bottle():  # plain, with no label: clear plastic over water, and a blue cap; as tall as Alice's cola bottle, which it replaces
+    side=[(.0345,.012)]+[(r,z) for i in range(5) for r,z in((.0345,.034+i*.022),(.0322,.0385+i*.022),(.0345,.043+i*.022))]
+    out=[(.022,.0015),(.030,.0),(.0335,.004)]+side+[(.0345,.150),(.0318,.168),(.0235,.190),(.0145,.206),(.0125,.211),(.0125,.220)]
+    full=[(r-.0016,z+(.002 if z<.01 else 0)) for r,z in out if z<=.168]
+    lathe(full,"9fd6ee",ro=.15); lathe(out,"e6f6fc",a=.32,ro=.08)
+    lathe([(.0152,.2125),(.0152,.2155)],"2f7fc4"); lathe([(.0150,.2165),(.0156,.2175),(.0156,.2360),(.0140,.2400)],"2f7fc4",30)
+
 def dolls_house():  # the walls, floors and roof stay whole; the small parts are thinned to fit the budget
     import bmesh
     m=bake(load(H+"/dollhouse/unpacked/scene.gltf")); small=[]; kept=0
@@ -416,7 +429,7 @@ def dolls_house():  # the walls, floors and roof stay whole; the small parts are
     for o in small: d=o.modifiers.new("d","DECIMATE"); d.ratio=min(1,(17500-kept)/n)
     place(m,h=.9,turn=-pi/2)
 
-ALL = [fireplace, sweet_machine, hot_tub, remote, clothes_rail, lab_bench, palette, canvas, brush, rubbish, shower_bath, lily_pads, helicopter, limousine, sedan, hatchback, flat_truck, off_road_large, van, taxi, police_car, ambulance, fire_engine, lorry, sailing_boat, computer, double_bed, park_bench, cot, drawers, sunflower, volleyball, willow, fig, bay, hibiscus, agave, maple, birch, suitcase, thistle_patch, joshua, dolls_house]
+ALL = [fireplace, sweet_machine, hot_tub, remote, clothes_rail, lab_bench, palette, canvas, brush, rubbish, shower_bath, lily_pads, helicopter, limousine, sedan, hatchback, flat_truck, off_road_large, van, taxi, police_car, ambulance, fire_engine, lorry, sailing_boat, computer, double_bed, park_bench, cot, drawers, sunflower, volleyball, willow, fig, bay, hibiscus, agave, maple, birch, suitcase, thistle_patch, joshua, water_bottle, dolls_house]
 for fn in ALL:
     if ONLY and fn.__name__ not in ONLY.split(","): continue
     bpy.ops.wm.read_factory_settings(use_empty=True); M.clear(); random.seed(7)

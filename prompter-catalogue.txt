@@ -65,91 +65,99 @@ Joint sets
   J60: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, skirtBase, skirtFront, skirtBack, skirtLeft, skirtRight
   J61: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
   J62: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftRingProximal, leftRingIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, leftEarTip, rightEar, rightEarTip
-  J63: hips, spine, chest, upperChest, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftUpperArm, leftLowerArm, leftHand, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar, tail, tail2, tail3, jawTop, jawTopTip
+  J63: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar, tail, tail2, tail3, jawTop, jawTopTip
   J64: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftIndexProximal, leftIndexIntermediate, leftMiddleIntermediate, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar, tail, tail2, tail3, leftMiddle11, leftPinky11, rightPinky11
   J65: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, leftEarMiddle, rightEar, rightEarMiddle, tail, tail2
-  J66: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar, tail2, tail3, tail4
-  J67: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, hair, hair2, hair3, hair4, hair5, hair6, hair7
-  J68: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
-  J69: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, tail, tail2, tail3, tail4
-  J70: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, leftEarMiddle, rightEar, rightEarMiddle, tail
-  J71: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
-  J72: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, lowerLip
-  J73: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
-  J74: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar, tail
-  J75: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, leftEarTip, rightEar, rightEarTip
-  J76: hips, spine, chest, upperChest, neck, head, jaw, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, beard, beard2, beard3, cloak, cloak2, cloak3, cloak4
-  J77: hips, spine, chest, upperChest, neck, head, jaw, leftEye, rightEye, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar
-  J78: hips, spine, chest, upperChest, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
-  J79: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, rightBottomWing, rightBottomWingTip, leftBottomWing, leftBottomWingTip, rightTopWing, rightTopWingTip, leftTopWing, leftTopWingTip
-  J80: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, leftBell, rightBell
-  J81: hips, spine, chest, upperChest, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
-  J82: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleIntermediate, leftMiddleDistal, leftRingIntermediate, leftRingDistal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleIntermediate, rightMiddleDistal, rightRingIntermediate, rightRingDistal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, hair, hair2, hair3, hair4, hair5, hair6, hair7, hair8, hair9, leftMiddle11, leftRing11, leftPinky11, rightMiddle11, rightRing11, rightPinky11
-  J83: hips, spine, chest, upperChest, neck, head, jaw, leftEyelid, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
-  J84: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
-  J85: hips, spine, chest, upperChest, neck, head, jaw, leftEye, rightEye, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, rightToes
-  J86: hips, spine, chest, upperChest, neck, head, jaw, leftEye, rightEye, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
-  J87: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip
-  J88: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftUpperArm, leftLowerArm, leftHand, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
-  J89: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftLittleProximal, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip
-  J90: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, tail, tail2, tail3, tail4, tail5, leftClaw, rightClaw
-  J91: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, hair, hair2, hair3, headTop, capeTop, cape, cape2, cape3, hairTop, hairBottom
-  J92: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, lowerLip, leftEar, leftEarMiddle, rightEar, rightEarMiddle, tail
-  J93: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip
-  J94: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftIndexProximal, leftMiddleProximal, leftLittleProximal, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightIndexProximal, rightMiddleProximal, rightLittleProximal, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
-  J95: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, leftWingTip, rightWingShoulder, rightWingElbow, rightWingWrist, rightWingTip, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
-  J96: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
-  J97: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, tail3, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
-  J98: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, leftHindfoot, rightHindfoot
-  J99: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftWingShoulder, leftWingElbow, leftWingWrist, leftWingTip, rightWingShoulder, rightWingElbow, rightWingWrist, rightWingTip, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, leftToe, rightToe
-  J100: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
-  J101: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, rightWingShoulder, rightWingElbow, pelvis, tail, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
-  J102: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, leftWingTip, rightWingShoulder, rightWingElbow, rightWingWrist, rightWingTip, pelvis, tail, tail2, tail3, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
-  J103: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, plumageBase, plumageCenter, leftPlumage, rightPlumage
-  J104: spineBase, spineMiddle, spineUpper, head, jaw, leftEye, rightEye, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
-  J105: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, tail3, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, leftToe, rightToe
-  J106: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, lowerLip, leftEarTip, rightEarTip
-  J107: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, lowerLip
-  J108: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, lowerLip, leftEarTip, rightEarTip
-  J109: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
-  J110: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe
-  J111: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
-  J112: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, lowerLip, leftEarTip, rightEarTip
-  J113: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, lowerLip, tongue, tongue2, tongue3
-  J114: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backRightHip, backRightKnee, backRightHock, backRightAnkle, leftEarMiddle, rightEarMiddle, tail5, leftEarMiddle3, rightEarMiddle3
-  J115: spineBase, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
-  J116: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, tail5, tail6, tail7, tail8, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist
-  J117: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, tail5, tail6, tail7, tail8, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, leftWingBase, leftWingClavicle, rightWingBase, rightWingClavicle
-  J118: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, tail5, tail6, tail7, tail8, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, leftWingBase, leftWingClavicle, rightWingBase, rightWingClavicle
-  J119: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, trunk, trunk2, trunk3, trunk4, trunk5
-  J120: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, trunk, trunk2, trunk3, trunk4, trunk5
-  J121: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, trunk, trunk2, trunk3, trunk4, trunk5
-  J122: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
-  J123: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
-  J124: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, tongue, tongue2, tongue3
-  J125: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
-  J126: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, rightEarTip
-  J127: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
-  J128: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
-  J129: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, lowerLip, leftEarTip, leftHorn, leftHornTip, rightEarTip, rightHorn, rightHornTip, tailTip
-  J130: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontRightClavicle, frontRightShoulder, frontRightKnee, pelvis, tail, backLeftHip, backLeftKnee, backLeftHock, backRightHip, backRightKnee, backRightHock
-  J131: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, jawTip, leftEarTip, rightEarTip
-  J132: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, rightEarTip
-  J133: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarMiddle, leftEarTip, rightEarMiddle, rightEarTip, tail5, tail6, tail7, leftToe2, leftToe3, leftToe4, leftToe5, rightToe2, rightToe3, rightToe4, rightToe5
-  J134: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backRightHip, backRightKnee, backRightHock, backRightAnkle, tail5, tail6
-  J135: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backRightHip, backRightKnee, backRightHock, tail5, tail6
-  J136: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontRightClavicle, frontRightShoulder, frontRightKnee, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightFoot, tail5, tail6
-  J137: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backRightHip, backRightKnee, backRightHock, backRightAnkle, leftEarTip, rightEarTip, tail5
-  J138: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontRightClavicle, frontRightShoulder, frontRightKnee, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backRightHip, backRightKnee, backRightHock, tail5
-  J139: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, jawTip, tail5
-  J140: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftHorn, rightHorn, tongue, tongue2, tongue3
-  J141: spineBase, spineMiddle, spineUpper, neck, head, jaw, tail, lowerLip, leftEar, leftEarTip, rightEar, rightEarTip, tail2, tail3, tail4, tail5, leftEye2, leftEye3, rightEye2, rightEye3, shell
-  J142: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, frontLeftFinTip, frontRightFinTip
-  J143: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail
-  J144: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, tail
-  J145: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, frontLeftFinTip, frontRightFinTip, backRightFinTip
-  J146: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, lowerLip
-  J147: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, frontLeftFinMiddle, backLeftFin, backLeftFinMiddle, frontRightFinMiddle, backRightFin, backRightFinMiddle
+  J66: hips, spine, chest, upperChest, neck, head, jaw, leftUpperArm, leftLowerArm, leftHand, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J67: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar, tail, tail2, tail3, tail4
+  J68: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftMiddleProximal, leftRingProximal, leftLittleProximal, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightMiddleProximal, rightRingProximal, rightLittleProximal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, leftEar, rightEar
+  J69: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, hair, hair2, hair3, hair4, hair5, hair6, hair7
+  J70: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J71: hips, spine, chest, upperChest, neck, head, jaw, leftEyelid, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J72: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, tail, tail2, tail3, tail4
+  J73: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, leftEarMiddle, rightEar, rightEarMiddle, tail
+  J74: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J75: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, lowerLip
+  J76: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J77: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar, tail
+  J78: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes
+  J79: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, leftEarTip, rightEar, rightEarTip
+  J80: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, tail, tail2, tail3, tail4
+  J81: hips, spine, chest, upperChest, neck, head, jaw, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, beard, beard2, beard3, cloak, cloak2, cloak3, cloak4
+  J82: hips, spine, chest, upperChest, neck, head, jaw, leftEye, rightEye, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, leftEar, rightEar
+  J83: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J84: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, rightBottomWing, rightBottomWingTip, leftBottomWing, leftBottomWingTip, rightTopWing, rightTopWingTip, leftTopWing, leftTopWingTip
+  J85: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, leftBell, rightBell
+  J86: hips, spine, chest, upperChest, neck, head, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, leftBell, rightBell
+  J87: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J88: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J89: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleIntermediate, leftMiddleDistal, leftRingIntermediate, leftRingDistal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleIntermediate, rightMiddleDistal, rightRingIntermediate, rightRingDistal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, hair, hair2, hair3, hair4, hair5, hair6, hair7, hair8, hair9, leftMiddle11, leftRing11, leftPinky11, rightMiddle11, rightRing11, rightPinky11
+  J90: hips, spine, chest, upperChest, neck, head, jaw, leftEyelid, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J91: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J92: hips, spine, chest, upperChest, neck, head, jaw, leftEye, rightEye, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, rightToes
+  J93: hips, spine, chest, upperChest, neck, head, jaw, leftEye, rightEye, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J94: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, rightShoulder, rightUpperArm, rightLowerArm, rightHand, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, tail, tail2, tail3, tail4, tail5
+  J95: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftRingDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightRingDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip
+  J96: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftLittleProximal, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip
+  J97: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, tail, tail2, tail3, tail4, tail5, leftClaw, rightClaw
+  J98: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip, hair, hair2, hair3, headTop, capeTop, cape, cape2, cape3, hairTop, hairBottom
+  J99: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftRingProximal, leftRingIntermediate, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightRingProximal, rightRingIntermediate, rightLittleProximal, rightLittleIntermediate, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot, lowerLip, leftEar, leftEarMiddle, rightEar, rightEarMiddle, tail
+  J100: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftThumbProximal, leftThumbDistal, leftIndexProximal, leftIndexIntermediate, leftIndexDistal, leftMiddleProximal, leftMiddleIntermediate, leftMiddleDistal, leftLittleProximal, leftLittleIntermediate, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightThumbProximal, rightThumbDistal, rightIndexProximal, rightIndexIntermediate, rightIndexDistal, rightMiddleProximal, rightMiddleIntermediate, rightMiddleDistal, rightLittleProximal, rightLittleIntermediate, rightLittleDistal, leftUpperLeg, leftLowerLeg, leftFoot, leftToes, rightUpperLeg, rightLowerLeg, rightFoot, rightToes, lowerLip
+  J101: hips, spine, chest, upperChest, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftShoulder, leftUpperArm, leftLowerArm, leftHand, leftThumbMetacarpal, leftIndexProximal, leftMiddleProximal, leftLittleProximal, rightShoulder, rightUpperArm, rightLowerArm, rightHand, rightThumbMetacarpal, rightIndexProximal, rightMiddleProximal, rightLittleProximal, leftUpperLeg, leftLowerLeg, leftFoot, rightUpperLeg, rightLowerLeg, rightFoot
+  J102: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, leftWingTip, rightWingShoulder, rightWingElbow, rightWingWrist, rightWingTip, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J103: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J104: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, tail3, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J105: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, leftHindfoot, rightHindfoot
+  J106: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, rightEye, leftWingShoulder, leftWingElbow, leftWingWrist, leftWingTip, rightWingShoulder, rightWingElbow, rightWingWrist, rightWingTip, pelvis, tail, tail2, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, leftToe, rightToe
+  J107: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, rightWingShoulder, rightWingElbow, pelvis, tail, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J108: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, leftWingTip, rightWingShoulder, rightWingElbow, rightWingWrist, rightWingTip, pelvis, tail, tail2, tail3, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J109: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, plumageBase, plumageCenter, leftPlumage, rightPlumage
+  J110: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, rightEye, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot
+  J111: spineBase, spineMiddle, spineUpper, neck, upperNeck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, pelvis, tail, tail2, tail3, leftHip, leftKnee, leftAnkle, leftFoot, rightHip, rightKnee, rightAnkle, rightFoot, leftToe, rightToe
+  J112: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, lowerLip, leftEarTip, rightEarTip
+  J113: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, leftEarTip, rightEarTip, leftWingTip, rightWingTip, leftWing, rightWing
+  J114: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, lowerLip
+  J115: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, lowerLip, leftEarTip, rightEarTip
+  J116: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J117: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe
+  J118: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J119: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, lowerLip, leftEarTip, rightEarTip
+  J120: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, lowerLip, tongue, tongue2, tongue3
+  J121: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backRightHip, backRightKnee, backRightHock, backRightAnkle, leftEarMiddle, rightEarMiddle, tail5, leftEarMiddle3, rightEarMiddle3
+  J122: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J123: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, tail5, tail6, tail7, tail8, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist
+  J124: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, tail5, tail6, tail7, tail8, leftWingShoulder, leftWingElbow, leftWingWrist, rightWingShoulder, rightWingElbow, rightWingWrist, leftWingBase, leftWingClavicle, rightWingBase, rightWingClavicle
+  J125: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, trunk, trunk2, trunk3, trunk4, trunk5
+  J126: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, trunk, trunk2, trunk3, trunk4, trunk5
+  J127: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, trunk, trunk2, trunk3, trunk4, trunk5
+  J128: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J129: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J130: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, tongue, tongue2, tongue3
+  J131: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J132: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, rightEarTip
+  J133: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J134: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot
+  J135: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backLeftToe, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, backRightToe, lowerLip, leftEarTip, leftHorn, leftHornTip, rightEarTip, rightHorn, rightHornTip, tailTip
+  J136: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontRightClavicle, frontRightShoulder, frontRightKnee, pelvis, tail, backLeftHip, backLeftKnee, backLeftHock, backRightHip, backRightKnee, backRightHock
+  J137: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, jawTip, leftEarTip, rightEarTip
+  J138: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, rightEarTip
+  J139: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarMiddle, leftEarTip, rightEarMiddle, rightEarTip, tail5, tail6, tail7, leftToe2, leftToe3, leftToe4, leftToe5, rightToe2, rightToe3, rightToe4, rightToe5
+  J140: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backRightHip, backRightKnee, backRightHock, backRightAnkle, tail5, tail6
+  J141: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backRightHip, backRightKnee, backRightHock, tail5, tail6
+  J142: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontRightClavicle, frontRightShoulder, frontRightKnee, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, tail5, tail6
+  J143: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backRightHip, backRightKnee, backRightHock, backRightAnkle, leftEarTip, rightEarTip, tail5
+  J144: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, rightEye, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontRightClavicle, frontRightShoulder, frontRightKnee, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backRightHip, backRightKnee, backRightHock, tail5
+  J145: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontLeftToe, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, frontRightToe, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, jawTip, tail5
+  J146: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftHorn, rightHorn, tongue, tongue2, tongue3
+  J147: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, leftEar, rightEar, frontLeftClavicle, frontLeftShoulder, frontLeftKnee, frontLeftAnkle, frontLeftFoot, frontRightClavicle, frontRightShoulder, frontRightKnee, frontRightAnkle, frontRightFoot, pelvis, tail, tail2, tail3, tail4, backLeftHip, backLeftKnee, backLeftHock, backLeftAnkle, backLeftFoot, backRightHip, backRightKnee, backRightHock, backRightAnkle, backRightFoot, leftEarTip, rightEarTip, tail5, trunk, trunk2, trunk3, trunk4, trunk5
+  J148: spineBase, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, tail, tail2, tail3, tail4, tail5, shell, leftTentacle, leftTentacle2, leftTentacle3, rightTentacle, rightTentacle2, rightTentacle3
+  J149: spineBase, spineMiddle, spineUpper, neck, head, jaw, tail, lowerLip, leftEar, leftEarTip, rightEar, rightEarTip, tail2, tail3, tail4, tail5, leftEye2, leftEye3, rightEye2, rightEye3, shell
+  J150: spineBase, spineMiddle, spineUpper, neck, head, jaw, leftEye, leftEyelid, rightEye, tail, leftEar, leftEarTip, rightEar, rightEarTip, tail2, tail3, tail4, leftClavicle, leftShoulder, leftElbow, leftWrist, leftHand, leftPinkyFinger, leftPinkyFingerKnuckle, leftMiddleFinger, leftMiddleFingerKnuckle, leftRingFinger, leftRingFingerKnuckle, leftIndexFinger, leftIndexFingerKnuckle, leftThumb, leftThumbKnuckle, leftThumbTip, rightClavicle, rightShoulder, rightElbow, rightWrist, rightHand, rightPinkyFinger, rightPinkyFingerKnuckle, rightMiddleFinger, rightMiddleFingerKnuckle, rightRingFinger, rightRingFingerKnuckle, rightIndexFinger, rightIndexFingerKnuckle, rightThumb, rightThumbKnuckle, rightThumbTip
+  J151: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, frontLeftFinTip, frontRightFinTip
+  J152: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail
+  J153: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, frontLeftFinTip, frontRightFinTip, backRightFinTip
+  J154: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, lowerLip
+  J155: neck, head, jaw, leftEye, leftEyelid, rightEye, rightEyelid, frontLeftFin, frontRightFin, spineBase, spineMiddle, tail, frontLeftFinMiddle, backLeftFin, backLeftFinMiddle, frontRightFinMiddle, backRightFin, backRightFinMiddle
 
 Cast
   Biped
@@ -329,60 +337,65 @@ Cast
     alice/Biped/big-bad-wolf: Big bad wolf [alice] 1.66 m, joints J63
     alice/Biped/black-cat: Black cat [alice] 0.5 m, joints J64
     alice/Biped/bunny: Bunny [alice] 0.59 m, joints J65
-    alice/Biped/cheshire-cat-cheshire-cat-grin: Cheshire cat, grin [alice] 0.08 m, no joints
-    alice/Biped/cheshire-cat-default: Cheshire cat, plain [alice] 1.34 m, joints J66
-    alice/Biped/freya: Freya (Alice) [alice, people] 1.48 m, joints J67
-    alice/Biped/ghost-default: Ghost, plain [alice] 1.32 m, joints J68
-    alice/Biped/ghost-mitts: Ghost, mitts [alice] 1.32 m, joints J68
-    alice/Biped/ghost-sheet: Ghost, sheet [alice] 1.28 m, no joints
-    alice/Biped/golden-monkey-black: Golden monkey, black [alice] 1.05 m, joints J69
-    alice/Biped/golden-monkey-brown: Golden monkey, brown [alice] 1.05 m, joints J69
-    alice/Biped/golden-monkey-gold: Golden monkey, gold [alice] 1.05 m, joints J69
-    alice/Biped/golden-monkey-snow: Golden monkey, snow [alice] 1.05 m, joints J69
-    alice/Biped/hare: Hare [alice] 1.82 m, joints J70
-    alice/Biped/ice-skater: Ice skater [alice, people] 1.56 m, joints J71
-    alice/Biped/loki: Loki [alice, people] 1.77 m, joints J72
-    alice/Biped/mad-hatter: Mad hatter [alice, people] 1.93 m, joints J73
-    alice/Biped/mandril: Mandrill [alice] 1.45 m, joints J74
-    alice/Biped/march-hare: March hare [alice] 1.69 m, joints J75
-    alice/Biped/odin: Odin [alice, people] 1.91 m, joints J76
-    alice/Biped/ogre-brown: Ogre, brown [alice] 2 m, joints J71
-    alice/Biped/ogre-green: Ogre, green [alice] 2 m, joints J71
-    alice/Biped/panda: Panda (Alice) [alice] 1.15 m, joints J77
-    alice/Biped/pig: Pig (Alice) [alice] 1.17 m, joints J78
-    alice/Biped/pixie-blue: Pixie, blue [alice] 1.08 m, joints J79
-    alice/Biped/pixie-green: Pixie, green [alice] 1.08 m, joints J79
-    alice/Biped/pixie-pink: Pixie, pink [alice] 1.08 m, joints J79
-    alice/Biped/playing-card-blank: Playing card, blank [alice] 1.61 m, joints J73
-    alice/Biped/playing-card-eight-8: Playing card, eight [alice] 1.61 m, joints J73
-    alice/Biped/playing-card-five-5: Playing card, five [alice] 1.61 m, joints J73
-    alice/Biped/playing-card-four-4: Playing card, four [alice] 1.61 m, joints J73
-    alice/Biped/playing-card-nine-9: Playing card, nine [alice] 1.61 m, joints J73
-    alice/Biped/playing-card-one-1: Playing card, one [alice] 1.61 m, joints J73
-    alice/Biped/playing-card-seven-7: Playing card, seven [alice] 1.61 m, joints J73
-    alice/Biped/playing-card-six-6: Playing card, six [alice] 1.61 m, joints J73
-    alice/Biped/playing-card-ten-10: Playing card, ten [alice] 1.61 m, joints J73
-    alice/Biped/playing-card-three-3: Playing card, three [alice] 1.61 m, joints J73
-    alice/Biped/playing-card-two-2: Playing card, two [alice] 1.61 m, joints J73
-    alice/Biped/pumpkin-head-default: Pumpkin head, plain [alice] 1.43 m, joints J80
-    alice/Biped/pumpkin-head-headless: Pumpkin head, headless [alice] 1.03 m, no joints
-    alice/Biped/queen-of-hearts: Queen of hearts [alice, people] 1.97 m, joints J81
-    alice/Biped/skadi: Skadi [alice, people] 1.95 m, joints J82
-    alice/Biped/skeleton-default: Skeleton, plain [alice] 1.75 m, joints J83
-    alice/Biped/skeleton-with-coat: Skeleton, with coat [alice] 1.88 m, joints J84
-    alice/Biped/skeleton-with-hat: Skeleton, with hat [alice] 1.88 m, joints J84
-    alice/Biped/snow-man: Snowman [alice] 1.99 m, joints J85
-    alice/Biped/snow-woman: Snow woman [alice] 1.98 m, joints J86
-    alice/Biped/thor: Thor [alice, people] 1.88 m, joints J87
-    alice/Biped/tortoise: Tortoise (Alice) [alice] 0.65 m, joints J88
-    alice/Biped/troll: Troll [alice] 1.59 m, joints J89
-    alice/Biped/utahraptor: Utahraptor [alice] 2.28 m, joints J90
-    alice/Biped/valkyrie: Valkyrie [alice, people] 1.99 m, joints J91
-    alice/Biped/white-rabbit: White rabbit [alice] 1.69 m, joints J92
-    alice/Biped/witch: Witch [alice, people] 1.49 m, joints J93
-    alice/Biped/yeti-baby-default: Yeti baby, plain [alice] 0.72 m, joints J94
-    alice/Biped/yeti-baby-tutu: Yeti baby, tutu [alice] 0.72 m, joints J94
-    alice/Biped/yeti-baby-with-scarf: Yeti baby, with scarf [alice] 0.72 m, joints J94
+    alice/Biped/cheshire-cat-cheshire-cat-grin: Cheshire cat, grin [alice] 0.08 m, joints J66
+    alice/Biped/cheshire-cat-default: Cheshire cat, plain [alice] 1.34 m, joints J67
+    alice/Biped/curupira: Curupira [alice] 0.89 m, joints J68
+    alice/Biped/freya: Freya (Alice) [alice, people] 1.48 m, joints J69
+    alice/Biped/ghost-default: Ghost, plain [alice] 1.32 m, joints J70
+    alice/Biped/ghost-mitts: Ghost, mitts [alice] 1.32 m, joints J70
+    alice/Biped/ghost-sheet: Ghost, sheet [alice] 1.28 m, joints J71
+    alice/Biped/golden-monkey-black: Golden monkey, black [alice] 1.05 m, joints J72
+    alice/Biped/golden-monkey-brown: Golden monkey, brown [alice] 1.05 m, joints J72
+    alice/Biped/golden-monkey-gold: Golden monkey, gold [alice] 1.05 m, joints J72
+    alice/Biped/golden-monkey-snow: Golden monkey, snow [alice] 1.05 m, joints J72
+    alice/Biped/hare: Hare [alice] 1.82 m, joints J73
+    alice/Biped/ice-skater: Ice skater [alice, people] 1.56 m, joints J74
+    alice/Biped/loki: Loki [alice, people] 1.77 m, joints J75
+    alice/Biped/mad-hatter: Mad hatter [alice, people] 1.93 m, joints J76
+    alice/Biped/mandril: Mandrill [alice] 1.45 m, joints J77
+    alice/Biped/mapinguari: Mapinguari [alice] 1.84 m, joints J78
+    alice/Biped/march-hare: March hare [alice] 1.69 m, joints J79
+    alice/Biped/monkey-king: Monkey King [alice] 1.3 m, joints J80
+    alice/Biped/odin: Odin [alice, people] 1.91 m, joints J81
+    alice/Biped/ogre-brown: Ogre, brown [alice] 2 m, joints J74
+    alice/Biped/ogre-green: Ogre, green [alice] 2 m, joints J74
+    alice/Biped/panda: Panda (Alice) [alice] 1.15 m, joints J82
+    alice/Biped/pig: Pig (Alice) [alice] 1.17 m, joints J83
+    alice/Biped/pixie-blue: Pixie, blue [alice] 1.08 m, joints J84
+    alice/Biped/pixie-green: Pixie, green [alice] 1.08 m, joints J84
+    alice/Biped/pixie-pink: Pixie, pink [alice] 1.08 m, joints J84
+    alice/Biped/playing-card-blank: Playing card, blank [alice] 1.61 m, joints J76
+    alice/Biped/playing-card-eight-8: Playing card, eight [alice] 1.61 m, joints J76
+    alice/Biped/playing-card-five-5: Playing card, five [alice] 1.61 m, joints J76
+    alice/Biped/playing-card-four-4: Playing card, four [alice] 1.61 m, joints J76
+    alice/Biped/playing-card-nine-9: Playing card, nine [alice] 1.61 m, joints J76
+    alice/Biped/playing-card-one-1: Playing card, one [alice] 1.61 m, joints J76
+    alice/Biped/playing-card-seven-7: Playing card, seven [alice] 1.61 m, joints J76
+    alice/Biped/playing-card-six-6: Playing card, six [alice] 1.61 m, joints J76
+    alice/Biped/playing-card-ten-10: Playing card, ten [alice] 1.61 m, joints J76
+    alice/Biped/playing-card-three-3: Playing card, three [alice] 1.61 m, joints J76
+    alice/Biped/playing-card-two-2: Playing card, two [alice] 1.61 m, joints J76
+    alice/Biped/pumpkin-head-default: Pumpkin head, plain [alice] 1.43 m, joints J85
+    alice/Biped/pumpkin-head-headless: Pumpkin head, headless [alice] 1.03 m, joints J86
+    alice/Biped/queen-of-hearts: Queen of hearts [alice, people] 1.97 m, joints J87
+    alice/Biped/rakshasa: Rakshasa [alice] 1.6 m, joints J88
+    alice/Biped/skadi: Skadi [alice, people] 1.95 m, joints J89
+    alice/Biped/skeleton-default: Skeleton, plain [alice] 1.75 m, joints J90
+    alice/Biped/skeleton-with-coat: Skeleton, with coat [alice] 1.88 m, joints J91
+    alice/Biped/skeleton-with-hat: Skeleton, with hat [alice] 1.88 m, joints J91
+    alice/Biped/snow-man: Snowman [alice] 1.99 m, joints J92
+    alice/Biped/snow-woman: Snow woman [alice] 1.98 m, joints J93
+    alice/Biped/stuffed-tiger: Stuffed tiger [alice] 1.01 m, joints J94
+    alice/Biped/thor: Thor [alice, people] 1.88 m, joints J95
+    alice/Biped/tortoise: Tortoise (Alice) [alice] 0.65 m, joints J83
+    alice/Biped/troll: Troll [alice] 1.59 m, joints J96
+    alice/Biped/utahraptor: Utahraptor [alice] 2.28 m, joints J97
+    alice/Biped/valkyrie: Valkyrie [alice, people] 1.99 m, joints J98
+    alice/Biped/white-rabbit: White rabbit [alice] 1.69 m, joints J99
+    alice/Biped/witch: Witch [alice, people] 1.49 m, joints J100
+    alice/Biped/yeti-baby-default: Yeti baby, plain [alice] 0.72 m, joints J101
+    alice/Biped/yeti-baby-tutu: Yeti baby, tutu [alice] 0.72 m, joints J101
+    alice/Biped/yeti-baby-with-scarf: Yeti baby, with scarf [alice] 0.72 m, joints J101
     alice/Biped/yeti-default: Yeti, plain [alice] 2.49 m, joints J61
     alice/Biped/yeti-tutu: Yeti, tutu [alice] 2.49 m, joints J61
   Flyer
@@ -407,24 +420,24 @@ Cast
     styloo/Flyer/chicken: Chicken, a brown hen with a red comb [animals, farm] 0.45 m, joints J36
     styloo/Flyer/ladybird: Ladybird, a red ladybird with a black head and six legs [animals, minibeasts, garden] 0.06 m, joints J37
     vuena/Flyer/owl: Big-eyed owl, a chunky toy-style brown owl with big round eyes [animals, woodland] 0.4 m, joints J38
-    alice/Flyer/bluebird: Bluebird [alice] 0.34 m, joints J95
-    alice/Flyer/chicken-default: Chicken, plain [alice] 0.62 m, joints J96
-    alice/Flyer/chicken-mean-chicken: Chicken, mean chicken [alice] 0.6 m, joints J97
-    alice/Flyer/eagle: Eagle [alice] 0.76 m, joints J98
-    alice/Flyer/falcon: Falcon [alice] 0.46 m, joints J99
-    alice/Flyer/flamingo: Flamingo [alice] 1.65 m, joints J100
-    alice/Flyer/ostrich-baby-default: Ostrich baby, plain [alice] 0.68 m, joints J101
-    alice/Flyer/ostrich-baby-tutu: Ostrich baby, tutu [alice] 0.68 m, joints J101
-    alice/Flyer/ostrich-default: Ostrich, plain [alice] 1.96 m, joints J102
-    alice/Flyer/ostrich-tutu: Ostrich, tutu [alice] 1.96 m, joints J102
-    alice/Flyer/owl: Owl [alice] 0.35 m, joints J96
-    alice/Flyer/peacock: Peacock [alice] 1.03 m, joints J103
-    alice/Flyer/penguin-adult: Penguin, adult [alice] 0.65 m, joints J104
-    alice/Flyer/penguin-baby: Penguin, baby [alice] 0.65 m, joints J104
-    alice/Flyer/phoenix: Phoenix [alice] 0.83 m, joints J100
-    alice/Flyer/raven: Raven [alice] 0.6 m, joints J96
-    alice/Flyer/seagull: Seagull (Alice) [alice] 0.7 m, joints J105
-    alice/Flyer/toucan: Toucan [alice] 0.58 m, joints J96
+    alice/Flyer/bluebird: Bluebird [alice] 0.34 m, joints J102
+    alice/Flyer/chicken-default: Chicken, plain [alice] 0.62 m, joints J103
+    alice/Flyer/chicken-mean-chicken: Chicken, mean chicken [alice] 0.6 m, joints J104
+    alice/Flyer/eagle: Eagle [alice] 0.76 m, joints J105
+    alice/Flyer/falcon: Falcon [alice] 0.46 m, joints J106
+    alice/Flyer/flamingo: Flamingo [alice] 1.65 m, joints J103
+    alice/Flyer/ostrich-baby-default: Ostrich baby, plain [alice] 0.68 m, joints J107
+    alice/Flyer/ostrich-baby-tutu: Ostrich baby, tutu [alice] 0.68 m, joints J107
+    alice/Flyer/ostrich-default: Ostrich, plain [alice] 1.96 m, joints J108
+    alice/Flyer/ostrich-tutu: Ostrich, tutu [alice] 1.96 m, joints J108
+    alice/Flyer/owl: Owl [alice] 0.35 m, joints J103
+    alice/Flyer/peacock: Peacock [alice] 1.03 m, joints J109
+    alice/Flyer/penguin-adult: Penguin, adult [alice] 0.65 m, joints J110
+    alice/Flyer/penguin-baby: Penguin, baby [alice] 0.65 m, joints J110
+    alice/Flyer/phoenix: Phoenix [alice] 0.83 m, joints J103
+    alice/Flyer/raven: Raven [alice] 0.6 m, joints J103
+    alice/Flyer/seagull: Seagull (Alice) [alice] 0.7 m, joints J111
+    alice/Flyer/toucan: Toucan [alice] 0.58 m, joints J103
   Quadruped
     blender-studio/Quadruped/autumn: Autumn, a small black dog with big ears and a red scarf [animals, pets, storybook] 0.41 m, joints J39
     gobkit/Quadruped/boar: Boar, a chunky brown boar with white tusks [animals, woodland] 0.9 m, no joints
@@ -490,95 +503,98 @@ Cast
     styloo/Quadruped/giraffe: Slender giraffe, a tall giraffe with orange-brown patches and a long neck [animals, savanna] 5 m, joints J45
     vuena/Quadruped/cat: Ginger cat, a chunky toy-style ginger cat with a white chest and big green eyes [animals, pets] 0.35 m, joints J53
     vuena/Quadruped/fox: Fox, a chunky toy-style orange fox with a white face and dark paws [animals, woodland] 0.45 m, joints J53
-    alice/Quadruped/abyssinian-cat: Abyssinian cat [alice] 0.83 m, joints J106
-    alice/Quadruped/alien-robot: Alien robot [alice] 0.75 m, no joints
-    alice/Quadruped/bear-brown: Bear, brown [alice] 1.52 m, joints J107
-    alice/Quadruped/bear-cub-black: Bear cub, black [alice] 0.5 m, joints J108
-    alice/Quadruped/bear-cub-brown: Bear cub, brown [alice] 0.5 m, joints J108
-    alice/Quadruped/bear-cub-polar: Bear cub, polar [alice] 0.5 m, joints J108
-    alice/Quadruped/bear-polar: Bear, polar [alice] 1.52 m, joints J107
-    alice/Quadruped/billy-goat-big-horns: Billy goat, big horns [alice] 1.28 m, joints J109
-    alice/Quadruped/billy-goat-little-horns: Billy goat, little horns [alice] 1.02 m, joints J109
-    alice/Quadruped/bison: Bison [alice] 1.99 m, joints J109
-    alice/Quadruped/caiman: Caiman [alice] 0.94 m, joints J110
-    alice/Quadruped/camel: Camel (Alice) [alice] 1.89 m, joints J111
-    alice/Quadruped/cow: Cow (Alice) [alice] 1.65 m, joints J112
-    alice/Quadruped/coyote-brown: Coyote, brown [alice] 0.64 m, joints J113
-    alice/Quadruped/coyote-indigo: Coyote, indigo [alice] 0.64 m, joints J113
-    alice/Quadruped/dalmatian: Dalmatian [alice] 0.88 m, joints J114
-    alice/Quadruped/desert-tortoise: Desert tortoise [alice] 0.42 m, joints J115
-    alice/Quadruped/dragon-baby-default-aqua: Dragon baby, aqua [alice] 0.88 m, joints J116
-    alice/Quadruped/dragon-baby-default-blue: Dragon baby, blue [alice] 0.88 m, joints J116
-    alice/Quadruped/dragon-baby-default-green: Dragon baby, green [alice] 0.88 m, joints J116
-    alice/Quadruped/dragon-baby-default-pink: Dragon baby, pink [alice] 0.88 m, joints J116
-    alice/Quadruped/dragon-baby-default-red: Dragon baby, red [alice] 0.88 m, joints J116
-    alice/Quadruped/dragon-baby-tutu-aqua: Dragon baby, tutu aqua [alice] 1 m, joints J116
-    alice/Quadruped/dragon-baby-tutu-blue: Dragon baby, tutu blue [alice] 1 m, joints J116
-    alice/Quadruped/dragon-baby-tutu-green: Dragon baby, tutu green [alice] 1 m, joints J116
-    alice/Quadruped/dragon-baby-tutu-pink: Dragon baby, tutu pink [alice] 1 m, joints J116
-    alice/Quadruped/dragon-baby-tutu-red: Dragon baby, tutu red [alice] 1 m, joints J116
-    alice/Quadruped/dragon-default-blue: Dragon, blue [alice] 5.4 m, joints J117
-    alice/Quadruped/dragon-default-green: Dragon, green [alice] 5.4 m, joints J117
-    alice/Quadruped/dragon-default-orange: Dragon, orange [alice] 5.4 m, joints J117
-    alice/Quadruped/dragon-default-purple: Dragon, purple [alice] 5.4 m, joints J117
-    alice/Quadruped/dragon-default-red: Dragon, red [alice] 5.4 m, joints J117
-    alice/Quadruped/dragon-tutu-blue: Dragon, tutu blue [alice] 5.4 m, joints J118
-    alice/Quadruped/dragon-tutu-green: Dragon, tutu green [alice] 5.4 m, joints J118
-    alice/Quadruped/dragon-tutu-orange: Dragon, tutu orange [alice] 5.4 m, joints J118
-    alice/Quadruped/dragon-tutu-purple: Dragon, tutu purple [alice] 5.4 m, joints J118
-    alice/Quadruped/dragon-tutu-red: Dragon, tutu red [alice] 5.4 m, joints J118
-    alice/Quadruped/elephant-african: Elephant, African [alice] 3.3 m, joints J119
-    alice/Quadruped/elephant-african-with-howdah: Elephant, African with howdah [alice] 5.57 m, joints J119
-    alice/Quadruped/elephant-asian: Elephant, Asian [alice] 2.9 m, joints J120
-    alice/Quadruped/elephant-asian-with-howdah: Elephant, Asian with howdah [alice] 4.97 m, joints J121
-    alice/Quadruped/elk: Elk [alice] 2.93 m, joints J122
-    alice/Quadruped/fox-default: Fox, plain [alice] 0.38 m, joints J109
-    alice/Quadruped/fox-with-scarf: Fox, with scarf [alice] 0.38 m, joints J109
-    alice/Quadruped/gopher: Gopher [alice] 0.54 m, joints J122
-    alice/Quadruped/hippo-default: Hippo, plain [alice] 2.59 m, joints J123
-    alice/Quadruped/hippo-tutu: Hippo, tutu [alice] 2.59 m, joints J123
-    alice/Quadruped/horned-lizard: Horned lizard [alice] 0.17 m, joints J124
-    alice/Quadruped/horse-long-mane-indigo: Horse, long mane indigo [alice] 1.71 m, joints J125
-    alice/Quadruped/horse-long-mane-red: Horse, long mane red [alice] 1.71 m, joints J125
-    alice/Quadruped/horse-short-mane-indigo: Horse, short mane indigo [alice] 1.71 m, joints J126
-    alice/Quadruped/horse-short-mane-red: Horse, short mane red [alice] 1.71 m, joints J126
-    alice/Quadruped/hyena: Hyena [alice] 0.95 m, joints J127
-    alice/Quadruped/jaguar-black: Jaguar, black [alice] 0.79 m, joints J111
-    alice/Quadruped/jaguar-spotted: Jaguar, spotted [alice] 0.79 m, joints J111
-    alice/Quadruped/lioness: Lioness [alice] 0.89 m, joints J128
-    alice/Quadruped/manx-cat: Manx cat [alice] 0.84 m, joints J127
-    alice/Quadruped/moose: Moose [alice] 1.88 m, joints J129
-    alice/Quadruped/peccary: Peccary [alice] 1.11 m, joints J123
-    alice/Quadruped/poodle: Poodle [alice] 0.63 m, joints J130
-    alice/Quadruped/rhino: Rhino (Alice) [alice] 2.15 m, joints J125
-    alice/Quadruped/river-otter: River otter [alice] 0.67 m, joints J126
-    alice/Quadruped/scotty-dog: Scotty dog [alice] 0.62 m, joints J131
-    alice/Quadruped/short-hair-cat: Short hair cat [alice] 0.81 m, joints J132
-    alice/Quadruped/skunk: Skunk [alice] 0.29 m, joints J125
-    alice/Quadruped/squirrel: Squirrel [alice] 0.37 m, joints J133
-    alice/Quadruped/stuffed-zombie-kitten-default: Stuffed zombie kitten, plain [alice] 0.45 m, joints J134
-    alice/Quadruped/stuffed-zombie-kitten-green: Stuffed zombie kitten, green [alice] 0.45 m, joints J134
-    alice/Quadruped/stuffed-zombie-kitten-orange: Stuffed zombie kitten, orange [alice] 0.45 m, joints J134
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2: Stuffed zombie kitten, 2 [alice] 0.35 m, joints J135
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-green: Stuffed zombie kitten, 2 green [alice] 0.35 m, joints J135
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-orange: Stuffed zombie kitten, 2 orange [alice] 0.35 m, joints J135
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3: Stuffed zombie kitten, 3 [alice] 0.29 m, joints J136
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-green: Stuffed zombie kitten, 3 green [alice] 0.29 m, joints J136
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-orange: Stuffed zombie kitten, 3 orange [alice] 0.29 m, joints J136
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4: Stuffed zombie kitten, 4 [alice] 0.25 m, joints J137
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-green: Stuffed zombie kitten, 4 green [alice] 0.25 m, joints J137
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-orange: Stuffed zombie kitten, 4 orange [alice] 0.25 m, joints J137
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5: Stuffed zombie kitten, 5 [alice] 0.19 m, joints J138
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-green: Stuffed zombie kitten, 5 green [alice] 0.19 m, joints J138
-    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-orange: Stuffed zombie kitten, 5 orange [alice] 0.19 m, joints J138
-    alice/Quadruped/tiger: Tiger (Alice) [alice] 1.08 m, joints J139
-    alice/Quadruped/wolf: Wolf (Alice) [alice] 0.94 m, joints J111
-    alice/Quadruped/yak: Yak [alice] 1.81 m, joints J140
+    alice/Quadruped/abyssinian-cat: Abyssinian cat [alice] 0.83 m, joints J112
+    alice/Quadruped/alien-robot: Alien robot [alice] 0.75 m, joints J113
+    alice/Quadruped/bear-brown: Bear, brown [alice] 1.52 m, joints J114
+    alice/Quadruped/bear-cub-black: Bear cub, black [alice] 0.5 m, joints J115
+    alice/Quadruped/bear-cub-brown: Bear cub, brown [alice] 0.5 m, joints J115
+    alice/Quadruped/bear-cub-polar: Bear cub, polar [alice] 0.5 m, joints J115
+    alice/Quadruped/bear-polar: Bear, polar [alice] 1.52 m, joints J114
+    alice/Quadruped/billy-goat-big-horns: Billy goat, big horns [alice] 1.28 m, joints J116
+    alice/Quadruped/billy-goat-little-horns: Billy goat, little horns [alice] 1.02 m, joints J116
+    alice/Quadruped/bison: Bison [alice] 1.99 m, joints J116
+    alice/Quadruped/caiman: Caiman [alice] 0.94 m, joints J117
+    alice/Quadruped/camel: Camel (Alice) [alice] 1.89 m, joints J118
+    alice/Quadruped/cow: Cow (Alice) [alice] 1.65 m, joints J119
+    alice/Quadruped/coyote-brown: Coyote, brown [alice] 0.64 m, joints J120
+    alice/Quadruped/coyote-indigo: Coyote, indigo [alice] 0.64 m, joints J120
+    alice/Quadruped/dalmatian: Dalmatian [alice] 0.88 m, joints J121
+    alice/Quadruped/desert-tortoise: Desert tortoise [alice] 0.42 m, joints J122
+    alice/Quadruped/dragon-baby-default-aqua: Dragon baby, aqua [alice] 0.88 m, joints J123
+    alice/Quadruped/dragon-baby-default-blue: Dragon baby, blue [alice] 0.88 m, joints J123
+    alice/Quadruped/dragon-baby-default-green: Dragon baby, green [alice] 0.88 m, joints J123
+    alice/Quadruped/dragon-baby-default-pink: Dragon baby, pink [alice] 0.88 m, joints J123
+    alice/Quadruped/dragon-baby-default-red: Dragon baby, red [alice] 0.88 m, joints J123
+    alice/Quadruped/dragon-baby-tutu-aqua: Dragon baby, tutu aqua [alice] 1 m, joints J123
+    alice/Quadruped/dragon-baby-tutu-blue: Dragon baby, tutu blue [alice] 1 m, joints J123
+    alice/Quadruped/dragon-baby-tutu-green: Dragon baby, tutu green [alice] 1 m, joints J123
+    alice/Quadruped/dragon-baby-tutu-pink: Dragon baby, tutu pink [alice] 1 m, joints J123
+    alice/Quadruped/dragon-baby-tutu-red: Dragon baby, tutu red [alice] 1 m, joints J123
+    alice/Quadruped/dragon-default-blue: Dragon, blue [alice] 5.4 m, joints J124
+    alice/Quadruped/dragon-default-green: Dragon, green [alice] 5.4 m, joints J124
+    alice/Quadruped/dragon-default-orange: Dragon, orange [alice] 5.4 m, joints J124
+    alice/Quadruped/dragon-default-purple: Dragon, purple [alice] 5.4 m, joints J124
+    alice/Quadruped/dragon-default-red: Dragon, red [alice] 5.4 m, joints J124
+    alice/Quadruped/dragon-tutu-blue: Dragon, tutu blue [alice] 5.4 m, joints J124
+    alice/Quadruped/dragon-tutu-green: Dragon, tutu green [alice] 5.4 m, joints J124
+    alice/Quadruped/dragon-tutu-orange: Dragon, tutu orange [alice] 5.4 m, joints J124
+    alice/Quadruped/dragon-tutu-purple: Dragon, tutu purple [alice] 5.4 m, joints J124
+    alice/Quadruped/dragon-tutu-red: Dragon, tutu red [alice] 5.4 m, joints J124
+    alice/Quadruped/elephant-african: Elephant, African [alice] 3.3 m, joints J125
+    alice/Quadruped/elephant-african-with-howdah: Elephant, African with howdah [alice] 5.57 m, joints J125
+    alice/Quadruped/elephant-asian: Elephant, Asian [alice] 2.9 m, joints J126
+    alice/Quadruped/elephant-asian-with-howdah: Elephant, Asian with howdah [alice] 4.97 m, joints J127
+    alice/Quadruped/elk: Elk [alice] 2.93 m, joints J128
+    alice/Quadruped/fox-default: Fox, plain [alice] 0.38 m, joints J116
+    alice/Quadruped/fox-with-scarf: Fox, with scarf [alice] 0.38 m, joints J116
+    alice/Quadruped/gopher: Gopher [alice] 0.54 m, joints J128
+    alice/Quadruped/hippo-default: Hippo, plain [alice] 2.59 m, joints J129
+    alice/Quadruped/hippo-tutu: Hippo, tutu [alice] 2.59 m, joints J129
+    alice/Quadruped/horned-lizard: Horned lizard [alice] 0.17 m, joints J130
+    alice/Quadruped/horse-long-mane-indigo: Horse, long mane indigo [alice] 1.71 m, joints J131
+    alice/Quadruped/horse-long-mane-red: Horse, long mane red [alice] 1.71 m, joints J131
+    alice/Quadruped/horse-short-mane-indigo: Horse, short mane indigo [alice] 1.71 m, joints J132
+    alice/Quadruped/horse-short-mane-red: Horse, short mane red [alice] 1.71 m, joints J132
+    alice/Quadruped/hyena: Hyena [alice] 0.95 m, joints J133
+    alice/Quadruped/jaguar-black: Jaguar, black [alice] 0.79 m, joints J118
+    alice/Quadruped/jaguar-spotted: Jaguar, spotted [alice] 0.79 m, joints J118
+    alice/Quadruped/lioness: Lioness [alice] 0.89 m, joints J134
+    alice/Quadruped/manx-cat: Manx cat [alice] 0.84 m, joints J133
+    alice/Quadruped/moose: Moose [alice] 1.88 m, joints J135
+    alice/Quadruped/peccary: Peccary [alice] 1.11 m, joints J129
+    alice/Quadruped/poodle: Poodle [alice] 0.63 m, joints J136
+    alice/Quadruped/rhino: Rhino (Alice) [alice] 2.15 m, joints J131
+    alice/Quadruped/river-otter: River otter [alice] 0.67 m, joints J132
+    alice/Quadruped/scotty-dog: Scotty dog [alice] 0.62 m, joints J137
+    alice/Quadruped/short-hair-cat: Short hair cat [alice] 0.81 m, joints J138
+    alice/Quadruped/skunk: Skunk [alice] 0.29 m, joints J131
+    alice/Quadruped/squirrel: Squirrel [alice] 0.37 m, joints J139
+    alice/Quadruped/stuffed-zombie-kitten-default: Stuffed zombie kitten, plain [alice] 0.45 m, joints J140
+    alice/Quadruped/stuffed-zombie-kitten-green: Stuffed zombie kitten, green [alice] 0.45 m, joints J140
+    alice/Quadruped/stuffed-zombie-kitten-orange: Stuffed zombie kitten, orange [alice] 0.45 m, joints J140
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2: Stuffed zombie kitten, 2 [alice] 0.35 m, joints J141
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-green: Stuffed zombie kitten, 2 green [alice] 0.35 m, joints J141
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-orange: Stuffed zombie kitten, 2 orange [alice] 0.35 m, joints J141
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3: Stuffed zombie kitten, 3 [alice] 0.29 m, joints J142
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-green: Stuffed zombie kitten, 3 green [alice] 0.29 m, joints J142
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-orange: Stuffed zombie kitten, 3 orange [alice] 0.29 m, joints J142
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4: Stuffed zombie kitten, 4 [alice] 0.25 m, joints J143
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-green: Stuffed zombie kitten, 4 green [alice] 0.25 m, joints J143
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-orange: Stuffed zombie kitten, 4 orange [alice] 0.25 m, joints J143
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5: Stuffed zombie kitten, 5 [alice] 0.19 m, joints J144
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-green: Stuffed zombie kitten, 5 green [alice] 0.19 m, joints J144
+    alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-orange: Stuffed zombie kitten, 5 orange [alice] 0.19 m, joints J144
+    alice/Quadruped/tiger: Tiger (Alice) [alice] 1.08 m, joints J145
+    alice/Quadruped/wolf: Wolf (Alice) [alice] 0.94 m, joints J118
+    alice/Quadruped/yak: Yak [alice] 1.81 m, joints J146
+    alice/Quadruped/yali-default: Yali, plain [alice] 2.02 m, joints J147
+    alice/Quadruped/yali-stone: Yali, stone [alice] 2.02 m, joints J147
   Slitherer
     poly-google/Slitherer/earthworm: Earthworm, a pink earthworm [animals, minibeasts, garden] 0.03 m, no joints
     poly-google/Slitherer/snail: Snail, a garden snail with a brown spiral shell [animals, minibeasts, garden] 0.08 m, no joints
-    alice/Slitherer/hermit-snail: Hermit snail [alice] 0.96 m, no joints
-    alice/Slitherer/long-neck-snail: Long neck snail [alice] 1.25 m, joints J141
+    alice/Slitherer/hermit-snail: Hermit snail [alice] 0.96 m, joints J148
+    alice/Slitherer/long-neck-snail: Long neck snail [alice] 1.25 m, joints J149
+    alice/Slitherer/nagi: Nagi [alice] 1.2 m, joints J150
   Swimmer
     gobkit/Swimmer/anglerfish: Anglerfish, a round pink anglerfish with a glowing lure on its head [animals, sea] 0.3 m, no joints
     gobkit/Swimmer/jellyfish: Jellyfish, a round blue jellyfish with short tentacles [animals, sea] 0.3 m, no joints
@@ -601,20 +617,20 @@ Cast
     sketchfab/Swimmer/narwhal: Starry narwhal, a deep blue narwhal speckled with stars, with a long tusk [animals, sea, fantasy] 0.7 m, joints J54
     sketchfab/Swimmer/red-starfish: Red starfish, a bright red starfish with five long thin arms, lying flat [animals, sea, beach] 0.03 m, no joints
     sketchfab/Swimmer/shark: Grinning shark, a grey cartoon shark with a big toothy grin [animals, sea] 0.8 m, joints J58
-    alice/Swimmer/arapaima: Arapaima [alice] 1.44 m, joints J142
-    alice/Swimmer/blue-tang: Blue tang [alice] 0.52 m, joints J143
-    alice/Swimmer/carp-gold: Carp, gold [alice] 0.18 m, joints J143
-    alice/Swimmer/carp-mottled: Carp, mottled [alice] 0.18 m, joints J143
-    alice/Swimmer/clown-fish: Clownfish [alice] 0.29 m, joints J144
-    alice/Swimmer/dolphin: Dolphin (Alice) [alice] 1.13 m, joints J145
-    alice/Swimmer/manatee-default: Manatee, plain [alice] 1.15 m, joints J146
-    alice/Swimmer/manatee-mossy: Manatee, mossy [alice] 1.15 m, joints J146
-    alice/Swimmer/orca: Orca [alice] 5.44 m, joints J143
-    alice/Swimmer/pajama-fish: Pyjama fish [alice] 0.61 m, joints J144
-    alice/Swimmer/piranha: Piranha [alice] 0.38 m, joints J143
-    alice/Swimmer/shark: Shark [alice] 2.79 m, joints J146
-    alice/Swimmer/walrus: Walrus [alice] 1.88 m, joints J147
-    alice/Swimmer/walrus-baby: Walrus baby [alice] 0.66 m, joints J147
+    alice/Swimmer/arapaima: Arapaima [alice] 1.44 m, joints J151
+    alice/Swimmer/blue-tang: Blue tang [alice] 0.52 m, joints J152
+    alice/Swimmer/carp-gold: Carp, gold [alice] 0.18 m, joints J152
+    alice/Swimmer/carp-mottled: Carp, mottled [alice] 0.18 m, joints J152
+    alice/Swimmer/clown-fish: Clownfish [alice] 0.29 m, joints J152
+    alice/Swimmer/dolphin: Dolphin (Alice) [alice] 1.13 m, joints J153
+    alice/Swimmer/manatee-default: Manatee, plain [alice] 1.15 m, joints J154
+    alice/Swimmer/manatee-mossy: Manatee, mossy [alice] 1.15 m, joints J154
+    alice/Swimmer/orca: Orca [alice] 5.44 m, joints J152
+    alice/Swimmer/pajama-fish: Pyjama fish [alice] 0.61 m, joints J152
+    alice/Swimmer/piranha: Piranha [alice] 0.38 m, joints J152
+    alice/Swimmer/shark: Shark [alice] 2.79 m, joints J154
+    alice/Swimmer/walrus: Walrus [alice] 1.88 m, joints J155
+    alice/Swimmer/walrus-baby: Walrus baby [alice] 0.66 m, joints J155
 
 Props
   Flyer
@@ -835,13 +851,17 @@ Props
     storystage/Prop/sweet-machine: Sweet machine, a pink machine that makes sweets and sends them out on a belt [food, inventions] 2.21 m, no joints
     storystage/Prop/tv-remote: TV remote, a black television remote with coloured buttons [home] 0.02 m, no joints
     storystage/Prop/volleyball: Volleyball, a blue, yellow and white volleyball [sport, beach] 0.21 m, no joints
+    storystage/Prop/water-bottle: Bottle of water, a clear plastic bottle with a blue cap [everyday, food] 0.24 m, no joints
     alice/Prop/adelaide-bust: Adelaide bust [alice] 0.7 m, no joints
     alice/Prop/alien-helmet: Alien helmet [alice] 0.62 m, no joints
     alice/Prop/arm-arm-l: Arm, left [alice] 0.04 m, no joints
     alice/Prop/arm-arm-r: Arm, right [alice] 0.04 m, no joints
+    alice/Prop/arrow: Arrow [alice] 0.06 m, no joints
+    alice/Prop/arrows: Arrows [alice] 0.38 m, no joints
     alice/Prop/banana: Banana [alice] 0.49 m, no joints
     alice/Prop/bell: Bell [alice] 0.64 m, no joints
     alice/Prop/bone-pile: Bone pile [alice] 0.34 m, no joints
+    alice/Prop/bow: Bow [alice] 1.22 m, no joints
     alice/Prop/bowling-pin: Bowling pin [alice] 0.4 m, no joints
     alice/Prop/cauldron: Cauldron [alice] 1.29 m, no joints
     alice/Prop/cauldron-lid: Cauldron lid [alice] 0.28 m, no joints
@@ -944,10 +964,15 @@ Props
     alice/Prop/mango: Mango [alice] 0.24 m, no joints
     alice/Prop/mars-outpost-computer-computer-1: Mars outpost computer, computer 1 [alice] 2.2 m, no joints
     alice/Prop/mars-outpost-computer-computer-2: Mars outpost computer, computer 2 [alice] 2.2 m, no joints
+    alice/Prop/mjolnir: Mjolnir [alice] 0.75 m, no joints
     alice/Prop/mushroom-short-red: Mushroom, short red [alice] 1.52 m, no joints
     alice/Prop/mushroom-short-white: Mushroom, short white [alice] 0.66 m, no joints
     alice/Prop/mushroom-tall-red: Mushroom, tall red [alice] 3.03 m, no joints
     alice/Prop/mushroom-tall-white: Mushroom, tall white [alice] 2.82 m, no joints
+    alice/Prop/navajo-blanket-flat-bordered: Navajo blanket, flat bordered [alice] 1 m, no joints
+    alice/Prop/navajo-blanket-flat-zig-zags: Navajo blanket, flat zig zags [alice] 1 m, no joints
+    alice/Prop/navajo-blanket-rolled-bordered: Navajo blanket, rolled bordered [alice] 0.18 m, no joints
+    alice/Prop/navajo-blanket-rolled-zig-zags: Navajo blanket, rolled zig zags [alice] 0.18 m, no joints
     alice/Prop/nicholas-bust: Nicholas bust [alice] 0.78 m, no joints
     alice/Prop/oar: Oar [alice] 0.15 m, no joints
     alice/Prop/old-ship-wheel: Old ship wheel [alice] 0.2 m, no joints
@@ -978,8 +1003,12 @@ Props
     alice/Prop/potion-small-puce: Potion, small puce [alice] 0.2 m, no joints
     alice/Prop/potion-spring-green: Potion, spring green [alice] 0.25 m, no joints
     alice/Prop/potion-yellow: Potion, yellow [alice] 0.17 m, no joints
+    alice/Prop/prayer-flags: Prayer flags [alice] 2.66 m, no joints
     alice/Prop/pumpkin: Pumpkin (Alice) [alice] 0.49 m, no joints
     alice/Prop/quilt: Quilt [alice] 0.14 m, no joints
+    alice/Prop/quiver-default: Quiver, plain [alice] 0.43 m, no joints
+    alice/Prop/quiver-quiver-arrows: Quiver, arrows [alice] 0.58 m, no joints
+    alice/Prop/red-rover: Red Rover [alice] 1.86 m, no joints
     alice/Prop/rib-cage: Rib cage [alice] 0.74 m, no joints
     alice/Prop/ringmaster-coat: Ringmaster coat [alice] 1.1 m, no joints
     alice/Prop/rose-red: Rose, red [alice] 0.36 m, no joints
@@ -996,6 +1025,7 @@ Props
     alice/Prop/scuba-helmet: Scuba helmet [alice] 0.93 m, no joints
     alice/Prop/seashell: Seashell [alice] 0.01 m, no joints
     alice/Prop/shovel: Shovel [alice] 1.25 m, no joints
+    alice/Prop/shrine-lantern: Shrine lantern [alice] 0.37 m, no joints
     alice/Prop/ski: Ski [alice] 0.09 m, no joints
     alice/Prop/skull: Skull [alice] 0.38 m, no joints
     alice/Prop/sled: Sled [alice] 0.26 m, no joints
@@ -1006,6 +1036,7 @@ Props
     alice/Prop/snowboard-baby-pink: Snowboard, baby pink [alice] 0.06 m, no joints
     alice/Prop/soccer-ball: Football [alice] 0.28 m, no joints
     alice/Prop/soccer-goal: Football goal [alice] 1.53 m, no joints
+    alice/Prop/spear: Spear [alice] 2.56 m, no joints
     alice/Prop/spell-book: Spell book [alice] 0.11 m, no joints
     alice/Prop/spiral-shell: Spiral shell [alice] 0.26 m, no joints
     alice/Prop/staff: Staff [alice] 1.57 m, no joints
@@ -1029,6 +1060,7 @@ Props
     alice/Prop/tumbleweed-weed-b: Tumbleweed, weed b [alice] 0.47 m, no joints
     alice/Prop/upper-arm-upper-arm-l: Upper arm, left [alice] 0.05 m, no joints
     alice/Prop/upper-arm-upper-arm-r: Upper arm, right [alice] 0.05 m, no joints
+    alice/Prop/wack-amole: Mole game [alice] 1.73 m, no joints
     alice/Prop/wack-amole-hammer: Mole game hammer [alice] 0.4 m, no joints
     alice/Prop/wagon-bed: Wagon bed [alice] 0.4 m, no joints
     alice/Prop/wagon-desk: Wagon desk [alice] 2 m, no joints
@@ -1061,9 +1093,11 @@ Props
     sketchfab/Transport/hang-glider: Hang glider, a red and white hang glider with small wheels [transport, adventure] 1.8 m, no joints
     alice/Transport/biplane-plane-1: Biplane, plane 1 [alice] 5.82 m, no joints
     alice/Transport/biplane-plane-2: Biplane, plane 2 [alice] 5.82 m, no joints
+    alice/Transport/biplane-plane-3: Biplane, plane 3 [alice] 5.82 m, no joints
     alice/Transport/biplane-plane-4: Biplane, plane 4 [alice] 5.82 m, no joints
     alice/Transport/biplane-plane-5: Biplane, plane 5 [alice] 5.82 m, no joints
     alice/Transport/fishing-boat: Fishing boat [alice] 1.16 m, no joints
+    alice/Transport/pirate-ship: Pirate ship [alice] 16.04 m, no joints
     alice/Transport/space-ship: Spaceship [alice] 16.81 m, no joints
     alice/Transport/submarine: Submarine [alice] 4.44 m, no joints
     alice/Transport/train-car-circus: Train car, circus [alice] 3.42 m, no joints
@@ -1394,6 +1428,7 @@ Set
     alice/Prop/gopher-hole: Gopher hole [alice] 0.07 m, no joints
     alice/Prop/haunted-house: Haunted house [alice] 9.38 m, no joints
     alice/Prop/hedge: Hedge [alice] 1.49 m, no joints
+    alice/Prop/hogan: Hogan [alice] 3.82 m, no joints
     alice/Prop/ice-floe-ice-floe-1: Ice floe, 1 [alice] 1.05 m, no joints
     alice/Prop/ice-floe-ice-floe-2: Ice floe, 2 [alice] 1.05 m, no joints
     alice/Prop/ice-mountain-default: Ice mountain, plain [alice] 7.17 m, no joints
@@ -1511,6 +1546,7 @@ Set
     alice/Prop/seaweed-seaweed-1: Seaweed, 1 [alice] 1.33 m, no joints
     alice/Prop/seaweed-seaweed-2: Seaweed, 2 [alice] 1.5 m, no joints
     alice/Prop/seaweed-seaweed-3: Seaweed, 3 [alice] 0.94 m, no joints
+    alice/Prop/shrine: Shrine [alice] 1.94 m, no joints
     alice/Prop/space-station: Space station [alice] 150.11 m, no joints
     alice/Prop/staircase-down: Staircase down [alice] 2.16 m, no joints
     alice/Prop/staircase-up: Staircase up [alice] 2.16 m, no joints
@@ -1656,6 +1692,10 @@ Set
     alice/Prop/water-tank-pillar-gray: Water tank pillar, grey [alice] 4.37 m, no joints
     alice/Prop/water-tank-pillar-red: Water tank pillar, red [alice] 4.37 m, no joints
     alice/Prop/water-tank-pillar-sand: Water tank pillar, sand [alice] 4.37 m, no joints
+    alice/Prop/water-tank-shrine-gold: Water tank shrine, gold [alice] 4.73 m, no joints
+    alice/Prop/water-tank-shrine-gray: Water tank shrine, grey [alice] 4.73 m, no joints
+    alice/Prop/water-tank-shrine-red: Water tank shrine, red [alice] 4.73 m, no joints
+    alice/Prop/water-tank-shrine-sand: Water tank shrine, sand [alice] 4.73 m, no joints
     alice/Prop/water-tank-tower-gold: Water tank tower, gold [alice] 15.39 m, no joints
     alice/Prop/water-tank-tower-gray: Water tank tower, grey [alice] 15.39 m, no joints
     alice/Prop/water-tank-tower-red: Water tank tower, red [alice] 15.39 m, no joints

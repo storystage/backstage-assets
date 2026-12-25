@@ -184,24 +184,8 @@
       "textureMaxPx": 512
     },
     "fitsBudget": true,
-    "skeleton": "prop-only",
-    "missingJoints": [
-      "hips",
-      "spine",
-      "head",
-      "leftUpperArm",
-      "leftLowerArm",
-      "leftHand",
-      "rightUpperArm",
-      "rightLowerArm",
-      "rightHand",
-      "leftUpperLeg",
-      "leftLowerLeg",
-      "leftFoot",
-      "rightUpperLeg",
-      "rightLowerLeg",
-      "rightFoot"
-    ],
+    "skeleton": "mapped",
+    "missingJoints": [],
     "excluded": {
       "nodes": [],
       "animations": []
@@ -221,6 +205,30 @@
     "textureMaxPx": 512,
     "fetchedSize": {
       "triangles": 3382,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Biped/curupira": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Biped/curupira.glb",
+        "sha256": "23a55fe33ce3a7c483afa04eb6a2a9f7e11bb6612a07f49b68d4012f52e63606"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 3758,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 3758,
       "textureMaxPx": 512
     },
     "fitsBudget": true,
@@ -320,11 +328,8 @@
       "textureMaxPx": 512
     },
     "fitsBudget": true,
-    "skeleton": "prop-only",
-    "missingJoints": [
-      "leftFoot",
-      "rightFoot"
-    ],
+    "skeleton": "mapped",
+    "missingJoints": [],
     "excluded": {
       "nodes": [],
       "animations": []
@@ -546,6 +551,30 @@
       "animations": []
     }
   },
+  "alice/Biped/mapinguari": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Biped/mapinguari.glb",
+        "sha256": "6a63ef6b76d92290c9ed3383814befe647624cdcca5dc4bb58e8bcae06192f45"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 3980,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 3980,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "alice/Biped/march-hare": {
     "source": "alice",
     "fetched": [
@@ -560,6 +589,30 @@
     "textureMaxPx": 512,
     "fetchedSize": {
       "triangles": 3872,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Biped/monkey-king": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Biped/monkey-king.glb",
+        "sha256": "12603d23ec1bbac508a3311ec34a72fe44d6c612a533d34d5fed47913d86abe0"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 4456,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 4456,
       "textureMaxPx": 512
     },
     "fitsBudget": true,
@@ -1067,10 +1120,8 @@
       "textureMaxPx": 512
     },
     "fitsBudget": true,
-    "skeleton": "prop-only",
-    "missingJoints": [
-      "head"
-    ],
+    "skeleton": "mapped",
+    "missingJoints": [],
     "excluded": {
       "nodes": [],
       "animations": []
@@ -1090,6 +1141,30 @@
     "textureMaxPx": 512,
     "fetchedSize": {
       "triangles": 4118,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Biped/rakshasa": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Biped/rakshasa.glb",
+        "sha256": "0167916e37d99822f06870e0ecd45651ea5e2a42e0de08eb73c37a210be1639f"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 5714,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 5714,
       "textureMaxPx": 512
     },
     "fitsBudget": true,
@@ -1234,6 +1309,30 @@
     "textureMaxPx": 512,
     "fetchedSize": {
       "triangles": 3376,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Biped/stuffed-tiger": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Biped/stuffed-tiger.glb",
+        "sha256": "46d6ad38c4e8f50ba6aa40983bdb9a7a952cab2403ebe75cb65cc2ef4e0a539e"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 2124,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 2124,
       "textureMaxPx": 512
     },
     "fitsBudget": true,
@@ -3668,6 +3767,54 @@
       "animations": []
     }
   },
+  "alice/Prop/arrow": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/arrow.glb",
+        "sha256": "ebca30602df2e193c4462e99fe5056b2a861adfbd298534d5fef7f0ea07e4894"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 304,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 304,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/arrows": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/arrows.glb",
+        "sha256": "2066c5da759512ebacc6b57f347cce98cb5f56a7f6586c9ba2b8701d38f57252"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 763,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 763,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "alice/Prop/bamboo-cluster-1": {
     "source": "alice",
     "fetched": [
@@ -4330,6 +4477,30 @@
     "textureMaxPx": 512,
     "fetchedSize": {
       "triangles": 470,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/bow": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/bow.glb",
+        "sha256": "9a42b06d692905589fcb8fea414cf9abb879da7b8f602914b1adfdfa05850862"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 656,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 656,
       "textureMaxPx": 512
     },
     "fitsBudget": true,
@@ -7556,6 +7727,30 @@
       "animations": []
     }
   },
+  "alice/Prop/hogan": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/hogan.glb",
+        "sha256": "744be74c64c27fd3c9c0d492604b48435e771f32d582569dd107e08284e7e492"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 4561,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 4561,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "alice/Prop/hook-and-bobber": {
     "source": "alice",
     "fetched": [
@@ -10004,6 +10199,30 @@
       "animations": []
     }
   },
+  "alice/Prop/mjolnir": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/mjolnir.glb",
+        "sha256": "03fb6f4f59303549afd017cf4a28943f10c4229202f939d88c36a21f0b5f4c38"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 648,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 648,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "alice/Prop/moon-face": {
     "source": "alice",
     "fetched": [
@@ -10114,6 +10333,102 @@
     "textureMaxPx": 512,
     "fetchedSize": {
       "triangles": 322,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/navajo-blanket-flat-bordered": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/navajo-blanket-flat-bordered.glb",
+        "sha256": "6e813c71564cf7adf94a6d583102350ad4359170c7c7865a278829d662800fa3"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 14,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 14,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/navajo-blanket-flat-zig-zags": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/navajo-blanket-flat-zig-zags.glb",
+        "sha256": "6185b24de67f1658b6dfd405bd4cb840aa7f30888bd2227c69bcedd2aec49d22"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 14,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 14,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/navajo-blanket-rolled-bordered": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/navajo-blanket-rolled-bordered.glb",
+        "sha256": "56899e75948161cfcd6dec0e9c2a367a2a357ccce6fe04ea4046762d275dbaef"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 406,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 406,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/navajo-blanket-rolled-zig-zags": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/navajo-blanket-rolled-zig-zags.glb",
+        "sha256": "fcd5a50568e59ab784283528ea2a6f968beda2b2c45b8dffbf40ce005eaec537"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 406,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 406,
       "textureMaxPx": 512
     },
     "fitsBudget": true,
@@ -11228,6 +11543,30 @@
       "animations": []
     }
   },
+  "alice/Prop/prayer-flags": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/prayer-flags.glb",
+        "sha256": "377fd031e73f586a6e36ccce9b88e2303324333b419e8b247a093793cae3ff60"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 274,
+    "textureMaxPx": 256,
+    "fetchedSize": {
+      "triangles": 274,
+      "textureMaxPx": 256
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "alice/Prop/prickly-pear-cactus-large": {
     "source": "alice",
     "fetched": [
@@ -11396,6 +11735,54 @@
       "animations": []
     }
   },
+  "alice/Prop/quiver-default": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/quiver-default.glb",
+        "sha256": "df4e59eac04b70fc8b06cc52086e33e84915ff841e11ee920dc4f4c26e67d2e7"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 310,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 310,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/quiver-quiver-arrows": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/quiver-quiver-arrows.glb",
+        "sha256": "ba22f9217b36cdec1c8d1fcf09e3f62a721e443aa26fa464e031c17dabe4f821"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 1073,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 1073,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "alice/Prop/railroad-track-right-curve-trestle": {
     "source": "alice",
     "fetched": [
@@ -11530,6 +11917,30 @@
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 2028,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/red-rover": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/red-rover.glb",
+        "sha256": "bfc1876a22b89541775c7f4798607c43b1530396b24b8f181032bc32bebf1932"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 6881,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 6881,
       "textureMaxPx": 1024
     },
     "fitsBudget": true,
@@ -13052,6 +13463,54 @@
       "animations": []
     }
   },
+  "alice/Prop/shrine": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/shrine.glb",
+        "sha256": "acaab351de8650482f0cd61c3dce99c9f28b5d958f306eba708ed04411ea2ca8"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 5892,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 5892,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/shrine-lantern": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/shrine-lantern.glb",
+        "sha256": "e4da6c29c105db68c3177024b5c62e3be9ec7d7decec32a4f11a461a63a76a6b"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 766,
+    "textureMaxPx": 256,
+    "fetchedSize": {
+      "triangles": 766,
+      "textureMaxPx": 256
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "alice/Prop/ski": {
     "source": "alice",
     "fetched": [
@@ -13307,6 +13766,30 @@
     "fetchedSize": {
       "triangles": 6830,
       "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/spear": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/spear.glb",
+        "sha256": "afa7bdf027c77d3834b022855089409ca415718b0d68e4fe5845fe54c62450d3"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 440,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 440,
+      "textureMaxPx": 512
     },
     "fitsBudget": true,
     "skeleton": "none",
@@ -17132,6 +17615,30 @@
       "animations": []
     }
   },
+  "alice/Prop/wack-amole": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/wack-amole.glb",
+        "sha256": "229dcddb3007596aa8495d8e3f420e3f3cbaf5ac3f554ea6161413d06ffda579"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 1114,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 1114,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "alice/Prop/wack-amole-hammer": {
     "source": "alice",
     "fetched": [
@@ -17386,6 +17893,102 @@
     "textureMaxPx": 512,
     "fetchedSize": {
       "triangles": 672,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/water-tank-shrine-gold": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/water-tank-shrine-gold.glb",
+        "sha256": "2680fe5f4dc0c05d92c6828994bf64b1ddeabfb6cb1ae5d2061dcb2b27ee3dfe"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 398,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 398,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/water-tank-shrine-gray": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/water-tank-shrine-gray.glb",
+        "sha256": "54c6819dadcda7f13d9efcbb59e0f4f8b08b31c639c75f4dcb747c088287e8eb"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 398,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 398,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/water-tank-shrine-red": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/water-tank-shrine-red.glb",
+        "sha256": "f1b67f9d54248f88fb11e5bbd814028296e70f5733e07ec59f5ae5f4a52efcd9"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 398,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 398,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Prop/water-tank-shrine-sand": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Prop/water-tank-shrine-sand.glb",
+        "sha256": "1763332eea2f8aca394fdaddae4c4c033c5e617878c49d68e10a6b212d63f09c"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 398,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 398,
       "textureMaxPx": 512
     },
     "fitsBudget": true,
@@ -18277,10 +18880,8 @@
       "textureMaxPx": 512
     },
     "fitsBudget": true,
-    "skeleton": "prop-only",
-    "missingJoints": [
-      "head"
-    ],
+    "skeleton": "mapped",
+    "missingJoints": [],
     "excluded": {
       "nodes": [],
       "animations": []
@@ -20254,6 +20855,54 @@
       "animations": []
     }
   },
+  "alice/Quadruped/yali-default": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Quadruped/yali-default.glb",
+        "sha256": "e1ab6c6ed0d23a7f01bbbc525673cdd13717442874ed4ae49dd72308903ea475"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 4172,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 4172,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Quadruped/yali-stone": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Quadruped/yali-stone.glb",
+        "sha256": "a8a83901967a5b522c4cd803887a54a8f4fe3b9017a98dd1694425c53bf2298b"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 4172,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 4172,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "alice/Slitherer/hermit-snail": {
     "source": "alice",
     "fetched": [
@@ -20271,10 +20920,8 @@
       "textureMaxPx": 512
     },
     "fitsBudget": true,
-    "skeleton": "prop-only",
-    "missingJoints": [
-      "spineBase"
-    ],
+    "skeleton": "mapped",
+    "missingJoints": [],
     "excluded": {
       "nodes": [],
       "animations": []
@@ -20294,6 +20941,30 @@
     "textureMaxPx": 512,
     "fetchedSize": {
       "triangles": 1958,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Slitherer/nagi": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Slitherer/nagi.glb",
+        "sha256": "cdf2a17cc2f35203ce4ea8afd93979dd1264532c0c09eac1fb41d9ba61a4f9ec"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 2748,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 2748,
       "textureMaxPx": 512
     },
     "fitsBudget": true,
@@ -20688,6 +21359,30 @@
       "animations": []
     }
   },
+  "alice/Transport/biplane-plane-3": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Transport/biplane-plane-3.glb",
+        "sha256": "ee883d99a307db8cb2a62d7c37affa79a3f89be8eaccc73e38625c4675a02170"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 4134,
+    "textureMaxPx": 512,
+    "fetchedSize": {
+      "triangles": 4134,
+      "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "alice/Transport/biplane-plane-4": {
     "source": "alice",
     "fetched": [
@@ -20751,6 +21446,30 @@
     "fetchedSize": {
       "triangles": 742,
       "textureMaxPx": 512
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "alice/Transport/pirate-ship": {
+    "source": "alice",
+    "fetched": [
+      {
+        "url": "generated:alice/Transport/pirate-ship.glb",
+        "sha256": "66da1417e0543ae19a1b2694ce33648f6fb12dd37f9a79569079c6a87e9daf99"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 2862,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 2862,
+      "textureMaxPx": 1024
     },
     "fitsBudget": true,
     "skeleton": "none",
@@ -40262,6 +40981,30 @@
     "textureMaxPx": 0,
     "fetchedSize": {
       "triangles": 3072,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/water-bottle": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/be9f1e3f4292efeadd40d4506fef780b5066aed4/originals/made/water-bottle.glb",
+        "sha256": "c0739cac807592806af9e6ff75bef8c175a337299a95a9985796a733dc7d1039"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 2528,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 2528,
       "textureMaxPx": 0
     },
     "fitsBudget": true,
