@@ -128,14 +128,11 @@ if EXTRA=="captain":
     for n in range(4):
         for x_ in(-1,1): z=w1+.045+n*.062; x=(.062+max(0,(z-w1))*.13)*x_; ball((x,yf(x,z)-.002,z),(.0095,.006,.0095),GOLD,"spine_02","coat-button%d%d"%(n,x_))
 if EXTRA=="spyglass":
-    BRASS=mat("brass",(196,150,62),.35); WOOD=mat("wood",(88,52,30),.6); c=Vector((buck[0].x*.55,buck[0].y-.02,w1+.03)); d=Vector((.45,-.12,1)).normalized(); rot=d.to_track_quat("Z","Y").to_euler()
-    for n,(t,l,rad,m) in enumerate(((-.07,.15,.021,WOOD),(.04,.08,.0175,BRASS),(.105,.06,.014,BRASS),(-.147,.012,.0235,BRASS),(.005,.012,.0225,BRASS),(.137,.01,.0165,WOOD))):
-        bpy.ops.mesh.primitive_cylinder_add(vertices=20,radius=rad,depth=l,location=c+d*t,rotation=rot); rigid(bpy.context.object,"spine_01",m,"spyglass%d"%n)
-    SCARF=mat("neckerchief",(196,40,52)); nk=neck.z+.022; q=[body.matrix_world@v.co for v in body.data.vertices]; q=[p for p in q if abs(p.z-nk)<.012 and abs(p.x)<.085]; nx=max(abs(p.x) for p in q)+.006; n0=min(p.y for p in q)-.006; n1=max(p.y for p in q)+.006
+    BRASS=mat("brass",(196,150,62),.35); WOOD=mat("wood",(88,52,30),.6)
     from mathutils.bvhtree import BVHTree
     dg=bpy.context.evaluated_depsgraph_get(); worn=[]
     for o in bpy.data.objects:
-        if o.type!="MESH" or "neckerchief" in o.name or "spyglass" in o.name or o in hats: continue
+        if o.type!="MESH" or o in hats: continue
         worn.append((o.matrix_world.copy(),o.matrix_world.inverted(),BVHTree.FromObject(o,dg)))
     def front(x,z):
         ys=[]
@@ -143,6 +140,13 @@ if EXTRA=="spyglass":
             a=wi@Vector((x,-1,z)); d=(wi.to_3x3()@Vector((0,1,0))).normalized(); hit=t.ray_cast(a,d)[0]
             if hit: ys.append((w@hit).y)
         return min(ys)
+    # It lies against the sash, in a loop of it, and leans back on the waistcoat, so it never floats in front of her.
+    bz=(w0+w1)/2; bx=buck[0].x*.55; tz_=w1+.1; tx=bx+.45*(tz_-bz); lie=lambda x,z,r:min(front(x+a,z+b) for a in(-r*.5,0,r*.5) for b in(-.01,0,.01))
+    low=Vector((bx,lie(bx,bz,.021)-.012,bz)); high=Vector((tx,lie(tx,tz_,.0175)-.0165,tz_)); d=(high-low).normalized(); rot=d.to_track_quat("Z","Y").to_euler(); c=low+d*.075
+    bpy.ops.mesh.primitive_cylinder_add(vertices=20,radius=.0262,depth=.034,location=low,rotation=rot); rigid(bpy.context.object,"spine_01",SASH,"spyglass-loop")
+    for n,(t,l,rad,m) in enumerate(((-.07,.15,.021,WOOD),(.04,.08,.0175,BRASS),(.105,.06,.014,BRASS),(-.147,.012,.0235,BRASS),(.005,.012,.0225,BRASS),(.137,.01,.0165,WOOD))):
+        bpy.ops.mesh.primitive_cylinder_add(vertices=20,radius=rad,depth=l,location=c+d*t,rotation=rot); rigid(bpy.context.object,"spine_01",m,"spyglass%d"%n)
+    SCARF=mat("neckerchief",(196,40,52)); nk=neck.z+.022; q=[body.matrix_world@v.co for v in body.data.vertices]; q=[p for p in q if abs(p.z-nk)<.012 and abs(p.x)<.085]; nx=max(abs(p.x) for p in q)+.006; n0=min(p.y for p in q)-.006; n1=max(p.y for p in q)+.006
     # The scarf goes round the outside of the collar, high at the back and low at the front.
     N=40; cy=(n0+n1)/2; R_=[]
     for q_ in range(N):

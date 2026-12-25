@@ -3,9 +3,11 @@
     python clean.py <folder of the originals> <folder for the clean ones>
 
 - math-book.vrm: the roll-up comes off, its eyes are clear, and its covers, spine and sleeves lose
-  every drawing and word but a maths title.
+  every drawing and word but a maths title. Its mouth closes in a
+  small smile, on a pale face with no panel across it.
 - mr.vrm: the till receipt lists ordinary shopping, and has no square codes.
-- lil-teddy.vrm: the knives and words on its chest are painted out.
+- lil-teddy.vrm: the knives and words on its chest, the teardrop under its eye and the face with
+  crossed-out eyes on its back are painted out.
 - mug.glb: the froth becomes hot chocolate with marshmallows.
 - rune-stone.glb: the red smears and handprints come off, and the runes spell "run".
 
@@ -165,6 +167,19 @@ def math_book(model):
             gone |= which == p
     assert gone.sum() == 256, gone.sum()
     drop_faces(model, prim, gone)
+    # The roll-up held one end of the top lip up, showing the teeth. The lip comes down to the bottom
+    # one, as the rest of it does, and the cover above it goes back where its picture says it was.
+    at, uv = (model.data[prim['attributes'][k]] for k in ('POSITION', 'TEXCOORD_0'))
+    faces = model.data[prim['indices']].reshape(-1, 3)
+    which = pieces(at, faces)
+    book = np.zeros(len(at), bool)
+    book[faces[which == np.bincount(which).argmax()]] = True
+    lip = book & (at[:, 2] < -0.05) & (at[:, 0] > 0.035) & (at[:, 0] < 0.0875) & (at[:, 1] > 0.6018) & (at[:, 1] < 0.6215)
+    over = uv[:, 0] * 1024
+    front = lip & (over < 210)
+    assert (front.sum(), (lip & ~front).sum()) == (10, 20), (front.sum(), (lip & ~front).sum())
+    at[lip & ~front, 1] = 0.6017
+    at[front, 1] = 0.6017 + np.maximum(205.5 - over[front], 0) * 0.001556
 
     old = model.picture(0)
     rgb, alpha = split(old)
@@ -206,21 +221,24 @@ def math_book(model):
         d.rounded_rectangle([v * big for v in (x0, y0, x1, y1)], round_ * big, fill=colour)
 
     block(28, 34, wide - 28, 110, navy)
-    block(28, 110, wide - 28, 204, (127, 140, 190))
-    block(28, 204, wide - 28, tall - 30, (12, 30, 98))
+    # The face: down past everything that moves when it talks, so its mouth isn't cut by the panel.
+    block(28, 110, wide - 28, 272, (127, 140, 190))
+    block(28, 272, wide - 28, tall - 24, (12, 30, 98))
     cover.paste(title.resize((title.width * big * 11 // 10, title.height * big * 11 // 10), Image.LANCZOS),
                 (44 * big, 42 * big))
-    font = ImageFont.load_default(19 * big)
-    d.text((wide * big // 2, 236 * big), 'Numbers and shapes', (255, 255, 255), font, anchor='mm')
+    font = ImageFont.load_default(16 * big)
+    d.text((wide * big // 2, 286 * big), 'Numbers and shapes', (255, 255, 255), font, anchor='mm')
     cream, ink = (226, 217, 170), (20, 24, 40)
-    y = 268
-    for x, dots in ((50, 2), (128, 3)):
-        block(x, y, x + 62, y + 62, cream, 7)
+    y = 302
+    for x, dots in ((66, 2), (122, 3)):
+        block(x, y, x + 40, y + 40, cream, 5)
         for px, py in {2: ((-1, -1), (1, 1)), 3: ((-1, -1), (0, 0), (1, 1))}[dots]:
-            cx, cy = x + 31 + px * 16, y + 31 + py * 16
-            d.ellipse([v * big for v in (cx - 6, cy - 6, cx + 6, cy + 6)], fill=ink)
-    d.line([v * big for v in (212, 299, 244, 299)], cream, 7 * big)
-    d.line([v * big for v in (228, 283, 228, 315)], cream, 7 * big)
+            cx, cy = x + 20 + px * 11, y + 20 + py * 11
+            d.ellipse([v * big for v in (cx - 4, cy - 4, cx + 4, cy + 4)], fill=ink)
+    d.line([v * big for v in (184, 322, 210, 322)], cream, 6 * big)
+    d.line([v * big for v in (197, 309, 197, 335)], cream, 6 * big)
+    # A small smile, along the join of the lips.
+    d.line([v * big for v in (76, 194, 81, 200, 89, 202.5, 190, 202.5, 198, 200, 203, 194)], ink, 3 * big, joint='curve')
     cover = cover.resize((wide, tall), Image.LANCZOS).rotate(90, expand=True)
     x0, y0 = round(5 * k), round(1112 * k)
     s = box(x0, y0, x0 + cover.width, min(1024, y0 + cover.height))
@@ -312,7 +330,11 @@ def teddy(model):
     ink |= chest & (abs(xx - 1055) < 60) & (yy > 1034) & (yy < 1134)
     # Only the clean cream round the ink fills it, never the brown fur past the edge.
     cream = chest & ~ink & (rgb[..., 0] > 175)
-    model.paint(0, join(np.where(ink[..., None], heal(rgb, ~cream), rgb), alpha, old))
+    rgb = np.where(ink[..., None], heal(rgb, ~cream), rgb)
+    # The teardrop, and the face on its back: all of it, so no line of it is left.
+    drawn = ((xx - 359) / 13) ** 2 + ((yy - 1151) / 17) ** 2 < 1
+    drawn[box(637, 852, 766, 964)] = True
+    model.paint(0, join(heal(rgb, drawn), alpha, old))
 
 
 def mug(model):
