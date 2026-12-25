@@ -802,8 +802,172 @@
       "height": 1.75,
       "fetch": {
         "github": "storystage/backstage-assets",
-        "commit": "7af960898d61e78991e8d39f3c799e29775a9e65",
+        "commit": "b6c8ee21d902edfe1533b6c93ea76fc6adfaa751",
         "path": "originals/made/pirate.glb"
+      }
+    },
+    {
+      "id": "storystage/Biped/amara-pirate",
+      "displayName": "Amara the pirate",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "pirates",
+        "sea",
+        "children"
+      ],
+      "description": "a girl of 7 dressed as a pirate, in a teal headscarf and red neckerchief, with a telescope in her belt",
+      "licence": "CC0-1.0",
+      "credit": "Amara the pirate, made with MakeHuman, dressed for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.07,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b6c8ee21d902edfe1533b6c93ea76fc6adfaa751",
+        "path": "originals/made/amara-pirate.glb"
+      }
+    },
+    {
+      "id": "storystage/Biped/isla-pirate",
+      "displayName": "Isla the pirate",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "pirates",
+        "sea",
+        "children"
+      ],
+      "description": "a girl of 9 with long brown hair dressed as a pirate, in a purple headscarf, with a parrot on her shoulder",
+      "licence": "CC0-1.0",
+      "credit": "Isla the pirate, made with MakeHuman, dressed for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.17,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b6c8ee21d902edfe1533b6c93ea76fc6adfaa751",
+        "path": "originals/made/isla-pirate.glb"
+      }
+    },
+    {
+      "id": "storystage/Biped/kofi-pirate",
+      "displayName": "Kofi the pirate",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "pirates",
+        "sea",
+        "children"
+      ],
+      "description": "a boy of 11 dressed as a pirate, in a black captain's hat with a skull and crossbones, and a blue shirt",
+      "licence": "CC0-1.0",
+      "credit": "Kofi the pirate, made with MakeHuman, dressed for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.44,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b6c8ee21d902edfe1533b6c93ea76fc6adfaa751",
+        "path": "originals/made/kofi-pirate.glb"
+      }
+    },
+    {
+      "id": "storystage/Biped/rhys-pirate",
+      "displayName": "Rhys the pirate",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "pirates",
+        "sea",
+        "children"
+      ],
+      "description": "a boy of 10 dressed as a pirate, in a red headscarf, an eye patch and an orange checked shirt",
+      "licence": "CC0-1.0",
+      "credit": "Rhys the pirate, made with MakeHuman, dressed for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.27,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b6c8ee21d902edfe1533b6c93ea76fc6adfaa751",
+        "path": "originals/made/rhys-pirate.glb"
+      }
+    },
+    {
+      "id": "storystage/Biped/amara-astronaut",
+      "displayName": "Amara the astronaut",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "space",
+        "children"
+      ],
+      "description": "a girl of 7 in a white spacesuit with red stripes and a big round helmet",
+      "licence": "CC0-1.0",
+      "credit": "Amara the astronaut, made with MakeHuman, dressed for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.07,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b6c8ee21d902edfe1533b6c93ea76fc6adfaa751",
+        "path": "originals/made/amara-astronaut.glb"
+      }
+    },
+    {
+      "id": "storystage/Biped/isla-astronaut",
+      "displayName": "Isla the astronaut",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "space",
+        "children"
+      ],
+      "description": "a girl of 9 with long brown hair, in a white spacesuit with red stripes and a big round helmet",
+      "licence": "CC0-1.0",
+      "credit": "Isla the astronaut, made with MakeHuman, dressed for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.17,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b6c8ee21d902edfe1533b6c93ea76fc6adfaa751",
+        "path": "originals/made/isla-astronaut.glb"
+      }
+    },
+    {
+      "id": "storystage/Biped/kofi-astronaut",
+      "displayName": "Kofi the astronaut",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "space",
+        "children"
+      ],
+      "description": "a boy of 11 in a white spacesuit with red stripes and a big round helmet",
+      "licence": "CC0-1.0",
+      "credit": "Kofi the astronaut, made with MakeHuman, dressed for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.44,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b6c8ee21d902edfe1533b6c93ea76fc6adfaa751",
+        "path": "originals/made/kofi-astronaut.glb"
+      }
+    },
+    {
+      "id": "storystage/Biped/rhys-astronaut",
+      "displayName": "Rhys the astronaut",
+      "class": "Biped",
+      "section": "cast",
+      "themes": [
+        "space",
+        "children"
+      ],
+      "description": "a boy of 10 in a white spacesuit with red stripes and a big round helmet",
+      "licence": "CC0-1.0",
+      "credit": "Rhys the astronaut, made with MakeHuman, dressed for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.27,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "b6c8ee21d902edfe1533b6c93ea76fc6adfaa751",
+        "path": "originals/made/rhys-astronaut.glb"
       }
     }
   ]

@@ -1276,15 +1276,15 @@
     "fetched": [
       {
         "url": "generated:alice/Biped/snow-man.glb",
-        "sha256": "ea42bc4901468fd638676db2a6fdc85619d653d69bae7e2692e5e51e35de65c7"
+        "sha256": "114fa85a87385d63b9936805da02c74f14d7dab873175c80f9b0e6f9a1a47330"
       }
     ],
     "retrieved": "2026-12-25",
     "vrm": null,
-    "triangles": 5372,
+    "triangles": 5104,
     "textureMaxPx": 512,
     "fetchedSize": {
-      "triangles": 5372,
+      "triangles": 5104,
       "textureMaxPx": 512
     },
     "fitsBudget": true,
@@ -24273,24 +24273,16 @@
     "source": "kaykit",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Assets/gltf/mug_full.gltf",
-        "sha256": "354aa166f25c2e2f88b309129fb5638f98f852358f638293865c7b8767516fda"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Assets/gltf/mug_full.bin",
-        "sha256": "b79442e95a5f2d02aec88fca5ea16574e5a5210daf1bc6e294a39a4c7d1aeecb"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Assets/gltf/barbarian_texture.png",
-        "sha256": "7329b2ff9709e8d54c886d5ef49c08bd42b12be3bbb2facb1488a6b48b1e8a80"
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/844d60d9ea5832e01e03cace5c75839cd1cf5916/originals/cleaned/mug.glb",
+        "sha256": "e6e1f69261c1398698f26bed47aa790adc0dd5ba80c2edca3c913d354e394310"
       }
     ],
     "retrieved": "2026-12-25",
     "vrm": null,
-    "triangles": 426,
+    "triangles": 462,
     "textureMaxPx": 1024,
     "fetchedSize": {
-      "triangles": 426,
+      "triangles": 462,
       "textureMaxPx": 1024
     },
     "fitsBudget": true,
@@ -27865,8 +27857,8 @@
     "source": "open-source-avatars",
     "fetched": [
       {
-        "url": "https://arweave.net/-3bfp6YgXDn6Qb5u463PFouqbsBzcceFKY57WU6Z-xM",
-        "sha256": "840af4a968e69864de98a1c6c128b2664b4105691ea26a04202a0caad3a290c5"
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/844d60d9ea5832e01e03cace5c75839cd1cf5916/originals/cleaned/lil-teddy.vrm",
+        "sha256": "a5922a4700b163188fe3470821a81b8617c688bc0f8da17e128ac829d00e6eb0"
       }
     ],
     "retrieved": "2026-12-25",
@@ -27875,7 +27867,7 @@
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 11380,
-      "textureMaxPx": 2048
+      "textureMaxPx": 1024
     },
     "fitsBudget": true,
     "skeleton": "mapped",
@@ -27913,17 +27905,17 @@
     "source": "open-source-avatars",
     "fetched": [
       {
-        "url": "https://arweave.net/_mnuVHD1HqIIBPST7PlJGn4RN5ic-0jSTTzjq0LbINo",
-        "sha256": "183a11306c9598a1b06b7b72a5ae1204a083a2d2eabccfbd14fdd6431121f5a3"
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/844d60d9ea5832e01e03cace5c75839cd1cf5916/originals/cleaned/math-book.vrm",
+        "sha256": "fbd967874b11a6ec90df8a472e09fd80ddfa5ab4d8a6ab0c5e0e70a14c9a251e"
       }
     ],
     "retrieved": "2026-12-25",
     "vrm": "0",
-    "triangles": 14466,
+    "triangles": 14210,
     "textureMaxPx": 1024,
     "fetchedSize": {
-      "triangles": 14466,
-      "textureMaxPx": 2048
+      "triangles": 14210,
+      "textureMaxPx": 1024
     },
     "fitsBudget": true,
     "skeleton": "mapped",
@@ -27985,8 +27977,8 @@
     "source": "open-source-avatars",
     "fetched": [
       {
-        "url": "https://arweave.net/jJaRNO38jEjBzn0SPpl3d7Yo91NTXxNtPVMb0JdsNyA",
-        "sha256": "29da9b84b751602c5adbae8e0d5acd7cef1687b4cd1f7ac2a3748003cf575d32"
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/844d60d9ea5832e01e03cace5c75839cd1cf5916/originals/cleaned/mr.vrm",
+        "sha256": "b2498e4bccac4cf815f83c6d036d99689d5845f6df09c3ccff8393c6d481f0ae"
       }
     ],
     "retrieved": "2026-12-25",
@@ -27995,7 +27987,7 @@
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 4956,
-      "textureMaxPx": 2048
+      "textureMaxPx": 1024
     },
     "fitsBudget": true,
     "skeleton": "mapped",
@@ -28633,8 +28625,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/astronaut.glb",
-        "sha256": "907b8f2ab245f8009f3078b06ef76d941e7ac1dd10b8ee7823f81de90063fc20"
+        "url": "generated:autorig/astronaut-in-white.glb",
+        "sha256": "1449e0cf5cd69008d323bf9ec3876698b201106bb97dc6394886923951e4c2a1"
       }
     ],
     "retrieved": "2026-12-25",
@@ -28646,7 +28638,7 @@
       "textureMaxPx": 2048
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -28657,8 +28649,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/chimpanzee.glb",
-        "sha256": "cff8ec45244af02c6c7dfb07f33385d9ff425ff3ba946bd3dc331a5dd2ffaba2"
+        "url": "generated:autorig/chimpanzee.glb",
+        "sha256": "c7119b80b79958ef614be18534eae852304bd88a598b6ac3c0a27f5d8e628995"
       }
     ],
     "retrieved": "2026-12-25",
@@ -28670,7 +28662,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -29763,8 +29755,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/aardvark.glb",
-        "sha256": "79356ced159edd6b48300e700564d2aa82707ff3aeb8fa7fdcd0fa9a8c2f72ed"
+        "url": "generated:autorig/aardvark.glb",
+        "sha256": "9583d29027c79719608417477fb282074206ce35a055d6d53e5362cc7c433ae6"
       }
     ],
     "retrieved": "2026-12-25",
@@ -29776,7 +29768,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -29811,8 +29803,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/bactrian-camel.glb",
-        "sha256": "c89cb812ac0fedb354d57dbe8ab1a64f6838760d209885848b82a326066d36db"
+        "url": "generated:autorig/bactrian-camel.glb",
+        "sha256": "bc0d18821bdb7415898f7e58892a775f040f013601a192561962daaedb5cb924"
       }
     ],
     "retrieved": "2026-12-25",
@@ -29824,7 +29816,7 @@
       "textureMaxPx": 2048
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -29835,8 +29827,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/badger.glb",
-        "sha256": "451872f9743d0535d1488b82e728bb9d58c4c7be27fa45ac9089f149b30732d5"
+        "url": "generated:autorig/badger.glb",
+        "sha256": "3be6aed0b245d39d7f8938b7d5f6ef14b981af8ecc1c76024f5cfb7a6c5ef850"
       }
     ],
     "retrieved": "2026-12-25",
@@ -29848,7 +29840,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -29859,8 +29851,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/bear-cub.glb",
-        "sha256": "5ab9d1a79a109a4589bab624c51864f62123f8d5b21d3ea2bad1b2e8dc22823f"
+        "url": "generated:autorig/bear-cub.glb",
+        "sha256": "07863fbca4f7e43fdf00fb71cc11360a191cf599918265c2e1de1660b6971ba2"
       }
     ],
     "retrieved": "2026-12-25",
@@ -29872,7 +29864,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -29883,8 +29875,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/beaver.glb",
-        "sha256": "37e595b4916758e1c03ef816e4fa4f334e797fa90f095ccdd34832a522d097f1"
+        "url": "generated:autorig/beaver.glb",
+        "sha256": "c207484de6fa3c07b3889eac37f319cf08b0f6079cbdced5dbe4a20b05b30053"
       }
     ],
     "retrieved": "2026-12-25",
@@ -29896,7 +29888,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -29907,8 +29899,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/black-bear.glb",
-        "sha256": "04b739edaf4758849952757737ab97a7350370bdfbc662a96d7b6d4b75bc43d8"
+        "url": "generated:autorig/black-bear.glb",
+        "sha256": "8a92b7dbbd01a3a53f54d68cea2d2473bb88077c52c1f808b5f67d6ca58f64c0"
       }
     ],
     "retrieved": "2026-12-25",
@@ -29920,7 +29912,7 @@
       "textureMaxPx": 2048
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -29931,8 +29923,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/brown-bear.glb",
-        "sha256": "d273ba9bde94c2e78b87cc3b2571dd5e57cfd68d4472ad07b1d1285086ff9199"
+        "url": "generated:autorig/brown-bear.glb",
+        "sha256": "a244c2898316371615cfd8fa8ea6b3d45a6218cc2a05618aadc07f0617c900eb"
       }
     ],
     "retrieved": "2026-12-25",
@@ -29944,7 +29936,7 @@
       "textureMaxPx": 512
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -29955,8 +29947,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/camel.glb",
-        "sha256": "db042872873cd394805d1aef0ec365899c6bbc03e660d308cc06442f45d87eb2"
+        "url": "generated:autorig/camel.glb",
+        "sha256": "b77a889071ca343b25936e47f9f778fe1a1d3da686a07e7939077f5a03351e69"
       }
     ],
     "retrieved": "2026-12-25",
@@ -29968,7 +29960,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -30003,8 +29995,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/gazelle.glb",
-        "sha256": "747d3d5f15930f88a4a99501d80a59b8950737b53262f693bbdead173c9d08ee"
+        "url": "generated:autorig/gazelle.glb",
+        "sha256": "0bc81667d82831ab0a90c40b84202c522574d753ccf21e1aaccf3bf3064238a9"
       }
     ],
     "retrieved": "2026-12-25",
@@ -30016,7 +30008,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -30027,8 +30019,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/gorilla.glb",
-        "sha256": "aebcbde2234ece994bf13b5d18bd025581fc1abb1e1736131f8f7ed14536fdce"
+        "url": "generated:autorig/gorilla.glb",
+        "sha256": "aead92babac3be25ff5bcf1284a088627a40a59764b279c6d8921f3106c0d0e7"
       }
     ],
     "retrieved": "2026-12-25",
@@ -30040,7 +30032,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -30075,8 +30067,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/hedgehog.glb",
-        "sha256": "b38f52270821b0f363bc811c306ad98d0b09b9067e794965cc154364d9ff1625"
+        "url": "generated:autorig/hedgehog.glb",
+        "sha256": "2ee848936cce040b1c671fe02356dcb671a5b73bf9ab673bbd27a701a0205ec2"
       }
     ],
     "retrieved": "2026-12-25",
@@ -30088,7 +30080,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -30099,8 +30091,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/jaguar.glb",
-        "sha256": "39cc957920732a2c4dcb3992dab8807bfb8e8d15fa6270b72a8de962c2f0d3dc"
+        "url": "generated:autorig/jaguar.glb",
+        "sha256": "f8bec0d7bd1ff8e15e7d24cc79e0dc1444c38b140f4c1f9980f86762011fa47d"
       }
     ],
     "retrieved": "2026-12-25",
@@ -30112,7 +30104,7 @@
       "textureMaxPx": 2048
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -30147,8 +30139,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/lion.glb",
-        "sha256": "e7e64a59768bf2251fd25b641fef1eaf260e857c9e519cd1b08360b3fcfe21f3"
+        "url": "generated:autorig/lion.glb",
+        "sha256": "48ce78157fea5d051a8b823091d8fcc90aa60638041fc28d8b305bbbf1bc2a0a"
       }
     ],
     "retrieved": "2026-12-25",
@@ -30160,7 +30152,7 @@
       "textureMaxPx": 2048
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -30219,8 +30211,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/orangutan.glb",
-        "sha256": "a2847497fb580827463cca4c8cb54ed3a27d45407f9562574a394cfd4db2cc1c"
+        "url": "generated:autorig/orangutan.glb",
+        "sha256": "4653be3980da80e993fb23bee1b5e8fb3861ee8aba52370fbdcef8275fba357b"
       }
     ],
     "retrieved": "2026-12-25",
@@ -30232,7 +30224,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -30243,8 +30235,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/panda.glb",
-        "sha256": "43deaeb108bff1bb748b93b4577f1475479d8347de6789851f1fb3ae798daac2"
+        "url": "generated:autorig/panda.glb",
+        "sha256": "291cee977fec87aaf02b06c36304055920db5459a9c0988114e9c317baa2c5a1"
       }
     ],
     "retrieved": "2026-12-25",
@@ -30256,7 +30248,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -30267,8 +30259,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/pig.glb",
-        "sha256": "a4ce7cc7a899deb9bbb2432b84251cac849e519f2a389eb9377e79bd27f10dbc"
+        "url": "generated:autorig/pig.glb",
+        "sha256": "466d3748508d9f0926c314f42b2c7aeadad3697bd3dbdbc8cb2f3973bc5fdaf7"
       }
     ],
     "retrieved": "2026-12-25",
@@ -30280,7 +30272,7 @@
       "textureMaxPx": 32
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -30291,8 +30283,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/porcupine.glb",
-        "sha256": "20bc7a75039d89ed92bf9eaed304ec658d7ccdff3082f53335379ab6c0464d64"
+        "url": "generated:autorig/porcupine.glb",
+        "sha256": "5018ee32017a899ae76ffe4c7650ef883f6562b66b9bba11d2ee7c4553c9fb81"
       }
     ],
     "retrieved": "2026-12-25",
@@ -30304,7 +30296,7 @@
       "textureMaxPx": 2048
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -30315,8 +30307,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/raccoon.glb",
-        "sha256": "e2e5a732cf878c5b65f91fad7cd83b7589f7144fbf1b8046b7a6f1906e7dd93e"
+        "url": "generated:autorig/raccoon.glb",
+        "sha256": "5518a4f55f64dbba5fb1092859e8a7ae7d1b33df2fb6e181596e6b28528b2053"
       }
     ],
     "retrieved": "2026-12-25",
@@ -30328,7 +30320,7 @@
       "textureMaxPx": 0
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -30363,8 +30355,8 @@
     "source": "poly-google",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/50982923f1502a734252ecb29d50f559cceed7b1/originals/poly-google/tiger.glb",
-        "sha256": "7247cb1a4d28033d347cadbc8e053472773f441fd171fa9c56090497da9f7863"
+        "url": "generated:autorig/tiger.glb",
+        "sha256": "e2924377d41e670e9a48c280524d471738497778769a59a56c35d4b1ca73547b"
       }
     ],
     "retrieved": "2026-12-25",
@@ -30376,7 +30368,7 @@
       "textureMaxPx": 1024
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -32805,24 +32797,8 @@
     "source": "polyhaven",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/a26da4f7af2b067f09c6c2dd51f01a7e43362fca/originals/polyhaven/street_rat/street_rat_1k.gltf",
-        "sha256": "66d822f0828838a5ffd1f82b846bdf90c962c73781bf8f1da22b487eef6950b2"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/a26da4f7af2b067f09c6c2dd51f01a7e43362fca/originals/polyhaven/street_rat/street_rat.bin",
-        "sha256": "8b7a6b9bba805537b2009a5e3f7678558edc8a365fb8e5ee2af8dc7ed0bf9f56"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/a26da4f7af2b067f09c6c2dd51f01a7e43362fca/originals/polyhaven/street_rat/textures/street_rat_nor_gl_1k.jpg",
-        "sha256": "22b82eb903e46be050c454903879d0ff867b8cbc58f2c3e8c87b52085154f8b9"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/a26da4f7af2b067f09c6c2dd51f01a7e43362fca/originals/polyhaven/street_rat/textures/street_rat_diff_1k.jpg",
-        "sha256": "afdbbe2bb1dd7176561c2dce1bf401930e109c5669ad6496384d0fbae24d62a7"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/a26da4f7af2b067f09c6c2dd51f01a7e43362fca/originals/polyhaven/street_rat/textures/street_rat_arm_1k.jpg",
-        "sha256": "c511beb5d626f9fc9ec02be9d96322d309904f50746146b7ec1188200e7582c2"
+        "url": "generated:autorig/rat.glb",
+        "sha256": "0226ca2e8fd13716cd743ea0ce55774219a00e59e0c2888a3f448ce8f2dce8e3"
       }
     ],
     "retrieved": "2026-12-25",
@@ -32834,7 +32810,7 @@
       "textureMaxPx": 1024
     },
     "fitsBudget": true,
-    "skeleton": "none",
+    "skeleton": "mapped",
     "missingJoints": [],
     "excluded": {
       "nodes": [],
@@ -36376,8 +36352,8 @@
     "source": "sketchfab-history",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/18b9d1ccd37d043f95c2b0bea98bbdf8f7705fa6/originals/sketchfab-history/rune-stone.glb",
-        "sha256": "99c2f62fabb89a4932af7a5c1453492a1b008b0f2627c37dcb826a4c41a4dfc5"
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/ea373117b9cd0fbfba53dbd232e07b4e956fc227/originals/cleaned/rune-stone.glb",
+        "sha256": "218c6c0732b013724f392786f3759277cf704d42b587f38f95e0835280b67dfb"
       }
     ],
     "retrieved": "2026-12-25",
@@ -39320,12 +39296,156 @@
       ]
     }
   },
+  "storystage/Biped/amara-astronaut": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/b6c8ee21d902edfe1533b6c93ea76fc6adfaa751/originals/made/amara-astronaut.glb",
+        "sha256": "4955ad5ebb72910d565718aace10e3f902c2e5a0a5b9806bb5c4162a62521f57"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 19950,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 33973,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Biped/amara-pirate": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/b6c8ee21d902edfe1533b6c93ea76fc6adfaa751/originals/made/amara-pirate.glb",
+        "sha256": "9462097bb75978c18e2a88a192df81c2f8704b30fe9c446cff83b22355161af0"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 19947,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 28912,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Biped/isla-astronaut": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/b6c8ee21d902edfe1533b6c93ea76fc6adfaa751/originals/made/isla-astronaut.glb",
+        "sha256": "4cf20c4c92f6aa43e4676b6e0a22069d165da8dd80637092f6d7c1046ef56ff6"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 19989,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 32621,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Biped/isla-pirate": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/b6c8ee21d902edfe1533b6c93ea76fc6adfaa751/originals/made/isla-pirate.glb",
+        "sha256": "d782959bb04d86f3b353eef7f0c9cd535b75105ae408ba025a33aaefca99662d"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 19944,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 34517,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Biped/kofi-astronaut": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/b6c8ee21d902edfe1533b6c93ea76fc6adfaa751/originals/made/kofi-astronaut.glb",
+        "sha256": "4613b41b0bbfa1df9c80b302e407c976f881deb695a19bea96236b3d4705a029"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 19953,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 32952,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Biped/kofi-pirate": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/b6c8ee21d902edfe1533b6c93ea76fc6adfaa751/originals/made/kofi-pirate.glb",
+        "sha256": "b9db789734df36f477dc1b9d31d06f99253bea8f541dd076a0cdb5320356e06a"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 19993,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 30781,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "storystage/Biped/pirate": {
     "source": "storystage",
     "fetched": [
       {
-        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7af960898d61e78991e8d39f3c799e29775a9e65/originals/made/pirate.glb",
-        "sha256": "cbabe3a27be4820bfbd562a0536bf0e2c1247821eeec867f4b87597fe90c5e9b"
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/b6c8ee21d902edfe1533b6c93ea76fc6adfaa751/originals/made/pirate.glb",
+        "sha256": "3d6f274a40b3fdea1cb2bce8c53c84b1b1fef1bbb393e4845ae197fa6a0279ef"
       }
     ],
     "retrieved": "2026-12-25",
@@ -39334,6 +39454,54 @@
     "textureMaxPx": 1024,
     "fetchedSize": {
       "triangles": 27838,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Biped/rhys-astronaut": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/b6c8ee21d902edfe1533b6c93ea76fc6adfaa751/originals/made/rhys-astronaut.glb",
+        "sha256": "637e500f6874d8d5c600e4074ef0e7b653247b082d040c9cc35505de6e47af0b"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 19999,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 35265,
+      "textureMaxPx": 1024
+    },
+    "fitsBudget": true,
+    "skeleton": "mapped",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Biped/rhys-pirate": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/b6c8ee21d902edfe1533b6c93ea76fc6adfaa751/originals/made/rhys-pirate.glb",
+        "sha256": "7965815c9a1a11ae709bb733af51563c65ea432271b043875b25bf7a2567ddca"
+      }
+    ],
+    "retrieved": "2026-12-25",
+    "vrm": null,
+    "triangles": 19991,
+    "textureMaxPx": 1024,
+    "fetchedSize": {
+      "triangles": 28383,
       "textureMaxPx": 1024
     },
     "fitsBudget": true,

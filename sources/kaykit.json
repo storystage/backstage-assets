@@ -214,14 +214,14 @@
         "fantasy",
         "food"
       ],
-      "description": "a big wooden mug with metal bands, full to the top with froth",
+      "description": "a big wooden mug with metal bands, full of hot chocolate with marshmallows",
       "licence": "CC0-1.0",
       "credit": "Mug by Kay Lousberg, KayKit (CC0)",
       "page": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Assets/gltf/mug_full.gltf",
       "fetch": {
-        "github": "KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
-        "commit": "672074b73ba276876a19e8816ecdc5241817ab47",
-        "path": "addons/kaykit_character_pack_adventures/Assets/gltf/mug_full.gltf"
+        "github": "storystage/backstage-assets",
+        "commit": "844d60d9ea5832e01e03cace5c75839cd1cf5916",
+        "path": "originals/cleaned/mug.glb"
       }
     },
     {

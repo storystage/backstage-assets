@@ -599,9 +599,7 @@
       "page": "https://polyhaven.com/a/street_rat",
       "height": 0.08,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "a26da4f7af2b067f09c6c2dd51f01a7e43362fca",
-        "path": "originals/polyhaven/street_rat/street_rat_1k.gltf"
+        "generated": "autorig/rat.glb"
       }
     },
     {

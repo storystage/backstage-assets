@@ -1,6 +1,6 @@
 # Sketches to touch up
 
-Written by `tools/make-sketches`: 9107 sketches, 0 replaced by hand, 314 to look at.
+Written by `tools/make-sketches`: 9259 sketches, 0 replaced by hand, 314 to look at.
 
 To replace a sketch, draw it in the same style (black lines 3 units wide on a white shape, the model facing left in side and three-quarter views), save it beside this file, and name it in `touch-up.json` under `overrides`. To draw one simplified (its outer edge and only its long, deep inner lines), name it under `simplified`; to keep one as it is, under `kept`.
 
@@ -482,8 +482,6 @@ Their skeletons don't map onto the joint map (spec 17, section 2a), so they have
 - `gobkit/Swimmer/seal`
 - `gobkit/Swimmer/shark`
 - `gobkit/Swimmer/whale`
-- `poly-google/Biped/astronaut`
-- `poly-google/Biped/chimpanzee`
 - `poly-google/Flyer/emu`
 - `poly-google/Flyer/goose`
 - `poly-google/Flyer/parrot`

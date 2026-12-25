@@ -261,16 +261,16 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "fantasy",
-        "robots"
+        "fantasy"
       ],
-      "description": "a white robot with a cartoon face and a square code on its chest",
+      "description": "a paper till receipt with a cartoon face, arms and legs",
       "licence": "CC0-1.0",
-      "credit": "Mr by Polygonal Mind, 100Avatars (CC0)",
+      "credit": "Mr by Polygonal Mind, 100Avatars, changed for StoryStage (CC0)",
       "page": "https://arweave.net/jJaRNO38jEjBzn0SPpl3d7Yo91NTXxNtPVMb0JdsNyA",
       "fetch": {
-        "url": "https://arweave.net/jJaRNO38jEjBzn0SPpl3d7Yo91NTXxNtPVMb0JdsNyA",
-        "ext": "vrm"
+        "github": "storystage/backstage-assets",
+        "commit": "844d60d9ea5832e01e03cace5c75839cd1cf5916",
+        "path": "originals/cleaned/mr.vrm"
       }
     },
     {
@@ -1314,13 +1314,14 @@
         "fantasy",
         "school"
       ],
-      "description": "a blue maths book with arms and legs",
+      "description": "a blue maths book with big eyes, arms and legs",
       "licence": "CC0-1.0",
-      "credit": "Math Book by Polygonal Mind, 100Avatars (CC0)",
+      "credit": "Math Book by Polygonal Mind, 100Avatars, changed for StoryStage (CC0)",
       "page": "https://arweave.net/_mnuVHD1HqIIBPST7PlJGn4RN5ic-0jSTTzjq0LbINo",
       "fetch": {
-        "url": "https://arweave.net/_mnuVHD1HqIIBPST7PlJGn4RN5ic-0jSTTzjq0LbINo",
-        "ext": "vrm"
+        "github": "storystage/backstage-assets",
+        "commit": "844d60d9ea5832e01e03cace5c75839cd1cf5916",
+        "path": "originals/cleaned/math-book.vrm"
       }
     },
     {
@@ -1352,11 +1353,12 @@
       ],
       "description": "a teddy bear in a flowery bucket hat, with a coin necklace",
       "licence": "CC0-1.0",
-      "credit": "Lil Teddy by Polygonal Mind, 100Avatars (CC0)",
+      "credit": "Lil Teddy by Polygonal Mind, 100Avatars, changed for StoryStage (CC0)",
       "page": "https://arweave.net/-3bfp6YgXDn6Qb5u463PFouqbsBzcceFKY57WU6Z-xM",
       "fetch": {
-        "url": "https://arweave.net/-3bfp6YgXDn6Qb5u463PFouqbsBzcceFKY57WU6Z-xM",
-        "ext": "vrm"
+        "github": "storystage/backstage-assets",
+        "commit": "844d60d9ea5832e01e03cace5c75839cd1cf5916",
+        "path": "originals/cleaned/lil-teddy.vrm"
       }
     },
     {
