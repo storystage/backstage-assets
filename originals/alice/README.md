@@ -1,7 +1,9 @@
-# New artwork for three of Alice's circus posters
+# New artwork for Alice's four circus posters
 
-Alice 3's circus posters advertise a sideshow. Three of them show Black performers, children among them, as its acts, so the owner chose new pictures for those three (24 December 2026). Adelaide's poster is as Alice has it.
+Alice 3's circus posters advertise a sideshow, and three of them show Black performers, children among them, as its acts. So the owner chose new pictures (24 December 2026), and then had all four repainted whole, as one set (25 December 2026).
 
-- **What changed:** each picture now shows one of Alice's own models, its bat, its skeleton or its pumpkin head, with new words. "Haunted Sideshow" is "Haunted Circus". The painted frame and the poster itself are Alice's.
+- **What they show:** Prenderghast's Haunted Circus and its four acts: Esther the Flying Bat, Gideon the Dancing Skeleton, Nicholas the Pumpkin Clown and Adelaide the Enchanting Cat. Each act is painted from one of Alice's own models: its bat, its skeleton, its pumpkin head, and its black cat with its cauldron. The names are the ones on Alice's posters.
+- **The style:** Alice's "Prenderghast" plays on the name of the Prendergast brothers, so the posters are painted in their manner. The streaky ink, pale scratched lines, lanterns and crowd follow Maurice Prendergast's circus monotypes of about 1895, and the gold moon follows Charles Prendergast's gilded panels. Nothing is copied from their pictures.
+- **How they were made:** a program written for StoryStage paints them, stroke by stroke, over pictures of the models. The lettering is drawn for these posters, so no font is used.
 - **Files:** each `.png` is the whole texture of `Prop/CircusPoster` for that look, laid out as the model reads it. `tools/convert-alice-models` in storystage2 puts it in place of Alice's.
-- **Licence:** they're made from Alice 3's models and pictures, so they're used with Carnegie Mellon University's permission, like the models. They aren't under the Apache License or any open licence.
+- **Licence:** they're made from Alice 3's models, so they're used with Carnegie Mellon University's permission, like the models. They aren't under the Apache License or any open licence.

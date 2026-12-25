@@ -5185,7 +5185,7 @@
     "fetched": [
       {
         "url": "generated:alice/Prop/circus-poster-adelaide.glb",
-        "sha256": "6683327032e04fb8baeca8d03fde1de985d22bb59726f6e5ec76e9a93e85fb13"
+        "sha256": "a46e2fb728d46d363c063eff9ecba321811699479df0b9a7d056e109fe8cdc97"
       }
     ],
     "retrieved": "2026-12-25",
@@ -5209,7 +5209,7 @@
     "fetched": [
       {
         "url": "generated:alice/Prop/circus-poster-esther.glb",
-        "sha256": "32952c9bb0151e254ce6744ac0eaa04960b436c9d4657d276a9db69035f4fb96"
+        "sha256": "77ffa697f2b5f6ce2c46c0c764ba8aa16df3c85d3179d7a94a8eb2f22630947a"
       }
     ],
     "retrieved": "2026-12-25",
@@ -5233,7 +5233,7 @@
     "fetched": [
       {
         "url": "generated:alice/Prop/circus-poster-gideon.glb",
-        "sha256": "9f203b52d4027c2a042a5543fe65b95cd429a54e88def902858086641b01bbc2"
+        "sha256": "4dcdf7b2d183f53cf3dc1ee921dfb5064ad7a12afbac454b550aa38923422a21"
       }
     ],
     "retrieved": "2026-12-25",
@@ -5257,7 +5257,7 @@
     "fetched": [
       {
         "url": "generated:alice/Prop/circus-poster-nicholas.glb",
-        "sha256": "0ebeb1fcad9e8833d662e43f4f8ef609f68c8d416658c8baed528565029f0885"
+        "sha256": "83fe8023e78cfcf71d39733b96673b46618fddd86092716860551e3080a2c6df"
       }
     ],
     "retrieved": "2026-12-25",
