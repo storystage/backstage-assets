@@ -35,8 +35,20 @@ Simple models S4 made in Blender with `make.py`, for things nobody offers well o
 | `suitcase.glb` | Suitcase | nothing else | CC0 1.0 | `86cefd3e467af508ab545b0100d0858d3692f6cffda304f488a5bf066ba5db34` |
 | `water-bottle.glb` | Bottle of water | nothing else (25 December 2026: the owner asked for a plain, unbranded one in place of Alice's cola bottle, and it's the same height) | CC0 1.0 | `c0739cac807592806af9e6ff75bef8c175a337299a95a9985796a733dc7d1039` |
 | `dolls-house.glb` | Doll's house | [Dollhouse](https://sketchfab.com/3d-models/dollhouse-a2c9089a27a9407dad300daa155768e1) by ridevel, thinned from 56,376 triangles | CC BY 4.0 | `9e87f60276e73f2864ec8254c76378ee1f5071bb1da5a2b283c452e31f682340` |
-| `pirate.glb` | Pirate | Ravi, one of Backstage's own people (`makehuman/Biped/p29`), made with [MakeHuman](https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html) (CC0) | CC0 1.0 | `cbabe3a27be4820bfbd562a0536bf0e2c1247821eeec867f4b87597fe90c5e9b` |
+| `pirate.glb` | Pirate | Ravi, one of Backstage's own people (`makehuman/Biped/p29`), made with [MakeHuman](https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html) (CC0) | CC0 1.0 | `3d6f274a40b3fdea1cb2bce8c53c84b1b1fef1bbb393e4845ae197fa6a0279ef` |
+| `amara-pirate.glb` | Amara the pirate | Amara (`makehuman/Biped/p02`), in Rhys's shirt and jeans in another colour, made with MakeHuman as the Pirate was | CC0 1.0 | `1154b78405c8552bf93fb7e3077ccca9f52b176e7ba2ecd018636d31b3eb18bd` |
+| `amara-astronaut.glb` | Amara the astronaut | Amara (`makehuman/Biped/p02`), made with MakeHuman as the Pirate was | CC0 1.0 | `4955ad5ebb72910d565718aace10e3f902c2e5a0a5b9806bb5c4162a62521f57` |
+| `isla-pirate.glb` | Isla the pirate | Isla (`makehuman/Biped/p10`), in Rhys's shirt and jeans in another colour, made with MakeHuman as the Pirate was | CC0 1.0 | `d782959bb04d86f3b353eef7f0c9cd535b75105ae408ba025a33aaefca99662d` |
+| `isla-astronaut.glb` | Isla the astronaut | Isla (`makehuman/Biped/p10`), made with MakeHuman as the Pirate was | CC0 1.0 | `4cf20c4c92f6aa43e4676b6e0a22069d165da8dd80637092f6d7c1046ef56ff6` |
+| `kofi-pirate.glb` | Kofi the pirate | Kofi (`makehuman/Biped/p09`), in Rhys's shirt and jeans in another colour, made with MakeHuman as the Pirate was | CC0 1.0 | `b9db789734df36f477dc1b9d31d06f99253bea8f541dd076a0cdb5320356e06a` |
+| `kofi-astronaut.glb` | Kofi the astronaut | Kofi (`makehuman/Biped/p09`), made with MakeHuman as the Pirate was | CC0 1.0 | `4613b41b0bbfa1df9c80b302e407c976f881deb695a19bea96236b3d4705a029` |
+| `rhys-pirate.glb` | Rhys the pirate | Rhys (`makehuman/Biped/p05`), made with MakeHuman as the Pirate was | CC0 1.0 | `7965815c9a1a11ae709bb733af51563c65ea432271b043875b25bf7a2567ddca` |
+| `rhys-astronaut.glb` | Rhys the astronaut | Rhys (`makehuman/Biped/p05`), made with MakeHuman as the Pirate was | CC0 1.0 | `637e500f6874d8d5c600e4074ef0e7b653247b082d040c9cc35505de6e47af0b` |
 
 The Sketchfab models were downloaded from their pages in the owner's browser, signed in, and each licence read in the `license.txt` that came with it. `make.py` also turned the helicopter in `../poly-google` from the OBJ file its page gives into a `.glb`.
 
 `pirate.py` dressed Ravi as the pirate: the headscarf, waistcoat, sash and boots are cut from the model's own head and clothes, so they move with the skeleton. The pirate carries no weapon.
+
+**The eight children in costume** (owner, 24 and 25 December 2026) take the place of The Sims 2's children in costume when an Alice world is brought in, and are in Backstage for anyone. Each is one of Backstage's own children, the same age and size. `children/shirts.py` fits them with Rhys's shirt and jeans, then `children/pirates.py` or `children/astronauts.py` dresses them. The owner asked for each pirate to have something of their own: Amara a neckerchief and a telescope, Isla a parrot, Kofi a captain's hat, and Rhys an eye patch. None has a weapon.
+
+**Hidden skin** (25 December 2026): the picture a MakeHuman person's skin is painted from shows the whole body unclothed, though the model leaves out what clothes cover. In these files, and in every person in Backstage, all but the skin that shows is now painted plain (storystage2's `tools/backstage-sources/src/hidden-skin.ts`).

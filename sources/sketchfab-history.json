@@ -850,15 +850,15 @@
         "history",
         "vikings"
       ],
-      "description": "a tall stone painted with red runes and bright patterns",
+      "description": "a tall grey stone with three red runes carved down it",
       "licence": "CC-BY-4.0",
       "credit": "Rune's Stone by chelloveco, CC BY 4.0, via Sketchfab",
       "page": "https://sketchfab.com/3d-models/runes-stone-5a650aec439c4c308343a6a6e50f7f46",
       "height": 2.2,
       "fetch": {
         "github": "storystage/backstage-assets",
-        "commit": "18b9d1ccd37d043f95c2b0bea98bbdf8f7705fa6",
-        "path": "originals/sketchfab-history/rune-stone.glb"
+        "commit": "ea373117b9cd0fbfba53dbd232e07b4e956fc227",
+        "path": "originals/cleaned/rune-stone.glb"
       }
     },
     {

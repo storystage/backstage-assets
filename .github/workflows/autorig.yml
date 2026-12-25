@@ -66,6 +66,10 @@ jobs:
         run: |
           "$BLENDER" -b --python-exit-code 1 --python storystage2/tools/backstage-sources/blender/autorig.py -- \
             assets/originals/autorig/rigs.json assets/generated/autorig assets/previews/autorig
+          "$BLENDER" -b --python-exit-code 1 --python storystage2/tools/backstage-sources/blender/animals.py -- \
+            assets/originals/autorig/animals.json assets/generated/autorig
+          "$BLENDER" -b --python-exit-code 1 --python storystage2/tools/backstage-sources/blender/moves.py -- \
+            assets/originals/autorig/moves.json assets/generated/autorig
           cat assets/generated/autorig/rig-report.json
       - name: Add them to Backstage
         working-directory: storystage2

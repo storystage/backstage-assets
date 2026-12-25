@@ -1,5 +1,5 @@
 {
-  "header": "Every model shipped in Backstage but Alice 3's own, by section and class: its id, its name and its joint set. Add one with its id exactly as written.\nAlice 3's own come with their full line when the film uses one, or from find_models. Use one only when the film has it already, the learner asks for it, or nothing listed here fits.\nWhat a model looks like, its themes, its height at scale 1 and the joints in its set come with its full line, in the request or from find_models.\nA model with no joint set in brackets after its name, such as (J2), has no joints: it can move and turn, but not walk or gesture. Use only the joints in its set.",
+  "header": "Every model shipped in Backstage but Alice 3's own, by section and class: its id, its name and its joint set. Add one with its id exactly as written.\nAlice 3's own come with their full line when the film uses one, or from find_models. Use one only when the film has it already, the learner asks for it, or nothing listed here fits.\nWhat a model looks like, its themes, its height at scale 1 and the joints in its set come with its full line, in the request or from find_models.\nA model with no joint set in brackets after its name, such as (J2), has no joints: it can move and turn, but not gesture. An animal without them can still walk, run, enter and exit; anything else can't. Use only the joints in its set.",
   "joints": {
     "J1": [
       "hips",
@@ -1350,6 +1350,26 @@
     ],
     "J40": [
       "spineBase",
+      "spineMiddle",
+      "spineUpper",
+      "neck",
+      "head",
+      "frontLeftShoulder",
+      "frontLeftKnee",
+      "frontLeftAnkle",
+      "frontRightShoulder",
+      "frontRightKnee",
+      "frontRightAnkle",
+      "pelvis",
+      "backLeftHip",
+      "backLeftKnee",
+      "backLeftHock",
+      "backRightHip",
+      "backRightKnee",
+      "backRightHock"
+    ],
+    "J41": [
+      "spineBase",
       "spineUpper",
       "head",
       "frontLeftShoulder",
@@ -1363,7 +1383,7 @@
       "backRightHip",
       "backRightKnee"
     ],
-    "J41": [
+    "J42": [
       "spineBase",
       "spineUpper",
       "neck",
@@ -1391,7 +1411,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J42": [
+    "J43": [
       "spineBase",
       "spineUpper",
       "neck",
@@ -1414,7 +1434,7 @@
       "trunk2",
       "trunk3"
     ],
-    "J43": [
+    "J44": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1449,7 +1469,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J44": [
+    "J45": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1467,7 +1487,7 @@
       "backRightHip",
       "backRightKnee"
     ],
-    "J45": [
+    "J46": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1497,7 +1517,7 @@
       "backRightHock",
       "backRightToe"
     ],
-    "J46": [
+    "J47": [
       "spineBase",
       "spineUpper",
       "head",
@@ -1519,7 +1539,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J47": [
+    "J48": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1540,7 +1560,7 @@
       "backRightKnee",
       "backRightHock"
     ],
-    "J48": [
+    "J49": [
       "spineBase",
       "spineUpper",
       "head",
@@ -1567,7 +1587,7 @@
       "backRightHock",
       "backRightFoot"
     ],
-    "J49": [
+    "J50": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1592,7 +1612,7 @@
       "backRightKnee",
       "backRightHock"
     ],
-    "J50": [
+    "J51": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1628,7 +1648,7 @@
       "rightEarTip",
       "tailTip"
     ],
-    "J51": [
+    "J52": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -1655,7 +1675,7 @@
       "backRightHock",
       "backRightFoot"
     ],
-    "J52": [
+    "J53": [
       "spineBase",
       "spineUpper",
       "neck",
@@ -1672,7 +1692,7 @@
       "backRightHip",
       "backRightKnee"
     ],
-    "J53": [
+    "J54": [
       "spineBase",
       "spineUpper",
       "neck",
@@ -1691,7 +1711,7 @@
       "backRightHip",
       "backRightKnee"
     ],
-    "J54": [
+    "J55": [
       "head",
       "jaw",
       "frontLeftFin",
@@ -1707,13 +1727,13 @@
       "frontRightFinTip",
       "backRightFin"
     ],
-    "J55": [
+    "J56": [
       "head",
       "spineBase",
       "spineMiddle",
       "tail"
     ],
-    "J56": [
+    "J57": [
       "head",
       "jaw",
       "frontLeftFin",
@@ -1730,7 +1750,7 @@
       "frontRightFinTip",
       "backRightFin"
     ],
-    "J57": [
+    "J58": [
       "head",
       "frontLeftFin",
       "frontRightFin",
@@ -1747,7 +1767,7 @@
       "frontRightFinTip",
       "backRightFin"
     ],
-    "J58": [
+    "J59": [
       "neck",
       "head",
       "jaw",
@@ -1757,12 +1777,12 @@
       "tail2",
       "tail3"
     ],
-    "J59": [
+    "J60": [
       "spineBase",
       "leftWingShoulder",
       "rightWingShoulder"
     ],
-    "J60": [
+    "J61": [
       "hips",
       "spine",
       "chest",
@@ -1812,7 +1832,7 @@
       "skirtLeft",
       "skirtRight"
     ],
-    "J61": [
+    "J62": [
       "hips",
       "spine",
       "chest",
@@ -1855,7 +1875,7 @@
       "rightLowerLeg",
       "rightFoot"
     ],
-    "J62": [
+    "J63": [
       "hips",
       "spine",
       "chest",
@@ -1904,7 +1924,7 @@
       "rightEar",
       "rightEarTip"
     ],
-    "J63": [
+    "J64": [
       "hips",
       "spine",
       "chest",
@@ -1938,7 +1958,7 @@
       "jawTop",
       "jawTopTip"
     ],
-    "J64": [
+    "J65": [
       "hips",
       "spine",
       "chest",
@@ -1982,7 +2002,7 @@
       "leftPinky11",
       "rightPinky11"
     ],
-    "J65": [
+    "J66": [
       "hips",
       "spine",
       "chest",
@@ -2015,7 +2035,7 @@
       "tail",
       "tail2"
     ],
-    "J66": [
+    "J67": [
       "hips",
       "spine",
       "chest",
@@ -2036,7 +2056,7 @@
       "rightLowerLeg",
       "rightFoot"
     ],
-    "J67": [
+    "J68": [
       "hips",
       "spine",
       "chest",
@@ -2069,7 +2089,7 @@
       "tail3",
       "tail4"
     ],
-    "J68": [
+    "J69": [
       "hips",
       "spine",
       "chest",
@@ -2112,7 +2132,7 @@
       "leftEar",
       "rightEar"
     ],
-    "J69": [
+    "J70": [
       "hips",
       "spine",
       "chest",
@@ -2178,7 +2198,7 @@
       "hair6",
       "hair7"
     ],
-    "J70": [
+    "J71": [
       "hips",
       "spine",
       "chest",
@@ -2213,7 +2233,7 @@
       "rightLowerLeg",
       "rightFoot"
     ],
-    "J71": [
+    "J72": [
       "hips",
       "spine",
       "chest",
@@ -2246,7 +2266,7 @@
       "rightLowerLeg",
       "rightFoot"
     ],
-    "J72": [
+    "J73": [
       "hips",
       "spine",
       "chest",
@@ -2303,7 +2323,7 @@
       "tail3",
       "tail4"
     ],
-    "J73": [
+    "J74": [
       "hips",
       "spine",
       "chest",
@@ -2335,7 +2355,7 @@
       "rightEarMiddle",
       "tail"
     ],
-    "J74": [
+    "J75": [
       "hips",
       "spine",
       "chest",
@@ -2382,7 +2402,7 @@
       "rightLowerLeg",
       "rightFoot"
     ],
-    "J75": [
+    "J76": [
       "hips",
       "spine",
       "chest",
@@ -2435,7 +2455,7 @@
       "rightFoot",
       "lowerLip"
     ],
-    "J76": [
+    "J77": [
       "hips",
       "spine",
       "chest",
@@ -2490,7 +2510,7 @@
       "rightLowerLeg",
       "rightFoot"
     ],
-    "J77": [
+    "J78": [
       "hips",
       "spine",
       "chest",
@@ -2540,7 +2560,7 @@
       "rightEar",
       "tail"
     ],
-    "J78": [
+    "J79": [
       "hips",
       "spine",
       "chest",
@@ -2592,7 +2612,7 @@
       "rightFoot",
       "rightToes"
     ],
-    "J79": [
+    "J80": [
       "hips",
       "spine",
       "chest",
@@ -2641,7 +2661,7 @@
       "rightEar",
       "rightEarTip"
     ],
-    "J80": [
+    "J81": [
       "hips",
       "spine",
       "chest",
@@ -2697,7 +2717,7 @@
       "tail3",
       "tail4"
     ],
-    "J81": [
+    "J82": [
       "hips",
       "spine",
       "chest",
@@ -2749,7 +2769,7 @@
       "cloak3",
       "cloak4"
     ],
-    "J82": [
+    "J83": [
       "hips",
       "spine",
       "chest",
@@ -2776,7 +2796,7 @@
       "leftEar",
       "rightEar"
     ],
-    "J83": [
+    "J84": [
       "hips",
       "spine",
       "chest",
@@ -2803,7 +2823,7 @@
       "rightLowerLeg",
       "rightFoot"
     ],
-    "J84": [
+    "J85": [
       "hips",
       "spine",
       "chest",
@@ -2864,7 +2884,7 @@
       "leftTopWing",
       "leftTopWingTip"
     ],
-    "J85": [
+    "J86": [
       "hips",
       "spine",
       "chest",
@@ -2903,7 +2923,7 @@
       "leftBell",
       "rightBell"
     ],
-    "J86": [
+    "J87": [
       "hips",
       "spine",
       "chest",
@@ -2937,7 +2957,7 @@
       "leftBell",
       "rightBell"
     ],
-    "J87": [
+    "J88": [
       "hips",
       "spine",
       "chest",
@@ -2990,7 +3010,7 @@
       "rightLowerLeg",
       "rightFoot"
     ],
-    "J88": [
+    "J89": [
       "hips",
       "spine",
       "chest",
@@ -3035,7 +3055,7 @@
       "rightLowerLeg",
       "rightFoot"
     ],
-    "J89": [
+    "J90": [
       "hips",
       "spine",
       "chest",
@@ -3102,60 +3122,6 @@
       "rightRing11",
       "rightPinky11"
     ],
-    "J90": [
-      "hips",
-      "spine",
-      "chest",
-      "upperChest",
-      "neck",
-      "head",
-      "jaw",
-      "leftEyelid",
-      "rightEyelid",
-      "leftShoulder",
-      "leftUpperArm",
-      "leftLowerArm",
-      "leftHand",
-      "leftThumbMetacarpal",
-      "leftThumbProximal",
-      "leftThumbDistal",
-      "leftIndexProximal",
-      "leftIndexIntermediate",
-      "leftIndexDistal",
-      "leftMiddleProximal",
-      "leftMiddleIntermediate",
-      "leftMiddleDistal",
-      "leftRingProximal",
-      "leftRingIntermediate",
-      "leftRingDistal",
-      "leftLittleProximal",
-      "leftLittleIntermediate",
-      "rightShoulder",
-      "rightUpperArm",
-      "rightLowerArm",
-      "rightHand",
-      "rightThumbMetacarpal",
-      "rightThumbProximal",
-      "rightThumbDistal",
-      "rightIndexProximal",
-      "rightIndexIntermediate",
-      "rightIndexDistal",
-      "rightMiddleProximal",
-      "rightMiddleIntermediate",
-      "rightMiddleDistal",
-      "rightRingProximal",
-      "rightRingIntermediate",
-      "rightRingDistal",
-      "rightLittleProximal",
-      "rightLittleIntermediate",
-      "rightLittleDistal",
-      "leftUpperLeg",
-      "leftLowerLeg",
-      "leftFoot",
-      "rightUpperLeg",
-      "rightLowerLeg",
-      "rightFoot"
-    ],
     "J91": [
       "hips",
       "spine",
@@ -3164,9 +3130,7 @@
       "neck",
       "head",
       "jaw",
-      "leftEye",
       "leftEyelid",
-      "rightEye",
       "rightEyelid",
       "leftShoulder",
       "leftUpperArm",
@@ -3221,6 +3185,62 @@
       "head",
       "jaw",
       "leftEye",
+      "leftEyelid",
+      "rightEye",
+      "rightEyelid",
+      "leftShoulder",
+      "leftUpperArm",
+      "leftLowerArm",
+      "leftHand",
+      "leftThumbMetacarpal",
+      "leftThumbProximal",
+      "leftThumbDistal",
+      "leftIndexProximal",
+      "leftIndexIntermediate",
+      "leftIndexDistal",
+      "leftMiddleProximal",
+      "leftMiddleIntermediate",
+      "leftMiddleDistal",
+      "leftRingProximal",
+      "leftRingIntermediate",
+      "leftRingDistal",
+      "leftLittleProximal",
+      "leftLittleIntermediate",
+      "rightShoulder",
+      "rightUpperArm",
+      "rightLowerArm",
+      "rightHand",
+      "rightThumbMetacarpal",
+      "rightThumbProximal",
+      "rightThumbDistal",
+      "rightIndexProximal",
+      "rightIndexIntermediate",
+      "rightIndexDistal",
+      "rightMiddleProximal",
+      "rightMiddleIntermediate",
+      "rightMiddleDistal",
+      "rightRingProximal",
+      "rightRingIntermediate",
+      "rightRingDistal",
+      "rightLittleProximal",
+      "rightLittleIntermediate",
+      "rightLittleDistal",
+      "leftUpperLeg",
+      "leftLowerLeg",
+      "leftFoot",
+      "rightUpperLeg",
+      "rightLowerLeg",
+      "rightFoot"
+    ],
+    "J93": [
+      "hips",
+      "spine",
+      "chest",
+      "upperChest",
+      "neck",
+      "head",
+      "jaw",
+      "leftEye",
       "rightEye",
       "leftShoulder",
       "leftUpperArm",
@@ -3254,7 +3274,7 @@
       "rightFoot",
       "rightToes"
     ],
-    "J93": [
+    "J94": [
       "hips",
       "spine",
       "chest",
@@ -3287,7 +3307,7 @@
       "rightLowerLeg",
       "rightFoot"
     ],
-    "J94": [
+    "J95": [
       "hips",
       "spine",
       "chest",
@@ -3319,7 +3339,7 @@
       "tail4",
       "tail5"
     ],
-    "J95": [
+    "J96": [
       "hips",
       "spine",
       "chest",
@@ -3378,7 +3398,7 @@
       "rightToes",
       "lowerLip"
     ],
-    "J96": [
+    "J97": [
       "hips",
       "spine",
       "chest",
@@ -3423,7 +3443,7 @@
       "rightToes",
       "lowerLip"
     ],
-    "J97": [
+    "J98": [
       "hips",
       "spine",
       "chest",
@@ -3471,7 +3491,7 @@
       "leftClaw",
       "rightClaw"
     ],
-    "J98": [
+    "J99": [
       "hips",
       "spine",
       "chest",
@@ -3529,7 +3549,7 @@
       "hairTop",
       "hairBottom"
     ],
-    "J99": [
+    "J100": [
       "hips",
       "spine",
       "chest",
@@ -3586,7 +3606,7 @@
       "rightEarMiddle",
       "tail"
     ],
-    "J100": [
+    "J101": [
       "hips",
       "spine",
       "chest",
@@ -3639,7 +3659,7 @@
       "rightToes",
       "lowerLip"
     ],
-    "J101": [
+    "J102": [
       "hips",
       "spine",
       "chest",
@@ -3674,7 +3694,7 @@
       "rightLowerLeg",
       "rightFoot"
     ],
-    "J102": [
+    "J103": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -3694,36 +3714,6 @@
       "rightWingElbow",
       "rightWingWrist",
       "rightWingTip",
-      "pelvis",
-      "tail",
-      "tail2",
-      "leftHip",
-      "leftKnee",
-      "leftAnkle",
-      "leftFoot",
-      "rightHip",
-      "rightKnee",
-      "rightAnkle",
-      "rightFoot"
-    ],
-    "J103": [
-      "spineBase",
-      "spineMiddle",
-      "spineUpper",
-      "neck",
-      "upperNeck",
-      "head",
-      "jaw",
-      "leftEye",
-      "leftEyelid",
-      "rightEye",
-      "rightEyelid",
-      "leftWingShoulder",
-      "leftWingElbow",
-      "leftWingWrist",
-      "rightWingShoulder",
-      "rightWingElbow",
-      "rightWingWrist",
       "pelvis",
       "tail",
       "tail2",
@@ -3757,7 +3747,6 @@
       "pelvis",
       "tail",
       "tail2",
-      "tail3",
       "leftHip",
       "leftKnee",
       "leftAnkle",
@@ -3768,6 +3757,37 @@
       "rightFoot"
     ],
     "J105": [
+      "spineBase",
+      "spineMiddle",
+      "spineUpper",
+      "neck",
+      "upperNeck",
+      "head",
+      "jaw",
+      "leftEye",
+      "leftEyelid",
+      "rightEye",
+      "rightEyelid",
+      "leftWingShoulder",
+      "leftWingElbow",
+      "leftWingWrist",
+      "rightWingShoulder",
+      "rightWingElbow",
+      "rightWingWrist",
+      "pelvis",
+      "tail",
+      "tail2",
+      "tail3",
+      "leftHip",
+      "leftKnee",
+      "leftAnkle",
+      "leftFoot",
+      "rightHip",
+      "rightKnee",
+      "rightAnkle",
+      "rightFoot"
+    ],
+    "J106": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -3798,7 +3818,7 @@
       "leftHindfoot",
       "rightHindfoot"
     ],
-    "J106": [
+    "J107": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -3830,7 +3850,7 @@
       "leftToe",
       "rightToe"
     ],
-    "J107": [
+    "J108": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -3857,7 +3877,7 @@
       "rightAnkle",
       "rightFoot"
     ],
-    "J108": [
+    "J109": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -3890,7 +3910,7 @@
       "rightAnkle",
       "rightFoot"
     ],
-    "J109": [
+    "J110": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -3923,7 +3943,7 @@
       "leftPlumage",
       "rightPlumage"
     ],
-    "J110": [
+    "J111": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -3949,7 +3969,7 @@
       "rightAnkle",
       "rightFoot"
     ],
-    "J111": [
+    "J112": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -3982,7 +4002,7 @@
       "leftToe",
       "rightToe"
     ],
-    "J112": [
+    "J113": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4024,7 +4044,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J113": [
+    "J114": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4073,7 +4093,7 @@
       "leftWing",
       "rightWing"
     ],
-    "J114": [
+    "J115": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4112,7 +4132,7 @@
       "backRightFoot",
       "lowerLip"
     ],
-    "J115": [
+    "J116": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4156,7 +4176,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J116": [
+    "J117": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4194,7 +4214,7 @@
       "backRightAnkle",
       "backRightFoot"
     ],
-    "J117": [
+    "J118": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4235,7 +4255,7 @@
       "backRightFoot",
       "backRightToe"
     ],
-    "J118": [
+    "J119": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4275,7 +4295,7 @@
       "backRightAnkle",
       "backRightFoot"
     ],
-    "J119": [
+    "J120": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4317,7 +4337,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J120": [
+    "J121": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4363,7 +4383,7 @@
       "tongue2",
       "tongue3"
     ],
-    "J121": [
+    "J122": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4403,7 +4423,7 @@
       "leftEarMiddle3",
       "rightEarMiddle3"
     ],
-    "J122": [
+    "J123": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4438,7 +4458,7 @@
       "backRightAnkle",
       "backRightFoot"
     ],
-    "J123": [
+    "J124": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4487,7 +4507,7 @@
       "rightWingElbow",
       "rightWingWrist"
     ],
-    "J124": [
+    "J125": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4539,7 +4559,7 @@
       "rightWingBase",
       "rightWingClavicle"
     ],
-    "J125": [
+    "J126": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4583,48 +4603,6 @@
       "trunk4",
       "trunk5"
     ],
-    "J126": [
-      "spineBase",
-      "spineMiddle",
-      "spineUpper",
-      "neck",
-      "head",
-      "jaw",
-      "leftEye",
-      "leftEyelid",
-      "rightEye",
-      "leftEar",
-      "rightEar",
-      "frontLeftClavicle",
-      "frontLeftShoulder",
-      "frontLeftKnee",
-      "frontLeftAnkle",
-      "frontLeftFoot",
-      "frontRightClavicle",
-      "frontRightShoulder",
-      "frontRightKnee",
-      "frontRightAnkle",
-      "frontRightFoot",
-      "pelvis",
-      "tail",
-      "tail2",
-      "tail3",
-      "backLeftHip",
-      "backLeftKnee",
-      "backLeftHock",
-      "backLeftAnkle",
-      "backLeftFoot",
-      "backRightHip",
-      "backRightKnee",
-      "backRightHock",
-      "backRightAnkle",
-      "backRightFoot",
-      "trunk",
-      "trunk2",
-      "trunk3",
-      "trunk4",
-      "trunk5"
-    ],
     "J127": [
       "spineBase",
       "spineMiddle",
@@ -4635,7 +4613,6 @@
       "leftEye",
       "leftEyelid",
       "rightEye",
-      "rightEyelid",
       "leftEar",
       "rightEar",
       "frontLeftClavicle",
@@ -4693,6 +4670,49 @@
       "frontRightFoot",
       "pelvis",
       "tail",
+      "tail2",
+      "tail3",
+      "backLeftHip",
+      "backLeftKnee",
+      "backLeftHock",
+      "backLeftAnkle",
+      "backLeftFoot",
+      "backRightHip",
+      "backRightKnee",
+      "backRightHock",
+      "backRightAnkle",
+      "backRightFoot",
+      "trunk",
+      "trunk2",
+      "trunk3",
+      "trunk4",
+      "trunk5"
+    ],
+    "J129": [
+      "spineBase",
+      "spineMiddle",
+      "spineUpper",
+      "neck",
+      "head",
+      "jaw",
+      "leftEye",
+      "leftEyelid",
+      "rightEye",
+      "rightEyelid",
+      "leftEar",
+      "rightEar",
+      "frontLeftClavicle",
+      "frontLeftShoulder",
+      "frontLeftKnee",
+      "frontLeftAnkle",
+      "frontLeftFoot",
+      "frontRightClavicle",
+      "frontRightShoulder",
+      "frontRightKnee",
+      "frontRightAnkle",
+      "frontRightFoot",
+      "pelvis",
+      "tail",
       "backLeftHip",
       "backLeftKnee",
       "backLeftHock",
@@ -4704,7 +4724,7 @@
       "backRightAnkle",
       "backRightFoot"
     ],
-    "J129": [
+    "J130": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4739,7 +4759,7 @@
       "backRightAnkle",
       "backRightFoot"
     ],
-    "J130": [
+    "J131": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4778,7 +4798,7 @@
       "tongue2",
       "tongue3"
     ],
-    "J131": [
+    "J132": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4817,7 +4837,7 @@
       "backRightAnkle",
       "backRightFoot"
     ],
-    "J132": [
+    "J133": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4858,7 +4878,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J133": [
+    "J134": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4895,7 +4915,7 @@
       "backRightAnkle",
       "backRightFoot"
     ],
-    "J134": [
+    "J135": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4936,7 +4956,7 @@
       "backRightAnkle",
       "backRightFoot"
     ],
-    "J135": [
+    "J136": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -4983,7 +5003,7 @@
       "rightHornTip",
       "tailTip"
     ],
-    "J136": [
+    "J137": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5009,7 +5029,7 @@
       "backRightKnee",
       "backRightHock"
     ],
-    "J137": [
+    "J138": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5049,7 +5069,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J138": [
+    "J139": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5089,7 +5109,7 @@
       "leftEarTip",
       "rightEarTip"
     ],
-    "J139": [
+    "J140": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5143,7 +5163,7 @@
       "rightToe4",
       "rightToe5"
     ],
-    "J140": [
+    "J141": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5178,7 +5198,7 @@
       "tail5",
       "tail6"
     ],
-    "J141": [
+    "J142": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5215,7 +5235,7 @@
       "tail5",
       "tail6"
     ],
-    "J142": [
+    "J143": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5250,7 +5270,7 @@
       "tail5",
       "tail6"
     ],
-    "J143": [
+    "J144": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5286,7 +5306,7 @@
       "rightEarTip",
       "tail5"
     ],
-    "J144": [
+    "J145": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5316,7 +5336,7 @@
       "backRightHock",
       "tail5"
     ],
-    "J145": [
+    "J146": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5359,7 +5379,7 @@
       "jawTip",
       "tail5"
     ],
-    "J146": [
+    "J147": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5403,7 +5423,7 @@
       "tongue2",
       "tongue3"
     ],
-    "J147": [
+    "J148": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5450,7 +5470,7 @@
       "trunk4",
       "trunk5"
     ],
-    "J148": [
+    "J149": [
       "spineBase",
       "head",
       "jaw",
@@ -5471,7 +5491,7 @@
       "rightTentacle2",
       "rightTentacle3"
     ],
-    "J149": [
+    "J150": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5494,7 +5514,7 @@
       "rightEye3",
       "shell"
     ],
-    "J150": [
+    "J151": [
       "spineBase",
       "spineMiddle",
       "spineUpper",
@@ -5545,7 +5565,7 @@
       "rightThumbKnuckle",
       "rightThumbTip"
     ],
-    "J151": [
+    "J152": [
       "neck",
       "head",
       "jaw",
@@ -5561,7 +5581,7 @@
       "frontLeftFinTip",
       "frontRightFinTip"
     ],
-    "J152": [
+    "J153": [
       "neck",
       "head",
       "jaw",
@@ -5575,7 +5595,7 @@
       "spineMiddle",
       "tail"
     ],
-    "J153": [
+    "J154": [
       "neck",
       "head",
       "jaw",
@@ -5592,7 +5612,7 @@
       "frontRightFinTip",
       "backRightFinTip"
     ],
-    "J154": [
+    "J155": [
       "neck",
       "head",
       "jaw",
@@ -5607,7 +5627,7 @@
       "tail",
       "lowerLip"
     ],
-    "J155": [
+    "J156": [
       "neck",
       "head",
       "jaw",
@@ -8320,16 +8340,17 @@
       "class": "Biped",
       "name": "Lil Teddy",
       "joints": "J8",
-      "line": "osa/Biped/lil-teddy: Lil Teddy, a teddy bear in a flowery bucket hat, with a coin necklace [fantasy, toys] 1.08 m, joints J8",
+      "line": "osa/Biped/lil-teddy: Lil Teddy, a teddy bear in a pineapple bucket hat, with a dollar-sign necklace [fantasy, toys] 1.08 m, joints J8",
       "short": "osa/Biped/lil-teddy: Lil Teddy (J8)",
       "words": [
         "lil",
         "teddy",
         "bear",
-        "flowery",
+        "pineapple",
         "bucket",
         "hat",
-        "coin",
+        "dollar",
+        "sign",
         "necklace",
         "fantasy",
         "toys",
@@ -8363,13 +8384,15 @@
       "class": "Biped",
       "name": "Math Book",
       "joints": "J4",
-      "line": "osa/Biped/math-book: Math Book, a blue maths book with arms and legs [fantasy, school] 0.96 m, joints J4",
+      "line": "osa/Biped/math-book: Math Book, a blue maths book with big eyes, arms and legs [fantasy, school] 0.96 m, joints J4",
       "short": "osa/Biped/math-book: Math Book (J4)",
       "words": [
         "math",
         "book",
         "blue",
         "maths",
+        "big",
+        "eyes",
         "arms",
         "legs",
         "fantasy",
@@ -8423,19 +8446,18 @@
       "class": "Biped",
       "name": "Mr",
       "joints": "J4",
-      "line": "osa/Biped/mr: Mr, a white robot with a cartoon face and a square code on its chest [fantasy, robots] 1.64 m, joints J4",
+      "line": "osa/Biped/mr: Mr, a paper till receipt with a cartoon face, arms and legs [fantasy] 1.64 m, joints J4",
       "short": "osa/Biped/mr: Mr (J4)",
       "words": [
         "mr",
-        "white",
-        "robot",
+        "paper",
+        "till",
+        "receipt",
         "cartoon",
         "face",
-        "square",
-        "code",
-        "chest",
+        "arms",
+        "legs",
         "fantasy",
-        "robots",
         "biped"
       ]
     },
@@ -8986,9 +9008,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Astronaut in white",
-      "joints": "none",
-      "line": "poly-google/Biped/astronaut: Astronaut in white, an astronaut in a white spacesuit with a dark visor [space, adults] 1.8 m, no joints",
-      "short": "poly-google/Biped/astronaut: Astronaut in white",
+      "joints": "J26",
+      "line": "poly-google/Biped/astronaut: Astronaut in white, an astronaut in a white spacesuit with a dark visor [space, adults] 1.8 m, joints J26",
+      "short": "poly-google/Biped/astronaut: Astronaut in white (J26)",
       "words": [
         "astronaut",
         "white",
@@ -9005,9 +9027,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Chimpanzee",
-      "joints": "none",
-      "line": "poly-google/Biped/chimpanzee: Chimpanzee, a black chimpanzee standing up with long arms [animals, jungle] 1.2 m, no joints",
-      "short": "poly-google/Biped/chimpanzee: Chimpanzee",
+      "joints": "J26",
+      "line": "poly-google/Biped/chimpanzee: Chimpanzee, a black chimpanzee standing up with long arms [animals, jungle] 1.2 m, joints J26",
+      "short": "poly-google/Biped/chimpanzee: Chimpanzee (J26)",
       "words": [
         "chimpanzee",
         "black",
@@ -9413,6 +9435,164 @@
       ]
     },
     {
+      "id": "storystage/Biped/amara-astronaut",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Amara the astronaut",
+      "joints": "J2",
+      "line": "storystage/Biped/amara-astronaut: Amara the astronaut, a girl of 7 in a white spacesuit with red stripes and a big round helmet [space, children] 1.07 m, joints J2",
+      "short": "storystage/Biped/amara-astronaut: Amara the astronaut (J2)",
+      "words": [
+        "amara",
+        "astronaut",
+        "girl",
+        "7",
+        "white",
+        "spacesuit",
+        "red",
+        "stripes",
+        "big",
+        "round",
+        "helmet",
+        "space",
+        "children",
+        "biped"
+      ]
+    },
+    {
+      "id": "storystage/Biped/amara-pirate",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Amara the pirate",
+      "joints": "J2",
+      "line": "storystage/Biped/amara-pirate: Amara the pirate, a girl of 7 dressed as a pirate, in a teal headscarf and red neckerchief, with a telescope in her belt [pirates, sea, children] 1.07 m, joints J2",
+      "short": "storystage/Biped/amara-pirate: Amara the pirate (J2)",
+      "words": [
+        "amara",
+        "pirate",
+        "girl",
+        "7",
+        "dressed",
+        "teal",
+        "headscarf",
+        "red",
+        "neckerchief",
+        "telescope",
+        "belt",
+        "pirates",
+        "sea",
+        "children",
+        "biped"
+      ]
+    },
+    {
+      "id": "storystage/Biped/isla-astronaut",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Isla the astronaut",
+      "joints": "J2",
+      "line": "storystage/Biped/isla-astronaut: Isla the astronaut, a girl of 9 with long brown hair, in a white spacesuit with red stripes and a big round helmet [space, children] 1.17 m, joints J2",
+      "short": "storystage/Biped/isla-astronaut: Isla the astronaut (J2)",
+      "words": [
+        "isla",
+        "astronaut",
+        "girl",
+        "9",
+        "long",
+        "brown",
+        "hair",
+        "white",
+        "spacesuit",
+        "red",
+        "stripes",
+        "big",
+        "round",
+        "helmet",
+        "space",
+        "children",
+        "biped"
+      ]
+    },
+    {
+      "id": "storystage/Biped/isla-pirate",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Isla the pirate",
+      "joints": "J2",
+      "line": "storystage/Biped/isla-pirate: Isla the pirate, a girl of 9 with long brown hair dressed as a pirate, in a purple headscarf, with a parrot on her shoulder [pirates, sea, children] 1.17 m, joints J2",
+      "short": "storystage/Biped/isla-pirate: Isla the pirate (J2)",
+      "words": [
+        "isla",
+        "pirate",
+        "girl",
+        "9",
+        "long",
+        "brown",
+        "hair",
+        "dressed",
+        "purple",
+        "headscarf",
+        "parrot",
+        "shoulder",
+        "pirates",
+        "sea",
+        "children",
+        "biped"
+      ]
+    },
+    {
+      "id": "storystage/Biped/kofi-astronaut",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Kofi the astronaut",
+      "joints": "J2",
+      "line": "storystage/Biped/kofi-astronaut: Kofi the astronaut, a boy of 11 in a white spacesuit with red stripes and a big round helmet [space, children] 1.44 m, joints J2",
+      "short": "storystage/Biped/kofi-astronaut: Kofi the astronaut (J2)",
+      "words": [
+        "kofi",
+        "astronaut",
+        "boy",
+        "11",
+        "white",
+        "spacesuit",
+        "red",
+        "stripes",
+        "big",
+        "round",
+        "helmet",
+        "space",
+        "children",
+        "biped"
+      ]
+    },
+    {
+      "id": "storystage/Biped/kofi-pirate",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Kofi the pirate",
+      "joints": "J2",
+      "line": "storystage/Biped/kofi-pirate: Kofi the pirate, a boy of 11 dressed as a pirate, in a black captain's hat with a skull and crossbones, and a blue shirt [pirates, sea, children] 1.44 m, joints J2",
+      "short": "storystage/Biped/kofi-pirate: Kofi the pirate (J2)",
+      "words": [
+        "kofi",
+        "pirate",
+        "boy",
+        "11",
+        "dressed",
+        "black",
+        "captain",
+        "hat",
+        "skull",
+        "crossbones",
+        "blue",
+        "shirt",
+        "pirates",
+        "sea",
+        "children",
+        "biped"
+      ]
+    },
+    {
       "id": "storystage/Biped/pirate",
       "section": "cast",
       "class": "Biped",
@@ -9438,6 +9618,58 @@
         "sea",
         "fantasy",
         "people",
+        "biped"
+      ]
+    },
+    {
+      "id": "storystage/Biped/rhys-astronaut",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Rhys the astronaut",
+      "joints": "J2",
+      "line": "storystage/Biped/rhys-astronaut: Rhys the astronaut, a boy of 10 in a white spacesuit with red stripes and a big round helmet [space, children] 1.27 m, joints J2",
+      "short": "storystage/Biped/rhys-astronaut: Rhys the astronaut (J2)",
+      "words": [
+        "rhys",
+        "astronaut",
+        "boy",
+        "10",
+        "white",
+        "spacesuit",
+        "red",
+        "stripes",
+        "big",
+        "round",
+        "helmet",
+        "space",
+        "children",
+        "biped"
+      ]
+    },
+    {
+      "id": "storystage/Biped/rhys-pirate",
+      "section": "cast",
+      "class": "Biped",
+      "name": "Rhys the pirate",
+      "joints": "J2",
+      "line": "storystage/Biped/rhys-pirate: Rhys the pirate, a boy of 10 dressed as a pirate, in a red headscarf, an eye patch and an orange checked shirt [pirates, sea, children] 1.27 m, joints J2",
+      "short": "storystage/Biped/rhys-pirate: Rhys the pirate (J2)",
+      "words": [
+        "rhys",
+        "pirate",
+        "boy",
+        "10",
+        "dressed",
+        "red",
+        "headscarf",
+        "eye",
+        "patch",
+        "orange",
+        "checked",
+        "shirt",
+        "pirates",
+        "sea",
+        "children",
         "biped"
       ]
     },
@@ -9474,9 +9706,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Alice, Carnegie Mellon",
-      "joints": "J60",
-      "line": "alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon [alice, people] 1.42 m, joints J60",
-      "short": "alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon (J60)",
+      "joints": "J61",
+      "line": "alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon [alice, people] 1.42 m, joints J61",
+      "short": "alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon (J61)",
       "alice": "Biped/Alice",
       "words": [
         "alice",
@@ -9491,9 +9723,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Alice, Wonderland",
-      "joints": "J60",
-      "line": "alice/Biped/alice-wonderland: Alice, Wonderland [alice, people] 1.42 m, joints J60",
-      "short": "alice/Biped/alice-wonderland: Alice, Wonderland (J60)",
+      "joints": "J61",
+      "line": "alice/Biped/alice-wonderland: Alice, Wonderland [alice, people] 1.42 m, joints J61",
+      "short": "alice/Biped/alice-wonderland: Alice, Wonderland (J61)",
       "alice": "Biped/Alice",
       "words": [
         "alice",
@@ -9507,9 +9739,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Alien",
-      "joints": "J61",
-      "line": "alice/Biped/alien: Alien [alice] 1.44 m, joints J61",
-      "short": "alice/Biped/alien: Alien (J61)",
+      "joints": "J62",
+      "line": "alice/Biped/alien: Alien [alice] 1.44 m, joints J62",
+      "short": "alice/Biped/alien: Alien (J62)",
       "alice": "Biped/Alien",
       "words": [
         "alien",
@@ -9522,9 +9754,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Bat (Alice)",
-      "joints": "J62",
-      "line": "alice/Biped/bat: Bat (Alice) [alice] 1.16 m, joints J62",
-      "short": "alice/Biped/bat: Bat (Alice) (J62)",
+      "joints": "J63",
+      "line": "alice/Biped/bat: Bat (Alice) [alice] 1.16 m, joints J63",
+      "short": "alice/Biped/bat: Bat (Alice) (J63)",
       "alice": "Biped/Bat",
       "words": [
         "bat",
@@ -9537,9 +9769,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Big bad wolf",
-      "joints": "J63",
-      "line": "alice/Biped/big-bad-wolf: Big bad wolf [alice] 1.66 m, joints J63",
-      "short": "alice/Biped/big-bad-wolf: Big bad wolf (J63)",
+      "joints": "J64",
+      "line": "alice/Biped/big-bad-wolf: Big bad wolf [alice] 1.66 m, joints J64",
+      "short": "alice/Biped/big-bad-wolf: Big bad wolf (J64)",
       "alice": "Biped/BigBadWolf",
       "words": [
         "big",
@@ -9554,9 +9786,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Black cat",
-      "joints": "J64",
-      "line": "alice/Biped/black-cat: Black cat [alice] 0.5 m, joints J64",
-      "short": "alice/Biped/black-cat: Black cat (J64)",
+      "joints": "J65",
+      "line": "alice/Biped/black-cat: Black cat [alice] 0.5 m, joints J65",
+      "short": "alice/Biped/black-cat: Black cat (J65)",
       "alice": "Biped/BlackCat",
       "words": [
         "black",
@@ -9570,9 +9802,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Bunny",
-      "joints": "J65",
-      "line": "alice/Biped/bunny: Bunny [alice] 0.59 m, joints J65",
-      "short": "alice/Biped/bunny: Bunny (J65)",
+      "joints": "J66",
+      "line": "alice/Biped/bunny: Bunny [alice] 0.59 m, joints J66",
+      "short": "alice/Biped/bunny: Bunny (J66)",
       "alice": "Biped/Bunny",
       "words": [
         "bunny",
@@ -9585,9 +9817,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Cheshire cat, grin",
-      "joints": "J66",
-      "line": "alice/Biped/cheshire-cat-cheshire-cat-grin: Cheshire cat, grin [alice] 0.08 m, joints J66",
-      "short": "alice/Biped/cheshire-cat-cheshire-cat-grin: Cheshire cat, grin (J66)",
+      "joints": "J67",
+      "line": "alice/Biped/cheshire-cat-cheshire-cat-grin: Cheshire cat, grin [alice] 0.08 m, joints J67",
+      "short": "alice/Biped/cheshire-cat-cheshire-cat-grin: Cheshire cat, grin (J67)",
       "alice": "Biped/CheshireCat",
       "words": [
         "cheshire",
@@ -9602,9 +9834,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Cheshire cat, plain",
-      "joints": "J67",
-      "line": "alice/Biped/cheshire-cat-default: Cheshire cat, plain [alice] 1.34 m, joints J67",
-      "short": "alice/Biped/cheshire-cat-default: Cheshire cat, plain (J67)",
+      "joints": "J68",
+      "line": "alice/Biped/cheshire-cat-default: Cheshire cat, plain [alice] 1.34 m, joints J68",
+      "short": "alice/Biped/cheshire-cat-default: Cheshire cat, plain (J68)",
       "alice": "Biped/CheshireCat",
       "words": [
         "cheshire",
@@ -9619,9 +9851,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Curupira",
-      "joints": "J68",
-      "line": "alice/Biped/curupira: Curupira [alice] 0.89 m, joints J68",
-      "short": "alice/Biped/curupira: Curupira (J68)",
+      "joints": "J69",
+      "line": "alice/Biped/curupira: Curupira [alice] 0.89 m, joints J69",
+      "short": "alice/Biped/curupira: Curupira (J69)",
       "alice": "Biped/Curupira",
       "words": [
         "curupira",
@@ -9634,9 +9866,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Freya (Alice)",
-      "joints": "J69",
-      "line": "alice/Biped/freya: Freya (Alice) [alice, people] 1.48 m, joints J69",
-      "short": "alice/Biped/freya: Freya (Alice) (J69)",
+      "joints": "J70",
+      "line": "alice/Biped/freya: Freya (Alice) [alice, people] 1.48 m, joints J70",
+      "short": "alice/Biped/freya: Freya (Alice) (J70)",
       "alice": "Biped/Freya",
       "words": [
         "freya",
@@ -9650,9 +9882,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Ghost, plain",
-      "joints": "J70",
-      "line": "alice/Biped/ghost-default: Ghost, plain [alice] 1.32 m, joints J70",
-      "short": "alice/Biped/ghost-default: Ghost, plain (J70)",
+      "joints": "J71",
+      "line": "alice/Biped/ghost-default: Ghost, plain [alice] 1.32 m, joints J71",
+      "short": "alice/Biped/ghost-default: Ghost, plain (J71)",
       "alice": "Biped/Ghost",
       "words": [
         "ghost",
@@ -9666,9 +9898,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Ghost, mitts",
-      "joints": "J70",
-      "line": "alice/Biped/ghost-mitts: Ghost, mitts [alice] 1.32 m, joints J70",
-      "short": "alice/Biped/ghost-mitts: Ghost, mitts (J70)",
+      "joints": "J71",
+      "line": "alice/Biped/ghost-mitts: Ghost, mitts [alice] 1.32 m, joints J71",
+      "short": "alice/Biped/ghost-mitts: Ghost, mitts (J71)",
       "alice": "Biped/Ghost",
       "words": [
         "ghost",
@@ -9682,9 +9914,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Ghost, sheet",
-      "joints": "J71",
-      "line": "alice/Biped/ghost-sheet: Ghost, sheet [alice] 1.28 m, joints J71",
-      "short": "alice/Biped/ghost-sheet: Ghost, sheet (J71)",
+      "joints": "J72",
+      "line": "alice/Biped/ghost-sheet: Ghost, sheet [alice] 1.28 m, joints J72",
+      "short": "alice/Biped/ghost-sheet: Ghost, sheet (J72)",
       "alice": "Biped/Ghost",
       "words": [
         "ghost",
@@ -9698,9 +9930,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Golden monkey, black",
-      "joints": "J72",
-      "line": "alice/Biped/golden-monkey-black: Golden monkey, black [alice] 1.05 m, joints J72",
-      "short": "alice/Biped/golden-monkey-black: Golden monkey, black (J72)",
+      "joints": "J73",
+      "line": "alice/Biped/golden-monkey-black: Golden monkey, black [alice] 1.05 m, joints J73",
+      "short": "alice/Biped/golden-monkey-black: Golden monkey, black (J73)",
       "alice": "Biped/GoldenMonkey",
       "words": [
         "golden",
@@ -9715,9 +9947,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Golden monkey, brown",
-      "joints": "J72",
-      "line": "alice/Biped/golden-monkey-brown: Golden monkey, brown [alice] 1.05 m, joints J72",
-      "short": "alice/Biped/golden-monkey-brown: Golden monkey, brown (J72)",
+      "joints": "J73",
+      "line": "alice/Biped/golden-monkey-brown: Golden monkey, brown [alice] 1.05 m, joints J73",
+      "short": "alice/Biped/golden-monkey-brown: Golden monkey, brown (J73)",
       "alice": "Biped/GoldenMonkey",
       "words": [
         "golden",
@@ -9732,9 +9964,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Golden monkey, gold",
-      "joints": "J72",
-      "line": "alice/Biped/golden-monkey-gold: Golden monkey, gold [alice] 1.05 m, joints J72",
-      "short": "alice/Biped/golden-monkey-gold: Golden monkey, gold (J72)",
+      "joints": "J73",
+      "line": "alice/Biped/golden-monkey-gold: Golden monkey, gold [alice] 1.05 m, joints J73",
+      "short": "alice/Biped/golden-monkey-gold: Golden monkey, gold (J73)",
       "alice": "Biped/GoldenMonkey",
       "words": [
         "golden",
@@ -9749,9 +9981,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Golden monkey, snow",
-      "joints": "J72",
-      "line": "alice/Biped/golden-monkey-snow: Golden monkey, snow [alice] 1.05 m, joints J72",
-      "short": "alice/Biped/golden-monkey-snow: Golden monkey, snow (J72)",
+      "joints": "J73",
+      "line": "alice/Biped/golden-monkey-snow: Golden monkey, snow [alice] 1.05 m, joints J73",
+      "short": "alice/Biped/golden-monkey-snow: Golden monkey, snow (J73)",
       "alice": "Biped/GoldenMonkey",
       "words": [
         "golden",
@@ -9766,9 +9998,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Hare",
-      "joints": "J73",
-      "line": "alice/Biped/hare: Hare [alice] 1.82 m, joints J73",
-      "short": "alice/Biped/hare: Hare (J73)",
+      "joints": "J74",
+      "line": "alice/Biped/hare: Hare [alice] 1.82 m, joints J74",
+      "short": "alice/Biped/hare: Hare (J74)",
       "alice": "Biped/Hare",
       "words": [
         "hare",
@@ -9781,9 +10013,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Ice skater",
-      "joints": "J74",
-      "line": "alice/Biped/ice-skater: Ice skater [alice, people] 1.56 m, joints J74",
-      "short": "alice/Biped/ice-skater: Ice skater (J74)",
+      "joints": "J75",
+      "line": "alice/Biped/ice-skater: Ice skater [alice, people] 1.56 m, joints J75",
+      "short": "alice/Biped/ice-skater: Ice skater (J75)",
       "alice": "Biped/IceSkater",
       "words": [
         "ice",
@@ -9798,9 +10030,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Loki",
-      "joints": "J75",
-      "line": "alice/Biped/loki: Loki [alice, people] 1.77 m, joints J75",
-      "short": "alice/Biped/loki: Loki (J75)",
+      "joints": "J76",
+      "line": "alice/Biped/loki: Loki [alice, people] 1.77 m, joints J76",
+      "short": "alice/Biped/loki: Loki (J76)",
       "alice": "Biped/Loki",
       "words": [
         "loki",
@@ -9814,9 +10046,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Mad hatter",
-      "joints": "J76",
-      "line": "alice/Biped/mad-hatter: Mad hatter [alice, people] 1.93 m, joints J76",
-      "short": "alice/Biped/mad-hatter: Mad hatter (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/mad-hatter: Mad hatter [alice, people] 1.93 m, joints J77",
+      "short": "alice/Biped/mad-hatter: Mad hatter (J77)",
       "alice": "Biped/MadHatter",
       "words": [
         "mad",
@@ -9831,9 +10063,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Mandrill",
-      "joints": "J77",
-      "line": "alice/Biped/mandril: Mandrill [alice] 1.45 m, joints J77",
-      "short": "alice/Biped/mandril: Mandrill (J77)",
+      "joints": "J78",
+      "line": "alice/Biped/mandril: Mandrill [alice] 1.45 m, joints J78",
+      "short": "alice/Biped/mandril: Mandrill (J78)",
       "alice": "Biped/Mandril",
       "words": [
         "mandrill",
@@ -9846,9 +10078,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Mapinguari",
-      "joints": "J78",
-      "line": "alice/Biped/mapinguari: Mapinguari [alice] 1.84 m, joints J78",
-      "short": "alice/Biped/mapinguari: Mapinguari (J78)",
+      "joints": "J79",
+      "line": "alice/Biped/mapinguari: Mapinguari [alice] 1.84 m, joints J79",
+      "short": "alice/Biped/mapinguari: Mapinguari (J79)",
       "alice": "Biped/Mapinguari",
       "words": [
         "mapinguari",
@@ -9861,9 +10093,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "March hare",
-      "joints": "J79",
-      "line": "alice/Biped/march-hare: March hare [alice] 1.69 m, joints J79",
-      "short": "alice/Biped/march-hare: March hare (J79)",
+      "joints": "J80",
+      "line": "alice/Biped/march-hare: March hare [alice] 1.69 m, joints J80",
+      "short": "alice/Biped/march-hare: March hare (J80)",
       "alice": "Biped/MarchHare",
       "words": [
         "march",
@@ -9877,9 +10109,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Monkey King",
-      "joints": "J80",
-      "line": "alice/Biped/monkey-king: Monkey King [alice] 1.3 m, joints J80",
-      "short": "alice/Biped/monkey-king: Monkey King (J80)",
+      "joints": "J81",
+      "line": "alice/Biped/monkey-king: Monkey King [alice] 1.3 m, joints J81",
+      "short": "alice/Biped/monkey-king: Monkey King (J81)",
       "alice": "Biped/MonkeyKing",
       "words": [
         "monkey",
@@ -9893,9 +10125,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Odin",
-      "joints": "J81",
-      "line": "alice/Biped/odin: Odin [alice, people] 1.91 m, joints J81",
-      "short": "alice/Biped/odin: Odin (J81)",
+      "joints": "J82",
+      "line": "alice/Biped/odin: Odin [alice, people] 1.91 m, joints J82",
+      "short": "alice/Biped/odin: Odin (J82)",
       "alice": "Biped/Odin",
       "words": [
         "odin",
@@ -9909,9 +10141,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Ogre, brown",
-      "joints": "J74",
-      "line": "alice/Biped/ogre-brown: Ogre, brown [alice] 2 m, joints J74",
-      "short": "alice/Biped/ogre-brown: Ogre, brown (J74)",
+      "joints": "J75",
+      "line": "alice/Biped/ogre-brown: Ogre, brown [alice] 2 m, joints J75",
+      "short": "alice/Biped/ogre-brown: Ogre, brown (J75)",
       "alice": "Biped/Ogre",
       "words": [
         "ogre",
@@ -9925,9 +10157,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Ogre, green",
-      "joints": "J74",
-      "line": "alice/Biped/ogre-green: Ogre, green [alice] 2 m, joints J74",
-      "short": "alice/Biped/ogre-green: Ogre, green (J74)",
+      "joints": "J75",
+      "line": "alice/Biped/ogre-green: Ogre, green [alice] 2 m, joints J75",
+      "short": "alice/Biped/ogre-green: Ogre, green (J75)",
       "alice": "Biped/Ogre",
       "words": [
         "ogre",
@@ -9941,9 +10173,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Panda (Alice)",
-      "joints": "J82",
-      "line": "alice/Biped/panda: Panda (Alice) [alice] 1.15 m, joints J82",
-      "short": "alice/Biped/panda: Panda (Alice) (J82)",
+      "joints": "J83",
+      "line": "alice/Biped/panda: Panda (Alice) [alice] 1.15 m, joints J83",
+      "short": "alice/Biped/panda: Panda (Alice) (J83)",
       "alice": "Biped/Panda",
       "words": [
         "panda",
@@ -9956,9 +10188,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Pig (Alice)",
-      "joints": "J83",
-      "line": "alice/Biped/pig: Pig (Alice) [alice] 1.17 m, joints J83",
-      "short": "alice/Biped/pig: Pig (Alice) (J83)",
+      "joints": "J84",
+      "line": "alice/Biped/pig: Pig (Alice) [alice] 1.17 m, joints J84",
+      "short": "alice/Biped/pig: Pig (Alice) (J84)",
       "alice": "Biped/Pig",
       "words": [
         "pig",
@@ -9971,9 +10203,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Pixie, blue",
-      "joints": "J84",
-      "line": "alice/Biped/pixie-blue: Pixie, blue [alice] 1.08 m, joints J84",
-      "short": "alice/Biped/pixie-blue: Pixie, blue (J84)",
+      "joints": "J85",
+      "line": "alice/Biped/pixie-blue: Pixie, blue [alice] 1.08 m, joints J85",
+      "short": "alice/Biped/pixie-blue: Pixie, blue (J85)",
       "alice": "Biped/Pixie",
       "words": [
         "pixie",
@@ -9987,9 +10219,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Pixie, green",
-      "joints": "J84",
-      "line": "alice/Biped/pixie-green: Pixie, green [alice] 1.08 m, joints J84",
-      "short": "alice/Biped/pixie-green: Pixie, green (J84)",
+      "joints": "J85",
+      "line": "alice/Biped/pixie-green: Pixie, green [alice] 1.08 m, joints J85",
+      "short": "alice/Biped/pixie-green: Pixie, green (J85)",
       "alice": "Biped/Pixie",
       "words": [
         "pixie",
@@ -10003,9 +10235,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Pixie, pink",
-      "joints": "J84",
-      "line": "alice/Biped/pixie-pink: Pixie, pink [alice] 1.08 m, joints J84",
-      "short": "alice/Biped/pixie-pink: Pixie, pink (J84)",
+      "joints": "J85",
+      "line": "alice/Biped/pixie-pink: Pixie, pink [alice] 1.08 m, joints J85",
+      "short": "alice/Biped/pixie-pink: Pixie, pink (J85)",
       "alice": "Biped/Pixie",
       "words": [
         "pixie",
@@ -10019,9 +10251,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Playing card, blank",
-      "joints": "J76",
-      "line": "alice/Biped/playing-card-blank: Playing card, blank [alice] 1.61 m, joints J76",
-      "short": "alice/Biped/playing-card-blank: Playing card, blank (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/playing-card-blank: Playing card, blank [alice] 1.61 m, joints J77",
+      "short": "alice/Biped/playing-card-blank: Playing card, blank (J77)",
       "alice": "Biped/PlayingCard",
       "words": [
         "playing",
@@ -10036,9 +10268,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Playing card, eight",
-      "joints": "J76",
-      "line": "alice/Biped/playing-card-eight-8: Playing card, eight [alice] 1.61 m, joints J76",
-      "short": "alice/Biped/playing-card-eight-8: Playing card, eight (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/playing-card-eight-8: Playing card, eight [alice] 1.61 m, joints J77",
+      "short": "alice/Biped/playing-card-eight-8: Playing card, eight (J77)",
       "alice": "Biped/PlayingCard",
       "words": [
         "playing",
@@ -10053,9 +10285,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Playing card, five",
-      "joints": "J76",
-      "line": "alice/Biped/playing-card-five-5: Playing card, five [alice] 1.61 m, joints J76",
-      "short": "alice/Biped/playing-card-five-5: Playing card, five (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/playing-card-five-5: Playing card, five [alice] 1.61 m, joints J77",
+      "short": "alice/Biped/playing-card-five-5: Playing card, five (J77)",
       "alice": "Biped/PlayingCard",
       "words": [
         "playing",
@@ -10070,9 +10302,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Playing card, four",
-      "joints": "J76",
-      "line": "alice/Biped/playing-card-four-4: Playing card, four [alice] 1.61 m, joints J76",
-      "short": "alice/Biped/playing-card-four-4: Playing card, four (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/playing-card-four-4: Playing card, four [alice] 1.61 m, joints J77",
+      "short": "alice/Biped/playing-card-four-4: Playing card, four (J77)",
       "alice": "Biped/PlayingCard",
       "words": [
         "playing",
@@ -10087,9 +10319,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Playing card, nine",
-      "joints": "J76",
-      "line": "alice/Biped/playing-card-nine-9: Playing card, nine [alice] 1.61 m, joints J76",
-      "short": "alice/Biped/playing-card-nine-9: Playing card, nine (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/playing-card-nine-9: Playing card, nine [alice] 1.61 m, joints J77",
+      "short": "alice/Biped/playing-card-nine-9: Playing card, nine (J77)",
       "alice": "Biped/PlayingCard",
       "words": [
         "playing",
@@ -10104,9 +10336,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Playing card, one",
-      "joints": "J76",
-      "line": "alice/Biped/playing-card-one-1: Playing card, one [alice] 1.61 m, joints J76",
-      "short": "alice/Biped/playing-card-one-1: Playing card, one (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/playing-card-one-1: Playing card, one [alice] 1.61 m, joints J77",
+      "short": "alice/Biped/playing-card-one-1: Playing card, one (J77)",
       "alice": "Biped/PlayingCard",
       "words": [
         "playing",
@@ -10121,9 +10353,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Playing card, seven",
-      "joints": "J76",
-      "line": "alice/Biped/playing-card-seven-7: Playing card, seven [alice] 1.61 m, joints J76",
-      "short": "alice/Biped/playing-card-seven-7: Playing card, seven (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/playing-card-seven-7: Playing card, seven [alice] 1.61 m, joints J77",
+      "short": "alice/Biped/playing-card-seven-7: Playing card, seven (J77)",
       "alice": "Biped/PlayingCard",
       "words": [
         "playing",
@@ -10138,9 +10370,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Playing card, six",
-      "joints": "J76",
-      "line": "alice/Biped/playing-card-six-6: Playing card, six [alice] 1.61 m, joints J76",
-      "short": "alice/Biped/playing-card-six-6: Playing card, six (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/playing-card-six-6: Playing card, six [alice] 1.61 m, joints J77",
+      "short": "alice/Biped/playing-card-six-6: Playing card, six (J77)",
       "alice": "Biped/PlayingCard",
       "words": [
         "playing",
@@ -10155,9 +10387,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Playing card, ten",
-      "joints": "J76",
-      "line": "alice/Biped/playing-card-ten-10: Playing card, ten [alice] 1.61 m, joints J76",
-      "short": "alice/Biped/playing-card-ten-10: Playing card, ten (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/playing-card-ten-10: Playing card, ten [alice] 1.61 m, joints J77",
+      "short": "alice/Biped/playing-card-ten-10: Playing card, ten (J77)",
       "alice": "Biped/PlayingCard",
       "words": [
         "playing",
@@ -10172,9 +10404,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Playing card, three",
-      "joints": "J76",
-      "line": "alice/Biped/playing-card-three-3: Playing card, three [alice] 1.61 m, joints J76",
-      "short": "alice/Biped/playing-card-three-3: Playing card, three (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/playing-card-three-3: Playing card, three [alice] 1.61 m, joints J77",
+      "short": "alice/Biped/playing-card-three-3: Playing card, three (J77)",
       "alice": "Biped/PlayingCard",
       "words": [
         "playing",
@@ -10189,9 +10421,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Playing card, two",
-      "joints": "J76",
-      "line": "alice/Biped/playing-card-two-2: Playing card, two [alice] 1.61 m, joints J76",
-      "short": "alice/Biped/playing-card-two-2: Playing card, two (J76)",
+      "joints": "J77",
+      "line": "alice/Biped/playing-card-two-2: Playing card, two [alice] 1.61 m, joints J77",
+      "short": "alice/Biped/playing-card-two-2: Playing card, two (J77)",
       "alice": "Biped/PlayingCard",
       "words": [
         "playing",
@@ -10206,9 +10438,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Pumpkin head, plain",
-      "joints": "J85",
-      "line": "alice/Biped/pumpkin-head-default: Pumpkin head, plain [alice] 1.43 m, joints J85",
-      "short": "alice/Biped/pumpkin-head-default: Pumpkin head, plain (J85)",
+      "joints": "J86",
+      "line": "alice/Biped/pumpkin-head-default: Pumpkin head, plain [alice] 1.43 m, joints J86",
+      "short": "alice/Biped/pumpkin-head-default: Pumpkin head, plain (J86)",
       "alice": "Biped/PumpkinHead",
       "words": [
         "pumpkin",
@@ -10223,9 +10455,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Pumpkin head, headless",
-      "joints": "J86",
-      "line": "alice/Biped/pumpkin-head-headless: Pumpkin head, headless [alice] 1.03 m, joints J86",
-      "short": "alice/Biped/pumpkin-head-headless: Pumpkin head, headless (J86)",
+      "joints": "J87",
+      "line": "alice/Biped/pumpkin-head-headless: Pumpkin head, headless [alice] 1.03 m, joints J87",
+      "short": "alice/Biped/pumpkin-head-headless: Pumpkin head, headless (J87)",
       "alice": "Biped/PumpkinHead",
       "words": [
         "pumpkin",
@@ -10240,9 +10472,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Queen of hearts",
-      "joints": "J87",
-      "line": "alice/Biped/queen-of-hearts: Queen of hearts [alice, people] 1.97 m, joints J87",
-      "short": "alice/Biped/queen-of-hearts: Queen of hearts (J87)",
+      "joints": "J88",
+      "line": "alice/Biped/queen-of-hearts: Queen of hearts [alice, people] 1.97 m, joints J88",
+      "short": "alice/Biped/queen-of-hearts: Queen of hearts (J88)",
       "alice": "Biped/QueenOfHearts",
       "words": [
         "queen",
@@ -10257,9 +10489,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Rakshasa",
-      "joints": "J88",
-      "line": "alice/Biped/rakshasa: Rakshasa [alice] 1.6 m, joints J88",
-      "short": "alice/Biped/rakshasa: Rakshasa (J88)",
+      "joints": "J89",
+      "line": "alice/Biped/rakshasa: Rakshasa [alice] 1.6 m, joints J89",
+      "short": "alice/Biped/rakshasa: Rakshasa (J89)",
       "alice": "Biped/Rakshasa",
       "words": [
         "rakshasa",
@@ -10272,9 +10504,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Skadi",
-      "joints": "J89",
-      "line": "alice/Biped/skadi: Skadi [alice, people] 1.95 m, joints J89",
-      "short": "alice/Biped/skadi: Skadi (J89)",
+      "joints": "J90",
+      "line": "alice/Biped/skadi: Skadi [alice, people] 1.95 m, joints J90",
+      "short": "alice/Biped/skadi: Skadi (J90)",
       "alice": "Biped/Skadi",
       "words": [
         "skadi",
@@ -10288,9 +10520,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Skeleton, plain",
-      "joints": "J90",
-      "line": "alice/Biped/skeleton-default: Skeleton, plain [alice] 1.75 m, joints J90",
-      "short": "alice/Biped/skeleton-default: Skeleton, plain (J90)",
+      "joints": "J91",
+      "line": "alice/Biped/skeleton-default: Skeleton, plain [alice] 1.75 m, joints J91",
+      "short": "alice/Biped/skeleton-default: Skeleton, plain (J91)",
       "alice": "Biped/Skeleton",
       "words": [
         "skeleton",
@@ -10304,9 +10536,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Skeleton, with coat",
-      "joints": "J91",
-      "line": "alice/Biped/skeleton-with-coat: Skeleton, with coat [alice] 1.88 m, joints J91",
-      "short": "alice/Biped/skeleton-with-coat: Skeleton, with coat (J91)",
+      "joints": "J92",
+      "line": "alice/Biped/skeleton-with-coat: Skeleton, with coat [alice] 1.88 m, joints J92",
+      "short": "alice/Biped/skeleton-with-coat: Skeleton, with coat (J92)",
       "alice": "Biped/Skeleton",
       "words": [
         "skeleton",
@@ -10320,9 +10552,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Skeleton, with hat",
-      "joints": "J91",
-      "line": "alice/Biped/skeleton-with-hat: Skeleton, with hat [alice] 1.88 m, joints J91",
-      "short": "alice/Biped/skeleton-with-hat: Skeleton, with hat (J91)",
+      "joints": "J92",
+      "line": "alice/Biped/skeleton-with-hat: Skeleton, with hat [alice] 1.88 m, joints J92",
+      "short": "alice/Biped/skeleton-with-hat: Skeleton, with hat (J92)",
       "alice": "Biped/Skeleton",
       "words": [
         "skeleton",
@@ -10336,9 +10568,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Snowman",
-      "joints": "J92",
-      "line": "alice/Biped/snow-man: Snowman [alice] 1.99 m, joints J92",
-      "short": "alice/Biped/snow-man: Snowman (J92)",
+      "joints": "J93",
+      "line": "alice/Biped/snow-man: Snowman [alice] 1.99 m, joints J93",
+      "short": "alice/Biped/snow-man: Snowman (J93)",
       "alice": "Biped/SnowMan",
       "words": [
         "snowman",
@@ -10351,9 +10583,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Snow woman",
-      "joints": "J93",
-      "line": "alice/Biped/snow-woman: Snow woman [alice] 1.98 m, joints J93",
-      "short": "alice/Biped/snow-woman: Snow woman (J93)",
+      "joints": "J94",
+      "line": "alice/Biped/snow-woman: Snow woman [alice] 1.98 m, joints J94",
+      "short": "alice/Biped/snow-woman: Snow woman (J94)",
       "alice": "Biped/SnowWoman",
       "words": [
         "snow",
@@ -10367,9 +10599,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Stuffed tiger",
-      "joints": "J94",
-      "line": "alice/Biped/stuffed-tiger: Stuffed tiger [alice] 1.01 m, joints J94",
-      "short": "alice/Biped/stuffed-tiger: Stuffed tiger (J94)",
+      "joints": "J95",
+      "line": "alice/Biped/stuffed-tiger: Stuffed tiger [alice] 1.01 m, joints J95",
+      "short": "alice/Biped/stuffed-tiger: Stuffed tiger (J95)",
       "alice": "Biped/StuffedTiger",
       "words": [
         "stuffed",
@@ -10383,9 +10615,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Thor",
-      "joints": "J95",
-      "line": "alice/Biped/thor: Thor [alice, people] 1.88 m, joints J95",
-      "short": "alice/Biped/thor: Thor (J95)",
+      "joints": "J96",
+      "line": "alice/Biped/thor: Thor [alice, people] 1.88 m, joints J96",
+      "short": "alice/Biped/thor: Thor (J96)",
       "alice": "Biped/Thor",
       "words": [
         "thor",
@@ -10399,9 +10631,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Tortoise (Alice)",
-      "joints": "J83",
-      "line": "alice/Biped/tortoise: Tortoise (Alice) [alice] 0.65 m, joints J83",
-      "short": "alice/Biped/tortoise: Tortoise (Alice) (J83)",
+      "joints": "J84",
+      "line": "alice/Biped/tortoise: Tortoise (Alice) [alice] 0.65 m, joints J84",
+      "short": "alice/Biped/tortoise: Tortoise (Alice) (J84)",
       "alice": "Biped/Tortoise",
       "words": [
         "tortoise",
@@ -10414,9 +10646,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Troll",
-      "joints": "J96",
-      "line": "alice/Biped/troll: Troll [alice] 1.59 m, joints J96",
-      "short": "alice/Biped/troll: Troll (J96)",
+      "joints": "J97",
+      "line": "alice/Biped/troll: Troll [alice] 1.59 m, joints J97",
+      "short": "alice/Biped/troll: Troll (J97)",
       "alice": "Biped/Troll",
       "words": [
         "troll",
@@ -10429,9 +10661,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Utahraptor",
-      "joints": "J97",
-      "line": "alice/Biped/utahraptor: Utahraptor [alice] 2.28 m, joints J97",
-      "short": "alice/Biped/utahraptor: Utahraptor (J97)",
+      "joints": "J98",
+      "line": "alice/Biped/utahraptor: Utahraptor [alice] 2.28 m, joints J98",
+      "short": "alice/Biped/utahraptor: Utahraptor (J98)",
       "alice": "Biped/Utahraptor",
       "words": [
         "utahraptor",
@@ -10444,9 +10676,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Valkyrie",
-      "joints": "J98",
-      "line": "alice/Biped/valkyrie: Valkyrie [alice, people] 1.99 m, joints J98",
-      "short": "alice/Biped/valkyrie: Valkyrie (J98)",
+      "joints": "J99",
+      "line": "alice/Biped/valkyrie: Valkyrie [alice, people] 1.99 m, joints J99",
+      "short": "alice/Biped/valkyrie: Valkyrie (J99)",
       "alice": "Biped/Valkyrie",
       "words": [
         "valkyrie",
@@ -10460,9 +10692,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "White rabbit",
-      "joints": "J99",
-      "line": "alice/Biped/white-rabbit: White rabbit [alice] 1.69 m, joints J99",
-      "short": "alice/Biped/white-rabbit: White rabbit (J99)",
+      "joints": "J100",
+      "line": "alice/Biped/white-rabbit: White rabbit [alice] 1.69 m, joints J100",
+      "short": "alice/Biped/white-rabbit: White rabbit (J100)",
       "alice": "Biped/WhiteRabbit",
       "words": [
         "white",
@@ -10476,9 +10708,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Witch",
-      "joints": "J100",
-      "line": "alice/Biped/witch: Witch [alice, people] 1.49 m, joints J100",
-      "short": "alice/Biped/witch: Witch (J100)",
+      "joints": "J101",
+      "line": "alice/Biped/witch: Witch [alice, people] 1.49 m, joints J101",
+      "short": "alice/Biped/witch: Witch (J101)",
       "alice": "Biped/Witch",
       "words": [
         "witch",
@@ -10492,9 +10724,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Yeti baby, plain",
-      "joints": "J101",
-      "line": "alice/Biped/yeti-baby-default: Yeti baby, plain [alice] 0.72 m, joints J101",
-      "short": "alice/Biped/yeti-baby-default: Yeti baby, plain (J101)",
+      "joints": "J102",
+      "line": "alice/Biped/yeti-baby-default: Yeti baby, plain [alice] 0.72 m, joints J102",
+      "short": "alice/Biped/yeti-baby-default: Yeti baby, plain (J102)",
       "alice": "Biped/YetiBaby",
       "words": [
         "yeti",
@@ -10509,9 +10741,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Yeti baby, tutu",
-      "joints": "J101",
-      "line": "alice/Biped/yeti-baby-tutu: Yeti baby, tutu [alice] 0.72 m, joints J101",
-      "short": "alice/Biped/yeti-baby-tutu: Yeti baby, tutu (J101)",
+      "joints": "J102",
+      "line": "alice/Biped/yeti-baby-tutu: Yeti baby, tutu [alice] 0.72 m, joints J102",
+      "short": "alice/Biped/yeti-baby-tutu: Yeti baby, tutu (J102)",
       "alice": "Biped/YetiBaby",
       "words": [
         "yeti",
@@ -10526,9 +10758,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Yeti baby, with scarf",
-      "joints": "J101",
-      "line": "alice/Biped/yeti-baby-with-scarf: Yeti baby, with scarf [alice] 0.72 m, joints J101",
-      "short": "alice/Biped/yeti-baby-with-scarf: Yeti baby, with scarf (J101)",
+      "joints": "J102",
+      "line": "alice/Biped/yeti-baby-with-scarf: Yeti baby, with scarf [alice] 0.72 m, joints J102",
+      "short": "alice/Biped/yeti-baby-with-scarf: Yeti baby, with scarf (J102)",
       "alice": "Biped/YetiBaby",
       "words": [
         "yeti",
@@ -10543,9 +10775,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Yeti, plain",
-      "joints": "J61",
-      "line": "alice/Biped/yeti-default: Yeti, plain [alice] 2.49 m, joints J61",
-      "short": "alice/Biped/yeti-default: Yeti, plain (J61)",
+      "joints": "J62",
+      "line": "alice/Biped/yeti-default: Yeti, plain [alice] 2.49 m, joints J62",
+      "short": "alice/Biped/yeti-default: Yeti, plain (J62)",
       "alice": "Biped/Yeti",
       "words": [
         "yeti",
@@ -10559,9 +10791,9 @@
       "section": "cast",
       "class": "Biped",
       "name": "Yeti, tutu",
-      "joints": "J61",
-      "line": "alice/Biped/yeti-tutu: Yeti, tutu [alice] 2.49 m, joints J61",
-      "short": "alice/Biped/yeti-tutu: Yeti, tutu (J61)",
+      "joints": "J62",
+      "line": "alice/Biped/yeti-tutu: Yeti, tutu [alice] 2.49 m, joints J62",
+      "short": "alice/Biped/yeti-tutu: Yeti, tutu (J62)",
       "alice": "Biped/Yeti",
       "words": [
         "yeti",
@@ -11039,9 +11271,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Bluebird",
-      "joints": "J102",
-      "line": "alice/Flyer/bluebird: Bluebird [alice] 0.34 m, joints J102",
-      "short": "alice/Flyer/bluebird: Bluebird (J102)",
+      "joints": "J103",
+      "line": "alice/Flyer/bluebird: Bluebird [alice] 0.34 m, joints J103",
+      "short": "alice/Flyer/bluebird: Bluebird (J103)",
       "alice": "Flyer/Bluebird",
       "words": [
         "bluebird",
@@ -11054,9 +11286,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Chicken, plain",
-      "joints": "J103",
-      "line": "alice/Flyer/chicken-default: Chicken, plain [alice] 0.62 m, joints J103",
-      "short": "alice/Flyer/chicken-default: Chicken, plain (J103)",
+      "joints": "J104",
+      "line": "alice/Flyer/chicken-default: Chicken, plain [alice] 0.62 m, joints J104",
+      "short": "alice/Flyer/chicken-default: Chicken, plain (J104)",
       "alice": "Flyer/Chicken",
       "words": [
         "chicken",
@@ -11070,9 +11302,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Chicken, mean chicken",
-      "joints": "J104",
-      "line": "alice/Flyer/chicken-mean-chicken: Chicken, mean chicken [alice] 0.6 m, joints J104",
-      "short": "alice/Flyer/chicken-mean-chicken: Chicken, mean chicken (J104)",
+      "joints": "J105",
+      "line": "alice/Flyer/chicken-mean-chicken: Chicken, mean chicken [alice] 0.6 m, joints J105",
+      "short": "alice/Flyer/chicken-mean-chicken: Chicken, mean chicken (J105)",
       "alice": "Flyer/Chicken",
       "words": [
         "chicken",
@@ -11086,9 +11318,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Eagle",
-      "joints": "J105",
-      "line": "alice/Flyer/eagle: Eagle [alice] 0.76 m, joints J105",
-      "short": "alice/Flyer/eagle: Eagle (J105)",
+      "joints": "J106",
+      "line": "alice/Flyer/eagle: Eagle [alice] 0.76 m, joints J106",
+      "short": "alice/Flyer/eagle: Eagle (J106)",
       "alice": "Flyer/Eagle",
       "words": [
         "eagle",
@@ -11101,9 +11333,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Falcon",
-      "joints": "J106",
-      "line": "alice/Flyer/falcon: Falcon [alice] 0.46 m, joints J106",
-      "short": "alice/Flyer/falcon: Falcon (J106)",
+      "joints": "J107",
+      "line": "alice/Flyer/falcon: Falcon [alice] 0.46 m, joints J107",
+      "short": "alice/Flyer/falcon: Falcon (J107)",
       "alice": "Flyer/Falcon",
       "words": [
         "falcon",
@@ -11116,9 +11348,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Flamingo",
-      "joints": "J103",
-      "line": "alice/Flyer/flamingo: Flamingo [alice] 1.65 m, joints J103",
-      "short": "alice/Flyer/flamingo: Flamingo (J103)",
+      "joints": "J104",
+      "line": "alice/Flyer/flamingo: Flamingo [alice] 1.65 m, joints J104",
+      "short": "alice/Flyer/flamingo: Flamingo (J104)",
       "alice": "Flyer/Flamingo",
       "words": [
         "flamingo",
@@ -11131,9 +11363,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Ostrich baby, plain",
-      "joints": "J107",
-      "line": "alice/Flyer/ostrich-baby-default: Ostrich baby, plain [alice] 0.68 m, joints J107",
-      "short": "alice/Flyer/ostrich-baby-default: Ostrich baby, plain (J107)",
+      "joints": "J108",
+      "line": "alice/Flyer/ostrich-baby-default: Ostrich baby, plain [alice] 0.68 m, joints J108",
+      "short": "alice/Flyer/ostrich-baby-default: Ostrich baby, plain (J108)",
       "alice": "Flyer/OstrichBaby",
       "words": [
         "ostrich",
@@ -11148,9 +11380,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Ostrich baby, tutu",
-      "joints": "J107",
-      "line": "alice/Flyer/ostrich-baby-tutu: Ostrich baby, tutu [alice] 0.68 m, joints J107",
-      "short": "alice/Flyer/ostrich-baby-tutu: Ostrich baby, tutu (J107)",
+      "joints": "J108",
+      "line": "alice/Flyer/ostrich-baby-tutu: Ostrich baby, tutu [alice] 0.68 m, joints J108",
+      "short": "alice/Flyer/ostrich-baby-tutu: Ostrich baby, tutu (J108)",
       "alice": "Flyer/OstrichBaby",
       "words": [
         "ostrich",
@@ -11165,9 +11397,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Ostrich, plain",
-      "joints": "J108",
-      "line": "alice/Flyer/ostrich-default: Ostrich, plain [alice] 1.96 m, joints J108",
-      "short": "alice/Flyer/ostrich-default: Ostrich, plain (J108)",
+      "joints": "J109",
+      "line": "alice/Flyer/ostrich-default: Ostrich, plain [alice] 1.96 m, joints J109",
+      "short": "alice/Flyer/ostrich-default: Ostrich, plain (J109)",
       "alice": "Flyer/Ostrich",
       "words": [
         "ostrich",
@@ -11181,9 +11413,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Ostrich, tutu",
-      "joints": "J108",
-      "line": "alice/Flyer/ostrich-tutu: Ostrich, tutu [alice] 1.96 m, joints J108",
-      "short": "alice/Flyer/ostrich-tutu: Ostrich, tutu (J108)",
+      "joints": "J109",
+      "line": "alice/Flyer/ostrich-tutu: Ostrich, tutu [alice] 1.96 m, joints J109",
+      "short": "alice/Flyer/ostrich-tutu: Ostrich, tutu (J109)",
       "alice": "Flyer/Ostrich",
       "words": [
         "ostrich",
@@ -11197,9 +11429,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Owl",
-      "joints": "J103",
-      "line": "alice/Flyer/owl: Owl [alice] 0.35 m, joints J103",
-      "short": "alice/Flyer/owl: Owl (J103)",
+      "joints": "J104",
+      "line": "alice/Flyer/owl: Owl [alice] 0.35 m, joints J104",
+      "short": "alice/Flyer/owl: Owl (J104)",
       "alice": "Flyer/Owl",
       "words": [
         "owl",
@@ -11212,9 +11444,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Peacock",
-      "joints": "J109",
-      "line": "alice/Flyer/peacock: Peacock [alice] 1.03 m, joints J109",
-      "short": "alice/Flyer/peacock: Peacock (J109)",
+      "joints": "J110",
+      "line": "alice/Flyer/peacock: Peacock [alice] 1.03 m, joints J110",
+      "short": "alice/Flyer/peacock: Peacock (J110)",
       "alice": "Flyer/Peacock",
       "words": [
         "peacock",
@@ -11227,9 +11459,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Penguin, adult",
-      "joints": "J110",
-      "line": "alice/Flyer/penguin-adult: Penguin, adult [alice] 0.65 m, joints J110",
-      "short": "alice/Flyer/penguin-adult: Penguin, adult (J110)",
+      "joints": "J111",
+      "line": "alice/Flyer/penguin-adult: Penguin, adult [alice] 0.65 m, joints J111",
+      "short": "alice/Flyer/penguin-adult: Penguin, adult (J111)",
       "alice": "Flyer/Penguin",
       "words": [
         "penguin",
@@ -11243,9 +11475,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Penguin, baby",
-      "joints": "J110",
-      "line": "alice/Flyer/penguin-baby: Penguin, baby [alice] 0.65 m, joints J110",
-      "short": "alice/Flyer/penguin-baby: Penguin, baby (J110)",
+      "joints": "J111",
+      "line": "alice/Flyer/penguin-baby: Penguin, baby [alice] 0.65 m, joints J111",
+      "short": "alice/Flyer/penguin-baby: Penguin, baby (J111)",
       "alice": "Flyer/Penguin",
       "words": [
         "penguin",
@@ -11259,9 +11491,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Phoenix",
-      "joints": "J103",
-      "line": "alice/Flyer/phoenix: Phoenix [alice] 0.83 m, joints J103",
-      "short": "alice/Flyer/phoenix: Phoenix (J103)",
+      "joints": "J104",
+      "line": "alice/Flyer/phoenix: Phoenix [alice] 0.83 m, joints J104",
+      "short": "alice/Flyer/phoenix: Phoenix (J104)",
       "alice": "Flyer/Phoenix",
       "words": [
         "phoenix",
@@ -11274,9 +11506,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Raven",
-      "joints": "J103",
-      "line": "alice/Flyer/raven: Raven [alice] 0.6 m, joints J103",
-      "short": "alice/Flyer/raven: Raven (J103)",
+      "joints": "J104",
+      "line": "alice/Flyer/raven: Raven [alice] 0.6 m, joints J104",
+      "short": "alice/Flyer/raven: Raven (J104)",
       "alice": "Flyer/Raven",
       "words": [
         "raven",
@@ -11289,9 +11521,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Seagull (Alice)",
-      "joints": "J111",
-      "line": "alice/Flyer/seagull: Seagull (Alice) [alice] 0.7 m, joints J111",
-      "short": "alice/Flyer/seagull: Seagull (Alice) (J111)",
+      "joints": "J112",
+      "line": "alice/Flyer/seagull: Seagull (Alice) [alice] 0.7 m, joints J112",
+      "short": "alice/Flyer/seagull: Seagull (Alice) (J112)",
       "alice": "Flyer/Seagull",
       "words": [
         "seagull",
@@ -11304,9 +11536,9 @@
       "section": "cast",
       "class": "Flyer",
       "name": "Toucan",
-      "joints": "J103",
-      "line": "alice/Flyer/toucan: Toucan [alice] 0.58 m, joints J103",
-      "short": "alice/Flyer/toucan: Toucan (J103)",
+      "joints": "J104",
+      "line": "alice/Flyer/toucan: Toucan [alice] 0.58 m, joints J104",
+      "short": "alice/Flyer/toucan: Toucan (J104)",
       "alice": "Flyer/Toucan",
       "words": [
         "toucan",
@@ -11645,9 +11877,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Aardvark",
-      "joints": "none",
-      "line": "poly-google/Quadruped/aardvark: Aardvark, a grey-brown aardvark with a long snout and tall ears [animals, savanna, night] 0.6 m, no joints",
-      "short": "poly-google/Quadruped/aardvark: Aardvark",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/aardvark: Aardvark, a grey-brown aardvark with a long snout and tall ears [animals, savanna, night] 0.6 m, joints J40",
+      "short": "poly-google/Quadruped/aardvark: Aardvark (J40)",
       "words": [
         "aardvark",
         "grey",
@@ -11684,9 +11916,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Bactrian camel",
-      "joints": "none",
-      "line": "poly-google/Quadruped/bactrian-camel: Bactrian camel, a shaggy brown camel with two humps [animals, desert, mountains] 2 m, no joints",
-      "short": "poly-google/Quadruped/bactrian-camel: Bactrian camel",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/bactrian-camel: Bactrian camel, a shaggy brown camel with two humps [animals, desert, mountains] 2 m, joints J40",
+      "short": "poly-google/Quadruped/bactrian-camel: Bactrian camel (J40)",
       "words": [
         "bactrian",
         "camel",
@@ -11705,9 +11937,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Badger",
-      "joints": "none",
-      "line": "poly-google/Quadruped/badger: Badger, a grey badger with a black and white striped face [animals, woodland, night] 0.3 m, no joints",
-      "short": "poly-google/Quadruped/badger: Badger",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/badger: Badger, a grey badger with a black and white striped face [animals, woodland, night] 0.3 m, joints J40",
+      "short": "poly-google/Quadruped/badger: Badger (J40)",
       "words": [
         "badger",
         "grey",
@@ -11726,9 +11958,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Bear cub",
-      "joints": "none",
-      "line": "poly-google/Quadruped/bear-cub: Bear cub, a small dark brown bear cub [animals, woodland, fairy tale] 0.5 m, no joints",
-      "short": "poly-google/Quadruped/bear-cub: Bear cub",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/bear-cub: Bear cub, a small dark brown bear cub [animals, woodland, fairy tale] 0.5 m, joints J40",
+      "short": "poly-google/Quadruped/bear-cub: Bear cub (J40)",
       "words": [
         "bear",
         "cub",
@@ -11747,9 +11979,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Beaver",
-      "joints": "none",
-      "line": "poly-google/Quadruped/beaver: Beaver, a brown beaver with a flat tail [animals, river] 0.35 m, no joints",
-      "short": "poly-google/Quadruped/beaver: Beaver",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/beaver: Beaver, a brown beaver with a flat tail [animals, river] 0.35 m, joints J40",
+      "short": "poly-google/Quadruped/beaver: Beaver (J40)",
       "words": [
         "beaver",
         "brown",
@@ -11765,9 +11997,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Black bear",
-      "joints": "none",
-      "line": "poly-google/Quadruped/black-bear: Black bear, a black bear on all fours [animals, woodland, mountains] 1 m, no joints",
-      "short": "poly-google/Quadruped/black-bear: Black bear",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/black-bear: Black bear, a black bear on all fours [animals, woodland, mountains] 1 m, joints J40",
+      "short": "poly-google/Quadruped/black-bear: Black bear (J40)",
       "words": [
         "black",
         "bear",
@@ -11784,9 +12016,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Brown bear",
-      "joints": "none",
-      "line": "poly-google/Quadruped/brown-bear: Brown bear, a big brown bear on all fours [animals, woodland, fairy tale] 1.2 m, no joints",
-      "short": "poly-google/Quadruped/brown-bear: Brown bear",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/brown-bear: Brown bear, a big brown bear on all fours [animals, woodland, fairy tale] 1.2 m, joints J40",
+      "short": "poly-google/Quadruped/brown-bear: Brown bear (J40)",
       "words": [
         "brown",
         "bear",
@@ -11805,9 +12037,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Camel",
-      "joints": "none",
-      "line": "poly-google/Quadruped/camel: Camel, a sandy camel with one hump [animals, desert] 2 m, no joints",
-      "short": "poly-google/Quadruped/camel: Camel",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/camel: Camel, a sandy camel with one hump [animals, desert] 2 m, joints J40",
+      "short": "poly-google/Quadruped/camel: Camel (J40)",
       "words": [
         "camel",
         "sandy",
@@ -11842,9 +12074,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Gazelle",
-      "joints": "none",
-      "line": "poly-google/Quadruped/gazelle: Gazelle, a sandy gazelle with curved ringed horns and a dark stripe on its side [animals, savanna] 0.9 m, no joints",
-      "short": "poly-google/Quadruped/gazelle: Gazelle",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/gazelle: Gazelle, a sandy gazelle with curved ringed horns and a dark stripe on its side [animals, savanna] 0.9 m, joints J40",
+      "short": "poly-google/Quadruped/gazelle: Gazelle (J40)",
       "words": [
         "gazelle",
         "sandy",
@@ -11864,9 +12096,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Gorilla",
-      "joints": "none",
-      "line": "poly-google/Quadruped/gorilla: Gorilla, a black gorilla with a silver back, leaning on its knuckles [animals, jungle] 1.4 m, no joints",
-      "short": "poly-google/Quadruped/gorilla: Gorilla",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/gorilla: Gorilla, a black gorilla with a silver back, leaning on its knuckles [animals, jungle] 1.4 m, joints J40",
+      "short": "poly-google/Quadruped/gorilla: Gorilla (J40)",
       "words": [
         "gorilla",
         "black",
@@ -11906,9 +12138,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Hedgehog",
-      "joints": "none",
-      "line": "poly-google/Quadruped/hedgehog: Hedgehog, a brown hedgehog with a spiky back [animals, garden, woodland] 0.15 m, no joints",
-      "short": "poly-google/Quadruped/hedgehog: Hedgehog",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/hedgehog: Hedgehog, a brown hedgehog with a spiky back [animals, garden, woodland] 0.15 m, joints J40",
+      "short": "poly-google/Quadruped/hedgehog: Hedgehog (J40)",
       "words": [
         "hedgehog",
         "brown",
@@ -11925,9 +12157,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Jaguar",
-      "joints": "none",
-      "line": "poly-google/Quadruped/jaguar: Jaguar, a golden jaguar with black spots [animals, jungle] 0.7 m, no joints",
-      "short": "poly-google/Quadruped/jaguar: Jaguar",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/jaguar: Jaguar, a golden jaguar with black spots [animals, jungle] 0.7 m, joints J40",
+      "short": "poly-google/Quadruped/jaguar: Jaguar (J40)",
       "words": [
         "jaguar",
         "golden",
@@ -11961,9 +12193,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Lion",
-      "joints": "none",
-      "line": "poly-google/Quadruped/lion: Lion, a lion with a big shaggy mane [animals, savanna] 1.1 m, no joints",
-      "short": "poly-google/Quadruped/lion: Lion",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/lion: Lion, a lion with a big shaggy mane [animals, savanna] 1.1 m, joints J40",
+      "short": "poly-google/Quadruped/lion: Lion (J40)",
       "words": [
         "lion",
         "big",
@@ -12021,9 +12253,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Orangutan",
-      "joints": "none",
-      "line": "poly-google/Quadruped/orangutan: Orangutan, an orange orangutan with long arms [animals, jungle] 0.9 m, no joints",
-      "short": "poly-google/Quadruped/orangutan: Orangutan",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/orangutan: Orangutan, an orange orangutan with long arms [animals, jungle] 0.9 m, joints J40",
+      "short": "poly-google/Quadruped/orangutan: Orangutan (J40)",
       "words": [
         "orangutan",
         "orange",
@@ -12039,9 +12271,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Panda",
-      "joints": "none",
-      "line": "poly-google/Quadruped/panda: Panda, a black and white giant panda on all fours [animals, forest, mountains] 0.9 m, no joints",
-      "short": "poly-google/Quadruped/panda: Panda",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/panda: Panda, a black and white giant panda on all fours [animals, forest, mountains] 0.9 m, joints J40",
+      "short": "poly-google/Quadruped/panda: Panda (J40)",
       "words": [
         "panda",
         "black",
@@ -12060,9 +12292,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Pig",
-      "joints": "none",
-      "line": "poly-google/Quadruped/pig: Pig, a pink pig with a curly tail [animals, farm] 0.9 m, no joints",
-      "short": "poly-google/Quadruped/pig: Pig",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/pig: Pig, a pink pig with a curly tail [animals, farm] 0.9 m, joints J40",
+      "short": "poly-google/Quadruped/pig: Pig (J40)",
       "words": [
         "pig",
         "pink",
@@ -12078,9 +12310,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Porcupine",
-      "joints": "none",
-      "line": "poly-google/Quadruped/porcupine: Porcupine, a dark porcupine covered in long quills [animals, woodland] 0.4 m, no joints",
-      "short": "poly-google/Quadruped/porcupine: Porcupine",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/porcupine: Porcupine, a dark porcupine covered in long quills [animals, woodland] 0.4 m, joints J40",
+      "short": "poly-google/Quadruped/porcupine: Porcupine (J40)",
       "words": [
         "porcupine",
         "dark",
@@ -12097,9 +12329,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Raccoon",
-      "joints": "none",
-      "line": "poly-google/Quadruped/raccoon: Raccoon, a grey raccoon with a dark mask and a ringed tail [animals, woodland, town] 0.3 m, no joints",
-      "short": "poly-google/Quadruped/raccoon: Raccoon",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/raccoon: Raccoon, a grey raccoon with a dark mask and a ringed tail [animals, woodland, town] 0.3 m, joints J40",
+      "short": "poly-google/Quadruped/raccoon: Raccoon (J40)",
       "words": [
         "raccoon",
         "grey",
@@ -12141,9 +12373,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Tiger",
-      "joints": "none",
-      "line": "poly-google/Quadruped/tiger: Tiger, an orange tiger with black stripes [animals, jungle] 1 m, no joints",
-      "short": "poly-google/Quadruped/tiger: Tiger",
+      "joints": "J40",
+      "line": "poly-google/Quadruped/tiger: Tiger, an orange tiger with black stripes [animals, jungle] 1 m, joints J40",
+      "short": "poly-google/Quadruped/tiger: Tiger (J40)",
       "words": [
         "tiger",
         "orange",
@@ -12178,9 +12410,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Street rat",
-      "joints": "none",
-      "line": "polyhaven/Quadruped/rat: Street rat, a dark brown rat with a long thin tail [animals, town] 0.08 m, no joints",
-      "short": "polyhaven/Quadruped/rat: Street rat",
+      "joints": "J40",
+      "line": "polyhaven/Quadruped/rat: Street rat, a dark brown rat with a long thin tail [animals, town] 0.08 m, joints J40",
+      "short": "polyhaven/Quadruped/rat: Street rat (J40)",
       "words": [
         "street",
         "rat",
@@ -12199,9 +12431,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Buffalo",
-      "joints": "J40",
-      "line": "sketchfab/Quadruped/buffalo: Buffalo, a blocky dark grey buffalo with big white curved horns [animals, savanna] 1.5 m, joints J40",
-      "short": "sketchfab/Quadruped/buffalo: Buffalo (J40)",
+      "joints": "J41",
+      "line": "sketchfab/Quadruped/buffalo: Buffalo, a blocky dark grey buffalo with big white curved horns [animals, savanna] 1.5 m, joints J41",
+      "short": "sketchfab/Quadruped/buffalo: Buffalo (J41)",
       "words": [
         "buffalo",
         "blocky",
@@ -12221,9 +12453,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Deer",
-      "joints": "J41",
-      "line": "sketchfab/Quadruped/deer: Deer, a brown deer grazing, with a white tail [animals, woodland] 1.3 m, joints J41",
-      "short": "sketchfab/Quadruped/deer: Deer (J41)",
+      "joints": "J42",
+      "line": "sketchfab/Quadruped/deer: Deer, a brown deer grazing, with a white tail [animals, woodland] 1.3 m, joints J42",
+      "short": "sketchfab/Quadruped/deer: Deer (J42)",
       "words": [
         "deer",
         "brown",
@@ -12240,9 +12472,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Elephant",
-      "joints": "J42",
-      "line": "sketchfab/Quadruped/elephant: Elephant, a blocky grey elephant with big square ears, tusks and a trunk [animals, savanna] 3 m, joints J42",
-      "short": "sketchfab/Quadruped/elephant: Elephant (J42)",
+      "joints": "J43",
+      "line": "sketchfab/Quadruped/elephant: Elephant, a blocky grey elephant with big square ears, tusks and a trunk [animals, savanna] 3 m, joints J43",
+      "short": "sketchfab/Quadruped/elephant: Elephant (J43)",
       "words": [
         "elephant",
         "blocky",
@@ -12284,9 +12516,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "German shepherd",
-      "joints": "J43",
-      "line": "sketchfab/Quadruped/german-shepherd: German shepherd, a tan German shepherd dog with a black face and back, and tall ears [animals, pets] 0.6 m, joints J43",
-      "short": "sketchfab/Quadruped/german-shepherd: German shepherd (J43)",
+      "joints": "J44",
+      "line": "sketchfab/Quadruped/german-shepherd: German shepherd, a tan German shepherd dog with a black face and back, and tall ears [animals, pets] 0.6 m, joints J44",
+      "short": "sketchfab/Quadruped/german-shepherd: German shepherd (J44)",
       "words": [
         "german",
         "shepherd",
@@ -12307,9 +12539,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Blocky giraffe",
-      "joints": "J44",
-      "line": "sketchfab/Quadruped/giraffe: Blocky giraffe, a blocky giraffe with orange-brown patches and a long neck [animals, savanna] 4.5 m, joints J44",
-      "short": "sketchfab/Quadruped/giraffe: Blocky giraffe (J44)",
+      "joints": "J45",
+      "line": "sketchfab/Quadruped/giraffe: Blocky giraffe, a blocky giraffe with orange-brown patches and a long neck [animals, savanna] 4.5 m, joints J45",
+      "short": "sketchfab/Quadruped/giraffe: Blocky giraffe (J45)",
       "words": [
         "blocky",
         "giraffe",
@@ -12328,9 +12560,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Horse",
-      "joints": "J45",
-      "line": "sketchfab/Quadruped/horse: Horse, a brown horse with a saddle, stirrups and reins [animals, farm, wild west] 1.9 m, joints J45",
-      "short": "sketchfab/Quadruped/horse: Horse (J45)",
+      "joints": "J46",
+      "line": "sketchfab/Quadruped/horse: Horse, a brown horse with a saddle, stirrups and reins [animals, farm, wild west] 1.9 m, joints J46",
+      "short": "sketchfab/Quadruped/horse: Horse (J46)",
       "words": [
         "horse",
         "brown",
@@ -12349,9 +12581,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Rabbit",
-      "joints": "J46",
-      "line": "sketchfab/Quadruped/rabbit: Rabbit, a brown rabbit with a white chest and long ears [animals, pets, woodland] 0.4 m, joints J46",
-      "short": "sketchfab/Quadruped/rabbit: Rabbit (J46)",
+      "joints": "J47",
+      "line": "sketchfab/Quadruped/rabbit: Rabbit, a brown rabbit with a white chest and long ears [animals, pets, woodland] 0.4 m, joints J47",
+      "short": "sketchfab/Quadruped/rabbit: Rabbit (J47)",
       "words": [
         "rabbit",
         "brown",
@@ -12370,9 +12602,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Sheep",
-      "joints": "J47",
-      "line": "sketchfab/Quadruped/sheep: Sheep, a woolly cream sheep with a pale face [animals, farm] 0.9 m, joints J47",
-      "short": "sketchfab/Quadruped/sheep: Sheep (J47)",
+      "joints": "J48",
+      "line": "sketchfab/Quadruped/sheep: Sheep, a woolly cream sheep with a pale face [animals, farm] 0.9 m, joints J48",
+      "short": "sketchfab/Quadruped/sheep: Sheep (J48)",
       "words": [
         "sheep",
         "woolly",
@@ -12389,9 +12621,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Snake-wolf",
-      "joints": "J48",
-      "line": "sketchfab/Quadruped/snake-wolf: Snake-wolf, a made-up beast with a green scaly back, shaggy blue-green legs, claws and yellow eyes [animals, fantasy, monsters] 1 m, joints J48",
-      "short": "sketchfab/Quadruped/snake-wolf: Snake-wolf (J48)",
+      "joints": "J49",
+      "line": "sketchfab/Quadruped/snake-wolf: Snake-wolf, a made-up beast with a green scaly back, shaggy blue-green legs, claws and yellow eyes [animals, fantasy, monsters] 1 m, joints J49",
+      "short": "sketchfab/Quadruped/snake-wolf: Snake-wolf (J49)",
       "words": [
         "snake",
         "wolf",
@@ -12418,9 +12650,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stripe the cat",
-      "joints": "J49",
-      "line": "sketchfab/Quadruped/stripe-the-cat: Stripe the cat, a grey cat with big green eyes and a red collar [animals, pets] 0.3 m, joints J49",
-      "short": "sketchfab/Quadruped/stripe-the-cat: Stripe the cat (J49)",
+      "joints": "J50",
+      "line": "sketchfab/Quadruped/stripe-the-cat: Stripe the cat, a grey cat with big green eyes and a red collar [animals, pets] 0.3 m, joints J50",
+      "short": "sketchfab/Quadruped/stripe-the-cat: Stripe the cat (J50)",
       "words": [
         "stripe",
         "cat",
@@ -12440,9 +12672,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Tuxedo cat",
-      "joints": "J50",
-      "line": "sketchfab/Quadruped/tuxedo-cat: Tuxedo cat, a black and white cat with green eyes and a blue collar [animals, pets] 0.3 m, joints J50",
-      "short": "sketchfab/Quadruped/tuxedo-cat: Tuxedo cat (J50)",
+      "joints": "J51",
+      "line": "sketchfab/Quadruped/tuxedo-cat: Tuxedo cat, a black and white cat with green eyes and a blue collar [animals, pets] 0.3 m, joints J51",
+      "short": "sketchfab/Quadruped/tuxedo-cat: Tuxedo cat (J51)",
       "words": [
         "tuxedo",
         "cat",
@@ -12462,9 +12694,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Wolf",
-      "joints": "J51",
-      "line": "sketchfab/Quadruped/wolf: Wolf, a grey wolf with a pale face and a bushy tail [animals, woodland, fairy tale] 0.85 m, joints J51",
-      "short": "sketchfab/Quadruped/wolf: Wolf (J51)",
+      "joints": "J52",
+      "line": "sketchfab/Quadruped/wolf: Wolf, a grey wolf with a pale face and a bushy tail [animals, woodland, fairy tale] 0.85 m, joints J52",
+      "short": "sketchfab/Quadruped/wolf: Wolf (J52)",
       "words": [
         "wolf",
         "grey",
@@ -12484,9 +12716,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Zebra",
-      "joints": "J52",
-      "line": "sketchfab/Quadruped/zebra: Zebra, a blocky black and white striped zebra [animals, savanna] 1.6 m, joints J52",
-      "short": "sketchfab/Quadruped/zebra: Zebra (J52)",
+      "joints": "J53",
+      "line": "sketchfab/Quadruped/zebra: Zebra, a blocky black and white striped zebra [animals, savanna] 1.6 m, joints J53",
+      "short": "sketchfab/Quadruped/zebra: Zebra (J53)",
       "words": [
         "zebra",
         "blocky",
@@ -12503,9 +12735,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Cream cat",
-      "joints": "J45",
-      "line": "styloo/Quadruped/cat: Cream cat, a cream cat with light brown legs, ears and face, and blue eyes [animals, pets] 0.3 m, joints J45",
-      "short": "styloo/Quadruped/cat: Cream cat (J45)",
+      "joints": "J46",
+      "line": "styloo/Quadruped/cat: Cream cat, a cream cat with light brown legs, ears and face, and blue eyes [animals, pets] 0.3 m, joints J46",
+      "short": "styloo/Quadruped/cat: Cream cat (J46)",
       "words": [
         "cream",
         "cat",
@@ -12526,9 +12758,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Cow",
-      "joints": "J45",
-      "line": "styloo/Quadruped/cow: Cow, a black and white cow with a pink nose [animals, farm] 1.6 m, joints J45",
-      "short": "styloo/Quadruped/cow: Cow (J45)",
+      "joints": "J46",
+      "line": "styloo/Quadruped/cow: Cow, a black and white cow with a pink nose [animals, farm] 1.6 m, joints J46",
+      "short": "styloo/Quadruped/cow: Cow (J46)",
       "words": [
         "cow",
         "black",
@@ -12545,9 +12777,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dog",
-      "joints": "J45",
-      "line": "styloo/Quadruped/dog: Dog, a grey dog with a black and white head and floppy ears [animals, pets] 0.65 m, joints J45",
-      "short": "styloo/Quadruped/dog: Dog (J45)",
+      "joints": "J46",
+      "line": "styloo/Quadruped/dog: Dog, a grey dog with a black and white head and floppy ears [animals, pets] 0.65 m, joints J46",
+      "short": "styloo/Quadruped/dog: Dog (J46)",
       "words": [
         "dog",
         "grey",
@@ -12566,9 +12798,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Slender giraffe",
-      "joints": "J45",
-      "line": "styloo/Quadruped/giraffe: Slender giraffe, a tall giraffe with orange-brown patches and a long neck [animals, savanna] 5 m, joints J45",
-      "short": "styloo/Quadruped/giraffe: Slender giraffe (J45)",
+      "joints": "J46",
+      "line": "styloo/Quadruped/giraffe: Slender giraffe, a tall giraffe with orange-brown patches and a long neck [animals, savanna] 5 m, joints J46",
+      "short": "styloo/Quadruped/giraffe: Slender giraffe (J46)",
       "words": [
         "slender",
         "giraffe",
@@ -12588,9 +12820,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Ginger cat",
-      "joints": "J53",
-      "line": "vuena/Quadruped/cat: Ginger cat, a chunky toy-style ginger cat with a white chest and big green eyes [animals, pets] 0.35 m, joints J53",
-      "short": "vuena/Quadruped/cat: Ginger cat (J53)",
+      "joints": "J54",
+      "line": "vuena/Quadruped/cat: Ginger cat, a chunky toy-style ginger cat with a white chest and big green eyes [animals, pets] 0.35 m, joints J54",
+      "short": "vuena/Quadruped/cat: Ginger cat (J54)",
       "words": [
         "ginger",
         "cat",
@@ -12612,9 +12844,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Fox",
-      "joints": "J53",
-      "line": "vuena/Quadruped/fox: Fox, a chunky toy-style orange fox with a white face and dark paws [animals, woodland] 0.45 m, joints J53",
-      "short": "vuena/Quadruped/fox: Fox (J53)",
+      "joints": "J54",
+      "line": "vuena/Quadruped/fox: Fox, a chunky toy-style orange fox with a white face and dark paws [animals, woodland] 0.45 m, joints J54",
+      "short": "vuena/Quadruped/fox: Fox (J54)",
       "words": [
         "fox",
         "chunky",
@@ -12635,9 +12867,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Abyssinian cat",
-      "joints": "J112",
-      "line": "alice/Quadruped/abyssinian-cat: Abyssinian cat [alice] 0.83 m, joints J112",
-      "short": "alice/Quadruped/abyssinian-cat: Abyssinian cat (J112)",
+      "joints": "J113",
+      "line": "alice/Quadruped/abyssinian-cat: Abyssinian cat [alice] 0.83 m, joints J113",
+      "short": "alice/Quadruped/abyssinian-cat: Abyssinian cat (J113)",
       "alice": "Quadruped/AbyssinianCat",
       "words": [
         "abyssinian",
@@ -12651,9 +12883,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Alien robot",
-      "joints": "J113",
-      "line": "alice/Quadruped/alien-robot: Alien robot [alice] 0.75 m, joints J113",
-      "short": "alice/Quadruped/alien-robot: Alien robot (J113)",
+      "joints": "J114",
+      "line": "alice/Quadruped/alien-robot: Alien robot [alice] 0.75 m, joints J114",
+      "short": "alice/Quadruped/alien-robot: Alien robot (J114)",
       "alice": "Quadruped/AlienRobot",
       "words": [
         "alien",
@@ -12667,9 +12899,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Bear, brown",
-      "joints": "J114",
-      "line": "alice/Quadruped/bear-brown: Bear, brown [alice] 1.52 m, joints J114",
-      "short": "alice/Quadruped/bear-brown: Bear, brown (J114)",
+      "joints": "J115",
+      "line": "alice/Quadruped/bear-brown: Bear, brown [alice] 1.52 m, joints J115",
+      "short": "alice/Quadruped/bear-brown: Bear, brown (J115)",
       "alice": "Quadruped/Bear",
       "words": [
         "bear",
@@ -12683,9 +12915,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Bear cub, black",
-      "joints": "J115",
-      "line": "alice/Quadruped/bear-cub-black: Bear cub, black [alice] 0.5 m, joints J115",
-      "short": "alice/Quadruped/bear-cub-black: Bear cub, black (J115)",
+      "joints": "J116",
+      "line": "alice/Quadruped/bear-cub-black: Bear cub, black [alice] 0.5 m, joints J116",
+      "short": "alice/Quadruped/bear-cub-black: Bear cub, black (J116)",
       "alice": "Quadruped/BearCub",
       "words": [
         "bear",
@@ -12700,9 +12932,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Bear cub, brown",
-      "joints": "J115",
-      "line": "alice/Quadruped/bear-cub-brown: Bear cub, brown [alice] 0.5 m, joints J115",
-      "short": "alice/Quadruped/bear-cub-brown: Bear cub, brown (J115)",
+      "joints": "J116",
+      "line": "alice/Quadruped/bear-cub-brown: Bear cub, brown [alice] 0.5 m, joints J116",
+      "short": "alice/Quadruped/bear-cub-brown: Bear cub, brown (J116)",
       "alice": "Quadruped/BearCub",
       "words": [
         "bear",
@@ -12717,9 +12949,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Bear cub, polar",
-      "joints": "J115",
-      "line": "alice/Quadruped/bear-cub-polar: Bear cub, polar [alice] 0.5 m, joints J115",
-      "short": "alice/Quadruped/bear-cub-polar: Bear cub, polar (J115)",
+      "joints": "J116",
+      "line": "alice/Quadruped/bear-cub-polar: Bear cub, polar [alice] 0.5 m, joints J116",
+      "short": "alice/Quadruped/bear-cub-polar: Bear cub, polar (J116)",
       "alice": "Quadruped/BearCub",
       "words": [
         "bear",
@@ -12734,9 +12966,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Bear, polar",
-      "joints": "J114",
-      "line": "alice/Quadruped/bear-polar: Bear, polar [alice] 1.52 m, joints J114",
-      "short": "alice/Quadruped/bear-polar: Bear, polar (J114)",
+      "joints": "J115",
+      "line": "alice/Quadruped/bear-polar: Bear, polar [alice] 1.52 m, joints J115",
+      "short": "alice/Quadruped/bear-polar: Bear, polar (J115)",
       "alice": "Quadruped/Bear",
       "words": [
         "bear",
@@ -12750,9 +12982,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Billy goat, big horns",
-      "joints": "J116",
-      "line": "alice/Quadruped/billy-goat-big-horns: Billy goat, big horns [alice] 1.28 m, joints J116",
-      "short": "alice/Quadruped/billy-goat-big-horns: Billy goat, big horns (J116)",
+      "joints": "J117",
+      "line": "alice/Quadruped/billy-goat-big-horns: Billy goat, big horns [alice] 1.28 m, joints J117",
+      "short": "alice/Quadruped/billy-goat-big-horns: Billy goat, big horns (J117)",
       "alice": "Quadruped/BillyGoat",
       "words": [
         "billy",
@@ -12768,9 +13000,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Billy goat, little horns",
-      "joints": "J116",
-      "line": "alice/Quadruped/billy-goat-little-horns: Billy goat, little horns [alice] 1.02 m, joints J116",
-      "short": "alice/Quadruped/billy-goat-little-horns: Billy goat, little horns (J116)",
+      "joints": "J117",
+      "line": "alice/Quadruped/billy-goat-little-horns: Billy goat, little horns [alice] 1.02 m, joints J117",
+      "short": "alice/Quadruped/billy-goat-little-horns: Billy goat, little horns (J117)",
       "alice": "Quadruped/BillyGoat",
       "words": [
         "billy",
@@ -12786,9 +13018,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Bison",
-      "joints": "J116",
-      "line": "alice/Quadruped/bison: Bison [alice] 1.99 m, joints J116",
-      "short": "alice/Quadruped/bison: Bison (J116)",
+      "joints": "J117",
+      "line": "alice/Quadruped/bison: Bison [alice] 1.99 m, joints J117",
+      "short": "alice/Quadruped/bison: Bison (J117)",
       "alice": "Quadruped/Bison",
       "words": [
         "bison",
@@ -12801,9 +13033,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Caiman",
-      "joints": "J117",
-      "line": "alice/Quadruped/caiman: Caiman [alice] 0.94 m, joints J117",
-      "short": "alice/Quadruped/caiman: Caiman (J117)",
+      "joints": "J118",
+      "line": "alice/Quadruped/caiman: Caiman [alice] 0.94 m, joints J118",
+      "short": "alice/Quadruped/caiman: Caiman (J118)",
       "alice": "Quadruped/Caiman",
       "words": [
         "caiman",
@@ -12816,9 +13048,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Camel (Alice)",
-      "joints": "J118",
-      "line": "alice/Quadruped/camel: Camel (Alice) [alice] 1.89 m, joints J118",
-      "short": "alice/Quadruped/camel: Camel (Alice) (J118)",
+      "joints": "J119",
+      "line": "alice/Quadruped/camel: Camel (Alice) [alice] 1.89 m, joints J119",
+      "short": "alice/Quadruped/camel: Camel (Alice) (J119)",
       "alice": "Quadruped/Camel",
       "words": [
         "camel",
@@ -12831,9 +13063,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Cow (Alice)",
-      "joints": "J119",
-      "line": "alice/Quadruped/cow: Cow (Alice) [alice] 1.65 m, joints J119",
-      "short": "alice/Quadruped/cow: Cow (Alice) (J119)",
+      "joints": "J120",
+      "line": "alice/Quadruped/cow: Cow (Alice) [alice] 1.65 m, joints J120",
+      "short": "alice/Quadruped/cow: Cow (Alice) (J120)",
       "alice": "Quadruped/Cow",
       "words": [
         "cow",
@@ -12846,9 +13078,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Coyote, brown",
-      "joints": "J120",
-      "line": "alice/Quadruped/coyote-brown: Coyote, brown [alice] 0.64 m, joints J120",
-      "short": "alice/Quadruped/coyote-brown: Coyote, brown (J120)",
+      "joints": "J121",
+      "line": "alice/Quadruped/coyote-brown: Coyote, brown [alice] 0.64 m, joints J121",
+      "short": "alice/Quadruped/coyote-brown: Coyote, brown (J121)",
       "alice": "Quadruped/Coyote",
       "words": [
         "coyote",
@@ -12862,9 +13094,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Coyote, indigo",
-      "joints": "J120",
-      "line": "alice/Quadruped/coyote-indigo: Coyote, indigo [alice] 0.64 m, joints J120",
-      "short": "alice/Quadruped/coyote-indigo: Coyote, indigo (J120)",
+      "joints": "J121",
+      "line": "alice/Quadruped/coyote-indigo: Coyote, indigo [alice] 0.64 m, joints J121",
+      "short": "alice/Quadruped/coyote-indigo: Coyote, indigo (J121)",
       "alice": "Quadruped/Coyote",
       "words": [
         "coyote",
@@ -12878,9 +13110,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dalmatian",
-      "joints": "J121",
-      "line": "alice/Quadruped/dalmatian: Dalmatian [alice] 0.88 m, joints J121",
-      "short": "alice/Quadruped/dalmatian: Dalmatian (J121)",
+      "joints": "J122",
+      "line": "alice/Quadruped/dalmatian: Dalmatian [alice] 0.88 m, joints J122",
+      "short": "alice/Quadruped/dalmatian: Dalmatian (J122)",
       "alice": "Quadruped/Dalmatian",
       "words": [
         "dalmatian",
@@ -12893,9 +13125,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Desert tortoise",
-      "joints": "J122",
-      "line": "alice/Quadruped/desert-tortoise: Desert tortoise [alice] 0.42 m, joints J122",
-      "short": "alice/Quadruped/desert-tortoise: Desert tortoise (J122)",
+      "joints": "J123",
+      "line": "alice/Quadruped/desert-tortoise: Desert tortoise [alice] 0.42 m, joints J123",
+      "short": "alice/Quadruped/desert-tortoise: Desert tortoise (J123)",
       "alice": "Quadruped/DesertTortoise",
       "words": [
         "desert",
@@ -12909,9 +13141,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon baby, aqua",
-      "joints": "J123",
-      "line": "alice/Quadruped/dragon-baby-default-aqua: Dragon baby, aqua [alice] 0.88 m, joints J123",
-      "short": "alice/Quadruped/dragon-baby-default-aqua: Dragon baby, aqua (J123)",
+      "joints": "J124",
+      "line": "alice/Quadruped/dragon-baby-default-aqua: Dragon baby, aqua [alice] 0.88 m, joints J124",
+      "short": "alice/Quadruped/dragon-baby-default-aqua: Dragon baby, aqua (J124)",
       "alice": "Quadruped/DragonBaby",
       "words": [
         "dragon",
@@ -12926,9 +13158,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon baby, blue",
-      "joints": "J123",
-      "line": "alice/Quadruped/dragon-baby-default-blue: Dragon baby, blue [alice] 0.88 m, joints J123",
-      "short": "alice/Quadruped/dragon-baby-default-blue: Dragon baby, blue (J123)",
+      "joints": "J124",
+      "line": "alice/Quadruped/dragon-baby-default-blue: Dragon baby, blue [alice] 0.88 m, joints J124",
+      "short": "alice/Quadruped/dragon-baby-default-blue: Dragon baby, blue (J124)",
       "alice": "Quadruped/DragonBaby",
       "words": [
         "dragon",
@@ -12943,9 +13175,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon baby, green",
-      "joints": "J123",
-      "line": "alice/Quadruped/dragon-baby-default-green: Dragon baby, green [alice] 0.88 m, joints J123",
-      "short": "alice/Quadruped/dragon-baby-default-green: Dragon baby, green (J123)",
+      "joints": "J124",
+      "line": "alice/Quadruped/dragon-baby-default-green: Dragon baby, green [alice] 0.88 m, joints J124",
+      "short": "alice/Quadruped/dragon-baby-default-green: Dragon baby, green (J124)",
       "alice": "Quadruped/DragonBaby",
       "words": [
         "dragon",
@@ -12960,9 +13192,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon baby, pink",
-      "joints": "J123",
-      "line": "alice/Quadruped/dragon-baby-default-pink: Dragon baby, pink [alice] 0.88 m, joints J123",
-      "short": "alice/Quadruped/dragon-baby-default-pink: Dragon baby, pink (J123)",
+      "joints": "J124",
+      "line": "alice/Quadruped/dragon-baby-default-pink: Dragon baby, pink [alice] 0.88 m, joints J124",
+      "short": "alice/Quadruped/dragon-baby-default-pink: Dragon baby, pink (J124)",
       "alice": "Quadruped/DragonBaby",
       "words": [
         "dragon",
@@ -12977,9 +13209,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon baby, red",
-      "joints": "J123",
-      "line": "alice/Quadruped/dragon-baby-default-red: Dragon baby, red [alice] 0.88 m, joints J123",
-      "short": "alice/Quadruped/dragon-baby-default-red: Dragon baby, red (J123)",
+      "joints": "J124",
+      "line": "alice/Quadruped/dragon-baby-default-red: Dragon baby, red [alice] 0.88 m, joints J124",
+      "short": "alice/Quadruped/dragon-baby-default-red: Dragon baby, red (J124)",
       "alice": "Quadruped/DragonBaby",
       "words": [
         "dragon",
@@ -12994,9 +13226,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon baby, tutu aqua",
-      "joints": "J123",
-      "line": "alice/Quadruped/dragon-baby-tutu-aqua: Dragon baby, tutu aqua [alice] 1 m, joints J123",
-      "short": "alice/Quadruped/dragon-baby-tutu-aqua: Dragon baby, tutu aqua (J123)",
+      "joints": "J124",
+      "line": "alice/Quadruped/dragon-baby-tutu-aqua: Dragon baby, tutu aqua [alice] 1 m, joints J124",
+      "short": "alice/Quadruped/dragon-baby-tutu-aqua: Dragon baby, tutu aqua (J124)",
       "alice": "Quadruped/DragonBaby",
       "words": [
         "dragon",
@@ -13012,9 +13244,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon baby, tutu blue",
-      "joints": "J123",
-      "line": "alice/Quadruped/dragon-baby-tutu-blue: Dragon baby, tutu blue [alice] 1 m, joints J123",
-      "short": "alice/Quadruped/dragon-baby-tutu-blue: Dragon baby, tutu blue (J123)",
+      "joints": "J124",
+      "line": "alice/Quadruped/dragon-baby-tutu-blue: Dragon baby, tutu blue [alice] 1 m, joints J124",
+      "short": "alice/Quadruped/dragon-baby-tutu-blue: Dragon baby, tutu blue (J124)",
       "alice": "Quadruped/DragonBaby",
       "words": [
         "dragon",
@@ -13030,9 +13262,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon baby, tutu green",
-      "joints": "J123",
-      "line": "alice/Quadruped/dragon-baby-tutu-green: Dragon baby, tutu green [alice] 1 m, joints J123",
-      "short": "alice/Quadruped/dragon-baby-tutu-green: Dragon baby, tutu green (J123)",
+      "joints": "J124",
+      "line": "alice/Quadruped/dragon-baby-tutu-green: Dragon baby, tutu green [alice] 1 m, joints J124",
+      "short": "alice/Quadruped/dragon-baby-tutu-green: Dragon baby, tutu green (J124)",
       "alice": "Quadruped/DragonBaby",
       "words": [
         "dragon",
@@ -13048,9 +13280,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon baby, tutu pink",
-      "joints": "J123",
-      "line": "alice/Quadruped/dragon-baby-tutu-pink: Dragon baby, tutu pink [alice] 1 m, joints J123",
-      "short": "alice/Quadruped/dragon-baby-tutu-pink: Dragon baby, tutu pink (J123)",
+      "joints": "J124",
+      "line": "alice/Quadruped/dragon-baby-tutu-pink: Dragon baby, tutu pink [alice] 1 m, joints J124",
+      "short": "alice/Quadruped/dragon-baby-tutu-pink: Dragon baby, tutu pink (J124)",
       "alice": "Quadruped/DragonBaby",
       "words": [
         "dragon",
@@ -13066,9 +13298,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon baby, tutu red",
-      "joints": "J123",
-      "line": "alice/Quadruped/dragon-baby-tutu-red: Dragon baby, tutu red [alice] 1 m, joints J123",
-      "short": "alice/Quadruped/dragon-baby-tutu-red: Dragon baby, tutu red (J123)",
+      "joints": "J124",
+      "line": "alice/Quadruped/dragon-baby-tutu-red: Dragon baby, tutu red [alice] 1 m, joints J124",
+      "short": "alice/Quadruped/dragon-baby-tutu-red: Dragon baby, tutu red (J124)",
       "alice": "Quadruped/DragonBaby",
       "words": [
         "dragon",
@@ -13084,9 +13316,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon, blue",
-      "joints": "J124",
-      "line": "alice/Quadruped/dragon-default-blue: Dragon, blue [alice] 5.4 m, joints J124",
-      "short": "alice/Quadruped/dragon-default-blue: Dragon, blue (J124)",
+      "joints": "J125",
+      "line": "alice/Quadruped/dragon-default-blue: Dragon, blue [alice] 5.4 m, joints J125",
+      "short": "alice/Quadruped/dragon-default-blue: Dragon, blue (J125)",
       "alice": "Quadruped/Dragon",
       "words": [
         "dragon",
@@ -13100,9 +13332,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon, green",
-      "joints": "J124",
-      "line": "alice/Quadruped/dragon-default-green: Dragon, green [alice] 5.4 m, joints J124",
-      "short": "alice/Quadruped/dragon-default-green: Dragon, green (J124)",
+      "joints": "J125",
+      "line": "alice/Quadruped/dragon-default-green: Dragon, green [alice] 5.4 m, joints J125",
+      "short": "alice/Quadruped/dragon-default-green: Dragon, green (J125)",
       "alice": "Quadruped/Dragon",
       "words": [
         "dragon",
@@ -13116,9 +13348,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon, orange",
-      "joints": "J124",
-      "line": "alice/Quadruped/dragon-default-orange: Dragon, orange [alice] 5.4 m, joints J124",
-      "short": "alice/Quadruped/dragon-default-orange: Dragon, orange (J124)",
+      "joints": "J125",
+      "line": "alice/Quadruped/dragon-default-orange: Dragon, orange [alice] 5.4 m, joints J125",
+      "short": "alice/Quadruped/dragon-default-orange: Dragon, orange (J125)",
       "alice": "Quadruped/Dragon",
       "words": [
         "dragon",
@@ -13132,9 +13364,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon, purple",
-      "joints": "J124",
-      "line": "alice/Quadruped/dragon-default-purple: Dragon, purple [alice] 5.4 m, joints J124",
-      "short": "alice/Quadruped/dragon-default-purple: Dragon, purple (J124)",
+      "joints": "J125",
+      "line": "alice/Quadruped/dragon-default-purple: Dragon, purple [alice] 5.4 m, joints J125",
+      "short": "alice/Quadruped/dragon-default-purple: Dragon, purple (J125)",
       "alice": "Quadruped/Dragon",
       "words": [
         "dragon",
@@ -13148,9 +13380,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon, red",
-      "joints": "J124",
-      "line": "alice/Quadruped/dragon-default-red: Dragon, red [alice] 5.4 m, joints J124",
-      "short": "alice/Quadruped/dragon-default-red: Dragon, red (J124)",
+      "joints": "J125",
+      "line": "alice/Quadruped/dragon-default-red: Dragon, red [alice] 5.4 m, joints J125",
+      "short": "alice/Quadruped/dragon-default-red: Dragon, red (J125)",
       "alice": "Quadruped/Dragon",
       "words": [
         "dragon",
@@ -13164,9 +13396,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon, tutu blue",
-      "joints": "J124",
-      "line": "alice/Quadruped/dragon-tutu-blue: Dragon, tutu blue [alice] 5.4 m, joints J124",
-      "short": "alice/Quadruped/dragon-tutu-blue: Dragon, tutu blue (J124)",
+      "joints": "J125",
+      "line": "alice/Quadruped/dragon-tutu-blue: Dragon, tutu blue [alice] 5.4 m, joints J125",
+      "short": "alice/Quadruped/dragon-tutu-blue: Dragon, tutu blue (J125)",
       "alice": "Quadruped/Dragon",
       "words": [
         "dragon",
@@ -13181,9 +13413,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon, tutu green",
-      "joints": "J124",
-      "line": "alice/Quadruped/dragon-tutu-green: Dragon, tutu green [alice] 5.4 m, joints J124",
-      "short": "alice/Quadruped/dragon-tutu-green: Dragon, tutu green (J124)",
+      "joints": "J125",
+      "line": "alice/Quadruped/dragon-tutu-green: Dragon, tutu green [alice] 5.4 m, joints J125",
+      "short": "alice/Quadruped/dragon-tutu-green: Dragon, tutu green (J125)",
       "alice": "Quadruped/Dragon",
       "words": [
         "dragon",
@@ -13198,9 +13430,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon, tutu orange",
-      "joints": "J124",
-      "line": "alice/Quadruped/dragon-tutu-orange: Dragon, tutu orange [alice] 5.4 m, joints J124",
-      "short": "alice/Quadruped/dragon-tutu-orange: Dragon, tutu orange (J124)",
+      "joints": "J125",
+      "line": "alice/Quadruped/dragon-tutu-orange: Dragon, tutu orange [alice] 5.4 m, joints J125",
+      "short": "alice/Quadruped/dragon-tutu-orange: Dragon, tutu orange (J125)",
       "alice": "Quadruped/Dragon",
       "words": [
         "dragon",
@@ -13215,9 +13447,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon, tutu purple",
-      "joints": "J124",
-      "line": "alice/Quadruped/dragon-tutu-purple: Dragon, tutu purple [alice] 5.4 m, joints J124",
-      "short": "alice/Quadruped/dragon-tutu-purple: Dragon, tutu purple (J124)",
+      "joints": "J125",
+      "line": "alice/Quadruped/dragon-tutu-purple: Dragon, tutu purple [alice] 5.4 m, joints J125",
+      "short": "alice/Quadruped/dragon-tutu-purple: Dragon, tutu purple (J125)",
       "alice": "Quadruped/Dragon",
       "words": [
         "dragon",
@@ -13232,9 +13464,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Dragon, tutu red",
-      "joints": "J124",
-      "line": "alice/Quadruped/dragon-tutu-red: Dragon, tutu red [alice] 5.4 m, joints J124",
-      "short": "alice/Quadruped/dragon-tutu-red: Dragon, tutu red (J124)",
+      "joints": "J125",
+      "line": "alice/Quadruped/dragon-tutu-red: Dragon, tutu red [alice] 5.4 m, joints J125",
+      "short": "alice/Quadruped/dragon-tutu-red: Dragon, tutu red (J125)",
       "alice": "Quadruped/Dragon",
       "words": [
         "dragon",
@@ -13249,9 +13481,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Elephant, African",
-      "joints": "J125",
-      "line": "alice/Quadruped/elephant-african: Elephant, African [alice] 3.3 m, joints J125",
-      "short": "alice/Quadruped/elephant-african: Elephant, African (J125)",
+      "joints": "J126",
+      "line": "alice/Quadruped/elephant-african: Elephant, African [alice] 3.3 m, joints J126",
+      "short": "alice/Quadruped/elephant-african: Elephant, African (J126)",
       "alice": "Quadruped/Elephant",
       "words": [
         "elephant",
@@ -13265,9 +13497,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Elephant, African with howdah",
-      "joints": "J125",
-      "line": "alice/Quadruped/elephant-african-with-howdah: Elephant, African with howdah [alice] 5.57 m, joints J125",
-      "short": "alice/Quadruped/elephant-african-with-howdah: Elephant, African with howdah (J125)",
+      "joints": "J126",
+      "line": "alice/Quadruped/elephant-african-with-howdah: Elephant, African with howdah [alice] 5.57 m, joints J126",
+      "short": "alice/Quadruped/elephant-african-with-howdah: Elephant, African with howdah (J126)",
       "alice": "Quadruped/Elephant",
       "words": [
         "elephant",
@@ -13282,9 +13514,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Elephant, Asian",
-      "joints": "J126",
-      "line": "alice/Quadruped/elephant-asian: Elephant, Asian [alice] 2.9 m, joints J126",
-      "short": "alice/Quadruped/elephant-asian: Elephant, Asian (J126)",
+      "joints": "J127",
+      "line": "alice/Quadruped/elephant-asian: Elephant, Asian [alice] 2.9 m, joints J127",
+      "short": "alice/Quadruped/elephant-asian: Elephant, Asian (J127)",
       "alice": "Quadruped/Elephant",
       "words": [
         "elephant",
@@ -13298,9 +13530,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Elephant, Asian with howdah",
-      "joints": "J127",
-      "line": "alice/Quadruped/elephant-asian-with-howdah: Elephant, Asian with howdah [alice] 4.97 m, joints J127",
-      "short": "alice/Quadruped/elephant-asian-with-howdah: Elephant, Asian with howdah (J127)",
+      "joints": "J128",
+      "line": "alice/Quadruped/elephant-asian-with-howdah: Elephant, Asian with howdah [alice] 4.97 m, joints J128",
+      "short": "alice/Quadruped/elephant-asian-with-howdah: Elephant, Asian with howdah (J128)",
       "alice": "Quadruped/Elephant",
       "words": [
         "elephant",
@@ -13315,9 +13547,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Elk",
-      "joints": "J128",
-      "line": "alice/Quadruped/elk: Elk [alice] 2.93 m, joints J128",
-      "short": "alice/Quadruped/elk: Elk (J128)",
+      "joints": "J129",
+      "line": "alice/Quadruped/elk: Elk [alice] 2.93 m, joints J129",
+      "short": "alice/Quadruped/elk: Elk (J129)",
       "alice": "Quadruped/Elk",
       "words": [
         "elk",
@@ -13330,9 +13562,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Fox, plain",
-      "joints": "J116",
-      "line": "alice/Quadruped/fox-default: Fox, plain [alice] 0.38 m, joints J116",
-      "short": "alice/Quadruped/fox-default: Fox, plain (J116)",
+      "joints": "J117",
+      "line": "alice/Quadruped/fox-default: Fox, plain [alice] 0.38 m, joints J117",
+      "short": "alice/Quadruped/fox-default: Fox, plain (J117)",
       "alice": "Quadruped/Fox",
       "words": [
         "fox",
@@ -13346,9 +13578,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Fox, with scarf",
-      "joints": "J116",
-      "line": "alice/Quadruped/fox-with-scarf: Fox, with scarf [alice] 0.38 m, joints J116",
-      "short": "alice/Quadruped/fox-with-scarf: Fox, with scarf (J116)",
+      "joints": "J117",
+      "line": "alice/Quadruped/fox-with-scarf: Fox, with scarf [alice] 0.38 m, joints J117",
+      "short": "alice/Quadruped/fox-with-scarf: Fox, with scarf (J117)",
       "alice": "Quadruped/Fox",
       "words": [
         "fox",
@@ -13362,9 +13594,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Gopher",
-      "joints": "J128",
-      "line": "alice/Quadruped/gopher: Gopher [alice] 0.54 m, joints J128",
-      "short": "alice/Quadruped/gopher: Gopher (J128)",
+      "joints": "J129",
+      "line": "alice/Quadruped/gopher: Gopher [alice] 0.54 m, joints J129",
+      "short": "alice/Quadruped/gopher: Gopher (J129)",
       "alice": "Quadruped/Gopher",
       "words": [
         "gopher",
@@ -13377,9 +13609,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Hippo, plain",
-      "joints": "J129",
-      "line": "alice/Quadruped/hippo-default: Hippo, plain [alice] 2.59 m, joints J129",
-      "short": "alice/Quadruped/hippo-default: Hippo, plain (J129)",
+      "joints": "J130",
+      "line": "alice/Quadruped/hippo-default: Hippo, plain [alice] 2.59 m, joints J130",
+      "short": "alice/Quadruped/hippo-default: Hippo, plain (J130)",
       "alice": "Quadruped/Hippo",
       "words": [
         "hippo",
@@ -13393,9 +13625,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Hippo, tutu",
-      "joints": "J129",
-      "line": "alice/Quadruped/hippo-tutu: Hippo, tutu [alice] 2.59 m, joints J129",
-      "short": "alice/Quadruped/hippo-tutu: Hippo, tutu (J129)",
+      "joints": "J130",
+      "line": "alice/Quadruped/hippo-tutu: Hippo, tutu [alice] 2.59 m, joints J130",
+      "short": "alice/Quadruped/hippo-tutu: Hippo, tutu (J130)",
       "alice": "Quadruped/Hippo",
       "words": [
         "hippo",
@@ -13409,9 +13641,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Horned lizard",
-      "joints": "J130",
-      "line": "alice/Quadruped/horned-lizard: Horned lizard [alice] 0.17 m, joints J130",
-      "short": "alice/Quadruped/horned-lizard: Horned lizard (J130)",
+      "joints": "J131",
+      "line": "alice/Quadruped/horned-lizard: Horned lizard [alice] 0.17 m, joints J131",
+      "short": "alice/Quadruped/horned-lizard: Horned lizard (J131)",
       "alice": "Quadruped/HornedLizard",
       "words": [
         "horned",
@@ -13425,9 +13657,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Horse, long mane indigo",
-      "joints": "J131",
-      "line": "alice/Quadruped/horse-long-mane-indigo: Horse, long mane indigo [alice] 1.71 m, joints J131",
-      "short": "alice/Quadruped/horse-long-mane-indigo: Horse, long mane indigo (J131)",
+      "joints": "J132",
+      "line": "alice/Quadruped/horse-long-mane-indigo: Horse, long mane indigo [alice] 1.71 m, joints J132",
+      "short": "alice/Quadruped/horse-long-mane-indigo: Horse, long mane indigo (J132)",
       "alice": "Quadruped/Horse",
       "words": [
         "horse",
@@ -13443,9 +13675,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Horse, long mane red",
-      "joints": "J131",
-      "line": "alice/Quadruped/horse-long-mane-red: Horse, long mane red [alice] 1.71 m, joints J131",
-      "short": "alice/Quadruped/horse-long-mane-red: Horse, long mane red (J131)",
+      "joints": "J132",
+      "line": "alice/Quadruped/horse-long-mane-red: Horse, long mane red [alice] 1.71 m, joints J132",
+      "short": "alice/Quadruped/horse-long-mane-red: Horse, long mane red (J132)",
       "alice": "Quadruped/Horse",
       "words": [
         "horse",
@@ -13461,9 +13693,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Horse, short mane indigo",
-      "joints": "J132",
-      "line": "alice/Quadruped/horse-short-mane-indigo: Horse, short mane indigo [alice] 1.71 m, joints J132",
-      "short": "alice/Quadruped/horse-short-mane-indigo: Horse, short mane indigo (J132)",
+      "joints": "J133",
+      "line": "alice/Quadruped/horse-short-mane-indigo: Horse, short mane indigo [alice] 1.71 m, joints J133",
+      "short": "alice/Quadruped/horse-short-mane-indigo: Horse, short mane indigo (J133)",
       "alice": "Quadruped/Horse",
       "words": [
         "horse",
@@ -13479,9 +13711,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Horse, short mane red",
-      "joints": "J132",
-      "line": "alice/Quadruped/horse-short-mane-red: Horse, short mane red [alice] 1.71 m, joints J132",
-      "short": "alice/Quadruped/horse-short-mane-red: Horse, short mane red (J132)",
+      "joints": "J133",
+      "line": "alice/Quadruped/horse-short-mane-red: Horse, short mane red [alice] 1.71 m, joints J133",
+      "short": "alice/Quadruped/horse-short-mane-red: Horse, short mane red (J133)",
       "alice": "Quadruped/Horse",
       "words": [
         "horse",
@@ -13497,9 +13729,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Hyena",
-      "joints": "J133",
-      "line": "alice/Quadruped/hyena: Hyena [alice] 0.95 m, joints J133",
-      "short": "alice/Quadruped/hyena: Hyena (J133)",
+      "joints": "J134",
+      "line": "alice/Quadruped/hyena: Hyena [alice] 0.95 m, joints J134",
+      "short": "alice/Quadruped/hyena: Hyena (J134)",
       "alice": "Quadruped/Hyena",
       "words": [
         "hyena",
@@ -13512,9 +13744,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Jaguar, black",
-      "joints": "J118",
-      "line": "alice/Quadruped/jaguar-black: Jaguar, black [alice] 0.79 m, joints J118",
-      "short": "alice/Quadruped/jaguar-black: Jaguar, black (J118)",
+      "joints": "J119",
+      "line": "alice/Quadruped/jaguar-black: Jaguar, black [alice] 0.79 m, joints J119",
+      "short": "alice/Quadruped/jaguar-black: Jaguar, black (J119)",
       "alice": "Quadruped/Jaguar",
       "words": [
         "jaguar",
@@ -13528,9 +13760,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Jaguar, spotted",
-      "joints": "J118",
-      "line": "alice/Quadruped/jaguar-spotted: Jaguar, spotted [alice] 0.79 m, joints J118",
-      "short": "alice/Quadruped/jaguar-spotted: Jaguar, spotted (J118)",
+      "joints": "J119",
+      "line": "alice/Quadruped/jaguar-spotted: Jaguar, spotted [alice] 0.79 m, joints J119",
+      "short": "alice/Quadruped/jaguar-spotted: Jaguar, spotted (J119)",
       "alice": "Quadruped/Jaguar",
       "words": [
         "jaguar",
@@ -13544,9 +13776,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Lioness",
-      "joints": "J134",
-      "line": "alice/Quadruped/lioness: Lioness [alice] 0.89 m, joints J134",
-      "short": "alice/Quadruped/lioness: Lioness (J134)",
+      "joints": "J135",
+      "line": "alice/Quadruped/lioness: Lioness [alice] 0.89 m, joints J135",
+      "short": "alice/Quadruped/lioness: Lioness (J135)",
       "alice": "Quadruped/Lioness",
       "words": [
         "lioness",
@@ -13559,9 +13791,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Manx cat",
-      "joints": "J133",
-      "line": "alice/Quadruped/manx-cat: Manx cat [alice] 0.84 m, joints J133",
-      "short": "alice/Quadruped/manx-cat: Manx cat (J133)",
+      "joints": "J134",
+      "line": "alice/Quadruped/manx-cat: Manx cat [alice] 0.84 m, joints J134",
+      "short": "alice/Quadruped/manx-cat: Manx cat (J134)",
       "alice": "Quadruped/ManxCat",
       "words": [
         "manx",
@@ -13575,9 +13807,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Moose",
-      "joints": "J135",
-      "line": "alice/Quadruped/moose: Moose [alice] 1.88 m, joints J135",
-      "short": "alice/Quadruped/moose: Moose (J135)",
+      "joints": "J136",
+      "line": "alice/Quadruped/moose: Moose [alice] 1.88 m, joints J136",
+      "short": "alice/Quadruped/moose: Moose (J136)",
       "alice": "Quadruped/Moose",
       "words": [
         "moose",
@@ -13590,9 +13822,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Peccary",
-      "joints": "J129",
-      "line": "alice/Quadruped/peccary: Peccary [alice] 1.11 m, joints J129",
-      "short": "alice/Quadruped/peccary: Peccary (J129)",
+      "joints": "J130",
+      "line": "alice/Quadruped/peccary: Peccary [alice] 1.11 m, joints J130",
+      "short": "alice/Quadruped/peccary: Peccary (J130)",
       "alice": "Quadruped/Peccary",
       "words": [
         "peccary",
@@ -13605,9 +13837,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Poodle",
-      "joints": "J136",
-      "line": "alice/Quadruped/poodle: Poodle [alice] 0.63 m, joints J136",
-      "short": "alice/Quadruped/poodle: Poodle (J136)",
+      "joints": "J137",
+      "line": "alice/Quadruped/poodle: Poodle [alice] 0.63 m, joints J137",
+      "short": "alice/Quadruped/poodle: Poodle (J137)",
       "alice": "Quadruped/Poodle",
       "words": [
         "poodle",
@@ -13620,9 +13852,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Rhino (Alice)",
-      "joints": "J131",
-      "line": "alice/Quadruped/rhino: Rhino (Alice) [alice] 2.15 m, joints J131",
-      "short": "alice/Quadruped/rhino: Rhino (Alice) (J131)",
+      "joints": "J132",
+      "line": "alice/Quadruped/rhino: Rhino (Alice) [alice] 2.15 m, joints J132",
+      "short": "alice/Quadruped/rhino: Rhino (Alice) (J132)",
       "alice": "Quadruped/Rhino",
       "words": [
         "rhino",
@@ -13635,9 +13867,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "River otter",
-      "joints": "J132",
-      "line": "alice/Quadruped/river-otter: River otter [alice] 0.67 m, joints J132",
-      "short": "alice/Quadruped/river-otter: River otter (J132)",
+      "joints": "J133",
+      "line": "alice/Quadruped/river-otter: River otter [alice] 0.67 m, joints J133",
+      "short": "alice/Quadruped/river-otter: River otter (J133)",
       "alice": "Quadruped/RiverOtter",
       "words": [
         "river",
@@ -13651,9 +13883,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Scotty dog",
-      "joints": "J137",
-      "line": "alice/Quadruped/scotty-dog: Scotty dog [alice] 0.62 m, joints J137",
-      "short": "alice/Quadruped/scotty-dog: Scotty dog (J137)",
+      "joints": "J138",
+      "line": "alice/Quadruped/scotty-dog: Scotty dog [alice] 0.62 m, joints J138",
+      "short": "alice/Quadruped/scotty-dog: Scotty dog (J138)",
       "alice": "Quadruped/ScottyDog",
       "words": [
         "scotty",
@@ -13667,9 +13899,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Short hair cat",
-      "joints": "J138",
-      "line": "alice/Quadruped/short-hair-cat: Short hair cat [alice] 0.81 m, joints J138",
-      "short": "alice/Quadruped/short-hair-cat: Short hair cat (J138)",
+      "joints": "J139",
+      "line": "alice/Quadruped/short-hair-cat: Short hair cat [alice] 0.81 m, joints J139",
+      "short": "alice/Quadruped/short-hair-cat: Short hair cat (J139)",
       "alice": "Quadruped/ShortHairCat",
       "words": [
         "short",
@@ -13684,9 +13916,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Skunk",
-      "joints": "J131",
-      "line": "alice/Quadruped/skunk: Skunk [alice] 0.29 m, joints J131",
-      "short": "alice/Quadruped/skunk: Skunk (J131)",
+      "joints": "J132",
+      "line": "alice/Quadruped/skunk: Skunk [alice] 0.29 m, joints J132",
+      "short": "alice/Quadruped/skunk: Skunk (J132)",
       "alice": "Quadruped/Skunk",
       "words": [
         "skunk",
@@ -13699,9 +13931,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Squirrel",
-      "joints": "J139",
-      "line": "alice/Quadruped/squirrel: Squirrel [alice] 0.37 m, joints J139",
-      "short": "alice/Quadruped/squirrel: Squirrel (J139)",
+      "joints": "J140",
+      "line": "alice/Quadruped/squirrel: Squirrel [alice] 0.37 m, joints J140",
+      "short": "alice/Quadruped/squirrel: Squirrel (J140)",
       "alice": "Quadruped/Squirrel",
       "words": [
         "squirrel",
@@ -13714,9 +13946,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, plain",
-      "joints": "J140",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-default: Stuffed zombie kitten, plain [alice] 0.45 m, joints J140",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-default: Stuffed zombie kitten, plain (J140)",
+      "joints": "J141",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-default: Stuffed zombie kitten, plain [alice] 0.45 m, joints J141",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-default: Stuffed zombie kitten, plain (J141)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13732,9 +13964,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, green",
-      "joints": "J140",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-green: Stuffed zombie kitten, green [alice] 0.45 m, joints J140",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-green: Stuffed zombie kitten, green (J140)",
+      "joints": "J141",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-green: Stuffed zombie kitten, green [alice] 0.45 m, joints J141",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-green: Stuffed zombie kitten, green (J141)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13750,9 +13982,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, orange",
-      "joints": "J140",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-orange: Stuffed zombie kitten, orange [alice] 0.45 m, joints J140",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-orange: Stuffed zombie kitten, orange (J140)",
+      "joints": "J141",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-orange: Stuffed zombie kitten, orange [alice] 0.45 m, joints J141",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-orange: Stuffed zombie kitten, orange (J141)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13768,9 +14000,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 2",
-      "joints": "J141",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2: Stuffed zombie kitten, 2 [alice] 0.35 m, joints J141",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2: Stuffed zombie kitten, 2 (J141)",
+      "joints": "J142",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2: Stuffed zombie kitten, 2 [alice] 0.35 m, joints J142",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2: Stuffed zombie kitten, 2 (J142)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13786,9 +14018,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 2 green",
-      "joints": "J141",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-green: Stuffed zombie kitten, 2 green [alice] 0.35 m, joints J141",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-green: Stuffed zombie kitten, 2 green (J141)",
+      "joints": "J142",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-green: Stuffed zombie kitten, 2 green [alice] 0.35 m, joints J142",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-green: Stuffed zombie kitten, 2 green (J142)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13805,9 +14037,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 2 orange",
-      "joints": "J141",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-orange: Stuffed zombie kitten, 2 orange [alice] 0.35 m, joints J141",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-orange: Stuffed zombie kitten, 2 orange (J141)",
+      "joints": "J142",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-orange: Stuffed zombie kitten, 2 orange [alice] 0.35 m, joints J142",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-2-orange: Stuffed zombie kitten, 2 orange (J142)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13824,9 +14056,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 3",
-      "joints": "J142",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3: Stuffed zombie kitten, 3 [alice] 0.29 m, joints J142",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3: Stuffed zombie kitten, 3 (J142)",
+      "joints": "J143",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3: Stuffed zombie kitten, 3 [alice] 0.29 m, joints J143",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3: Stuffed zombie kitten, 3 (J143)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13842,9 +14074,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 3 green",
-      "joints": "J142",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-green: Stuffed zombie kitten, 3 green [alice] 0.29 m, joints J142",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-green: Stuffed zombie kitten, 3 green (J142)",
+      "joints": "J143",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-green: Stuffed zombie kitten, 3 green [alice] 0.29 m, joints J143",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-green: Stuffed zombie kitten, 3 green (J143)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13861,9 +14093,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 3 orange",
-      "joints": "J142",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-orange: Stuffed zombie kitten, 3 orange [alice] 0.29 m, joints J142",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-orange: Stuffed zombie kitten, 3 orange (J142)",
+      "joints": "J143",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-orange: Stuffed zombie kitten, 3 orange [alice] 0.29 m, joints J143",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-3-orange: Stuffed zombie kitten, 3 orange (J143)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13880,9 +14112,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 4",
-      "joints": "J143",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4: Stuffed zombie kitten, 4 [alice] 0.25 m, joints J143",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4: Stuffed zombie kitten, 4 (J143)",
+      "joints": "J144",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4: Stuffed zombie kitten, 4 [alice] 0.25 m, joints J144",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4: Stuffed zombie kitten, 4 (J144)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13898,9 +14130,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 4 green",
-      "joints": "J143",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-green: Stuffed zombie kitten, 4 green [alice] 0.25 m, joints J143",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-green: Stuffed zombie kitten, 4 green (J143)",
+      "joints": "J144",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-green: Stuffed zombie kitten, 4 green [alice] 0.25 m, joints J144",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-green: Stuffed zombie kitten, 4 green (J144)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13917,9 +14149,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 4 orange",
-      "joints": "J143",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-orange: Stuffed zombie kitten, 4 orange [alice] 0.25 m, joints J143",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-orange: Stuffed zombie kitten, 4 orange (J143)",
+      "joints": "J144",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-orange: Stuffed zombie kitten, 4 orange [alice] 0.25 m, joints J144",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-4-orange: Stuffed zombie kitten, 4 orange (J144)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13936,9 +14168,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 5",
-      "joints": "J144",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5: Stuffed zombie kitten, 5 [alice] 0.19 m, joints J144",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5: Stuffed zombie kitten, 5 (J144)",
+      "joints": "J145",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5: Stuffed zombie kitten, 5 [alice] 0.19 m, joints J145",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5: Stuffed zombie kitten, 5 (J145)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13954,9 +14186,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 5 green",
-      "joints": "J144",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-green: Stuffed zombie kitten, 5 green [alice] 0.19 m, joints J144",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-green: Stuffed zombie kitten, 5 green (J144)",
+      "joints": "J145",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-green: Stuffed zombie kitten, 5 green [alice] 0.19 m, joints J145",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-green: Stuffed zombie kitten, 5 green (J145)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13973,9 +14205,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Stuffed zombie kitten, 5 orange",
-      "joints": "J144",
-      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-orange: Stuffed zombie kitten, 5 orange [alice] 0.19 m, joints J144",
-      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-orange: Stuffed zombie kitten, 5 orange (J144)",
+      "joints": "J145",
+      "line": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-orange: Stuffed zombie kitten, 5 orange [alice] 0.19 m, joints J145",
+      "short": "alice/Quadruped/stuffed-zombie-kitten-stuffed-zombie-kitten-5-orange: Stuffed zombie kitten, 5 orange (J145)",
       "alice": "Quadruped/StuffedZombieKitten",
       "words": [
         "stuffed",
@@ -13992,9 +14224,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Tiger (Alice)",
-      "joints": "J145",
-      "line": "alice/Quadruped/tiger: Tiger (Alice) [alice] 1.08 m, joints J145",
-      "short": "alice/Quadruped/tiger: Tiger (Alice) (J145)",
+      "joints": "J146",
+      "line": "alice/Quadruped/tiger: Tiger (Alice) [alice] 1.08 m, joints J146",
+      "short": "alice/Quadruped/tiger: Tiger (Alice) (J146)",
       "alice": "Quadruped/Tiger",
       "words": [
         "tiger",
@@ -14007,9 +14239,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Wolf (Alice)",
-      "joints": "J118",
-      "line": "alice/Quadruped/wolf: Wolf (Alice) [alice] 0.94 m, joints J118",
-      "short": "alice/Quadruped/wolf: Wolf (Alice) (J118)",
+      "joints": "J119",
+      "line": "alice/Quadruped/wolf: Wolf (Alice) [alice] 0.94 m, joints J119",
+      "short": "alice/Quadruped/wolf: Wolf (Alice) (J119)",
       "alice": "Quadruped/Wolf",
       "words": [
         "wolf",
@@ -14022,9 +14254,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Yak",
-      "joints": "J146",
-      "line": "alice/Quadruped/yak: Yak [alice] 1.81 m, joints J146",
-      "short": "alice/Quadruped/yak: Yak (J146)",
+      "joints": "J147",
+      "line": "alice/Quadruped/yak: Yak [alice] 1.81 m, joints J147",
+      "short": "alice/Quadruped/yak: Yak (J147)",
       "alice": "Quadruped/Yak",
       "words": [
         "yak",
@@ -14037,9 +14269,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Yali, plain",
-      "joints": "J147",
-      "line": "alice/Quadruped/yali-default: Yali, plain [alice] 2.02 m, joints J147",
-      "short": "alice/Quadruped/yali-default: Yali, plain (J147)",
+      "joints": "J148",
+      "line": "alice/Quadruped/yali-default: Yali, plain [alice] 2.02 m, joints J148",
+      "short": "alice/Quadruped/yali-default: Yali, plain (J148)",
       "alice": "Quadruped/Yali",
       "words": [
         "yali",
@@ -14053,9 +14285,9 @@
       "section": "cast",
       "class": "Quadruped",
       "name": "Yali, stone",
-      "joints": "J147",
-      "line": "alice/Quadruped/yali-stone: Yali, stone [alice] 2.02 m, joints J147",
-      "short": "alice/Quadruped/yali-stone: Yali, stone (J147)",
+      "joints": "J148",
+      "line": "alice/Quadruped/yali-stone: Yali, stone [alice] 2.02 m, joints J148",
+      "short": "alice/Quadruped/yali-stone: Yali, stone (J148)",
       "alice": "Quadruped/Yali",
       "words": [
         "yali",
@@ -14105,9 +14337,9 @@
       "section": "cast",
       "class": "Slitherer",
       "name": "Hermit snail",
-      "joints": "J148",
-      "line": "alice/Slitherer/hermit-snail: Hermit snail [alice] 0.96 m, joints J148",
-      "short": "alice/Slitherer/hermit-snail: Hermit snail (J148)",
+      "joints": "J149",
+      "line": "alice/Slitherer/hermit-snail: Hermit snail [alice] 0.96 m, joints J149",
+      "short": "alice/Slitherer/hermit-snail: Hermit snail (J149)",
       "alice": "Slitherer/HermitSnail",
       "words": [
         "hermit",
@@ -14121,9 +14353,9 @@
       "section": "cast",
       "class": "Slitherer",
       "name": "Long neck snail",
-      "joints": "J149",
-      "line": "alice/Slitherer/long-neck-snail: Long neck snail [alice] 1.25 m, joints J149",
-      "short": "alice/Slitherer/long-neck-snail: Long neck snail (J149)",
+      "joints": "J150",
+      "line": "alice/Slitherer/long-neck-snail: Long neck snail [alice] 1.25 m, joints J150",
+      "short": "alice/Slitherer/long-neck-snail: Long neck snail (J150)",
       "alice": "Slitherer/LongNeckSnail",
       "words": [
         "long",
@@ -14138,9 +14370,9 @@
       "section": "cast",
       "class": "Slitherer",
       "name": "Nagi",
-      "joints": "J150",
-      "line": "alice/Slitherer/nagi: Nagi [alice] 1.2 m, joints J150",
-      "short": "alice/Slitherer/nagi: Nagi (J150)",
+      "joints": "J151",
+      "line": "alice/Slitherer/nagi: Nagi [alice] 1.2 m, joints J151",
+      "short": "alice/Slitherer/nagi: Nagi (J151)",
       "alice": "Slitherer/Nagi",
       "words": [
         "nagi",
@@ -14418,9 +14650,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Dolphin",
-      "joints": "J54",
-      "line": "sketchfab/Swimmer/dolphin: Dolphin, a dark grey dolphin with an orange stripe and a white belly [animals, sea] 0.35 m, joints J54",
-      "short": "sketchfab/Swimmer/dolphin: Dolphin (J54)",
+      "joints": "J55",
+      "line": "sketchfab/Swimmer/dolphin: Dolphin, a dark grey dolphin with an orange stripe and a white belly [animals, sea] 0.35 m, joints J55",
+      "short": "sketchfab/Swimmer/dolphin: Dolphin (J55)",
       "words": [
         "dolphin",
         "dark",
@@ -14439,9 +14671,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Fish",
-      "joints": "J55",
-      "line": "sketchfab/Swimmer/fish: Fish, a small silver fish [animals, sea, pond] 0.1 m, joints J55",
-      "short": "sketchfab/Swimmer/fish: Fish (J55)",
+      "joints": "J56",
+      "line": "sketchfab/Swimmer/fish: Fish, a small silver fish [animals, sea, pond] 0.1 m, joints J56",
+      "short": "sketchfab/Swimmer/fish: Fish (J56)",
       "words": [
         "fish",
         "small",
@@ -14484,9 +14716,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Humpback whale",
-      "joints": "J56",
-      "line": "sketchfab/Swimmer/humpback-whale: Humpback whale, a dark humpback whale with very long flippers and a striped pale throat [animals, sea] 1.2 m, joints J56",
-      "short": "sketchfab/Swimmer/humpback-whale: Humpback whale (J56)",
+      "joints": "J57",
+      "line": "sketchfab/Swimmer/humpback-whale: Humpback whale, a dark humpback whale with very long flippers and a striped pale throat [animals, sea] 1.2 m, joints J57",
+      "short": "sketchfab/Swimmer/humpback-whale: Humpback whale (J57)",
       "words": [
         "humpback",
         "whale",
@@ -14507,9 +14739,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Koi carp",
-      "joints": "J57",
-      "line": "sketchfab/Swimmer/koi: Koi carp, a cartoon koi, grey and black with yellow fins, long whiskers and big yellow eyes [animals, pond, garden] 0.2 m, joints J57",
-      "short": "sketchfab/Swimmer/koi: Koi carp (J57)",
+      "joints": "J58",
+      "line": "sketchfab/Swimmer/koi: Koi carp, a cartoon koi, grey and black with yellow fins, long whiskers and big yellow eyes [animals, pond, garden] 0.2 m, joints J58",
+      "short": "sketchfab/Swimmer/koi: Koi carp (J58)",
       "words": [
         "koi",
         "carp",
@@ -14533,9 +14765,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Starry narwhal",
-      "joints": "J54",
-      "line": "sketchfab/Swimmer/narwhal: Starry narwhal, a deep blue narwhal speckled with stars, with a long tusk [animals, sea, fantasy] 0.7 m, joints J54",
-      "short": "sketchfab/Swimmer/narwhal: Starry narwhal (J54)",
+      "joints": "J55",
+      "line": "sketchfab/Swimmer/narwhal: Starry narwhal, a deep blue narwhal speckled with stars, with a long tusk [animals, sea, fantasy] 0.7 m, joints J55",
+      "short": "sketchfab/Swimmer/narwhal: Starry narwhal (J55)",
       "words": [
         "starry",
         "narwhal",
@@ -14580,9 +14812,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Grinning shark",
-      "joints": "J58",
-      "line": "sketchfab/Swimmer/shark: Grinning shark, a grey cartoon shark with a big toothy grin [animals, sea] 0.8 m, joints J58",
-      "short": "sketchfab/Swimmer/shark: Grinning shark (J58)",
+      "joints": "J59",
+      "line": "sketchfab/Swimmer/shark: Grinning shark, a grey cartoon shark with a big toothy grin [animals, sea] 0.8 m, joints J59",
+      "short": "sketchfab/Swimmer/shark: Grinning shark (J59)",
       "words": [
         "grinning",
         "shark",
@@ -14601,9 +14833,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Arapaima",
-      "joints": "J151",
-      "line": "alice/Swimmer/arapaima: Arapaima [alice] 1.44 m, joints J151",
-      "short": "alice/Swimmer/arapaima: Arapaima (J151)",
+      "joints": "J152",
+      "line": "alice/Swimmer/arapaima: Arapaima [alice] 1.44 m, joints J152",
+      "short": "alice/Swimmer/arapaima: Arapaima (J152)",
       "alice": "Fish/Arapaima",
       "words": [
         "arapaima",
@@ -14616,9 +14848,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Blue tang",
-      "joints": "J152",
-      "line": "alice/Swimmer/blue-tang: Blue tang [alice] 0.52 m, joints J152",
-      "short": "alice/Swimmer/blue-tang: Blue tang (J152)",
+      "joints": "J153",
+      "line": "alice/Swimmer/blue-tang: Blue tang [alice] 0.52 m, joints J153",
+      "short": "alice/Swimmer/blue-tang: Blue tang (J153)",
       "alice": "Fish/BlueTang",
       "words": [
         "blue",
@@ -14632,9 +14864,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Carp, gold",
-      "joints": "J152",
-      "line": "alice/Swimmer/carp-gold: Carp, gold [alice] 0.18 m, joints J152",
-      "short": "alice/Swimmer/carp-gold: Carp, gold (J152)",
+      "joints": "J153",
+      "line": "alice/Swimmer/carp-gold: Carp, gold [alice] 0.18 m, joints J153",
+      "short": "alice/Swimmer/carp-gold: Carp, gold (J153)",
       "alice": "Fish/Carp",
       "words": [
         "carp",
@@ -14648,9 +14880,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Carp, mottled",
-      "joints": "J152",
-      "line": "alice/Swimmer/carp-mottled: Carp, mottled [alice] 0.18 m, joints J152",
-      "short": "alice/Swimmer/carp-mottled: Carp, mottled (J152)",
+      "joints": "J153",
+      "line": "alice/Swimmer/carp-mottled: Carp, mottled [alice] 0.18 m, joints J153",
+      "short": "alice/Swimmer/carp-mottled: Carp, mottled (J153)",
       "alice": "Fish/Carp",
       "words": [
         "carp",
@@ -14664,9 +14896,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Clownfish",
-      "joints": "J152",
-      "line": "alice/Swimmer/clown-fish: Clownfish [alice] 0.29 m, joints J152",
-      "short": "alice/Swimmer/clown-fish: Clownfish (J152)",
+      "joints": "J153",
+      "line": "alice/Swimmer/clown-fish: Clownfish [alice] 0.29 m, joints J153",
+      "short": "alice/Swimmer/clown-fish: Clownfish (J153)",
       "alice": "Fish/ClownFish",
       "words": [
         "clownfish",
@@ -14679,9 +14911,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Dolphin (Alice)",
-      "joints": "J153",
-      "line": "alice/Swimmer/dolphin: Dolphin (Alice) [alice] 1.13 m, joints J153",
-      "short": "alice/Swimmer/dolphin: Dolphin (Alice) (J153)",
+      "joints": "J154",
+      "line": "alice/Swimmer/dolphin: Dolphin (Alice) [alice] 1.13 m, joints J154",
+      "short": "alice/Swimmer/dolphin: Dolphin (Alice) (J154)",
       "alice": "MarineMammal/Dolphin",
       "words": [
         "dolphin",
@@ -14694,9 +14926,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Manatee, plain",
-      "joints": "J154",
-      "line": "alice/Swimmer/manatee-default: Manatee, plain [alice] 1.15 m, joints J154",
-      "short": "alice/Swimmer/manatee-default: Manatee, plain (J154)",
+      "joints": "J155",
+      "line": "alice/Swimmer/manatee-default: Manatee, plain [alice] 1.15 m, joints J155",
+      "short": "alice/Swimmer/manatee-default: Manatee, plain (J155)",
       "alice": "MarineMammal/Manatee",
       "words": [
         "manatee",
@@ -14710,9 +14942,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Manatee, mossy",
-      "joints": "J154",
-      "line": "alice/Swimmer/manatee-mossy: Manatee, mossy [alice] 1.15 m, joints J154",
-      "short": "alice/Swimmer/manatee-mossy: Manatee, mossy (J154)",
+      "joints": "J155",
+      "line": "alice/Swimmer/manatee-mossy: Manatee, mossy [alice] 1.15 m, joints J155",
+      "short": "alice/Swimmer/manatee-mossy: Manatee, mossy (J155)",
       "alice": "MarineMammal/Manatee",
       "words": [
         "manatee",
@@ -14726,9 +14958,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Orca",
-      "joints": "J152",
-      "line": "alice/Swimmer/orca: Orca [alice] 5.44 m, joints J152",
-      "short": "alice/Swimmer/orca: Orca (J152)",
+      "joints": "J153",
+      "line": "alice/Swimmer/orca: Orca [alice] 5.44 m, joints J153",
+      "short": "alice/Swimmer/orca: Orca (J153)",
       "alice": "MarineMammal/Orca",
       "words": [
         "orca",
@@ -14741,9 +14973,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Pyjama fish",
-      "joints": "J152",
-      "line": "alice/Swimmer/pajama-fish: Pyjama fish [alice] 0.61 m, joints J152",
-      "short": "alice/Swimmer/pajama-fish: Pyjama fish (J152)",
+      "joints": "J153",
+      "line": "alice/Swimmer/pajama-fish: Pyjama fish [alice] 0.61 m, joints J153",
+      "short": "alice/Swimmer/pajama-fish: Pyjama fish (J153)",
       "alice": "Fish/PajamaFish",
       "words": [
         "pyjama",
@@ -14757,9 +14989,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Piranha",
-      "joints": "J152",
-      "line": "alice/Swimmer/piranha: Piranha [alice] 0.38 m, joints J152",
-      "short": "alice/Swimmer/piranha: Piranha (J152)",
+      "joints": "J153",
+      "line": "alice/Swimmer/piranha: Piranha [alice] 0.38 m, joints J153",
+      "short": "alice/Swimmer/piranha: Piranha (J153)",
       "alice": "Fish/Piranha",
       "words": [
         "piranha",
@@ -14772,9 +15004,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Shark",
-      "joints": "J154",
-      "line": "alice/Swimmer/shark: Shark [alice] 2.79 m, joints J154",
-      "short": "alice/Swimmer/shark: Shark (J154)",
+      "joints": "J155",
+      "line": "alice/Swimmer/shark: Shark [alice] 2.79 m, joints J155",
+      "short": "alice/Swimmer/shark: Shark (J155)",
       "alice": "Fish/Shark",
       "words": [
         "shark",
@@ -14787,9 +15019,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Walrus",
-      "joints": "J155",
-      "line": "alice/Swimmer/walrus: Walrus [alice] 1.88 m, joints J155",
-      "short": "alice/Swimmer/walrus: Walrus (J155)",
+      "joints": "J156",
+      "line": "alice/Swimmer/walrus: Walrus [alice] 1.88 m, joints J156",
+      "short": "alice/Swimmer/walrus: Walrus (J156)",
       "alice": "MarineMammal/Walrus",
       "words": [
         "walrus",
@@ -14802,9 +15034,9 @@
       "section": "cast",
       "class": "Swimmer",
       "name": "Walrus baby",
-      "joints": "J155",
-      "line": "alice/Swimmer/walrus-baby: Walrus baby [alice] 0.66 m, joints J155",
-      "short": "alice/Swimmer/walrus-baby: Walrus baby (J155)",
+      "joints": "J156",
+      "line": "alice/Swimmer/walrus-baby: Walrus baby [alice] 0.66 m, joints J156",
+      "short": "alice/Swimmer/walrus-baby: Walrus baby (J156)",
       "alice": "MarineMammal/WalrusBaby",
       "words": [
         "walrus",
@@ -14818,9 +15050,9 @@
       "section": "props",
       "class": "Flyer",
       "name": "Bat wings",
-      "joints": "J59",
-      "line": "poly-google/Flyer/bat-wings: Bat wings, a pair of pale bat wings to wear on the back [fairy tale, fantasy, spooky] 0.3 m, joints J59",
-      "short": "poly-google/Flyer/bat-wings: Bat wings (J59)",
+      "joints": "J60",
+      "line": "poly-google/Flyer/bat-wings: Bat wings, a pair of pale bat wings to wear on the back [fairy tale, fantasy, spooky] 0.3 m, joints J60",
+      "short": "poly-google/Flyer/bat-wings: Bat wings (J60)",
       "words": [
         "bat",
         "wings",
@@ -14840,9 +15072,9 @@
       "section": "props",
       "class": "Flyer",
       "name": "Fairy wings",
-      "joints": "J59",
-      "line": "sketchfab/Flyer/fairy-wings: Fairy wings, a pair of white fairy wings to wear on the back, with a small lower pair that curls at the ends [fairy tale, fantasy] 0.8 m, joints J59",
-      "short": "sketchfab/Flyer/fairy-wings: Fairy wings (J59)",
+      "joints": "J60",
+      "line": "sketchfab/Flyer/fairy-wings: Fairy wings, a pair of white fairy wings to wear on the back, with a small lower pair that curls at the ends [fairy tale, fantasy] 0.8 m, joints J60",
+      "short": "sketchfab/Flyer/fairy-wings: Fairy wings (J60)",
       "words": [
         "fairy",
         "wings",
@@ -14972,7 +15204,7 @@
       "class": "Prop",
       "name": "Mug",
       "joints": "none",
-      "line": "kaykit/Prop/mug: Mug, a big wooden mug with metal bands, full to the top with froth [fantasy, food] 0.55 m, no joints",
+      "line": "kaykit/Prop/mug: Mug, a big wooden mug with metal bands, full of hot chocolate with marshmallows [fantasy, food] 0.55 m, no joints",
       "short": "kaykit/Prop/mug: Mug",
       "words": [
         "mug",
@@ -14981,8 +15213,9 @@
         "metal",
         "bands",
         "full",
-        "top",
-        "froth",
+        "hot",
+        "chocolate",
+        "marshmallows",
         "fantasy",
         "food",
         "prop"
@@ -25355,17 +25588,18 @@
       "class": "Prop",
       "name": "Rune stone",
       "joints": "none",
-      "line": "sketchfab-history/Prop/rune-stone: Rune stone, a tall stone painted with red runes and bright patterns [history, vikings] 2.2 m, no joints",
+      "line": "sketchfab-history/Prop/rune-stone: Rune stone, a tall grey stone with three red runes carved down it [history, vikings] 2.2 m, no joints",
       "short": "sketchfab-history/Prop/rune-stone: Rune stone",
       "words": [
         "rune",
         "stone",
         "tall",
-        "painted",
+        "grey",
+        "three",
         "red",
         "runes",
-        "bright",
-        "patterns",
+        "carved",
+        "down",
         "history",
         "vikings",
         "prop"

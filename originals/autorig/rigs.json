@@ -23,6 +23,26 @@
       "landmarks": {
         "legWidth": 0.27
       }
+    },
+    {
+      "name": "astronaut-in-white",
+      "file": "../poly-google/astronaut.glb",
+      "landmarks": {
+        "shoulders": 0.755,
+        "shoulderWidth": 0.55,
+        "hips": 0.43,
+        "knees": 0.25,
+        "legWidth": 0.27,
+        "hand": [0.88, 0.42]
+      },
+      "whole": true,
+      "rigid": true
+    },
+    {
+      "name": "chimpanzee",
+      "file": "../poly-google/chimpanzee.glb",
+      "whole": true,
+      "rigid": true
     }
   ]
 }

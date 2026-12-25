@@ -8556,7 +8556,7 @@
         "height": 1.994716
       },
       "budget": {
-        "triangles": 5372,
+        "triangles": 5104,
         "textureMaxPx": 512
       },
       "licence": "permission",
@@ -65609,7 +65609,7 @@
         "fantasy",
         "food"
       ],
-      "description": "a big wooden mug with metal bands, full to the top with froth",
+      "description": "a big wooden mug with metal bands, full of hot chocolate with marshmallows",
       "files": {
         "model": "models/kaykit/Prop/mug.glb",
         "thumbnail": "thumbnails/kaykit/Prop/mug.webp"
@@ -65619,7 +65619,7 @@
         "height": 0.55
       },
       "budget": {
-        "triangles": 426,
+        "triangles": 462,
         "textureMaxPx": 1024
       },
       "licence": "CC0-1.0",
@@ -84716,7 +84716,7 @@
         "fantasy",
         "toys"
       ],
-      "description": "a teddy bear in a flowery bucket hat, with a coin necklace",
+      "description": "a teddy bear in a pineapple bucket hat, with a dollar-sign necklace",
       "files": {
         "model": "models/osa/Biped/lil-teddy.vrm",
         "thumbnail": "thumbnails/osa/Biped/lil-teddy.webp"
@@ -84754,7 +84754,7 @@
         "textureMaxPx": 1024
       },
       "licence": "CC0-1.0",
-      "credit": "Lil Teddy by Polygonal Mind, 100Avatars (CC0)",
+      "credit": "Lil Teddy by Polygonal Mind, 100Avatars, changed for StoryStage (CC0)",
       "source": {
         "url": "https://arweave.net/-3bfp6YgXDn6Qb5u463PFouqbsBzcceFKY57WU6Z-xM",
         "retrieved": "2026-12-25"
@@ -84998,7 +84998,7 @@
         "fantasy",
         "school"
       ],
-      "description": "a blue maths book with arms and legs",
+      "description": "a blue maths book with big eyes, arms and legs",
       "files": {
         "model": "models/osa/Biped/math-book.vrm",
         "thumbnail": "thumbnails/osa/Biped/math-book.webp"
@@ -85056,11 +85056,11 @@
         "height": 0.96
       },
       "budget": {
-        "triangles": 14466,
+        "triangles": 14210,
         "textureMaxPx": 1024
       },
       "licence": "CC0-1.0",
-      "credit": "Math Book by Polygonal Mind, 100Avatars (CC0)",
+      "credit": "Math Book by Polygonal Mind, 100Avatars, changed for StoryStage (CC0)",
       "source": {
         "url": "https://arweave.net/_mnuVHD1HqIIBPST7PlJGn4RN5ic-0jSTTzjq0LbINo",
         "retrieved": "2026-12-25"
@@ -85462,10 +85462,9 @@
       "class": "Biped",
       "displayName": "Mr",
       "themes": [
-        "fantasy",
-        "robots"
+        "fantasy"
       ],
-      "description": "a white robot with a cartoon face and a square code on its chest",
+      "description": "a paper till receipt with a cartoon face, arms and legs",
       "files": {
         "model": "models/osa/Biped/mr.vrm",
         "thumbnail": "thumbnails/osa/Biped/mr.webp"
@@ -85527,7 +85526,7 @@
         "textureMaxPx": 1024
       },
       "licence": "CC0-1.0",
-      "credit": "Mr by Polygonal Mind, 100Avatars (CC0)",
+      "credit": "Mr by Polygonal Mind, 100Avatars, changed for StoryStage (CC0)",
       "source": {
         "url": "https://arweave.net/jJaRNO38jEjBzn0SPpl3d7Yo91NTXxNtPVMb0JdsNyA",
         "retrieved": "2026-12-25"
@@ -89674,7 +89673,27 @@
         "model": "models/poly-google/Biped/astronaut.glb",
         "thumbnail": "thumbnails/poly-google/Biped/astronaut.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot"
+      ],
       "defaultSize": {
         "height": 1.8
       },
@@ -89705,6 +89724,66 @@
         {
           "facing": "back",
           "file": "sketches/poly-google/Biped/astronaut/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/poly-google/Biped/astronaut/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/poly-google/Biped/astronaut/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/poly-google/Biped/astronaut/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/poly-google/Biped/astronaut/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/poly-google/Biped/astronaut/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/poly-google/Biped/astronaut/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/poly-google/Biped/astronaut/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/poly-google/Biped/astronaut/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/poly-google/Biped/astronaut/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/poly-google/Biped/astronaut/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/poly-google/Biped/astronaut/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/poly-google/Biped/astronaut/back-sit.svg"
         }
       ]
     },
@@ -89718,11 +89797,32 @@
         "jungle"
       ],
       "description": "a black chimpanzee standing up with long arms",
+      "gait": "own",
       "files": {
         "model": "models/poly-google/Biped/chimpanzee.glb",
         "thumbnail": "thumbnails/poly-google/Biped/chimpanzee.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot"
+      ],
       "defaultSize": {
         "height": 1.2
       },
@@ -89731,7 +89831,7 @@
         "textureMaxPx": 32
       },
       "licence": "CC-BY-3.0",
-      "credit": "Chimpanzee by Google, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "credit": "Chimpanzee by Google, CC BY 3.0, via Poly Pizza; movements by Animal Animator, https://animalanimator.com/free-3d-animated-male-chimpanzee-reference/, CC BY 4.0, changed for StoryStage",
       "source": {
         "url": "https://poly.pizza/m/6m3diqGPysx",
         "retrieved": "2026-12-25"
@@ -89753,6 +89853,66 @@
         {
           "facing": "back",
           "file": "sketches/poly-google/Biped/chimpanzee/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/poly-google/Biped/chimpanzee/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/poly-google/Biped/chimpanzee/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/poly-google/Biped/chimpanzee/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/poly-google/Biped/chimpanzee/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/poly-google/Biped/chimpanzee/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/poly-google/Biped/chimpanzee/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/poly-google/Biped/chimpanzee/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/poly-google/Biped/chimpanzee/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/poly-google/Biped/chimpanzee/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/poly-google/Biped/chimpanzee/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/poly-google/Biped/chimpanzee/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/poly-google/Biped/chimpanzee/back-sit.svg"
         }
       ]
     },
@@ -91958,7 +92118,26 @@
         "model": "models/poly-google/Quadruped/aardvark.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/aardvark.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.6
       },
@@ -92056,7 +92235,26 @@
         "model": "models/poly-google/Quadruped/bactrian-camel.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/bactrian-camel.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 2
       },
@@ -92105,7 +92303,26 @@
         "model": "models/poly-google/Quadruped/badger.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/badger.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.3
       },
@@ -92154,7 +92371,26 @@
         "model": "models/poly-google/Quadruped/bear-cub.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/bear-cub.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.5
       },
@@ -92202,7 +92438,26 @@
         "model": "models/poly-google/Quadruped/beaver.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/beaver.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.35
       },
@@ -92251,7 +92506,26 @@
         "model": "models/poly-google/Quadruped/black-bear.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/black-bear.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 1
       },
@@ -92300,7 +92574,26 @@
         "model": "models/poly-google/Quadruped/brown-bear.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/brown-bear.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 1.2
       },
@@ -92348,7 +92641,26 @@
         "model": "models/poly-google/Quadruped/camel.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/camel.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 2
       },
@@ -92445,7 +92757,26 @@
         "model": "models/poly-google/Quadruped/gazelle.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/gazelle.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.9
       },
@@ -92493,7 +92824,26 @@
         "model": "models/poly-google/Quadruped/gorilla.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/gorilla.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 1.4
       },
@@ -92502,7 +92852,7 @@
         "textureMaxPx": 32
       },
       "licence": "CC-BY-3.0",
-      "credit": "Gorilla by Google, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "credit": "Gorilla by Google, CC BY 3.0, via Poly Pizza; movements by Animal Animator, https://animalanimator.com/free-3d-animated-male-chimpanzee-reference/, CC BY 4.0, changed for StoryStage",
       "source": {
         "url": "https://poly.pizza/m/bmfQ1j9CeO2",
         "retrieved": "2026-12-25"
@@ -92590,7 +92940,26 @@
         "model": "models/poly-google/Quadruped/hedgehog.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/hedgehog.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.15
       },
@@ -92638,7 +93007,26 @@
         "model": "models/poly-google/Quadruped/jaguar.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/jaguar.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.7
       },
@@ -92682,6 +93070,7 @@
         "outback"
       ],
       "description": "a tan kangaroo with a long tail",
+      "gait": "hop",
       "files": {
         "model": "models/poly-google/Quadruped/kangaroo.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/kangaroo.webp"
@@ -92734,7 +93123,26 @@
         "model": "models/poly-google/Quadruped/lion.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/lion.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 1.1
       },
@@ -92827,6 +93235,7 @@
         "town"
       ],
       "description": "a small grey-brown mouse with a long tail",
+      "gait": "hop",
       "files": {
         "model": "models/poly-google/Quadruped/mouse.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/mouse.webp"
@@ -92879,7 +93288,26 @@
         "model": "models/poly-google/Quadruped/orangutan.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/orangutan.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.9
       },
@@ -92888,7 +93316,7 @@
         "textureMaxPx": 32
       },
       "licence": "CC-BY-3.0",
-      "credit": "Ape by Google, CC BY 3.0, via Poly Pizza, changed for StoryStage",
+      "credit": "Ape by Google, CC BY 3.0, via Poly Pizza; movements by Animal Animator, https://animalanimator.com/free-3d-animated-male-chimpanzee-reference/, CC BY 4.0, changed for StoryStage",
       "source": {
         "url": "https://poly.pizza/m/2wRk-94IPnU",
         "retrieved": "2026-12-25"
@@ -92928,7 +93356,26 @@
         "model": "models/poly-google/Quadruped/panda.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/panda.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.9
       },
@@ -92976,7 +93423,26 @@
         "model": "models/poly-google/Quadruped/pig.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/pig.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.9
       },
@@ -93024,7 +93490,26 @@
         "model": "models/poly-google/Quadruped/porcupine.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/porcupine.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.4
       },
@@ -93073,7 +93558,26 @@
         "model": "models/poly-google/Quadruped/raccoon.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/raccoon.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.3
       },
@@ -93118,6 +93622,7 @@
         "park"
       ],
       "description": "an orange squirrel sitting up with a big bushy tail",
+      "gait": "hop",
       "files": {
         "model": "models/poly-google/Quadruped/red-squirrel.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/red-squirrel.webp"
@@ -93170,7 +93675,26 @@
         "model": "models/poly-google/Quadruped/tiger.glb",
         "thumbnail": "thumbnails/poly-google/Quadruped/tiger.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 1
       },
@@ -96193,7 +96717,26 @@
         "model": "models/polyhaven/Quadruped/rat.glb",
         "thumbnail": "thumbnails/polyhaven/Quadruped/rat.webp"
       },
-      "joints": "prop-only",
+      "joints": [
+        "spineBase",
+        "spineMiddle",
+        "spineUpper",
+        "neck",
+        "head",
+        "frontLeftShoulder",
+        "frontLeftKnee",
+        "frontLeftAnkle",
+        "frontRightShoulder",
+        "frontRightKnee",
+        "frontRightAnkle",
+        "pelvis",
+        "backLeftHip",
+        "backLeftKnee",
+        "backLeftHock",
+        "backRightHip",
+        "backRightKnee",
+        "backRightHock"
+      ],
       "defaultSize": {
         "height": 0.08
       },
@@ -102649,7 +103192,7 @@
         "history",
         "vikings"
       ],
-      "description": "a tall stone painted with red runes and bright patterns",
+      "description": "a tall grey stone with three red runes carved down it",
       "files": {
         "model": "models/sketchfab-history/Prop/rune-stone.glb",
         "thumbnail": "thumbnails/sketchfab-history/Prop/rune-stone.webp"
@@ -108936,6 +109479,975 @@
       ]
     },
     {
+      "id": "storystage/Biped/amara-astronaut",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Amara the astronaut",
+      "themes": [
+        "space",
+        "children"
+      ],
+      "description": "a girl of 7 in a white spacesuit with red stripes and a big round helmet",
+      "files": {
+        "model": "models/storystage/Biped/amara-astronaut.glb",
+        "thumbnail": "thumbnails/storystage/Biped/amara-astronaut.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.07
+      },
+      "budget": {
+        "triangles": 19950,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Amara the astronaut, made with MakeHuman, dressed for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Biped/amara-astronaut/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Biped/amara-astronaut/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Biped/amara-astronaut/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Biped/amara-astronaut/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/amara-astronaut/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/amara-astronaut/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/amara-astronaut/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/amara-astronaut/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/amara-astronaut/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/amara-astronaut/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/amara-astronaut/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/amara-astronaut/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/amara-astronaut/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/amara-astronaut/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/amara-astronaut/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/amara-astronaut/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Biped/amara-pirate",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Amara the pirate",
+      "themes": [
+        "pirates",
+        "sea",
+        "children"
+      ],
+      "description": "a girl of 7 dressed as a pirate, in a teal headscarf and red neckerchief, with a telescope in her belt",
+      "files": {
+        "model": "models/storystage/Biped/amara-pirate.glb",
+        "thumbnail": "thumbnails/storystage/Biped/amara-pirate.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.07
+      },
+      "budget": {
+        "triangles": 19944,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Amara the pirate, made with MakeHuman, dressed for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Biped/amara-pirate/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Biped/amara-pirate/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Biped/amara-pirate/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Biped/amara-pirate/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/amara-pirate/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/amara-pirate/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/amara-pirate/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/amara-pirate/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/amara-pirate/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/amara-pirate/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/amara-pirate/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/amara-pirate/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/amara-pirate/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/amara-pirate/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/amara-pirate/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/amara-pirate/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Biped/isla-astronaut",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Isla the astronaut",
+      "themes": [
+        "space",
+        "children"
+      ],
+      "description": "a girl of 9 with long brown hair, in a white spacesuit with red stripes and a big round helmet",
+      "files": {
+        "model": "models/storystage/Biped/isla-astronaut.glb",
+        "thumbnail": "thumbnails/storystage/Biped/isla-astronaut.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.17
+      },
+      "budget": {
+        "triangles": 19989,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Isla the astronaut, made with MakeHuman, dressed for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Biped/isla-astronaut/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Biped/isla-astronaut/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Biped/isla-astronaut/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Biped/isla-astronaut/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/isla-astronaut/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/isla-astronaut/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/isla-astronaut/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/isla-astronaut/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/isla-astronaut/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/isla-astronaut/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/isla-astronaut/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/isla-astronaut/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/isla-astronaut/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/isla-astronaut/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/isla-astronaut/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/isla-astronaut/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Biped/isla-pirate",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Isla the pirate",
+      "themes": [
+        "pirates",
+        "sea",
+        "children"
+      ],
+      "description": "a girl of 9 with long brown hair dressed as a pirate, in a purple headscarf, with a parrot on her shoulder",
+      "files": {
+        "model": "models/storystage/Biped/isla-pirate.glb",
+        "thumbnail": "thumbnails/storystage/Biped/isla-pirate.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.17
+      },
+      "budget": {
+        "triangles": 19944,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Isla the pirate, made with MakeHuman, dressed for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Biped/isla-pirate/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Biped/isla-pirate/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Biped/isla-pirate/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Biped/isla-pirate/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/isla-pirate/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/isla-pirate/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/isla-pirate/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/isla-pirate/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/isla-pirate/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/isla-pirate/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/isla-pirate/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/isla-pirate/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/isla-pirate/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/isla-pirate/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/isla-pirate/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/isla-pirate/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Biped/kofi-astronaut",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Kofi the astronaut",
+      "themes": [
+        "space",
+        "children"
+      ],
+      "description": "a boy of 11 in a white spacesuit with red stripes and a big round helmet",
+      "files": {
+        "model": "models/storystage/Biped/kofi-astronaut.glb",
+        "thumbnail": "thumbnails/storystage/Biped/kofi-astronaut.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.44
+      },
+      "budget": {
+        "triangles": 19953,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Kofi the astronaut, made with MakeHuman, dressed for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Biped/kofi-astronaut/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Biped/kofi-astronaut/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Biped/kofi-astronaut/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Biped/kofi-astronaut/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/kofi-astronaut/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/kofi-astronaut/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/kofi-astronaut/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/kofi-astronaut/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/kofi-astronaut/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/kofi-astronaut/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/kofi-astronaut/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/kofi-astronaut/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/kofi-astronaut/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/kofi-astronaut/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/kofi-astronaut/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/kofi-astronaut/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Biped/kofi-pirate",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Kofi the pirate",
+      "themes": [
+        "pirates",
+        "sea",
+        "children"
+      ],
+      "description": "a boy of 11 dressed as a pirate, in a black captain's hat with a skull and crossbones, and a blue shirt",
+      "files": {
+        "model": "models/storystage/Biped/kofi-pirate.glb",
+        "thumbnail": "thumbnails/storystage/Biped/kofi-pirate.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.44
+      },
+      "budget": {
+        "triangles": 19993,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Kofi the pirate, made with MakeHuman, dressed for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Biped/kofi-pirate/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Biped/kofi-pirate/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Biped/kofi-pirate/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Biped/kofi-pirate/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/kofi-pirate/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/kofi-pirate/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/kofi-pirate/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/kofi-pirate/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/kofi-pirate/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/kofi-pirate/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/kofi-pirate/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/kofi-pirate/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/kofi-pirate/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/kofi-pirate/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/kofi-pirate/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/kofi-pirate/back-sit.svg"
+        }
+      ]
+    },
+    {
       "id": "storystage/Biped/pirate",
       "section": "cast",
       "class": "Biped",
@@ -109094,6 +110606,329 @@
           "facing": "back",
           "pose": "sit",
           "file": "sketches/storystage/Biped/pirate/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Biped/rhys-astronaut",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Rhys the astronaut",
+      "themes": [
+        "space",
+        "children"
+      ],
+      "description": "a boy of 10 in a white spacesuit with red stripes and a big round helmet",
+      "files": {
+        "model": "models/storystage/Biped/rhys-astronaut.glb",
+        "thumbnail": "thumbnails/storystage/Biped/rhys-astronaut.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.27
+      },
+      "budget": {
+        "triangles": 19999,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Rhys the astronaut, made with MakeHuman, dressed for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Biped/rhys-astronaut/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Biped/rhys-astronaut/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Biped/rhys-astronaut/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Biped/rhys-astronaut/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/rhys-astronaut/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/rhys-astronaut/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/rhys-astronaut/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/rhys-astronaut/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/rhys-astronaut/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/rhys-astronaut/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/rhys-astronaut/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/rhys-astronaut/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/rhys-astronaut/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/rhys-astronaut/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/rhys-astronaut/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/rhys-astronaut/back-sit.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Biped/rhys-pirate",
+      "section": "cast",
+      "class": "Biped",
+      "displayName": "Rhys the pirate",
+      "themes": [
+        "pirates",
+        "sea",
+        "children"
+      ],
+      "description": "a boy of 10 dressed as a pirate, in a red headscarf, an eye patch and an orange checked shirt",
+      "files": {
+        "model": "models/storystage/Biped/rhys-pirate.glb",
+        "thumbnail": "thumbnails/storystage/Biped/rhys-pirate.webp"
+      },
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "upperChest",
+        "neck",
+        "head",
+        "leftShoulder",
+        "leftUpperArm",
+        "leftLowerArm",
+        "leftHand",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightShoulder",
+        "rightUpperArm",
+        "rightLowerArm",
+        "rightHand",
+        "rightThumbMetacarpal",
+        "rightThumbProximal",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal",
+        "leftUpperLeg",
+        "leftLowerLeg",
+        "leftFoot",
+        "leftToes",
+        "rightUpperLeg",
+        "rightLowerLeg",
+        "rightFoot",
+        "rightToes"
+      ],
+      "defaultSize": {
+        "height": 1.27
+      },
+      "budget": {
+        "triangles": 19991,
+        "textureMaxPx": 1024
+      },
+      "licence": "CC0-1.0",
+      "credit": "Rhys the pirate, made with MakeHuman, dressed for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-25"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Biped/rhys-pirate/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Biped/rhys-pirate/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Biped/rhys-pirate/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Biped/rhys-pirate/back.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/rhys-pirate/front-walk.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/rhys-pirate/threeQuarter-walk.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/rhys-pirate/side-walk.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "walk",
+          "file": "sketches/storystage/Biped/rhys-pirate/back-walk.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/rhys-pirate/front-point.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/rhys-pirate/threeQuarter-point.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/rhys-pirate/side-point.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "point",
+          "file": "sketches/storystage/Biped/rhys-pirate/back-point.svg"
+        },
+        {
+          "facing": "front",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/rhys-pirate/front-sit.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/rhys-pirate/threeQuarter-sit.svg"
+        },
+        {
+          "facing": "side",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/rhys-pirate/side-sit.svg"
+        },
+        {
+          "facing": "back",
+          "pose": "sit",
+          "file": "sketches/storystage/Biped/rhys-pirate/back-sit.svg"
         }
       ]
     },

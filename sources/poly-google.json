@@ -16,9 +16,7 @@
       "page": "https://poly.pizza/m/6XC3XssJIU_",
       "height": 0.9,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/pig.glb"
+        "generated": "autorig/pig.glb"
       }
     },
     {
@@ -37,9 +35,7 @@
       "page": "https://poly.pizza/m/8UNni5IvK_c",
       "height": 0.15,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/hedgehog.glb"
+        "generated": "autorig/hedgehog.glb"
       }
     },
     {
@@ -57,9 +53,7 @@
       "page": "https://poly.pizza/m/17NdW1sy5PC",
       "height": 0.4,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/porcupine.glb"
+        "generated": "autorig/porcupine.glb"
       }
     },
     {
@@ -81,6 +75,7 @@
         "x": -90,
         "y": -90
       },
+      "gait": "hop",
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
@@ -103,9 +98,7 @@
       "page": "https://poly.pizza/m/fXBbhQr-T80",
       "height": 0.3,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/badger.glb"
+        "generated": "autorig/badger.glb"
       }
     },
     {
@@ -123,9 +116,7 @@
       "page": "https://poly.pizza/m/fwtA7VLrXPr",
       "height": 0.35,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/beaver.glb"
+        "generated": "autorig/beaver.glb"
       }
     },
     {
@@ -144,9 +135,7 @@
       "page": "https://poly.pizza/m/56ym_pyVnel",
       "height": 1,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/black-bear.glb"
+        "generated": "autorig/black-bear.glb"
       }
     },
     {
@@ -165,9 +154,7 @@
       "page": "https://poly.pizza/m/f_O3IZGPYvs",
       "height": 0.6,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/aardvark.glb"
+        "generated": "autorig/aardvark.glb"
       }
     },
     {
@@ -186,9 +173,7 @@
       "page": "https://poly.pizza/m/5_mL2EUPZ1N",
       "height": 0.3,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/raccoon.glb"
+        "generated": "autorig/raccoon.glb"
       }
     },
     {
@@ -207,9 +192,7 @@
       "page": "https://poly.pizza/m/2T6A0o4Kq2h",
       "height": 0.9,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/panda.glb"
+        "generated": "autorig/panda.glb"
       }
     },
     {
@@ -228,9 +211,7 @@
       "page": "https://poly.pizza/m/dc_78YWzT_R",
       "height": 0.5,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/bear-cub.glb"
+        "generated": "autorig/bear-cub.glb"
       }
     },
     {
@@ -249,9 +230,7 @@
       "page": "https://poly.pizza/m/4knUstaaX5C",
       "height": 1.2,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/brown-bear.glb"
+        "generated": "autorig/brown-bear.glb"
       }
     },
     {
@@ -269,9 +248,7 @@
       "page": "https://poly.pizza/m/3XAJojWxSWz",
       "height": 1.1,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/lion.glb"
+        "generated": "autorig/lion.glb"
       }
     },
     {
@@ -310,9 +287,7 @@
       "page": "https://poly.pizza/m/5A3w06FXUup",
       "height": 1,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/tiger.glb"
+        "generated": "autorig/tiger.glb"
       }
     },
     {
@@ -330,9 +305,7 @@
       "page": "https://poly.pizza/m/4fb-oMr2uUF",
       "height": 0.7,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/jaguar.glb"
+        "generated": "autorig/jaguar.glb"
       }
     },
     {
@@ -346,13 +319,12 @@
       ],
       "description": "a black chimpanzee standing up with long arms",
       "licence": "CC-BY-3.0",
-      "credit": "Chimpanzee by Google, CC BY 3.0, via Poly Pizza",
+      "credit": "Chimpanzee by Google, CC BY 3.0, via Poly Pizza; movements by Animal Animator, https://animalanimator.com/free-3d-animated-male-chimpanzee-reference/, CC BY 4.0",
       "page": "https://poly.pizza/m/6m3diqGPysx",
       "height": 1.2,
+      "gait": "own",
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/chimpanzee.glb"
+        "generated": "autorig/chimpanzee.glb"
       }
     },
     {
@@ -366,13 +338,11 @@
       ],
       "description": "an orange orangutan with long arms",
       "licence": "CC-BY-3.0",
-      "credit": "Ape by Google, CC BY 3.0, via Poly Pizza",
+      "credit": "Ape by Google, CC BY 3.0, via Poly Pizza; movements by Animal Animator, https://animalanimator.com/free-3d-animated-male-chimpanzee-reference/, CC BY 4.0",
       "page": "https://poly.pizza/m/2wRk-94IPnU",
       "height": 0.9,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/orangutan.glb"
+        "generated": "autorig/orangutan.glb"
       }
     },
     {
@@ -406,13 +376,11 @@
       ],
       "description": "a black gorilla with a silver back, leaning on its knuckles",
       "licence": "CC-BY-3.0",
-      "credit": "Gorilla by Google, CC BY 3.0, via Poly Pizza",
+      "credit": "Gorilla by Google, CC BY 3.0, via Poly Pizza; movements by Animal Animator, https://animalanimator.com/free-3d-animated-male-chimpanzee-reference/, CC BY 4.0",
       "page": "https://poly.pizza/m/bmfQ1j9CeO2",
       "height": 1.4,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/gorilla.glb"
+        "generated": "autorig/gorilla.glb"
       }
     },
     {
@@ -597,6 +565,7 @@
       "credit": "Mouse by Google, CC BY 3.0, via Poly Pizza",
       "page": "https://poly.pizza/m/cWxdxmp7yaE",
       "height": 0.08,
+      "gait": "hop",
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
@@ -617,6 +586,7 @@
       "credit": "Kangaroo by Google, CC BY 3.0, via Poly Pizza",
       "page": "https://poly.pizza/m/7BiPR-oOGgX",
       "height": 1.5,
+      "gait": "hop",
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
@@ -658,9 +628,7 @@
       "page": "https://poly.pizza/m/7XeLogrxLad",
       "height": 2,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/camel.glb"
+        "generated": "autorig/camel.glb"
       }
     },
     {
@@ -679,9 +647,7 @@
       "page": "https://poly.pizza/m/cyuwV4fg0B1",
       "height": 2,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/bactrian-camel.glb"
+        "generated": "autorig/bactrian-camel.glb"
       }
     },
     {
@@ -783,9 +749,7 @@
       "page": "https://poly.pizza/m/bPYIQ_XQbrj",
       "height": 0.9,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/gazelle.glb"
+        "generated": "autorig/gazelle.glb"
       }
     },
     {
@@ -1439,9 +1403,7 @@
       "page": "https://poly.pizza/m/dLHpzNdygsg",
       "height": 1.8,
       "fetch": {
-        "github": "storystage/backstage-assets",
-        "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
-        "path": "originals/poly-google/astronaut.glb"
+        "generated": "autorig/astronaut-in-white.glb"
       }
     },
     {

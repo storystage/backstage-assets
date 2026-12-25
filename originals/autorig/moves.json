@@ -1,0 +1,76 @@
+{
+  "skeletons": {
+    "chimpanzee-moves.glb": {
+      "Quadruped": {
+        "DEF-spine.01": "spineBase",
+        "DEF-spine.02": "spineMiddle",
+        "DEF-spine.04": "spineUpper",
+        "DEF-neck.01": "neck",
+        "DEF-head": "head",
+        "DEF-pelvis": "pelvis",
+        "DEF-upper_arm.L": "frontLeftShoulder",
+        "DEF-forearm.L": "frontLeftKnee",
+        "DEF-hand.L": "frontLeftAnkle",
+        "DEF-thigh.L": "backLeftHip",
+        "DEF-shin.L": "backLeftKnee",
+        "DEF-foot.L": "backLeftHock",
+        "DEF-upper_arm.R": "frontRightShoulder",
+        "DEF-forearm.R": "frontRightKnee",
+        "DEF-hand.R": "frontRightAnkle",
+        "DEF-thigh.R": "backRightHip",
+        "DEF-shin.R": "backRightKnee",
+        "DEF-foot.R": "backRightHock"
+      },
+      "Biped": {
+        "DEF-pelvis": "hips",
+        "DEF-spine.01": "spine",
+        "DEF-spine.03": "chest",
+        "DEF-neck.01": "neck",
+        "DEF-head": "head",
+        "DEF-clavicle.L": "leftShoulder",
+        "DEF-upper_arm.L": "leftUpperArm",
+        "DEF-forearm.L": "leftLowerArm",
+        "DEF-hand.L": "leftHand",
+        "DEF-thigh.L": "leftUpperLeg",
+        "DEF-shin.L": "leftLowerLeg",
+        "DEF-foot.L": "leftFoot",
+        "DEF-clavicle.R": "rightShoulder",
+        "DEF-upper_arm.R": "rightUpperArm",
+        "DEF-forearm.R": "rightLowerArm",
+        "DEF-hand.R": "rightHand",
+        "DEF-thigh.R": "rightUpperLeg",
+        "DEF-shin.R": "rightLowerLeg",
+        "DEF-foot.R": "rightFoot"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "orangutan",
+      "from": "chimpanzee-moves.glb",
+      "stance": "01_Idle",
+      "clips": {
+        "walk": "02_KnuckleWalk",
+        "run": "03_Gallop"
+      },
+      "feet": 0.3
+    },
+    {
+      "name": "gorilla",
+      "from": "chimpanzee-moves.glb",
+      "stance": "01_Idle",
+      "clips": {
+        "walk": "02_KnuckleWalk",
+        "run": "03_Gallop"
+      }
+    },
+    {
+      "name": "chimpanzee",
+      "from": "chimpanzee-moves.glb",
+      "as": "Biped",
+      "clips": {
+        "walk": "04_BipedalWalk"
+      }
+    }
+  ]
+}
