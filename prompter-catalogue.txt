@@ -153,11 +153,11 @@ Joint sets
 
 Cast
   Biped
-    kaykit/Biped/barbarian: Barbarian, a bearded barbarian in a bear hood and furs [fantasy, adventure] 2.4 m, joints J1
-    kaykit/Biped/knight: Knight, a knight in a silver helmet and armour, with a red cape [fantasy, adventure, history] 2.47 m, joints J1
-    kaykit/Biped/mage: Mage, a young mage with black hair, in a tall purple pointed hat and robe [fantasy, adventure] 2.72 m, joints J1
-    kaykit/Biped/rogue: Rogue, a rogue with brown hair, in a green tunic and cloak [fantasy, adventure] 2.19 m, joints J1
-    kaykit/Biped/rogue-hooded: Hooded rogue, a rogue in a green hood and cloak [fantasy, adventure] 2.25 m, joints J1
+    kaykit/Biped/barbarian: Barbarian, a bearded barbarian in a bear hood and furs [fantasy, adventure, people] 2.4 m, joints J1
+    kaykit/Biped/knight: Knight, a knight in a silver helmet and armour, with a red cape [fantasy, adventure, history, people] 2.47 m, joints J1
+    kaykit/Biped/mage: Mage, a young mage with black hair, in a tall purple pointed hat and robe [fantasy, adventure, people] 2.72 m, joints J1
+    kaykit/Biped/rogue: Rogue, a rogue with brown hair, in a green tunic and cloak [fantasy, adventure, people] 2.19 m, joints J1
+    kaykit/Biped/rogue-hooded: Hooded rogue, a rogue in a green hood and cloak [fantasy, adventure, people] 2.25 m, joints J1
     kaykit/Biped/skeleton-mage: Skeleton mage, a skeleton in a red wizard's hat and robe [fantasy, spooky] 2.63 m, joints J1
     kaykit/Biped/skeleton-minion: Skeleton minion, a small skeleton in a brown scarf and belt [fantasy, spooky] 2.17 m, joints J1
     kaykit/Biped/skeleton-rogue: Skeleton rogue, a skeleton in a dark red hood and cloak [fantasy, spooky] 2.31 m, joints J1
@@ -211,15 +211,15 @@ Cast
     osa/Biped/agnes: Agnes, a skeleton in a pink jumper with a yellow sun on it [fantasy, spooky] 1.73 m, joints J2
     osa/Biped/ajo-majo: Ajo Majo, a pink axolotl in a purple hoodie [fantasy, animals] 0.88 m, joints J3
     osa/Biped/alien-teen: Alien Teen, an alien teenager with one big eye, in an orange and black top and shorts [fantasy, space] 1.34 m, joints J2
-    osa/Biped/anna: Anna, a young woman with short pink hair, in a black top and red trousers [fantasy, everyday] 1.59 m, joints J2
-    osa/Biped/astro-nacho: Astro Nacho, an astronaut in a yellow and black spacesuit and a round helmet [fantasy, space] 1.77 m, joints J2
-    osa/Biped/astronaut: Astronaut in yellow, an astronaut in a yellow spacesuit and a round orange helmet with an aerial [everyday, space] 1.36 m, joints J2
+    osa/Biped/anna: Anna, a young woman with short pink hair, in a black top and red trousers [fantasy, everyday, people] 1.59 m, joints J2
+    osa/Biped/astro-nacho: Astro Nacho, an astronaut in a yellow and black spacesuit and a round helmet [fantasy, space, people] 1.77 m, joints J2
+    osa/Biped/astronaut: Astronaut in yellow, an astronaut in a yellow spacesuit and a round orange helmet with an aerial [everyday, space, people] 1.36 m, joints J2
     osa/Biped/bad-bot: Bad Bot, a thin black robot with a white face and long legs [fantasy, robots] 2.09 m, joints J4
     osa/Biped/bao-samurai: Bao Samurai, a steamed bun samurai with horns, in brown armour [fantasy, food] 1.63 m, joints J5
     osa/Biped/bat-pot: Bat Pot, a bat sitting in a black cooking pot [fantasy, animals] 1.13 m, joints J6
-    osa/Biped/beach-king: Beach King, a king in a gold crown, a teal top and pink swim shorts [fantasy, beach] 1.78 m, joints J2
+    osa/Biped/beach-king: Beach King, a king in a gold crown, a teal top and pink swim shorts [fantasy, beach, people] 1.78 m, joints J2
     osa/Biped/bean-king: Bean King, a big red bean with a crown, on a green stalk body [fantasy, food] 1.28 m, joints J2
-    osa/Biped/blob: Blob, a young man in a purple cap, a white T-shirt and jeans [fantasy, everyday] 1.69 m, joints J4
+    osa/Biped/blob: Blob, a young man in a purple cap, a white T-shirt and jeans [fantasy, everyday, people] 1.69 m, joints J4
     osa/Biped/blue-pixie: Blue Pixie, a blue pixie with big ears and fins like wings [fantasy, fairy tale] 1.79 m, joints J7
     osa/Biped/bot-bunny: Bot Bunny, a robot with rabbit ears, in a red jacket [fantasy, robots] 1.7 m, joints J2
     osa/Biped/buffedwolf: Buffedwolf, a big grey wolf-man with long arms [fantasy, spooky] 2.26 m, joints J4
@@ -248,24 +248,24 @@ Cast
     osa/Biped/crowley: Crowley, a figure in a yellow hoodie and a black fox mask [fantasy, mystery] 1.84 m, joints J15
     osa/Biped/cute-moth: Cute Moth, a pink fluffy moth with big eyes and purple wings [fantasy, animals] 0.89 m, joints J9
     osa/Biped/cute-saurus: Cute Saurus, a little dinosaur in a green knitted jumper [fantasy, dinosaurs] 1.5 m, joints J14
-    osa/Biped/cyberpal: Cyberpal, a boy with spiky green hair and goggles, in grey and black clothes [fantasy, everyday] 1.74 m, joints J2
+    osa/Biped/cyberpal: Cyberpal, a boy with spiky green hair and goggles, in grey and black clothes [fantasy, everyday, people] 1.74 m, joints J2
     osa/Biped/david: David, a garden gnome with a red pointed hat and a white beard, in a blue shirt [everyday] 1.58 m, joints J2
-    osa/Biped/dino-kid: Dino kid, a child in a green dinosaur costume [everyday, dinosaurs] 1.24 m, joints J2
+    osa/Biped/dino-kid: Dino kid, a child in a green dinosaur costume [everyday, dinosaurs, people] 1.24 m, joints J2
     osa/Biped/dogo-burger: Dogo Burger, a burger with a dog's face and paws [fantasy, food] 1.18 m, joints J9
-    osa/Biped/dream-fighter: Dream Fighter, a fighter in a green cap and top and baggy pink trousers [fantasy, adventure] 1.74 m, joints J2
-    osa/Biped/erika: Erika, a woman with long lilac hair and sunglasses, in a green top and grey trousers [everyday] 1.66 m, joints J2
+    osa/Biped/dream-fighter: Dream Fighter, a fighter in a green cap and top and baggy pink trousers [fantasy, adventure, people] 1.74 m, joints J2
+    osa/Biped/erika: Erika, a woman with long lilac hair and sunglasses, in a green top and grey trousers [everyday, people] 1.66 m, joints J2
     osa/Biped/eugenia: Eugenia, an older woman with grey hair in a bun, in a teal cardigan and a yellow skirt [fantasy, older people] 1.42 m, joints J2
     osa/Biped/evil-book: Evil Book, a grumpy old book with legs and blue ribbons for arms [fantasy, library] 1.36 m, joints J4
     osa/Biped/fire-eye: Fire Eye, a tall figure with one eye and a flame for a head, in a blue wrap [fantasy, myth] 3.34 m, joints J2
     osa/Biped/frog-enjoyer: Frog Enjoyer, a child in a green frog hat, a pink top and red shorts [fantasy, children] 1.63 m, joints J16
     osa/Biped/ghost-pumpking: Ghost Pumpking, a ghost in a white sheet with a pumpkin for a head [fantasy, spooky] 1.74 m, joints J2
     osa/Biped/goat-ghost: Goat Ghost, a ghost with goat horns, in a brown cloak [fantasy, spooky] 1.3 m, joints J17
-    osa/Biped/good-knight: Good Knight, a knight in a dark helmet and a green tunic [fantasy, history] 1.89 m, joints J2
-    osa/Biped/jenny: Jenny, a young woman with long teal hair, in a grey top and dark trousers [fantasy, everyday] 1.66 m, joints J2
-    osa/Biped/joker-dude: Joker Dude, a jester in a red and green hat with bells and a white collar [fantasy, fairy tale] 1.56 m, joints J4
+    osa/Biped/good-knight: Good Knight, a knight in a dark helmet and a green tunic [fantasy, history, people] 1.89 m, joints J2
+    osa/Biped/jenny: Jenny, a young woman with long teal hair, in a grey top and dark trousers [fantasy, everyday, people] 1.66 m, joints J2
+    osa/Biped/joker-dude: Joker Dude, a jester in a red and green hat with bells and a white collar [fantasy, fairy tale, people] 1.56 m, joints J4
     osa/Biped/juanita: Juanita, a girl with pink hair in buns, in a green jacket and black shorts [fantasy, children] 0.96 m, joints J18
     osa/Biped/kiba: Kiba, a white llama standing up, in a green waistcoat [fantasy, animals] 1.82 m, joints J6
-    osa/Biped/kyle: Kyle, a man with a red quiff, in a navy T-shirt and blue trousers [everyday] 1.67 m, joints J2
+    osa/Biped/kyle: Kyle, a man with a red quiff, in a navy T-shirt and blue trousers [everyday, people] 1.67 m, joints J2
     osa/Biped/lady-fawn: Lady Fawn, a deer woman with antlers, in a green dress [fantasy, fairy tale] 1.81 m, joints J2
     osa/Biped/lady-koi: Lady Koi, a koi fish woman with orange and white fins for hair [fantasy, sea] 1.64 m, joints J19
     osa/Biped/leaf-boy: Leaf Boy, a boy with green hair and headphones, in a teal shirt and shorts [fantasy, children] 1.12 m, joints J20
@@ -281,15 +281,15 @@ Cast
     osa/Biped/mr-squirrel: Mr Squirrel, a round brown squirrel in a small top hat [fantasy, animals] 0.68 m, joints J5
     osa/Biped/mushroom-fairy: Mushroom Fairy, a fairy with a mushroom for a hat and leafy arms [fantasy, fairy tale] 2.04 m, joints J23
     osa/Biped/nut-bot: Nut Bot, a white and purple robot with cat ears [fantasy, robots] 1.58 m, joints J4
-    osa/Biped/olivia: Olivia, a woman in a gold hood and a black and gold costume [everyday] 1.67 m, joints J2
+    osa/Biped/olivia: Olivia, a woman in a gold hood and a black and gold costume [everyday, people] 1.67 m, joints J2
     osa/Biped/petal-dude: Petal Dude, a tall figure with a flower for a head, in orange, pink and purple [fantasy, garden] 2.04 m, joints J2
     osa/Biped/pirate-bot: Pirate Bot, a grey robot pirate in a pirate hat [fantasy, robots] 1.79 m, joints J5
     osa/Biped/pitcher-dude: Pitcher Dude, a tall green pitcher plant with a red top [fantasy, garden] 3 m, joints J4
     osa/Biped/polybot: Polybot, a green robot with a boxy head [everyday, robots] 1.06 m, joints J24
     osa/Biped/psichonaut: Psichonaut, a grey alien with a planet for a head, in purple shorts [fantasy, space] 1.89 m, joints J2
-    osa/Biped/ranchu: Ranchu, a woman in a goldfish costume with orange fins [fantasy, sea] 2.05 m, joints J2
-    osa/Biped/robert: Robert, a man with a pink beard, in a dark green T-shirt and turquoise trousers [everyday] 1.61 m, joints J2
-    osa/Biped/rose: Pirate Rose, a pirate in a black three-cornered hat, a striped top, red shorts and tall boots [everyday] 1.66 m, joints J2
+    osa/Biped/ranchu: Ranchu, a woman in a goldfish costume with orange fins [fantasy, sea, people] 2.05 m, joints J2
+    osa/Biped/robert: Robert, a man with a pink beard, in a dark green T-shirt and turquoise trousers [everyday, people] 1.61 m, joints J2
+    osa/Biped/rose: Pirate Rose, a pirate in a black three-cornered hat, a striped top, red shorts and tall boots [everyday, people] 1.66 m, joints J2
     osa/Biped/snail-kid: Snail Kid, a child with a snail shell on their back and antennae, in a grey top and blue shorts [fantasy, children] 1.55 m, joints J25
     osa/Biped/snake-bot: Snake Bot, a white and grey robot with a snake's head [fantasy, robots] 1.44 m, joints J4
     osa/Biped/sport-mecha: Sport Mecha, an orange robot with long arms [fantasy, robots] 1.78 m, joints J2
@@ -307,23 +307,23 @@ Cast
     poly-google/Biped/chimpanzee: Chimpanzee, a black chimpanzee standing up with long arms [animals, jungle] 1.2 m, no joints
     polypizza/Biped/gingerbread-man: The Gingerbread Man, the Gingerbread Man, a smiling gingerbread biscuit with white icing, green buttons and a red bow tie [storybook, fairy tale, food] 0.4 m, joints J26
     sketchfab/Biped/grandmother: Grandmother, an old village grandmother with grey hair, in a long orange dress [storybook, fairy tale, people] 1.55 m, joints J26
-    sketchfab/Biped/red-riding-hood: Little Red Riding Hood, Little Red Riding Hood, a small girl in a long red hooded cloak [storybook, fairy tale] 1.2 m, joints J26
-    storybook/Biped/anansi: Anansi, Anansi the Akan trickster: a man in orange and purple, with a striped headwrap and eight striped spider legs [storybook, folk tale, West African] 2.24 m, joints J1
-    storybook/Biped/beowulf: Beowulf, Beowulf the hero, bearded, in a bear hood and furs [storybook, legend, myth, history] 2.4 m, joints J1
-    storybook/Biped/branwen: Branwen, Branwen of the Mabinogion, a young woman with long dark hair, in a long blue dress and cloak, with a gold circlet [storybook, legend, myth, Welsh] 2.19 m, joints J1
-    storybook/Biped/doctor-watson: The doctor, a doctor with a grey beard and moustache, in a black bowler hat and a green coat [storybook, mystery, Victorian] 2.25 m, joints J1
-    storybook/Biped/fionn-mac-cumhaill: Fionn mac Cumhaill, Fionn mac Cumhaill, the Irish and Scottish giant, bearded, in furs [storybook, legend, myth] 5 m, joints J1
-    storybook/Biped/king-arthur: King Arthur, King Arthur, fair-haired and bareheaded, in armour and a red cape [storybook, legend, myth, history] 2.31 m, joints J1
-    storybook/Biped/maid-marian: Maid Marian, Maid Marian, a young woman with long brown hair, in a long crimson dress and cloak, with a gold circlet [storybook, legend, folk tale] 2.19 m, joints J1
-    storybook/Biped/medusa: Medusa, Medusa of the Greek myths, a young woman in a long white dress, with green snakes for hair [storybook, myth, Greek] 2.44 m, joints J1
-    storybook/Biped/merlin: Merlin, Merlin the wizard, young, with black hair, in a tall purple pointed hat and robe [storybook, legend, myth, fantasy] 2.72 m, joints J1
-    storybook/Biped/robin-hood: Robin Hood, Robin Hood, the outlaw of Sherwood Forest, in a green hood and cloak [storybook, legend, history] 2.25 m, joints J1
-    storybook/Biped/selkie: Selkie, a selkie, a seal-woman of Scottish and Irish tales, in a silver-grey hooded sealskin cloak [storybook, folk tale, myth, sea] 2.25 m, joints J1
-    storybook/Biped/sherlock-holmes: The detective, a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass [storybook, mystery, Victorian] 2.2 m, joints J1
-    storystage/Biped/pirate: Pirate, an older pirate in a red headscarf and an eye patch, with an orange shirt, a brown waistcoat, jeans and tall black boots [sea, fantasy] 1.75 m, joints J2
-    vrmc/Biped/seed-san: Seed-san, a young woman with short dark hair, in a white and blue jumpsuit, with a robot arm on her back [everyday, space] 1.58 m, joints J27
-    alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon [alice] 1.42 m, joints J60
-    alice/Biped/alice-wonderland: Alice, Wonderland [alice] 1.42 m, joints J60
+    sketchfab/Biped/red-riding-hood: Little Red Riding Hood, Little Red Riding Hood, a small girl in a long red hooded cloak [storybook, fairy tale, people] 1.2 m, joints J26
+    storybook/Biped/anansi: Anansi, Anansi the Akan trickster: a man in orange and purple, with a striped headwrap and eight striped spider legs [storybook, folk tale, West African, people] 2.24 m, joints J1
+    storybook/Biped/beowulf: Beowulf, Beowulf the hero, bearded, in a bear hood and furs [storybook, legend, myth, history, people] 2.4 m, joints J1
+    storybook/Biped/branwen: Branwen, Branwen of the Mabinogion, a young woman with long dark hair, in a long blue dress and cloak, with a gold circlet [storybook, legend, myth, Welsh, people] 2.19 m, joints J1
+    storybook/Biped/doctor-watson: The doctor, a doctor with a grey beard and moustache, in a black bowler hat and a green coat [storybook, mystery, Victorian, people] 2.25 m, joints J1
+    storybook/Biped/fionn-mac-cumhaill: Fionn mac Cumhaill, Fionn mac Cumhaill, the Irish and Scottish giant, bearded, in furs [storybook, legend, myth, people] 5 m, joints J1
+    storybook/Biped/king-arthur: King Arthur, King Arthur, fair-haired and bareheaded, in armour and a red cape [storybook, legend, myth, history, people] 2.31 m, joints J1
+    storybook/Biped/maid-marian: Maid Marian, Maid Marian, a young woman with long brown hair, in a long crimson dress and cloak, with a gold circlet [storybook, legend, folk tale, people] 2.19 m, joints J1
+    storybook/Biped/medusa: Medusa, Medusa of the Greek myths, a young woman in a long white dress, with green snakes for hair [storybook, myth, Greek, people] 2.44 m, joints J1
+    storybook/Biped/merlin: Merlin, Merlin the wizard, young, with black hair, in a tall purple pointed hat and robe [storybook, legend, myth, fantasy, people] 2.72 m, joints J1
+    storybook/Biped/robin-hood: Robin Hood, Robin Hood, the outlaw of Sherwood Forest, in a green hood and cloak [storybook, legend, history, people] 2.25 m, joints J1
+    storybook/Biped/selkie: Selkie, a selkie, a seal-woman of Scottish and Irish tales, in a silver-grey hooded sealskin cloak [storybook, folk tale, myth, sea, people] 2.25 m, joints J1
+    storybook/Biped/sherlock-holmes: The detective, a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass [storybook, mystery, Victorian, people] 2.25 m, joints J1
+    storystage/Biped/pirate: Pirate, an older pirate in a red headscarf and an eye patch, with an orange shirt, a brown waistcoat, jeans and tall black boots [sea, fantasy, people] 1.75 m, joints J2
+    vrmc/Biped/seed-san: Seed-san, a young woman with short dark hair, in a white and blue jumpsuit, with a robot arm on her back [everyday, space, people] 1.58 m, joints J27
+    alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon [alice, people] 1.42 m, joints J60
+    alice/Biped/alice-wonderland: Alice, Wonderland [alice, people] 1.42 m, joints J60
     alice/Biped/alien: Alien [alice] 1.44 m, joints J61
     alice/Biped/bat: Bat (Alice) [alice] 1.16 m, joints J62
     alice/Biped/big-bad-wolf: Big bad wolf [alice] 1.66 m, joints J63
@@ -331,7 +331,7 @@ Cast
     alice/Biped/bunny: Bunny [alice] 0.59 m, joints J65
     alice/Biped/cheshire-cat-cheshire-cat-grin: Cheshire cat, grin [alice] 0.08 m, no joints
     alice/Biped/cheshire-cat-default: Cheshire cat, plain [alice] 1.34 m, joints J66
-    alice/Biped/freya: Freya (Alice) [alice] 1.48 m, joints J67
+    alice/Biped/freya: Freya (Alice) [alice, people] 1.48 m, joints J67
     alice/Biped/ghost-default: Ghost, plain [alice] 1.32 m, joints J68
     alice/Biped/ghost-mitts: Ghost, mitts [alice] 1.32 m, joints J68
     alice/Biped/ghost-sheet: Ghost, sheet [alice] 1.28 m, no joints
@@ -340,12 +340,12 @@ Cast
     alice/Biped/golden-monkey-gold: Golden monkey, gold [alice] 1.05 m, joints J69
     alice/Biped/golden-monkey-snow: Golden monkey, snow [alice] 1.05 m, joints J69
     alice/Biped/hare: Hare [alice] 1.82 m, joints J70
-    alice/Biped/ice-skater: Ice skater [alice] 1.56 m, joints J71
-    alice/Biped/loki: Loki [alice] 1.77 m, joints J72
-    alice/Biped/mad-hatter: Mad hatter [alice] 1.93 m, joints J73
+    alice/Biped/ice-skater: Ice skater [alice, people] 1.56 m, joints J71
+    alice/Biped/loki: Loki [alice, people] 1.77 m, joints J72
+    alice/Biped/mad-hatter: Mad hatter [alice, people] 1.93 m, joints J73
     alice/Biped/mandril: Mandrill [alice] 1.45 m, joints J74
     alice/Biped/march-hare: March hare [alice] 1.69 m, joints J75
-    alice/Biped/odin: Odin [alice] 1.91 m, joints J76
+    alice/Biped/odin: Odin [alice, people] 1.91 m, joints J76
     alice/Biped/ogre-brown: Ogre, brown [alice] 2 m, joints J71
     alice/Biped/ogre-green: Ogre, green [alice] 2 m, joints J71
     alice/Biped/panda: Panda (Alice) [alice] 1.15 m, joints J77
@@ -366,20 +366,20 @@ Cast
     alice/Biped/playing-card-two-2: Playing card, two [alice] 1.61 m, joints J73
     alice/Biped/pumpkin-head-default: Pumpkin head, plain [alice] 1.43 m, joints J80
     alice/Biped/pumpkin-head-headless: Pumpkin head, headless [alice] 1.03 m, no joints
-    alice/Biped/queen-of-hearts: Queen of hearts [alice] 1.97 m, joints J81
-    alice/Biped/skadi: Skadi [alice] 1.95 m, joints J82
+    alice/Biped/queen-of-hearts: Queen of hearts [alice, people] 1.97 m, joints J81
+    alice/Biped/skadi: Skadi [alice, people] 1.95 m, joints J82
     alice/Biped/skeleton-default: Skeleton, plain [alice] 1.75 m, joints J83
     alice/Biped/skeleton-with-coat: Skeleton, with coat [alice] 1.88 m, joints J84
     alice/Biped/skeleton-with-hat: Skeleton, with hat [alice] 1.88 m, joints J84
     alice/Biped/snow-man: Snowman [alice] 1.99 m, joints J85
     alice/Biped/snow-woman: Snow woman [alice] 1.98 m, joints J86
-    alice/Biped/thor: Thor [alice] 1.88 m, joints J87
+    alice/Biped/thor: Thor [alice, people] 1.88 m, joints J87
     alice/Biped/tortoise: Tortoise (Alice) [alice] 0.65 m, joints J88
     alice/Biped/troll: Troll [alice] 1.59 m, joints J89
     alice/Biped/utahraptor: Utahraptor [alice] 2.28 m, joints J90
-    alice/Biped/valkyrie: Valkyrie [alice] 1.99 m, joints J91
+    alice/Biped/valkyrie: Valkyrie [alice, people] 1.99 m, joints J91
     alice/Biped/white-rabbit: White rabbit [alice] 1.69 m, joints J92
-    alice/Biped/witch: Witch [alice] 1.49 m, joints J93
+    alice/Biped/witch: Witch [alice, people] 1.49 m, joints J93
     alice/Biped/yeti-baby-default: Yeti baby, plain [alice] 0.72 m, joints J94
     alice/Biped/yeti-baby-tutu: Yeti baby, tutu [alice] 0.72 m, joints J94
     alice/Biped/yeti-baby-with-scarf: Yeti baby, with scarf [alice] 0.72 m, joints J94

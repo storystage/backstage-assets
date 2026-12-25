@@ -107,7 +107,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -127,7 +128,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -255,6 +257,7 @@
         "key": "Biped/CheshireCat",
         "variant": "CHESHIRE_CAT_GRIN"
       },
+      "bothSides": true,
       "credit": "Cheshire cat by Laura Paoletti, 2011, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -287,7 +290,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -315,6 +319,7 @@
         "key": "Biped/Ghost",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Ghost by Laura Paoletti, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -467,7 +472,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -487,7 +493,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -507,7 +514,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -567,7 +575,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -987,7 +996,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -1007,7 +1017,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -1055,6 +1066,7 @@
         "key": "Biped/Skeleton",
         "variant": "WITH_COAT"
       },
+      "bothSides": true,
       "credit": "Skeleton by Laura Paoletti, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -1127,7 +1139,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -1207,7 +1220,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -1215,6 +1229,7 @@
         "key": "Biped/Valkyrie",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Valkyrie by Sahana Vijai, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -1247,7 +1262,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "alice"
+        "alice",
+        "people"
       ],
       "licence": "permission",
       "permission": "docs/legal/permissions/cmu-alice-models.md",
@@ -1495,6 +1511,7 @@
         "key": "Fish/Piranha",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Piranha by Pei Hong Tan, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -1755,6 +1772,7 @@
         "key": "Flyer/Peacock",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Peacock by Laura Paoletti, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -1875,6 +1893,7 @@
         "key": "Flyer/Toucan",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Toucan by Laura Paoletti, 2011, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -2015,6 +2034,7 @@
         "key": "Prop/AcaciaTree",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Acacia tree by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -2475,6 +2495,7 @@
         "key": "Prop/AncientTempleIvy",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Ancient temple ivy by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -3435,6 +3456,7 @@
         "key": "Prop/Bamboo",
         "variant": "CLUSTER1"
       },
+      "bothSides": true,
       "credit": "Bamboo by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -3455,6 +3477,7 @@
         "key": "Prop/Bamboo",
         "variant": "CLUSTER2"
       },
+      "bothSides": true,
       "credit": "Bamboo by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -3475,6 +3498,7 @@
         "key": "Prop/Bamboo",
         "variant": "CLUSTER3"
       },
+      "bothSides": true,
       "credit": "Bamboo by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -3495,6 +3519,7 @@
         "key": "Prop/Bamboo",
         "variant": "CLUSTER4"
       },
+      "bothSides": true,
       "credit": "Bamboo by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -3515,6 +3540,7 @@
         "key": "Prop/Bamboo",
         "variant": "SHOOT1"
       },
+      "bothSides": true,
       "credit": "Bamboo by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -3535,6 +3561,7 @@
         "key": "Prop/Bamboo",
         "variant": "SHOOT2"
       },
+      "bothSides": true,
       "credit": "Bamboo by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -3555,6 +3582,7 @@
         "key": "Prop/Bamboo",
         "variant": "SHOOT3"
       },
+      "bothSides": true,
       "credit": "Bamboo by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -3575,6 +3603,7 @@
         "key": "Prop/Bamboo",
         "variant": "SHOOT4"
       },
+      "bothSides": true,
       "credit": "Bamboo by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -3615,6 +3644,7 @@
         "key": "Prop/BananaTree",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Banana tree by Matt Gillmeister, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -3635,6 +3665,7 @@
         "key": "Prop/BaobabTree",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Baobab tree by Pei Hong Tan, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4035,6 +4066,7 @@
         "key": "Prop/Bush",
         "variant": "SQUAT"
       },
+      "bothSides": true,
       "credit": "Bush by Matt Kline, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4055,6 +4087,7 @@
         "key": "Prop/Bush",
         "variant": "TALL"
       },
+      "bothSides": true,
       "credit": "Bush by Matt Kline, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4693,7 +4726,8 @@
       "permission": "docs/legal/permissions/cmu-alice-models.md",
       "alice": {
         "key": "Prop/CircusPoster",
-        "variant": "ADELAIDE"
+        "variant": "ADELAIDE",
+        "turn": 90
       },
       "credit": "Circus poster by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
@@ -4713,7 +4747,8 @@
       "permission": "docs/legal/permissions/cmu-alice-models.md",
       "alice": {
         "key": "Prop/CircusPoster",
-        "variant": "ESTHER"
+        "variant": "ESTHER",
+        "turn": 90
       },
       "credit": "Circus poster by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
@@ -4733,7 +4768,8 @@
       "permission": "docs/legal/permissions/cmu-alice-models.md",
       "alice": {
         "key": "Prop/CircusPoster",
-        "variant": "GIDEON"
+        "variant": "GIDEON",
+        "turn": 90
       },
       "credit": "Circus poster by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
@@ -4753,7 +4789,8 @@
       "permission": "docs/legal/permissions/cmu-alice-models.md",
       "alice": {
         "key": "Prop/CircusPoster",
-        "variant": "NICHOLAS"
+        "variant": "NICHOLAS",
+        "turn": 90
       },
       "credit": "Circus poster by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
@@ -4795,6 +4832,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDERGHAST_BACK_BLANK"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4815,6 +4853,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDERGHAST_BACK_PRENDERGHAST"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4835,6 +4874,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDERGHAST_BACK_PURPLE"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4855,6 +4895,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDERGHAST_BLANK"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4875,6 +4916,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDERGHAST_PRENDERGHAST"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4895,6 +4937,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDERGHAST_PURPLE"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4915,6 +4958,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDER_GHAST_FRONT_BLANK"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4935,6 +4979,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDER_GHAST_FRONT_PRENDERGHAST"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4955,6 +5000,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDER_GHAST_FRONT_PURPLE"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4975,6 +5021,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDER_GHAST_LEFT_BLANK"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -4995,6 +5042,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDER_GHAST_LEFT_PRENDERGHAST"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -5015,6 +5063,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDER_GHAST_LEFT_PURPLE"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -5035,6 +5084,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDER_GHAST_RIGHT_BLANK"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -5055,6 +5105,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDER_GHAST_RIGHT_PRENDERGHAST"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -5075,6 +5126,7 @@
         "key": "Prop/CircusTent",
         "variant": "CIRCUS_TENT_PRENDER_GHAST_RIGHT_PURPLE"
       },
+      "bothSides": true,
       "credit": "Circus tent by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -5455,6 +5507,7 @@
         "key": "Prop/CoconutPalm",
         "variant": "NO_COCONUTS"
       },
+      "bothSides": true,
       "credit": "Coconut palm by Pei Hong Tan, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -5475,6 +5528,7 @@
         "key": "Prop/CoconutPalm",
         "variant": "WITH_COCONUTS"
       },
+      "bothSides": true,
       "credit": "Coconut palm by Pei Hong Tan, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -5595,6 +5649,7 @@
         "key": "Prop/ConiferTree",
         "variant": "SHORT"
       },
+      "bothSides": true,
       "credit": "Conifer tree by Matt Kline, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -5615,6 +5670,7 @@
         "key": "Prop/ConiferTree",
         "variant": "TALL"
       },
+      "bothSides": true,
       "credit": "Conifer tree by Matt Kline, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -5795,6 +5851,7 @@
         "key": "Prop/ElephantStable",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Elephant stable by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -6315,6 +6372,7 @@
         "key": "Prop/FishingNet",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Fishing net by Pei Hong Tan, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -6855,6 +6913,7 @@
         "key": "Prop/IceSkate",
         "variant": "LEFT"
       },
+      "bothSides": true,
       "credit": "Ice skate by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -6875,6 +6934,7 @@
         "key": "Prop/IceSkate",
         "variant": "RIGHT"
       },
+      "bothSides": true,
       "credit": "Ice skate by Matt Kline, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -7115,6 +7175,7 @@
         "key": "Prop/JunglePlant",
         "variant": "SHRUB1"
       },
+      "bothSides": true,
       "credit": "Jungle plant by Pei Hong Tan, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -7135,6 +7196,7 @@
         "key": "Prop/JunglePlant",
         "variant": "SHRUB2"
       },
+      "bothSides": true,
       "credit": "Jungle plant by Pei Hong Tan, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -7155,6 +7217,7 @@
         "key": "Prop/JunglePlant",
         "variant": "SHRUB3"
       },
+      "bothSides": true,
       "credit": "Jungle plant by Pei Hong Tan, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -7175,6 +7238,7 @@
         "key": "Prop/JunglePlant",
         "variant": "SHRUB4"
       },
+      "bothSides": true,
       "credit": "Jungle plant by Pei Hong Tan, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -8115,6 +8179,7 @@
         "key": "Prop/Lightning",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Lightning by Matt Kline, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -8375,6 +8440,7 @@
         "key": "Prop/MangoTree",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Mango tree by Matt Gillmeister, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -8615,6 +8681,7 @@
         "key": "Prop/Mausoleum",
         "variant": "BASE"
       },
+      "bothSides": true,
       "credit": "Mausoleum by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -8635,6 +8702,7 @@
         "key": "Prop/Mausoleum",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Mausoleum by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -8895,6 +8963,7 @@
         "key": "Prop/NordicOutpost",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Nordic outpost by Matt Kline, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -9215,6 +9284,7 @@
         "key": "Prop/PlankHouse",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Plank house by Mathew Kline, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -10015,6 +10085,7 @@
         "key": "Prop/RingmasterCoat",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Ringmaster coat by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -10655,6 +10726,7 @@
         "key": "Prop/RoyalHotel",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Royal hotel by Laura Paoletti, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -10855,6 +10927,7 @@
         "key": "Prop/SavanaGrass",
         "variant": "GRASS1"
       },
+      "bothSides": true,
       "credit": "Savannah grass by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -10875,6 +10948,7 @@
         "key": "Prop/SavanaGrass",
         "variant": "GRASS1_BRIGHT_GREEN"
       },
+      "bothSides": true,
       "credit": "Savannah grass by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -10895,6 +10969,7 @@
         "key": "Prop/SavanaGrass",
         "variant": "GRASS1_DARK_GREEN"
       },
+      "bothSides": true,
       "credit": "Savannah grass by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -10915,6 +10990,7 @@
         "key": "Prop/SavanaGrass",
         "variant": "GRASS1_GREEN"
       },
+      "bothSides": true,
       "credit": "Savannah grass by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -10935,6 +11011,7 @@
         "key": "Prop/SavanaGrass",
         "variant": "GRASS1_YELLOW_GREEN"
       },
+      "bothSides": true,
       "credit": "Savannah grass by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -10955,6 +11032,7 @@
         "key": "Prop/SavanaGrass",
         "variant": "GRASS2"
       },
+      "bothSides": true,
       "credit": "Savannah grass by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -10975,6 +11053,7 @@
         "key": "Prop/SavanaGrass",
         "variant": "GRASS2_BRIGHT_GREEN"
       },
+      "bothSides": true,
       "credit": "Savannah grass by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -10995,6 +11074,7 @@
         "key": "Prop/SavanaGrass",
         "variant": "GRASS2_DARK_GREEN"
       },
+      "bothSides": true,
       "credit": "Savannah grass by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -11015,6 +11095,7 @@
         "key": "Prop/SavanaGrass",
         "variant": "GRASS2_GREEN"
       },
+      "bothSides": true,
       "credit": "Savannah grass by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -11035,6 +11116,7 @@
         "key": "Prop/SavanaGrass",
         "variant": "GRASS2_YELLOW_GREEN"
       },
+      "bothSides": true,
       "credit": "Savannah grass by Greg Mirles, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -11435,6 +11517,7 @@
         "key": "Prop/SoccerGoal",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Football goal by Laura Paoletti, 2015, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -11835,6 +11918,7 @@
         "key": "Prop/Tent",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Tent by Laura Paoletti, 2012, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -11875,6 +11959,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_BEACH"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -11895,6 +11980,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_DESERT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -11915,6 +12001,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_DRY_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -11935,6 +12022,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_FOREST_FLOOR"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -11955,6 +12043,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_FOREST_FLOOR_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -11975,6 +12064,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_FOREST_FLOOR_RED"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -11995,6 +12085,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12015,6 +12106,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_JUNGLE"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12035,6 +12127,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_MAGIC_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12055,6 +12148,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_MARS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12075,6 +12169,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_MARS_LIGHT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12095,6 +12190,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_MOON"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12115,6 +12211,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_ROCKY_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12135,6 +12232,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_ROCKY_SAND"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12155,6 +12253,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_SAVANA_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12175,6 +12274,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_SAVANA_GRASS_DRY"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12195,6 +12295,7 @@
         "key": "Prop/Terrain",
         "variant": "BLOB_SNOW"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12215,6 +12316,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_BEACH"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12235,6 +12337,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_DESERT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12255,6 +12358,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_DRY_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12275,6 +12379,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_FOREST_FLOOR"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12295,6 +12400,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_FOREST_FLOOR_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12315,6 +12421,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_FOREST_FLOOR_RED"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12335,6 +12442,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12355,6 +12463,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_JUNGLE"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12375,6 +12484,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_MAGIC_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12395,6 +12505,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_MARS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12415,6 +12526,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_MARS_LIGHT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12435,6 +12547,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_MOON"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12455,6 +12568,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_ROCKY_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12475,6 +12589,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_ROCKY_SAND"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12495,6 +12610,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_SAVANA_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12515,6 +12631,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_SAVANA_GRASS_DRY"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12535,6 +12652,7 @@
         "key": "Prop/Terrain",
         "variant": "CRESCENT_SNOW"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12555,6 +12673,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_BEACH"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12575,6 +12694,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_BRICK"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12595,6 +12715,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_DESERT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12615,6 +12736,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_DRY_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12635,6 +12757,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_FOREST_FLOOR"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12655,6 +12778,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_FOREST_FLOOR_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12675,6 +12799,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_FOREST_FLOOR_RED"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12695,6 +12820,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12715,6 +12841,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_ICE"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12735,6 +12862,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_JUNGLE"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12755,6 +12883,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_MAGIC_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12775,6 +12904,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_MARS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12795,6 +12925,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_MARS_LIGHT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12815,6 +12946,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_MOON"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12835,6 +12967,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OCEAN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12855,6 +12988,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OCEAN_NIGHT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12875,6 +13009,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_BEACH"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12895,6 +13030,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_BRICK"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12915,6 +13051,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_DESERT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12935,6 +13072,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_DRY_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12955,6 +13093,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_FOREST_FLOOR"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12975,6 +13114,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_FOREST_FLOOR_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -12995,6 +13135,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_FOREST_FLOOR_RED"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13015,6 +13156,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13035,6 +13177,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_ICE"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13055,6 +13198,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_JUNGLE"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13075,6 +13219,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_MAGIC_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13095,6 +13240,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_MARS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13115,6 +13261,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_MARS_LIGHT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13135,6 +13282,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_MOON"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13155,6 +13303,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_OCEAN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13175,6 +13324,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_OCEAN_NIGHT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13195,6 +13345,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_ROCKY_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13215,6 +13366,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_ROCKY_SAND"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13235,6 +13387,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_SAVANA_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13255,6 +13408,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_SAVANA_GRASS_DRY"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13275,6 +13429,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_SNOW"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13295,6 +13450,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_SWAMP"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13315,6 +13471,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_SWAMP_POISON"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13335,6 +13492,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_SWAMP_WATER"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13355,6 +13513,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_UNDERWATER_SAND"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13375,6 +13534,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_OVAL_WOOD"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13395,6 +13555,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_ROCKY_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13415,6 +13576,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_ROCKY_SAND"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13435,6 +13597,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_SAVANA_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13455,6 +13618,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_SAVANA_GRASS_DRY"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13475,6 +13639,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_SNOW"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13495,6 +13660,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_SWAMP"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13515,6 +13681,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_SWAMP_POISON"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13535,6 +13702,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_SWAMP_WATER"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13555,6 +13723,7 @@
         "key": "Prop/Terrain",
         "variant": "FLAT_WOOD"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13575,6 +13744,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_BEACH"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13595,6 +13765,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_DESERT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13615,6 +13786,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_DRY_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13635,6 +13807,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_FOREST_FLOOR"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13655,6 +13828,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_FOREST_FLOOR_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13675,6 +13849,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_FOREST_FLOOR_RED"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13695,6 +13870,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13715,6 +13891,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_JUNGLE"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13735,6 +13912,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_MAGIC_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13755,6 +13933,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_MARS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13775,6 +13954,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_MARS_LIGHT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13795,6 +13975,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_MOON"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13815,6 +13996,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_ROCKY_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13835,6 +14017,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_ROCKY_SAND"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13855,6 +14038,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_SAVANA_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13875,6 +14059,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_SAVANA_GRASS_DRY"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13895,6 +14080,7 @@
         "key": "Prop/Terrain",
         "variant": "OVAL_SNOW"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13915,6 +14101,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_BEACH"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13935,6 +14122,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_DESERT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13955,6 +14143,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_DRY_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13975,6 +14164,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_FOREST_FLOOR"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -13995,6 +14185,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_FOREST_FLOOR_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14015,6 +14206,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_FOREST_FLOOR_RED"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14035,6 +14227,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14055,6 +14248,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_GRASS_DARK"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14075,6 +14269,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_JUNGLE"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14095,6 +14290,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_MAGIC_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14115,6 +14311,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_MARS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14135,6 +14332,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_MARS_LIGHT"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14155,6 +14353,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_MOON"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14175,6 +14374,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_ROCKY_BROWN"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14195,6 +14395,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_ROCKY_SAND"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14215,6 +14416,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_SAVANA_GRASS"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14235,6 +14437,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_SAVANA_GRASS_DRY"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14255,6 +14458,7 @@
         "key": "Prop/Terrain",
         "variant": "SQUARE_SNOW"
       },
+      "bothSides": true,
       "credit": "Terrain by Matt Kline, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14535,6 +14739,7 @@
         "key": "Prop/Tumbleweed",
         "variant": "WEED_A"
       },
+      "bothSides": true,
       "credit": "Tumbleweed by Ethan Gagorik, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -14555,6 +14760,7 @@
         "key": "Prop/Tumbleweed",
         "variant": "WEED_B"
       },
+      "bothSides": true,
       "credit": "Tumbleweed by Ethan Gagorik, 2013, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {
@@ -15535,6 +15741,7 @@
         "key": "Prop/WychElm",
         "variant": "DEFAULT"
       },
+      "bothSides": true,
       "credit": "Wych elm by Matt Kline, 2014, from Alice 3, Carnegie Mellon University, changed for StoryStage",
       "page": "https://www.alice.org/",
       "fetch": {

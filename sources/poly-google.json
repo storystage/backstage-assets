@@ -719,6 +719,7 @@
       "credit": "Crab by Google, CC BY 3.0, via Poly Pizza",
       "page": "https://poly.pizza/m/1O5Q4pE8X6e",
       "height": 0.1,
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
@@ -883,6 +884,7 @@
       "credit": "Cactus by Google, CC BY 3.0, via Poly Pizza",
       "page": "https://poly.pizza/m/9UCcl_W0Xq3",
       "height": 0.6,
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
@@ -1213,6 +1215,7 @@
       "credit": "Potato by Google, CC BY 3.0, via Poly Pizza",
       "page": "https://poly.pizza/m/2zXFdq69HNj",
       "height": 0.07,
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "50982923f1502a734252ecb29d50f559cceed7b1",
@@ -1456,6 +1459,7 @@
       "credit": "Telescope by Google, CC BY 3.0, via Poly Pizza",
       "page": "https://poly.pizza/m/1ZoSwQQOBJX",
       "height": 1.5,
+      "bothSides": true,
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "50982923f1502a734252ecb29d50f559cceed7b1",

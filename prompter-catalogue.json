@@ -5243,7 +5243,7 @@
       "class": "Biped",
       "name": "Barbarian",
       "joints": "J1",
-      "line": "kaykit/Biped/barbarian: Barbarian, a bearded barbarian in a bear hood and furs [fantasy, adventure] 2.4 m, joints J1",
+      "line": "kaykit/Biped/barbarian: Barbarian, a bearded barbarian in a bear hood and furs [fantasy, adventure, people] 2.4 m, joints J1",
       "short": "kaykit/Biped/barbarian: Barbarian (J1)",
       "words": [
         "barbarian",
@@ -5253,6 +5253,7 @@
         "furs",
         "fantasy",
         "adventure",
+        "people",
         "biped"
       ]
     },
@@ -5262,7 +5263,7 @@
       "class": "Biped",
       "name": "Knight",
       "joints": "J1",
-      "line": "kaykit/Biped/knight: Knight, a knight in a silver helmet and armour, with a red cape [fantasy, adventure, history] 2.47 m, joints J1",
+      "line": "kaykit/Biped/knight: Knight, a knight in a silver helmet and armour, with a red cape [fantasy, adventure, history, people] 2.47 m, joints J1",
       "short": "kaykit/Biped/knight: Knight (J1)",
       "words": [
         "knight",
@@ -5274,6 +5275,7 @@
         "fantasy",
         "adventure",
         "history",
+        "people",
         "biped"
       ]
     },
@@ -5283,7 +5285,7 @@
       "class": "Biped",
       "name": "Mage",
       "joints": "J1",
-      "line": "kaykit/Biped/mage: Mage, a young mage with black hair, in a tall purple pointed hat and robe [fantasy, adventure] 2.72 m, joints J1",
+      "line": "kaykit/Biped/mage: Mage, a young mage with black hair, in a tall purple pointed hat and robe [fantasy, adventure, people] 2.72 m, joints J1",
       "short": "kaykit/Biped/mage: Mage (J1)",
       "words": [
         "mage",
@@ -5297,6 +5299,7 @@
         "robe",
         "fantasy",
         "adventure",
+        "people",
         "biped"
       ]
     },
@@ -5306,7 +5309,7 @@
       "class": "Biped",
       "name": "Rogue",
       "joints": "J1",
-      "line": "kaykit/Biped/rogue: Rogue, a rogue with brown hair, in a green tunic and cloak [fantasy, adventure] 2.19 m, joints J1",
+      "line": "kaykit/Biped/rogue: Rogue, a rogue with brown hair, in a green tunic and cloak [fantasy, adventure, people] 2.19 m, joints J1",
       "short": "kaykit/Biped/rogue: Rogue (J1)",
       "words": [
         "rogue",
@@ -5317,6 +5320,7 @@
         "cloak",
         "fantasy",
         "adventure",
+        "people",
         "biped"
       ]
     },
@@ -5326,7 +5330,7 @@
       "class": "Biped",
       "name": "Hooded rogue",
       "joints": "J1",
-      "line": "kaykit/Biped/rogue-hooded: Hooded rogue, a rogue in a green hood and cloak [fantasy, adventure] 2.25 m, joints J1",
+      "line": "kaykit/Biped/rogue-hooded: Hooded rogue, a rogue in a green hood and cloak [fantasy, adventure, people] 2.25 m, joints J1",
       "short": "kaykit/Biped/rogue-hooded: Hooded rogue (J1)",
       "words": [
         "hooded",
@@ -5336,6 +5340,7 @@
         "cloak",
         "fantasy",
         "adventure",
+        "people",
         "biped"
       ]
     },
@@ -6613,7 +6618,7 @@
       "class": "Biped",
       "name": "Anna",
       "joints": "J2",
-      "line": "osa/Biped/anna: Anna, a young woman with short pink hair, in a black top and red trousers [fantasy, everyday] 1.59 m, joints J2",
+      "line": "osa/Biped/anna: Anna, a young woman with short pink hair, in a black top and red trousers [fantasy, everyday, people] 1.59 m, joints J2",
       "short": "osa/Biped/anna: Anna (J2)",
       "words": [
         "anna",
@@ -6628,6 +6633,7 @@
         "trousers",
         "fantasy",
         "everyday",
+        "people",
         "biped"
       ]
     },
@@ -6637,7 +6643,7 @@
       "class": "Biped",
       "name": "Astro Nacho",
       "joints": "J2",
-      "line": "osa/Biped/astro-nacho: Astro Nacho, an astronaut in a yellow and black spacesuit and a round helmet [fantasy, space] 1.77 m, joints J2",
+      "line": "osa/Biped/astro-nacho: Astro Nacho, an astronaut in a yellow and black spacesuit and a round helmet [fantasy, space, people] 1.77 m, joints J2",
       "short": "osa/Biped/astro-nacho: Astro Nacho (J2)",
       "words": [
         "astro",
@@ -6650,6 +6656,7 @@
         "helmet",
         "fantasy",
         "space",
+        "people",
         "biped"
       ]
     },
@@ -6659,7 +6666,7 @@
       "class": "Biped",
       "name": "Astronaut in yellow",
       "joints": "J2",
-      "line": "osa/Biped/astronaut: Astronaut in yellow, an astronaut in a yellow spacesuit and a round orange helmet with an aerial [everyday, space] 1.36 m, joints J2",
+      "line": "osa/Biped/astronaut: Astronaut in yellow, an astronaut in a yellow spacesuit and a round orange helmet with an aerial [everyday, space, people] 1.36 m, joints J2",
       "short": "osa/Biped/astronaut: Astronaut in yellow (J2)",
       "words": [
         "astronaut",
@@ -6671,6 +6678,7 @@
         "aerial",
         "everyday",
         "space",
+        "people",
         "biped"
       ]
     },
@@ -6743,7 +6751,7 @@
       "class": "Biped",
       "name": "Beach King",
       "joints": "J2",
-      "line": "osa/Biped/beach-king: Beach King, a king in a gold crown, a teal top and pink swim shorts [fantasy, beach] 1.78 m, joints J2",
+      "line": "osa/Biped/beach-king: Beach King, a king in a gold crown, a teal top and pink swim shorts [fantasy, beach, people] 1.78 m, joints J2",
       "short": "osa/Biped/beach-king: Beach King (J2)",
       "words": [
         "beach",
@@ -6756,6 +6764,7 @@
         "swim",
         "shorts",
         "fantasy",
+        "people",
         "biped"
       ]
     },
@@ -6787,7 +6796,7 @@
       "class": "Biped",
       "name": "Blob",
       "joints": "J4",
-      "line": "osa/Biped/blob: Blob, a young man in a purple cap, a white T-shirt and jeans [fantasy, everyday] 1.69 m, joints J4",
+      "line": "osa/Biped/blob: Blob, a young man in a purple cap, a white T-shirt and jeans [fantasy, everyday, people] 1.69 m, joints J4",
       "short": "osa/Biped/blob: Blob (J4)",
       "words": [
         "blob",
@@ -6800,6 +6809,7 @@
         "jeans",
         "fantasy",
         "everyday",
+        "people",
         "biped"
       ]
     },
@@ -7409,7 +7419,7 @@
       "class": "Biped",
       "name": "Cyberpal",
       "joints": "J2",
-      "line": "osa/Biped/cyberpal: Cyberpal, a boy with spiky green hair and goggles, in grey and black clothes [fantasy, everyday] 1.74 m, joints J2",
+      "line": "osa/Biped/cyberpal: Cyberpal, a boy with spiky green hair and goggles, in grey and black clothes [fantasy, everyday, people] 1.74 m, joints J2",
       "short": "osa/Biped/cyberpal: Cyberpal (J2)",
       "words": [
         "cyberpal",
@@ -7423,6 +7433,7 @@
         "clothes",
         "fantasy",
         "everyday",
+        "people",
         "biped"
       ]
     },
@@ -7455,7 +7466,7 @@
       "class": "Biped",
       "name": "Dino kid",
       "joints": "J2",
-      "line": "osa/Biped/dino-kid: Dino kid, a child in a green dinosaur costume [everyday, dinosaurs] 1.24 m, joints J2",
+      "line": "osa/Biped/dino-kid: Dino kid, a child in a green dinosaur costume [everyday, dinosaurs, people] 1.24 m, joints J2",
       "short": "osa/Biped/dino-kid: Dino kid (J2)",
       "words": [
         "dino",
@@ -7466,6 +7477,7 @@
         "costume",
         "everyday",
         "dinosaurs",
+        "people",
         "biped"
       ]
     },
@@ -7494,7 +7506,7 @@
       "class": "Biped",
       "name": "Dream Fighter",
       "joints": "J2",
-      "line": "osa/Biped/dream-fighter: Dream Fighter, a fighter in a green cap and top and baggy pink trousers [fantasy, adventure] 1.74 m, joints J2",
+      "line": "osa/Biped/dream-fighter: Dream Fighter, a fighter in a green cap and top and baggy pink trousers [fantasy, adventure, people] 1.74 m, joints J2",
       "short": "osa/Biped/dream-fighter: Dream Fighter (J2)",
       "words": [
         "dream",
@@ -7507,6 +7519,7 @@
         "trousers",
         "fantasy",
         "adventure",
+        "people",
         "biped"
       ]
     },
@@ -7516,7 +7529,7 @@
       "class": "Biped",
       "name": "Erika",
       "joints": "J2",
-      "line": "osa/Biped/erika: Erika, a woman with long lilac hair and sunglasses, in a green top and grey trousers [everyday] 1.66 m, joints J2",
+      "line": "osa/Biped/erika: Erika, a woman with long lilac hair and sunglasses, in a green top and grey trousers [everyday, people] 1.66 m, joints J2",
       "short": "osa/Biped/erika: Erika (J2)",
       "words": [
         "erika",
@@ -7530,6 +7543,7 @@
         "grey",
         "trousers",
         "everyday",
+        "people",
         "biped"
       ]
     },
@@ -7670,7 +7684,7 @@
       "class": "Biped",
       "name": "Good Knight",
       "joints": "J2",
-      "line": "osa/Biped/good-knight: Good Knight, a knight in a dark helmet and a green tunic [fantasy, history] 1.89 m, joints J2",
+      "line": "osa/Biped/good-knight: Good Knight, a knight in a dark helmet and a green tunic [fantasy, history, people] 1.89 m, joints J2",
       "short": "osa/Biped/good-knight: Good Knight (J2)",
       "words": [
         "good",
@@ -7681,6 +7695,7 @@
         "tunic",
         "fantasy",
         "history",
+        "people",
         "biped"
       ]
     },
@@ -7690,7 +7705,7 @@
       "class": "Biped",
       "name": "Jenny",
       "joints": "J2",
-      "line": "osa/Biped/jenny: Jenny, a young woman with long teal hair, in a grey top and dark trousers [fantasy, everyday] 1.66 m, joints J2",
+      "line": "osa/Biped/jenny: Jenny, a young woman with long teal hair, in a grey top and dark trousers [fantasy, everyday, people] 1.66 m, joints J2",
       "short": "osa/Biped/jenny: Jenny (J2)",
       "words": [
         "jenny",
@@ -7705,6 +7720,7 @@
         "trousers",
         "fantasy",
         "everyday",
+        "people",
         "biped"
       ]
     },
@@ -7714,7 +7730,7 @@
       "class": "Biped",
       "name": "Joker Dude",
       "joints": "J4",
-      "line": "osa/Biped/joker-dude: Joker Dude, a jester in a red and green hat with bells and a white collar [fantasy, fairy tale] 1.56 m, joints J4",
+      "line": "osa/Biped/joker-dude: Joker Dude, a jester in a red and green hat with bells and a white collar [fantasy, fairy tale, people] 1.56 m, joints J4",
       "short": "osa/Biped/joker-dude: Joker Dude (J4)",
       "words": [
         "joker",
@@ -7729,6 +7745,7 @@
         "fantasy",
         "fairy",
         "tale",
+        "people",
         "biped"
       ]
     },
@@ -7782,7 +7799,7 @@
       "class": "Biped",
       "name": "Kyle",
       "joints": "J2",
-      "line": "osa/Biped/kyle: Kyle, a man with a red quiff, in a navy T-shirt and blue trousers [everyday] 1.67 m, joints J2",
+      "line": "osa/Biped/kyle: Kyle, a man with a red quiff, in a navy T-shirt and blue trousers [everyday, people] 1.67 m, joints J2",
       "short": "osa/Biped/kyle: Kyle (J2)",
       "words": [
         "kyle",
@@ -7794,6 +7811,7 @@
         "blue",
         "trousers",
         "everyday",
+        "people",
         "biped"
       ]
     },
@@ -8115,7 +8133,7 @@
       "class": "Biped",
       "name": "Olivia",
       "joints": "J2",
-      "line": "osa/Biped/olivia: Olivia, a woman in a gold hood and a black and gold costume [everyday] 1.67 m, joints J2",
+      "line": "osa/Biped/olivia: Olivia, a woman in a gold hood and a black and gold costume [everyday, people] 1.67 m, joints J2",
       "short": "osa/Biped/olivia: Olivia (J2)",
       "words": [
         "olivia",
@@ -8125,6 +8143,7 @@
         "black",
         "costume",
         "everyday",
+        "people",
         "biped"
       ]
     },
@@ -8237,7 +8256,7 @@
       "class": "Biped",
       "name": "Ranchu",
       "joints": "J2",
-      "line": "osa/Biped/ranchu: Ranchu, a woman in a goldfish costume with orange fins [fantasy, sea] 2.05 m, joints J2",
+      "line": "osa/Biped/ranchu: Ranchu, a woman in a goldfish costume with orange fins [fantasy, sea, people] 2.05 m, joints J2",
       "short": "osa/Biped/ranchu: Ranchu (J2)",
       "words": [
         "ranchu",
@@ -8248,6 +8267,7 @@
         "fins",
         "fantasy",
         "sea",
+        "people",
         "biped"
       ]
     },
@@ -8257,7 +8277,7 @@
       "class": "Biped",
       "name": "Robert",
       "joints": "J2",
-      "line": "osa/Biped/robert: Robert, a man with a pink beard, in a dark green T-shirt and turquoise trousers [everyday] 1.61 m, joints J2",
+      "line": "osa/Biped/robert: Robert, a man with a pink beard, in a dark green T-shirt and turquoise trousers [everyday, people] 1.61 m, joints J2",
       "short": "osa/Biped/robert: Robert (J2)",
       "words": [
         "robert",
@@ -8270,6 +8290,7 @@
         "turquoise",
         "trousers",
         "everyday",
+        "people",
         "biped"
       ]
     },
@@ -8279,7 +8300,7 @@
       "class": "Biped",
       "name": "Pirate Rose",
       "joints": "J2",
-      "line": "osa/Biped/rose: Pirate Rose, a pirate in a black three-cornered hat, a striped top, red shorts and tall boots [everyday] 1.66 m, joints J2",
+      "line": "osa/Biped/rose: Pirate Rose, a pirate in a black three-cornered hat, a striped top, red shorts and tall boots [everyday, people] 1.66 m, joints J2",
       "short": "osa/Biped/rose: Pirate Rose (J2)",
       "words": [
         "pirate",
@@ -8295,6 +8316,7 @@
         "tall",
         "boots",
         "everyday",
+        "people",
         "biped"
       ]
     },
@@ -8663,7 +8685,7 @@
       "class": "Biped",
       "name": "Little Red Riding Hood",
       "joints": "J26",
-      "line": "sketchfab/Biped/red-riding-hood: Little Red Riding Hood, Little Red Riding Hood, a small girl in a long red hooded cloak [storybook, fairy tale] 1.2 m, joints J26",
+      "line": "sketchfab/Biped/red-riding-hood: Little Red Riding Hood, Little Red Riding Hood, a small girl in a long red hooded cloak [storybook, fairy tale, people] 1.2 m, joints J26",
       "short": "sketchfab/Biped/red-riding-hood: Little Red Riding Hood (J26)",
       "words": [
         "little",
@@ -8678,6 +8700,7 @@
         "storybook",
         "fairy",
         "tale",
+        "people",
         "biped"
       ]
     },
@@ -8687,7 +8710,7 @@
       "class": "Biped",
       "name": "Anansi",
       "joints": "J1",
-      "line": "storybook/Biped/anansi: Anansi, Anansi the Akan trickster: a man in orange and purple, with a striped headwrap and eight striped spider legs [storybook, folk tale, West African] 2.24 m, joints J1",
+      "line": "storybook/Biped/anansi: Anansi, Anansi the Akan trickster: a man in orange and purple, with a striped headwrap and eight striped spider legs [storybook, folk tale, West African, people] 2.24 m, joints J1",
       "short": "storybook/Biped/anansi: Anansi (J1)",
       "words": [
         "anansi",
@@ -8706,6 +8729,7 @@
         "tale",
         "west",
         "african",
+        "people",
         "biped"
       ]
     },
@@ -8715,7 +8739,7 @@
       "class": "Biped",
       "name": "Beowulf",
       "joints": "J1",
-      "line": "storybook/Biped/beowulf: Beowulf, Beowulf the hero, bearded, in a bear hood and furs [storybook, legend, myth, history] 2.4 m, joints J1",
+      "line": "storybook/Biped/beowulf: Beowulf, Beowulf the hero, bearded, in a bear hood and furs [storybook, legend, myth, history, people] 2.4 m, joints J1",
       "short": "storybook/Biped/beowulf: Beowulf (J1)",
       "words": [
         "beowulf",
@@ -8728,6 +8752,7 @@
         "legend",
         "myth",
         "history",
+        "people",
         "biped"
       ]
     },
@@ -8737,7 +8762,7 @@
       "class": "Biped",
       "name": "Branwen",
       "joints": "J1",
-      "line": "storybook/Biped/branwen: Branwen, Branwen of the Mabinogion, a young woman with long dark hair, in a long blue dress and cloak, with a gold circlet [storybook, legend, myth, Welsh] 2.19 m, joints J1",
+      "line": "storybook/Biped/branwen: Branwen, Branwen of the Mabinogion, a young woman with long dark hair, in a long blue dress and cloak, with a gold circlet [storybook, legend, myth, Welsh, people] 2.19 m, joints J1",
       "short": "storybook/Biped/branwen: Branwen (J1)",
       "words": [
         "branwen",
@@ -8756,6 +8781,7 @@
         "legend",
         "myth",
         "welsh",
+        "people",
         "biped"
       ]
     },
@@ -8765,7 +8791,7 @@
       "class": "Biped",
       "name": "The doctor",
       "joints": "J1",
-      "line": "storybook/Biped/doctor-watson: The doctor, a doctor with a grey beard and moustache, in a black bowler hat and a green coat [storybook, mystery, Victorian] 2.25 m, joints J1",
+      "line": "storybook/Biped/doctor-watson: The doctor, a doctor with a grey beard and moustache, in a black bowler hat and a green coat [storybook, mystery, Victorian, people] 2.25 m, joints J1",
       "short": "storybook/Biped/doctor-watson: The doctor (J1)",
       "words": [
         "doctor",
@@ -8780,6 +8806,7 @@
         "storybook",
         "mystery",
         "victorian",
+        "people",
         "biped"
       ]
     },
@@ -8789,7 +8816,7 @@
       "class": "Biped",
       "name": "Fionn mac Cumhaill",
       "joints": "J1",
-      "line": "storybook/Biped/fionn-mac-cumhaill: Fionn mac Cumhaill, Fionn mac Cumhaill, the Irish and Scottish giant, bearded, in furs [storybook, legend, myth] 5 m, joints J1",
+      "line": "storybook/Biped/fionn-mac-cumhaill: Fionn mac Cumhaill, Fionn mac Cumhaill, the Irish and Scottish giant, bearded, in furs [storybook, legend, myth, people] 5 m, joints J1",
       "short": "storybook/Biped/fionn-mac-cumhaill: Fionn mac Cumhaill (J1)",
       "words": [
         "fionn",
@@ -8803,6 +8830,7 @@
         "storybook",
         "legend",
         "myth",
+        "people",
         "biped"
       ]
     },
@@ -8812,7 +8840,7 @@
       "class": "Biped",
       "name": "King Arthur",
       "joints": "J1",
-      "line": "storybook/Biped/king-arthur: King Arthur, King Arthur, fair-haired and bareheaded, in armour and a red cape [storybook, legend, myth, history] 2.31 m, joints J1",
+      "line": "storybook/Biped/king-arthur: King Arthur, King Arthur, fair-haired and bareheaded, in armour and a red cape [storybook, legend, myth, history, people] 2.31 m, joints J1",
       "short": "storybook/Biped/king-arthur: King Arthur (J1)",
       "words": [
         "king",
@@ -8827,6 +8855,7 @@
         "legend",
         "myth",
         "history",
+        "people",
         "biped"
       ]
     },
@@ -8836,7 +8865,7 @@
       "class": "Biped",
       "name": "Maid Marian",
       "joints": "J1",
-      "line": "storybook/Biped/maid-marian: Maid Marian, Maid Marian, a young woman with long brown hair, in a long crimson dress and cloak, with a gold circlet [storybook, legend, folk tale] 2.19 m, joints J1",
+      "line": "storybook/Biped/maid-marian: Maid Marian, Maid Marian, a young woman with long brown hair, in a long crimson dress and cloak, with a gold circlet [storybook, legend, folk tale, people] 2.19 m, joints J1",
       "short": "storybook/Biped/maid-marian: Maid Marian (J1)",
       "words": [
         "maid",
@@ -8855,6 +8884,7 @@
         "legend",
         "folk",
         "tale",
+        "people",
         "biped"
       ]
     },
@@ -8864,7 +8894,7 @@
       "class": "Biped",
       "name": "Medusa",
       "joints": "J1",
-      "line": "storybook/Biped/medusa: Medusa, Medusa of the Greek myths, a young woman in a long white dress, with green snakes for hair [storybook, myth, Greek] 2.44 m, joints J1",
+      "line": "storybook/Biped/medusa: Medusa, Medusa of the Greek myths, a young woman in a long white dress, with green snakes for hair [storybook, myth, Greek, people] 2.44 m, joints J1",
       "short": "storybook/Biped/medusa: Medusa (J1)",
       "words": [
         "medusa",
@@ -8880,6 +8910,7 @@
         "hair",
         "storybook",
         "myth",
+        "people",
         "biped"
       ]
     },
@@ -8889,7 +8920,7 @@
       "class": "Biped",
       "name": "Merlin",
       "joints": "J1",
-      "line": "storybook/Biped/merlin: Merlin, Merlin the wizard, young, with black hair, in a tall purple pointed hat and robe [storybook, legend, myth, fantasy] 2.72 m, joints J1",
+      "line": "storybook/Biped/merlin: Merlin, Merlin the wizard, young, with black hair, in a tall purple pointed hat and robe [storybook, legend, myth, fantasy, people] 2.72 m, joints J1",
       "short": "storybook/Biped/merlin: Merlin (J1)",
       "words": [
         "merlin",
@@ -8906,6 +8937,7 @@
         "legend",
         "myth",
         "fantasy",
+        "people",
         "biped"
       ]
     },
@@ -8915,7 +8947,7 @@
       "class": "Biped",
       "name": "Robin Hood",
       "joints": "J1",
-      "line": "storybook/Biped/robin-hood: Robin Hood, Robin Hood, the outlaw of Sherwood Forest, in a green hood and cloak [storybook, legend, history] 2.25 m, joints J1",
+      "line": "storybook/Biped/robin-hood: Robin Hood, Robin Hood, the outlaw of Sherwood Forest, in a green hood and cloak [storybook, legend, history, people] 2.25 m, joints J1",
       "short": "storybook/Biped/robin-hood: Robin Hood (J1)",
       "words": [
         "robin",
@@ -8928,6 +8960,7 @@
         "storybook",
         "legend",
         "history",
+        "people",
         "biped"
       ]
     },
@@ -8937,7 +8970,7 @@
       "class": "Biped",
       "name": "Selkie",
       "joints": "J1",
-      "line": "storybook/Biped/selkie: Selkie, a selkie, a seal-woman of Scottish and Irish tales, in a silver-grey hooded sealskin cloak [storybook, folk tale, myth, sea] 2.25 m, joints J1",
+      "line": "storybook/Biped/selkie: Selkie, a selkie, a seal-woman of Scottish and Irish tales, in a silver-grey hooded sealskin cloak [storybook, folk tale, myth, sea, people] 2.25 m, joints J1",
       "short": "storybook/Biped/selkie: Selkie (J1)",
       "words": [
         "selkie",
@@ -8956,6 +8989,7 @@
         "tale",
         "myth",
         "sea",
+        "people",
         "biped"
       ]
     },
@@ -8965,7 +8999,7 @@
       "class": "Biped",
       "name": "The detective",
       "joints": "J1",
-      "line": "storybook/Biped/sherlock-holmes: The detective, a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass [storybook, mystery, Victorian] 2.2 m, joints J1",
+      "line": "storybook/Biped/sherlock-holmes: The detective, a detective with black hair, in a tweed deerstalker and a brown cape coat, holding a magnifying glass [storybook, mystery, Victorian, people] 2.25 m, joints J1",
       "short": "storybook/Biped/sherlock-holmes: The detective (J1)",
       "words": [
         "detective",
@@ -8982,6 +9016,7 @@
         "storybook",
         "mystery",
         "victorian",
+        "people",
         "biped"
       ]
     },
@@ -8991,7 +9026,7 @@
       "class": "Biped",
       "name": "Pirate",
       "joints": "J2",
-      "line": "storystage/Biped/pirate: Pirate, an older pirate in a red headscarf and an eye patch, with an orange shirt, a brown waistcoat, jeans and tall black boots [sea, fantasy] 1.75 m, joints J2",
+      "line": "storystage/Biped/pirate: Pirate, an older pirate in a red headscarf and an eye patch, with an orange shirt, a brown waistcoat, jeans and tall black boots [sea, fantasy, people] 1.75 m, joints J2",
       "short": "storystage/Biped/pirate: Pirate (J2)",
       "words": [
         "pirate",
@@ -9010,6 +9045,7 @@
         "boots",
         "sea",
         "fantasy",
+        "people",
         "biped"
       ]
     },
@@ -9019,7 +9055,7 @@
       "class": "Biped",
       "name": "Seed-san",
       "joints": "J27",
-      "line": "vrmc/Biped/seed-san: Seed-san, a young woman with short dark hair, in a white and blue jumpsuit, with a robot arm on her back [everyday, space] 1.58 m, joints J27",
+      "line": "vrmc/Biped/seed-san: Seed-san, a young woman with short dark hair, in a white and blue jumpsuit, with a robot arm on her back [everyday, space, people] 1.58 m, joints J27",
       "short": "vrmc/Biped/seed-san: Seed-san (J27)",
       "words": [
         "seed",
@@ -9037,6 +9073,7 @@
         "back",
         "everyday",
         "space",
+        "people",
         "biped"
       ]
     },
@@ -9046,13 +9083,14 @@
       "class": "Biped",
       "name": "Alice, Carnegie Mellon",
       "joints": "J60",
-      "line": "alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon [alice] 1.42 m, joints J60",
+      "line": "alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon [alice, people] 1.42 m, joints J60",
       "short": "alice/Biped/alice-carnegie-mellon: Alice, Carnegie Mellon (J60)",
       "alice": "Biped/Alice",
       "words": [
         "alice",
         "carnegie",
         "mellon",
+        "people",
         "biped"
       ]
     },
@@ -9062,12 +9100,13 @@
       "class": "Biped",
       "name": "Alice, Wonderland",
       "joints": "J60",
-      "line": "alice/Biped/alice-wonderland: Alice, Wonderland [alice] 1.42 m, joints J60",
+      "line": "alice/Biped/alice-wonderland: Alice, Wonderland [alice, people] 1.42 m, joints J60",
       "short": "alice/Biped/alice-wonderland: Alice, Wonderland (J60)",
       "alice": "Biped/Alice",
       "words": [
         "alice",
         "wonderland",
+        "people",
         "biped"
       ]
     },
@@ -9189,12 +9228,13 @@
       "class": "Biped",
       "name": "Freya (Alice)",
       "joints": "J67",
-      "line": "alice/Biped/freya: Freya (Alice) [alice] 1.48 m, joints J67",
+      "line": "alice/Biped/freya: Freya (Alice) [alice, people] 1.48 m, joints J67",
       "short": "alice/Biped/freya: Freya (Alice) (J67)",
       "alice": "Biped/Freya",
       "words": [
         "freya",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9335,13 +9375,14 @@
       "class": "Biped",
       "name": "Ice skater",
       "joints": "J71",
-      "line": "alice/Biped/ice-skater: Ice skater [alice] 1.56 m, joints J71",
+      "line": "alice/Biped/ice-skater: Ice skater [alice, people] 1.56 m, joints J71",
       "short": "alice/Biped/ice-skater: Ice skater (J71)",
       "alice": "Biped/IceSkater",
       "words": [
         "ice",
         "skater",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9351,12 +9392,13 @@
       "class": "Biped",
       "name": "Loki",
       "joints": "J72",
-      "line": "alice/Biped/loki: Loki [alice] 1.77 m, joints J72",
+      "line": "alice/Biped/loki: Loki [alice, people] 1.77 m, joints J72",
       "short": "alice/Biped/loki: Loki (J72)",
       "alice": "Biped/Loki",
       "words": [
         "loki",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9366,13 +9408,14 @@
       "class": "Biped",
       "name": "Mad hatter",
       "joints": "J73",
-      "line": "alice/Biped/mad-hatter: Mad hatter [alice] 1.93 m, joints J73",
+      "line": "alice/Biped/mad-hatter: Mad hatter [alice, people] 1.93 m, joints J73",
       "short": "alice/Biped/mad-hatter: Mad hatter (J73)",
       "alice": "Biped/MadHatter",
       "words": [
         "mad",
         "hatter",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9413,12 +9456,13 @@
       "class": "Biped",
       "name": "Odin",
       "joints": "J76",
-      "line": "alice/Biped/odin: Odin [alice] 1.91 m, joints J76",
+      "line": "alice/Biped/odin: Odin [alice, people] 1.91 m, joints J76",
       "short": "alice/Biped/odin: Odin (J76)",
       "alice": "Biped/Odin",
       "words": [
         "odin",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9759,13 +9803,14 @@
       "class": "Biped",
       "name": "Queen of hearts",
       "joints": "J81",
-      "line": "alice/Biped/queen-of-hearts: Queen of hearts [alice] 1.97 m, joints J81",
+      "line": "alice/Biped/queen-of-hearts: Queen of hearts [alice, people] 1.97 m, joints J81",
       "short": "alice/Biped/queen-of-hearts: Queen of hearts (J81)",
       "alice": "Biped/QueenOfHearts",
       "words": [
         "queen",
         "hearts",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9775,12 +9820,13 @@
       "class": "Biped",
       "name": "Skadi",
       "joints": "J82",
-      "line": "alice/Biped/skadi: Skadi [alice] 1.95 m, joints J82",
+      "line": "alice/Biped/skadi: Skadi [alice, people] 1.95 m, joints J82",
       "short": "alice/Biped/skadi: Skadi (J82)",
       "alice": "Biped/Skadi",
       "words": [
         "skadi",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9869,12 +9915,13 @@
       "class": "Biped",
       "name": "Thor",
       "joints": "J87",
-      "line": "alice/Biped/thor: Thor [alice] 1.88 m, joints J87",
+      "line": "alice/Biped/thor: Thor [alice, people] 1.88 m, joints J87",
       "short": "alice/Biped/thor: Thor (J87)",
       "alice": "Biped/Thor",
       "words": [
         "thor",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9929,12 +9976,13 @@
       "class": "Biped",
       "name": "Valkyrie",
       "joints": "J91",
-      "line": "alice/Biped/valkyrie: Valkyrie [alice] 1.99 m, joints J91",
+      "line": "alice/Biped/valkyrie: Valkyrie [alice, people] 1.99 m, joints J91",
       "short": "alice/Biped/valkyrie: Valkyrie (J91)",
       "alice": "Biped/Valkyrie",
       "words": [
         "valkyrie",
         "alice",
+        "people",
         "biped"
       ]
     },
@@ -9960,12 +10008,13 @@
       "class": "Biped",
       "name": "Witch",
       "joints": "J93",
-      "line": "alice/Biped/witch: Witch [alice] 1.49 m, joints J93",
+      "line": "alice/Biped/witch: Witch [alice, people] 1.49 m, joints J93",
       "short": "alice/Biped/witch: Witch (J93)",
       "alice": "Biped/Witch",
       "words": [
         "witch",
         "alice",
+        "people",
         "biped"
       ]
     },

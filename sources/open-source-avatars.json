@@ -7,7 +7,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "everyday"
+        "everyday",
+        "people"
       ],
       "description": "a pirate in a black three-cornered hat, a striped top, red shorts and tall boots",
       "licence": "CC0-1.0",
@@ -24,7 +25,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "everyday"
+        "everyday",
+        "people"
       ],
       "description": "a man with a pink beard, in a dark green T-shirt and turquoise trousers",
       "licence": "CC0-1.0",
@@ -41,7 +43,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "everyday"
+        "everyday",
+        "people"
       ],
       "description": "a woman in a gold hood and a black and gold costume",
       "licence": "CC0-1.0",
@@ -75,7 +78,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "everyday"
+        "everyday",
+        "people"
       ],
       "description": "a woman with long lilac hair and sunglasses, in a green top and grey trousers",
       "licence": "CC0-1.0",
@@ -92,7 +96,8 @@
       "class": "Biped",
       "section": "cast",
       "themes": [
-        "everyday"
+        "everyday",
+        "people"
       ],
       "description": "a man with a red quiff, in a navy T-shirt and blue trousers",
       "licence": "CC0-1.0",
@@ -110,7 +115,8 @@
       "section": "cast",
       "themes": [
         "everyday",
-        "space"
+        "space",
+        "people"
       ],
       "description": "an astronaut in a yellow spacesuit and a round orange helmet with an aerial",
       "licence": "CC0-1.0",
@@ -164,7 +170,8 @@
       "section": "cast",
       "themes": [
         "everyday",
-        "dinosaurs"
+        "dinosaurs",
+        "people"
       ],
       "description": "a child in a green dinosaur costume",
       "licence": "CC0-1.0",
@@ -200,7 +207,8 @@
       "section": "cast",
       "themes": [
         "fantasy",
-        "history"
+        "history",
+        "people"
       ],
       "description": "a knight in a dark helmet and a green tunic",
       "licence": "CC0-1.0",
@@ -308,7 +316,8 @@
       "section": "cast",
       "themes": [
         "fantasy",
-        "everyday"
+        "everyday",
+        "people"
       ],
       "description": "a boy with spiky green hair and goggles, in grey and black clothes",
       "licence": "CC0-1.0",
@@ -686,7 +695,8 @@
       "section": "cast",
       "themes": [
         "fantasy",
-        "beach"
+        "beach",
+        "people"
       ],
       "description": "a king in a gold crown, a teal top and pink swim shorts",
       "licence": "CC0-1.0",
@@ -758,7 +768,8 @@
       "section": "cast",
       "themes": [
         "fantasy",
-        "everyday"
+        "everyday",
+        "people"
       ],
       "description": "a young man in a purple cap, a white T-shirt and jeans",
       "licence": "CC0-1.0",
@@ -920,7 +931,8 @@
       "section": "cast",
       "themes": [
         "fantasy",
-        "fairy tale"
+        "fairy tale",
+        "people"
       ],
       "description": "a jester in a red and green hat with bells and a white collar",
       "licence": "CC0-1.0",
@@ -1208,7 +1220,8 @@
       "section": "cast",
       "themes": [
         "fantasy",
-        "space"
+        "space",
+        "people"
       ],
       "description": "an astronaut in a yellow and black spacesuit and a round helmet",
       "licence": "CC0-1.0",
@@ -1226,7 +1239,8 @@
       "section": "cast",
       "themes": [
         "fantasy",
-        "everyday"
+        "everyday",
+        "people"
       ],
       "description": "a young woman with short pink hair, in a black top and red trousers",
       "licence": "CC0-1.0",
@@ -1388,7 +1402,8 @@
       "section": "cast",
       "themes": [
         "fantasy",
-        "everyday"
+        "everyday",
+        "people"
       ],
       "description": "a young woman with long teal hair, in a grey top and dark trousers",
       "licence": "CC0-1.0",
@@ -1496,7 +1511,8 @@
       "section": "cast",
       "themes": [
         "fantasy",
-        "adventure"
+        "adventure",
+        "people"
       ],
       "description": "a fighter in a green cap and top and baggy pink trousers",
       "licence": "CC0-1.0",
@@ -1514,7 +1530,8 @@
       "section": "cast",
       "themes": [
         "fantasy",
-        "sea"
+        "sea",
+        "people"
       ],
       "description": "a woman in a goldfish costume with orange fins",
       "licence": "CC0-1.0",

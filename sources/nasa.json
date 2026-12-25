@@ -100,6 +100,7 @@
       "credit": "Gemini spacesuit by NASA/Michael D. Carbajal (public domain)",
       "page": "https://science.nasa.gov/3d-resources/gemini-spacesuit/",
       "height": 1.8,
+      "bothSides": true,
       "fetch": {
         "github": "nasa/NASA-3D-Resources",
         "commit": "11ebb4ee043715aefbba6aeec8a61746fad67fa7",
