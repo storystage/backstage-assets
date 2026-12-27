@@ -25458,15 +25458,15 @@
     "fetched": [
       {
         "url": "generated:makehuman/p26.glb",
-        "sha256": "d431aa2bc535f89e7d70d9f05a7e21393a04779c94e7b2a6afb59d2a72f867b7"
+        "sha256": "135cc38a7a03999f594f4b5c47e169a77bcd01868c196ab1e3cbbb066c08df2a"
       }
     ],
-    "retrieved": "2026-12-22",
+    "retrieved": "2026-12-27",
     "vrm": null,
-    "triangles": 19989,
+    "triangles": 19988,
     "textureMaxPx": 1024,
     "fetchedSize": {
-      "triangles": 41218,
+      "triangles": 39732,
       "textureMaxPx": 1024
     },
     "fitsBudget": true,
@@ -25554,15 +25554,15 @@
     "fetched": [
       {
         "url": "generated:makehuman/p30.glb",
-        "sha256": "b2fec96095786d389d44031aecd8a2b918f61ac20579614ef6702a01db95cc7f"
+        "sha256": "1825e6cb75a7111d557b5b5fe4a980ab28d4570022f71ac48ae4cb280bc1815b"
       }
     ],
-    "retrieved": "2026-12-22",
+    "retrieved": "2026-12-27",
     "vrm": null,
-    "triangles": 19990,
+    "triangles": 19989,
     "textureMaxPx": 1024,
     "fetchedSize": {
-      "triangles": 38126,
+      "triangles": 36640,
       "textureMaxPx": 1024
     },
     "fitsBudget": true,
@@ -25602,15 +25602,15 @@
     "fetched": [
       {
         "url": "generated:makehuman/p32.glb",
-        "sha256": "b0b65ba4909df87fe9565349efa227170ebe47bda536d67f77e197cf1a210d6d"
+        "sha256": "6b2b58d6f65a60bf31a19f14a070f0aeac2bd6eb15f458f023f4672b8e5eb93e"
       }
     ],
-    "retrieved": "2026-12-22",
+    "retrieved": "2026-12-27",
     "vrm": null,
-    "triangles": 19989,
+    "triangles": 19988,
     "textureMaxPx": 1024,
     "fetchedSize": {
-      "triangles": 35198,
+      "triangles": 33712,
       "textureMaxPx": 1024
     },
     "fitsBudget": true,
