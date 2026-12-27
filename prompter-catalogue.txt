@@ -837,9 +837,11 @@ Props
     sketchfab/Prop/stalagmite-wide: Wide stalagmite, a broad lump of dark, mossy rock that grows up from a cave floor [nature, adventure, spooky] 1.7 m, no joints
     smithsonian/Prop/lincoln-patent-model: Lincoln's patent model, Abraham Lincoln's wooden model of a boat with floats to lift it over shallow water [inventions, history] 0.25 m, no joints
     smithsonian/Prop/morse-telegraph-key: Morse telegraph key, an early telegraph key on a wooden base, for sending Morse code [inventions, history] 0.08 m, no joints
+    storystage/Prop/adults-bed: Adult's bed, a wooden bed for an adult, its blue cover shaped over them; they lie facing the same way as the bed [home] 1.15 m, no joints
     storystage/Prop/bandage: Bandage, a roll of white bandage with its end pulled out [health, school] 0.06 m, no joints
     storystage/Prop/canvas: Blank canvas, a blank white canvas on a wooden frame [art, school] 0.8 m, no joints
     storystage/Prop/chest-of-drawers: Chest of drawers, a wooden chest of six drawers [home] 0.89 m, no joints
+    storystage/Prop/childs-bed: Child's bed, a wooden bed for a child, its turquoise cover shaped over them; they lie facing the same way as the bed [home] 0.96 m, no joints
     storystage/Prop/clothes-rail: Clothes rail, a metal rail of clothes in many colours [home, shops] 1.62 m, no joints
     storystage/Prop/cot: Cot, a wooden baby's cot with bars and a blue blanket [home] 1.06 m, no joints
     storystage/Prop/desktop-computer: Desktop computer, a computer screen with a keyboard and a mouse [home, office] 0.42 m, no joints

@@ -20,6 +20,8 @@ Simple models S4 made in Blender with `make.py`, for things nobody offers well o
 | `cot.glb` | Cot | nothing else | CC0 1.0 | `d09ec4f2c3f17604436c3ae5f695d5bad433d849b0623cb4b11aa4ff81f8a458` |
 | `chest-of-drawers.glb` | Chest of drawers | nothing else | CC0 1.0 | `6faa9bdbaaf399ca91a74f5346bd4020fc61881debd229451b9eff1472021109` |
 | `double-bed.glb` | Double bed | [Kenney's Furniture Kit](https://www.kenney.nl/assets/furniture-kit) (CC0): the double bed, at its real size | CC0 1.0 | `bee432286966a5058dfcc563dbd79dae1def2957c544fc177b4d33467731228d` |
+| `childs-bed.glb` | Child's bed | nothing else (`beds.py`) | CC0 1.0 | `dfc194a12a667f4e9e24af913505f2ea22c5e4a9f732692e5f8b8cc771cbc2e1` |
+| `adults-bed.glb` | Adult's bed | nothing else (`beds.py`) | CC0 1.0 | `52404efe2d7b83db61524cbf4df14a08a08e3633229208ae9dcde88f3647c918` |
 | `desktop-computer.glb` | Desktop computer | [Kenney's Furniture Kit](https://www.kenney.nl/assets/furniture-kit) (CC0): a screen, a keyboard and a mouse | CC0 1.0 | `550aa8626485f207c80d931d29811ee894c9703be637791090bbaf35958ce62b` |
 | `joshua-tree.glb` | Joshua tree | one tree of [Joshua Trees FREE Low Poly](https://sketchfab.com/3d-models/joshua-trees-free-low-poly-4a377183ab884f508c0d3f3eba48a993) by LordSamueliSolo | CC BY 4.0 | `3deb4fd5eff5786f665f1982482899b93f33bdd976024160870728214589c9b3` |
 | `potted-sunflower.glb` | Sunflower in a pot | [Sunflower low poly](https://sketchfab.com/3d-models/sunflower-low-poly-0615fb09b7cd424d99d89f7c6e35eec3) by turtlemode, with a pot added | CC BY 4.0 | `55dca45efc2ec47c40a5a11ed7ae391fac8c8b0fcd006d0047c67b35dda4c9cc` |
@@ -48,6 +50,8 @@ Simple models S4 made in Blender with `make.py`, for things nobody offers well o
 The Sketchfab models were downloaded from their pages in the owner's browser, signed in, and each licence read in the `license.txt` that came with it. `make.py` also turned the helicopter in `../poly-google` from the OBJ file its page gives into a `.glb`.
 
 `pirate.py` dressed Ravi as the pirate: the headscarf, waistcoat, sash and boots are cut from the model's own head and clothes, so they move with the skeleton. The pirate carries no weapon.
+
+**The two beds** (27 December 2026) have covers that go over somebody lying in them, and a pillow pressed in where the head goes. `beds.py` shapes both around `lying.json`: where eight of Backstage's people are once "lie down" has played on StoryStage's stage, four children from 1.0 to 1.44 m tall and four adults from 1.59 to 1.89 m. Somebody turned the same way as the bed lies with their head on the pillow. They go on the middle line, with their feet at the mattress's height: 0.42 m up and 0.24 m back from the middle in the child's bed, and 0.5 m up and 0.38 m back in the adult's.
 
 **The eight children in costume** (owner, 24 and 25 December 2026) take the place of The Sims 2's children in costume when an Alice world is brought in, and are in Backstage for anyone. Each is one of Backstage's own children, the same age and size. `children/shirts.py` fits them with Rhys's shirt and jeans, then `children/pirates.py` or `children/astronauts.py` dresses them. The owner asked for each pirate to have something of their own: Amara a neckerchief and a telescope, Isla a parrot, Kofi a captain's hat, and Rhys an eye patch. None has a weapon.
 

@@ -40367,6 +40367,30 @@
       "animations": []
     }
   },
+  "storystage/Prop/adults-bed": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4c15cfbcb772d450bfc57bae9584c820991f7da5/originals/made/adults-bed.glb",
+        "sha256": "52404efe2d7b83db61524cbf4df14a08a08e3633229208ae9dcde88f3647c918"
+      }
+    ],
+    "retrieved": "2026-12-27",
+    "vrm": null,
+    "triangles": 7120,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 7120,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "storystage/Prop/bandage": {
     "source": "storystage",
     "fetched": [
@@ -40501,6 +40525,30 @@
     "textureMaxPx": 0,
     "fetchedSize": {
       "triangles": 1776,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/childs-bed": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/4c15cfbcb772d450bfc57bae9584c820991f7da5/originals/made/childs-bed.glb",
+        "sha256": "dfc194a12a667f4e9e24af913505f2ea22c5e4a9f732692e5f8b8cc771cbc2e1"
+      }
+    ],
+    "retrieved": "2026-12-27",
+    "vrm": null,
+    "triangles": 7120,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 7120,
       "textureMaxPx": 0
     },
     "fitsBudget": true,

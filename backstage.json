@@ -112063,6 +112063,53 @@
       ]
     },
     {
+      "id": "storystage/Prop/adults-bed",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Adult's bed",
+      "themes": [
+        "home"
+      ],
+      "description": "a wooden bed for an adult, its blue cover shaped over them; they lie facing the same way as the bed",
+      "files": {
+        "model": "models/storystage/Prop/adults-bed.glb",
+        "thumbnail": "thumbnails/storystage/Prop/adults-bed.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.15
+      },
+      "budget": {
+        "triangles": 7120,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Adult's bed made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-27"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/adults-bed/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/adults-bed/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/adults-bed/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/adults-bed/back.svg"
+        }
+      ]
+    },
+    {
       "id": "storystage/Prop/bandage",
       "section": "props",
       "class": "Prop",
@@ -112346,6 +112393,53 @@
         {
           "facing": "back",
           "file": "sketches/storystage/Prop/chest-of-drawers/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/childs-bed",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Child's bed",
+      "themes": [
+        "home"
+      ],
+      "description": "a wooden bed for a child, its turquoise cover shaped over them; they lie facing the same way as the bed",
+      "files": {
+        "model": "models/storystage/Prop/childs-bed.glb",
+        "thumbnail": "thumbnails/storystage/Prop/childs-bed.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.96
+      },
+      "budget": {
+        "triangles": 7120,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Child's bed made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-27"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/childs-bed/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/childs-bed/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/childs-bed/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/childs-bed/back.svg"
         }
       ]
     },

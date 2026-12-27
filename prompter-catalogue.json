@@ -18944,6 +18944,32 @@
       ]
     },
     {
+      "id": "storystage/Prop/adults-bed",
+      "section": "props",
+      "class": "Prop",
+      "name": "Adult's bed",
+      "joints": "none",
+      "line": "storystage/Prop/adults-bed: Adult's bed, a wooden bed for an adult, its blue cover shaped over them; they lie facing the same way as the bed [home] 1.15 m, no joints",
+      "short": "storystage/Prop/adults-bed: Adult's bed",
+      "words": [
+        "adult",
+        "bed",
+        "wooden",
+        "blue",
+        "cover",
+        "shaped",
+        "over",
+        "them",
+        "they",
+        "lie",
+        "facing",
+        "same",
+        "way",
+        "home",
+        "prop"
+      ]
+    },
+    {
       "id": "storystage/Prop/bandage",
       "section": "props",
       "class": "Prop",
@@ -18995,6 +19021,32 @@
         "drawers",
         "wooden",
         "six",
+        "home",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/childs-bed",
+      "section": "props",
+      "class": "Prop",
+      "name": "Child's bed",
+      "joints": "none",
+      "line": "storystage/Prop/childs-bed: Child's bed, a wooden bed for a child, its turquoise cover shaped over them; they lie facing the same way as the bed [home] 0.96 m, no joints",
+      "short": "storystage/Prop/childs-bed: Child's bed",
+      "words": [
+        "child",
+        "bed",
+        "wooden",
+        "turquoise",
+        "cover",
+        "shaped",
+        "over",
+        "them",
+        "they",
+        "lie",
+        "facing",
+        "same",
+        "way",
         "home",
         "prop"
       ]
