@@ -18990,6 +18990,55 @@
       ]
     },
     {
+      "id": "storystage/Prop/big-coin",
+      "section": "props",
+      "class": "Prop",
+      "name": "Big coin",
+      "joints": "none",
+      "line": "storystage/Prop/big-coin: Big coin, a gold coin standing on its edge, 60 cm across, with a star on both sides [treasure, adventure] 0.6 m, no joints",
+      "short": "storystage/Prop/big-coin: Big coin",
+      "words": [
+        "big",
+        "coin",
+        "gold",
+        "standing",
+        "edge",
+        "60",
+        "cm",
+        "across",
+        "star",
+        "both",
+        "sides",
+        "treasure",
+        "adventure",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/big-key",
+      "section": "props",
+      "class": "Prop",
+      "name": "Big key",
+      "joints": "none",
+      "line": "storystage/Prop/big-key: Big key, a chunky gold key standing on its end, 62 cm tall [treasure, adventure, mystery] 0.62 m, no joints",
+      "short": "storystage/Prop/big-key: Big key",
+      "words": [
+        "big",
+        "key",
+        "chunky",
+        "gold",
+        "standing",
+        "end",
+        "62",
+        "cm",
+        "tall",
+        "treasure",
+        "adventure",
+        "mystery",
+        "prop"
+      ]
+    },
+    {
       "id": "storystage/Prop/canvas",
       "section": "props",
       "class": "Prop",
@@ -23470,6 +23519,29 @@
       ]
     },
     {
+      "id": "storystage/Transport/open-cart",
+      "section": "props",
+      "class": "Transport",
+      "name": "Open cart",
+      "joints": "none",
+      "line": "storystage/Transport/open-cart: Open cart, an open cart with a bench for two, on wheels that fit Alice’s railway track [transport, trains, toys] 1.47 m, no joints",
+      "short": "storystage/Transport/open-cart: Open cart",
+      "words": [
+        "open",
+        "cart",
+        "bench",
+        "two",
+        "wheels",
+        "fit",
+        "alice",
+        "railway",
+        "track",
+        "transport",
+        "trains",
+        "toys"
+      ]
+    },
+    {
       "id": "alice/Transport/biplane-plane-1",
       "section": "props",
       "class": "Transport",
@@ -26353,6 +26425,54 @@
         "green",
         "leaves",
         "plants",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/door",
+      "section": "set",
+      "class": "Prop",
+      "name": "Door",
+      "joints": "none",
+      "line": "storystage/Prop/door: Door, a blue-green panelled door; put it in the same place as the door frame, and turn it left to open it [home, town] 2.05 m, no joints",
+      "short": "storystage/Prop/door: Door",
+      "words": [
+        "door",
+        "blue",
+        "green",
+        "panelled",
+        "put",
+        "same",
+        "place",
+        "frame",
+        "turn",
+        "left",
+        "open",
+        "home",
+        "town",
+        "prop"
+      ]
+    },
+    {
+      "id": "storystage/Prop/door-frame",
+      "section": "set",
+      "class": "Prop",
+      "name": "Door frame",
+      "joints": "none",
+      "line": "storystage/Prop/door-frame: Door frame, a cream frame for the door; put both in the same place and they fit [home, town] 2.2 m, no joints",
+      "short": "storystage/Prop/door-frame: Door frame",
+      "words": [
+        "door",
+        "frame",
+        "cream",
+        "put",
+        "both",
+        "same",
+        "place",
+        "they",
+        "fit",
+        "home",
+        "town",
         "prop"
       ]
     },
