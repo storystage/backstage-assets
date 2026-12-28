@@ -112206,6 +112206,103 @@
       ]
     },
     {
+      "id": "storystage/Prop/big-coin",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Big coin",
+      "themes": [
+        "treasure",
+        "adventure"
+      ],
+      "description": "a gold coin standing on its edge, 60 cm across, with a star on both sides",
+      "files": {
+        "model": "models/storystage/Prop/big-coin.glb",
+        "thumbnail": "thumbnails/storystage/Prop/big-coin.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.6
+      },
+      "budget": {
+        "triangles": 2464,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Big coin made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-28"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/big-coin/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/big-coin/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/big-coin/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/big-coin/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/big-key",
+      "section": "props",
+      "class": "Prop",
+      "displayName": "Big key",
+      "themes": [
+        "treasure",
+        "adventure",
+        "mystery"
+      ],
+      "description": "a chunky gold key standing on its end, 62 cm tall",
+      "files": {
+        "model": "models/storystage/Prop/big-key.glb",
+        "thumbnail": "thumbnails/storystage/Prop/big-key.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 0.62
+      },
+      "budget": {
+        "triangles": 2180,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Big key made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-28"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/big-key/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/big-key/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/big-key/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/big-key/back.svg"
+        }
+      ]
+    },
+    {
       "id": "storystage/Prop/birch-tree",
       "section": "set",
       "class": "Prop",
@@ -112583,6 +112680,102 @@
         {
           "facing": "back",
           "file": "sketches/storystage/Prop/desktop-computer/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/door",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Door",
+      "themes": [
+        "home",
+        "town"
+      ],
+      "description": "a blue-green panelled door; put it in the same place as the door frame, and turn it left to open it",
+      "files": {
+        "model": "models/storystage/Prop/door.glb",
+        "thumbnail": "thumbnails/storystage/Prop/door.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 2.05
+      },
+      "budget": {
+        "triangles": 2816,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Door made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-28"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/door/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/door/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/door/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/door/back.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Prop/door-frame",
+      "section": "set",
+      "class": "Prop",
+      "displayName": "Door frame",
+      "themes": [
+        "home",
+        "town"
+      ],
+      "description": "a cream frame for the door; put both in the same place and they fit",
+      "files": {
+        "model": "models/storystage/Prop/door-frame.glb",
+        "thumbnail": "thumbnails/storystage/Prop/door-frame.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 2.2
+      },
+      "budget": {
+        "triangles": 648,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Door frame made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-28"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Prop/door-frame/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Prop/door-frame/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Prop/door-frame/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Prop/door-frame/back.svg"
         }
       ]
     },
@@ -113926,6 +114119,55 @@
         {
           "facing": "front",
           "file": "sketches/storystage/Sky/sunset/backdrop.svg"
+        }
+      ]
+    },
+    {
+      "id": "storystage/Transport/open-cart",
+      "section": "props",
+      "class": "Transport",
+      "displayName": "Open cart",
+      "themes": [
+        "transport",
+        "trains",
+        "toys"
+      ],
+      "description": "an open cart with a bench for two, on wheels that fit Alice’s railway track",
+      "files": {
+        "model": "models/storystage/Transport/open-cart.glb",
+        "thumbnail": "thumbnails/storystage/Transport/open-cart.webp"
+      },
+      "joints": "prop-only",
+      "defaultSize": {
+        "height": 1.47
+      },
+      "budget": {
+        "triangles": 6472,
+        "textureMaxPx": 0
+      },
+      "licence": "CC0-1.0",
+      "credit": "Open cart made for StoryStage (CC0)",
+      "source": {
+        "url": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+        "retrieved": "2026-12-28"
+      },
+      "origin": "shipped",
+      "sketches": [
+        {
+          "facing": "front",
+          "file": "sketches/storystage/Transport/open-cart/front.svg"
+        },
+        {
+          "facing": "threeQuarter",
+          "file": "sketches/storystage/Transport/open-cart/threeQuarter.svg"
+        },
+        {
+          "facing": "side",
+          "file": "sketches/storystage/Transport/open-cart/side.svg"
+        },
+        {
+          "facing": "back",
+          "file": "sketches/storystage/Transport/open-cart/back.svg"
         }
       ]
     },
