@@ -1085,6 +1085,20 @@
       "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
       "height": 2.045,
       "hinged": true,
+      "solid": [
+        {
+          "min": {
+            "x": 0.025,
+            "y": 0,
+            "z": -0.03
+          },
+          "max": {
+            "x": 0.91,
+            "y": 2.045,
+            "z": 0.03
+          }
+        }
+      ],
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6",
@@ -1100,12 +1114,50 @@
         "home",
         "town"
       ],
-      "description": "a cream frame for the door; put both in the same place and they fit",
+      "description": "a cream frame for the door; put both in the same place and they fit; make both bigger for a big character",
       "licence": "CC0-1.0",
       "credit": "Door frame made for StoryStage (CC0)",
       "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
       "height": 2.205,
       "hinged": true,
+      "solid": [
+        {
+          "min": {
+            "x": -0.115,
+            "y": 0,
+            "z": -0.095
+          },
+          "max": {
+            "x": 0.015,
+            "y": 2.08,
+            "z": 0.095
+          }
+        },
+        {
+          "min": {
+            "x": 0.905,
+            "y": 0,
+            "z": -0.095
+          },
+          "max": {
+            "x": 1.035,
+            "y": 2.08,
+            "z": 0.095
+          }
+        },
+        {
+          "min": {
+            "x": -0.14,
+            "y": 2.07,
+            "z": -0.11
+          },
+          "max": {
+            "x": 1.06,
+            "y": 2.205,
+            "z": 0.11
+          }
+        }
+      ],
       "fetch": {
         "github": "storystage/backstage-assets",
         "commit": "7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6",
