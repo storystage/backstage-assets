@@ -112693,6 +112693,20 @@
         "town"
       ],
       "description": "a blue-green panelled door; put it in the same place as the door frame, and turn it left to open it",
+      "solid": [
+        {
+          "min": {
+            "x": 0.025,
+            "y": 0,
+            "z": -0.03
+          },
+          "max": {
+            "x": 0.91,
+            "y": 2.045,
+            "z": 0.03
+          }
+        }
+      ],
       "files": {
         "model": "models/storystage/Prop/door.glb",
         "thumbnail": "thumbnails/storystage/Prop/door.webp"
@@ -112740,7 +112754,45 @@
         "home",
         "town"
       ],
-      "description": "a cream frame for the door; put both in the same place and they fit",
+      "description": "a cream frame for the door; put both in the same place and they fit; make both bigger for a big character",
+      "solid": [
+        {
+          "min": {
+            "x": -0.115,
+            "y": 0,
+            "z": -0.095
+          },
+          "max": {
+            "x": 0.015,
+            "y": 2.08,
+            "z": 0.095
+          }
+        },
+        {
+          "min": {
+            "x": 0.905,
+            "y": 0,
+            "z": -0.095
+          },
+          "max": {
+            "x": 1.035,
+            "y": 2.08,
+            "z": 0.095
+          }
+        },
+        {
+          "min": {
+            "x": -0.14,
+            "y": 2.07,
+            "z": -0.11
+          },
+          "max": {
+            "x": 1.06,
+            "y": 2.205,
+            "z": 0.11
+          }
+        }
+      ],
       "files": {
         "model": "models/storystage/Prop/door-frame.glb",
         "thumbnail": "thumbnails/storystage/Prop/door-frame.webp"

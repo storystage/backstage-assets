@@ -1252,7 +1252,7 @@ Set
     storystage/Prop/birch-tree: Birch tree, a tall birch tree with white bark and light green leaves [plants, woodland] 6.03 m, no joints
     storystage/Prop/century-plant: Century plant, a low desert plant with thick, pointed blue-green leaves [plants, desert] 0.6 m, no joints
     storystage/Prop/door: Door, a blue-green panelled door; put it in the same place as the door frame, and turn it left to open it [home, town] 2.05 m, no joints
-    storystage/Prop/door-frame: Door frame, a cream frame for the door; put both in the same place and they fit [home, town] 2.2 m, no joints
+    storystage/Prop/door-frame: Door frame, a cream frame for the door; put both in the same place and they fit; make both bigger for a big character [home, town] 2.2 m, no joints
     storystage/Prop/fig-tree: Fig tree, a wide green tree with purple figs [plants, garden] 3.71 m, no joints
     storystage/Prop/hibiscus-bush: Hibiscus bush, a round green bush covered in pink flowers [plants, garden] 1.38 m, no joints
     storystage/Prop/park-bench: Park bench, a wooden park bench with metal arms [park, town] 0.91 m, no joints
