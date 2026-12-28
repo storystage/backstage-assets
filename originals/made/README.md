@@ -46,10 +46,17 @@ Simple models S4 made in Blender with `make.py`, for things nobody offers well o
 | `kofi-astronaut.glb` | Kofi the astronaut | Kofi (`makehuman/Biped/p09`), made with MakeHuman as the Pirate was | CC0 1.0 | `4613b41b0bbfa1df9c80b302e407c976f881deb695a19bea96236b3d4705a029` |
 | `rhys-pirate.glb` | Rhys the pirate | Rhys (`makehuman/Biped/p05`), made with MakeHuman as the Pirate was | CC0 1.0 | `7965815c9a1a11ae709bb733af51563c65ea432271b043875b25bf7a2567ddca` |
 | `rhys-astronaut.glb` | Rhys the astronaut | Rhys (`makehuman/Biped/p05`), made with MakeHuman as the Pirate was | CC0 1.0 | `637e500f6874d8d5c600e4074ef0e7b653247b082d040c9cc35505de6e47af0b` |
+| `open-cart.glb` | Open cart | nothing else | CC0 1.0 | `1639835de6fd2ab5fbe177c87b281587831faa53f9e5e29190a8c4c913eef2dd` |
+| `big-coin.glb` | Big coin | nothing else | CC0 1.0 | `4fb722eb25e2f589cb12562ea1e8929c1e560c75e74b4148de269459b5d21099` |
+| `big-key.glb` | Big key | nothing else | CC0 1.0 | `d471625b4ab4c90f6e99f8212a98eb7f1bdb51c593cbfe69d055bc160e6db36b` |
+| `door.glb` | Door | nothing else | CC0 1.0 | `b46f7828470eb95a078c2ba7727ebedeb351b33485a0f79b3dfdfdf6c05f2296` |
+| `door-frame.glb` | Door frame | nothing else | CC0 1.0 | `d8ea0f198a6feb9dc2a8ae58e1cc0ec1000844ce416ff3053285871adc9dfb61` |
 
 The Sketchfab models were downloaded from their pages in the owner's browser, signed in, and each licence read in the `license.txt` that came with it. `make.py` also turned the helicopter in `../poly-google` from the OBJ file its page gives into a `.glb`.
 
 `pirate.py` dressed Ravi as the pirate: the headscarf, waistcoat, sash and boots are cut from the model's own head and clothes, so they move with the skeleton. The pirate carries no weapon.
+
+**The models for games and rides** (28 December 2026) are made by `games.py`. The open cart's wheels stand on the rails of Alice's track, 2.02 m apart, and its bench is 0.93 m up, for two people side by side. The door and its frame both turn about the hinge: put them in the same place and they fit, and "turn left" opens the door away from its front.
 
 **The two beds** (27 December 2026) have covers that go over somebody lying in them, and a pillow pressed in where the head goes. `beds.py` shapes both around `lying.json`: where eight of Backstage's people are once "lie down" has played on StoryStage's stage, four children from 1.0 to 1.44 m tall and four adults from 1.59 to 1.89 m. Somebody turned the same way as the bed lies with their head on the pillow. They go on the middle line, with their feet at the mattress's height: 0.42 m up and 0.24 m back from the middle in the child's bed, and 0.5 m up and 0.38 m back in the adult's.
 

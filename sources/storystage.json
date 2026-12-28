@@ -1007,6 +1007,162 @@
         "commit": "b6c8ee21d902edfe1533b6c93ea76fc6adfaa751",
         "path": "originals/made/rhys-astronaut.glb"
       }
+    },
+    {
+      "id": "storystage/Transport/open-cart",
+      "displayName": "Open cart",
+      "class": "Transport",
+      "section": "props",
+      "themes": [
+        "transport",
+        "trains",
+        "toys"
+      ],
+      "description": "an open cart with a bench for two, on wheels that fit Alice’s railway track",
+      "licence": "CC0-1.0",
+      "credit": "Open cart made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 1.47,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6",
+        "path": "originals/made/open-cart.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/big-coin",
+      "displayName": "Big coin",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "treasure",
+        "adventure"
+      ],
+      "description": "a gold coin standing on its edge, 60 cm across, with a star on both sides",
+      "licence": "CC0-1.0",
+      "credit": "Big coin made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.6,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6",
+        "path": "originals/made/big-coin.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/big-key",
+      "displayName": "Big key",
+      "class": "Prop",
+      "section": "props",
+      "themes": [
+        "treasure",
+        "adventure",
+        "mystery"
+      ],
+      "description": "a chunky gold key standing on its end, 62 cm tall",
+      "licence": "CC0-1.0",
+      "credit": "Big key made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 0.62,
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6",
+        "path": "originals/made/big-key.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/door",
+      "displayName": "Door",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "home",
+        "town"
+      ],
+      "description": "a blue-green panelled door; put it in the same place as the door frame, and turn it left to open it",
+      "licence": "CC0-1.0",
+      "credit": "Door made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 2.045,
+      "hinged": true,
+      "solid": [
+        {
+          "min": {
+            "x": 0.025,
+            "y": 0,
+            "z": -0.03
+          },
+          "max": {
+            "x": 0.91,
+            "y": 2.045,
+            "z": 0.03
+          }
+        }
+      ],
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6",
+        "path": "originals/made/door.glb"
+      }
+    },
+    {
+      "id": "storystage/Prop/door-frame",
+      "displayName": "Door frame",
+      "class": "Prop",
+      "section": "set",
+      "themes": [
+        "home",
+        "town"
+      ],
+      "description": "a cream frame for the door; put both in the same place and they fit; make both bigger for a big character",
+      "licence": "CC0-1.0",
+      "credit": "Door frame made for StoryStage (CC0)",
+      "page": "https://github.com/storystage/backstage-assets/blob/main/originals/made/README.md",
+      "height": 2.205,
+      "hinged": true,
+      "solid": [
+        {
+          "min": {
+            "x": -0.115,
+            "y": 0,
+            "z": -0.095
+          },
+          "max": {
+            "x": 0.015,
+            "y": 2.08,
+            "z": 0.095
+          }
+        },
+        {
+          "min": {
+            "x": 0.905,
+            "y": 0,
+            "z": -0.095
+          },
+          "max": {
+            "x": 1.035,
+            "y": 2.08,
+            "z": 0.095
+          }
+        },
+        {
+          "min": {
+            "x": -0.14,
+            "y": 2.07,
+            "z": -0.11
+          },
+          "max": {
+            "x": 1.06,
+            "y": 2.205,
+            "z": 0.11
+          }
+        }
+      ],
+      "fetch": {
+        "github": "storystage/backstage-assets",
+        "commit": "7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6",
+        "path": "originals/made/door-frame.glb"
+      }
     }
   ]
 }

@@ -40439,6 +40439,54 @@
       "animations": []
     }
   },
+  "storystage/Prop/big-coin": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6/originals/made/big-coin.glb",
+        "sha256": "4fb722eb25e2f589cb12562ea1e8929c1e560c75e74b4148de269459b5d21099"
+      }
+    ],
+    "retrieved": "2026-12-28",
+    "vrm": null,
+    "triangles": 2464,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 2464,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/big-key": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6/originals/made/big-key.glb",
+        "sha256": "d471625b4ab4c90f6e99f8212a98eb7f1bdb51c593cbfe69d055bc160e6db36b"
+      }
+    ],
+    "retrieved": "2026-12-28",
+    "vrm": null,
+    "triangles": 2180,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 2180,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
   "storystage/Prop/birch-tree": {
     "source": "storystage",
     "fetched": [
@@ -40621,6 +40669,54 @@
     "textureMaxPx": 0,
     "fetchedSize": {
       "triangles": 175,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/door": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6/originals/made/door.glb",
+        "sha256": "b46f7828470eb95a078c2ba7727ebedeb351b33485a0f79b3dfdfdf6c05f2296"
+      }
+    ],
+    "retrieved": "2026-12-28",
+    "vrm": null,
+    "triangles": 2816,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 2816,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
+    }
+  },
+  "storystage/Prop/door-frame": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6/originals/made/door-frame.glb",
+        "sha256": "d8ea0f198a6feb9dc2a8ae58e1cc0ec1000844ce416ff3053285871adc9dfb61"
+      }
+    ],
+    "retrieved": "2026-12-28",
+    "vrm": null,
+    "triangles": 648,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 648,
       "textureMaxPx": 0
     },
     "fitsBudget": true,
@@ -41377,6 +41473,30 @@
         "above": "a6c5ea",
         "below": "4f4d48"
       }
+    }
+  },
+  "storystage/Transport/open-cart": {
+    "source": "storystage",
+    "fetched": [
+      {
+        "url": "https://raw.githubusercontent.com/storystage/backstage-assets/7eec8258061ff3d82d6ac6bbe737b0b44ec9a3d6/originals/made/open-cart.glb",
+        "sha256": "1639835de6fd2ab5fbe177c87b281587831faa53f9e5e29190a8c4c913eef2dd"
+      }
+    ],
+    "retrieved": "2026-12-28",
+    "vrm": null,
+    "triangles": 6472,
+    "textureMaxPx": 0,
+    "fetchedSize": {
+      "triangles": 6472,
+      "textureMaxPx": 0
+    },
+    "fitsBudget": true,
+    "skeleton": "none",
+    "missingJoints": [],
+    "excluded": {
+      "nodes": [],
+      "animations": []
     }
   },
   "styloo/Flyer/butterfly": {
